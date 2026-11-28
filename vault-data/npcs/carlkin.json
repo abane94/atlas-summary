@@ -101,6 +101,15 @@
       "notes": [
         "Tested the helm with his Soul identifier bag and gave the bag to the party."
       ]
+    },
+    {
+      "date": "2026-11-23",
+      "summary": "Carlkin lives at the lighthouse. He has a roommate, believed to be Benji, whom the party spoke with recently. He also has a well-hidden 'other roommate', Vemir, who once had a keystone.",
+      "notes": [
+        "Lives at the lighthouse.",
+        "Has a roommate, believed to be Benji, whom the party spoke with recently.",
+        "His well-hidden 'other roommate' is Vemir, who once had a keystone."
+      ]
     }
   ],
   "openQuestions": [
@@ -108,5 +117,5 @@
   ],
   "linkTargets": [],
   "createdAt": "2026-08-21T18:22:15.911Z",
-  "updatedAt": "2026-11-10T15:43:49.043Z"
+  "updatedAt": "2026-11-28T18:09:52.764Z"
 }

@@ -1,0 +1,33 @@
+{
+  "name": "Shadow Gale",
+  "tags": [
+    "antagonist"
+  ],
+  "slug": "Elite assassin group led by Kuroka that has repeatedly targeted the party and now swarms Dullhurst.",
+  "aliases": [],
+  "normalizedAliases": [
+    "shadow gale"
+  ],
+  "filename": "groups/shadow_gale.md",
+  "description": "Shadow Gale is a group of assassins reputed to be the best on Glaive and possibly in all of Midgard, led by Kuroka (also heard as Karoka). Its members include assassin beastfolk known as Shadowgales, armed with blades and 'pointy bits'. Young members are normally paired with handlers.",
+  "type": "GROUP",
+  "log": [
+    {
+      "date": "2026-11-23",
+      "summary": "Kuroka/Karoka hired Shadow Gale against the party, which has had several run-ins with them, including a 'rather final' one involving Sylan. One assassin burst from a tauntaun and nearly killed Walker. Many members are active around Langdale and the veil. They avoid the stronghold, have been seen in Ritter, and are currently all through Dullhurst. They likely remain in the area because an important figure (the 'grand poopoo') is right outside the party's doorstep.",
+      "notes": [
+        "Assassins reputed to be the best on Glaive and possibly in all of Midgard. They are led by Kuroka/Karoka, who hired them against the party.",
+        "Their members include assassin beastfolk (Shadowgales) with blades and 'pointy bits'. Young ones are normally paired with handlers.",
+        "They previously targeted the party, who had several run-ins with them, including a 'rather final' one with Sylan. One burst from a tauntaun and nearly killed Walker.",
+        "Many are active around Langdale and the veil. They avoid the stronghold, have been seen in Ritter, and are currently all through Dullhurst.",
+        "They likely remain in the area because an important figure (the 'grand poopoo') is right outside the party's doorstep."
+      ]
+    }
+  ],
+  "openQuestions": [
+    "Who is the 'grand poopoo' outside the party's doorstep?"
+  ],
+  "linkTargets": [],
+  "createdAt": "2026-11-28T18:10:08.160Z",
+  "updatedAt": "2026-11-28T18:10:08.160Z"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Golden eagle markers",
+  "tags": [
+    "artifact"
+  ],
+  "slug": "Hobgoblin legion standards that unlock hologram maps on special war tables.",
+  "aliases": [],
+  "normalizedAliases": [
+    "golden eagle markers"
+  ],
+  "filename": "items/golden_eagle_markers.md",
+  "description": "Golden eagle markers are high-ranking tokens that hobgoblin Elrus identifies as a hobgoblin legion standard. They can interact with special map tables, such as unlocking a hologram map of the surrounding area.",
+  "type": "ITEM",
+  "log": [
+    {
+      "date": "2026-11-23",
+      "summary": "Walker now holds two golden eagle markers. The first, from The Reach, is small, old, and tarnished but little used; placing it on a special map table there unlocked a hologram map of the surrounding area. The second came from the Emperor's war table and is scratched and worn from heavy use. Walker plans to use the second eagle on the Emperor's war table in Allenbu.",
+      "notes": [
+        "Walker's first eagle, from The Reach, is small, old, and tarnished but little used. When placed on a special map table there, it unlocked a hologram map of the surrounding area.",
+        "A second eagle came from the Emperor's war table. It is scratched and worn from heavy use.",
+        "Walker now holds both and plans to use the second one on the Emperor's war table in Allenbu."
+      ]
+    }
+  ],
+  "openQuestions": [
+    "Will the eagle activate the Emperor's war table in Allenbu and reveal the lich's location?"
+  ],
+  "linkTargets": [],
+  "createdAt": "2026-11-28T18:10:10.634Z",
+  "updatedAt": "2026-11-28T18:10:10.634Z"
+}

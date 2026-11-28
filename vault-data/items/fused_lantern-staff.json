@@ -56,6 +56,15 @@
         "Switching it off leaves the environment deadened until the torches rewarm the area.",
         "A previous use caused a vortex in the sky and blinded Gerk. It previously let Ord see souls attached to objects."
       ]
+    },
+    {
+      "date": "2026-11-23",
+      "summary": "The fused lantern-staff belongs to Ord. It is collapsible and is normally kept in his backpack, but Sylan currently holds it. It can be carried into the Raven Queen's gray field, where it jingles faintly, and that jingle is the only sound there. According to the emissary, the item is not the Raven Queen's work, but it makes seeing souls easier.",
+      "notes": [
+        "Belongs to Ord. It is collapsible and normally stored in his backpack, but Sylan currently holds it.",
+        "Can be carried into the Raven Queen's gray field, where it jingles faintly. That jingle is the only sound there.",
+        "According to the emissary, it is not the Raven Queen's work. It makes seeing souls easier."
+      ]
     }
   ],
   "openQuestions": [
@@ -66,5 +75,5 @@
   ],
   "linkTargets": [],
   "createdAt": "2026-10-19T20:37:48.244Z",
-  "updatedAt": "2026-11-10T15:43:43.093Z"
+  "updatedAt": "2026-11-28T18:09:40.536Z"
 }

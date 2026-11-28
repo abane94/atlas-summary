@@ -1,0 +1,332 @@
+{
+    "plotSections": [
+        {
+            "title": "Evening at Langdale Stronghold",
+            "bullets": [
+                "After dinner, Mahali gives Gerk ice and a mop. The mop is not needed because Mikkel was joking with Gerk, and the joke went over Gerk's head. Gerk reasons that Mikkel, as master of secrets, has probably lied to him before to keep secrets, and the DM notes Gerk has always said he doesn't want secrets.",
+                "Mahali offers to tell Gerk one of his own many secrets; Gerk reluctantly agrees in his 'concerned secret keeping voice', but Mahali declines to antagonize him further and sends him off.",
+                "Ord carries a chest to another room to set it down, noting his 'drama free space' isn't working out so far.",
+                "Mikkel pours two more glasses of fine liquor for the party."
+            ]
+        },
+        {
+            "title": "Tavern Business and Regional Recovery",
+            "bullets": [
+                "Ciri is at the party's tavern with Flavian reviewing tavern records and sampling the beer.",
+                "Business is good: the new basement expansion lets the tavern store more cold foods and liquors.",
+                "More people are moving to New Navel, driving business; a dwarven trading guild (name forgotten by the DM, associated with a place transcribed as 'Rita') is on the rise.",
+                "Some adventurer types have come through looking for jobs, but there have been no monster sightings or similar threats nearby.",
+                "The post-war environment has stabilized, trade routes are opening, and mountain mines (possibly 'Outlast' or 'Outgrave' mines) are reopening, creating a boom-town situation.",
+                "Flavian reports Mikkel has frequented the bar many times over the last two to three weeks, chatting with seemingly random citizens, farmers, and tradesmen; he is cordial with Flavian but hasn't discussed anything in particular with her."
+            ]
+        },
+        {
+            "title": "Walker's Research in the Study Tower",
+            "bullets": [
+                "The study tower's first floor is lined wall-to-wall with books around a central desk; Sylan goes to the upper floor.",
+                "On the desk are troop token markers very similar to ones the party saw before, plus maps and recent studies, presumably Sylan's or another party member's.",
+                "Walker searches for writings on magical item creation and an encyclopedia of magic items, wanting to learn what a Helm of Brilliance is after Sylan mentioned it.",
+                "He finds books on minor enchanting (adding small charms and effects to mundane items) and a beginner alchemical guide to becoming an artificer, which could grant artificer levels only with long study.",
+                "No comprehensive catalog of magic items exists; the closest sources would be notes from gifted arcanists, alchemical enchanters, or runesmiths. There is also the divine route of blessed items.",
+                "He finds tale-style tomes recounting divine items blessed by gods, mostly of light domains, including Bahamut, plus a few stories of Feylords granting similar boons.",
+                "Nothing is found about the Helm of Brilliance.",
+                "Walker finds an early-stage wizard spellbook titled to Fenric Langdale, namesake of the first half of the stronghold's name. It holds about twelve spells, including shield, misty step, counterspell, fireball, dimension door, and teleport.",
+                "The teleport page is heavily scribbled on, with a tally of roughly 400 to 500 marks in groups of five. Walker concludes Fenric teleported a great deal.",
+                "Walker leaves the spellbook in place. The library uses the Dewey Decimal system."
+            ]
+        }
+    ],
+    "chronologicalEvents": [
+        "Mahali gives Gerk ice and a mop; Mahali explains Mikkel was joking with Gerk.",
+        "Mahali offers Gerk a secret of his own but lets him go without telling it.",
+        "Ord sets his chest in another room.",
+        "Mikkel pours two more glasses of liquor.",
+        "Ciri reviews tavern records with Flavian and learns business is booming from the basement expansion, New Navel's growth, the rising dwarven trading guild, and reopening mines.",
+        "Flavian tells Ciri that Mikkel has been frequenting the bar over the last two to three weeks, talking with random locals.",
+        "Walker searches the study tower library for magic item creation texts and information on a Helm of Brilliance.",
+        "Walker finds enchanting books, a beginner artificer guide, and tales of god-blessed items, but nothing on the Helm of Brilliance.",
+        "Walker discovers Fenric Langdale's spellbook, whose teleport page bears roughly 400 to 500 tally marks, and leaves it in place."
+    ],
+    "entities": {
+        "Mahali": {
+            "existing": "Elder god serving as the party's chef at the stronghold.",
+            "entityType": "NPC",
+            "notes": [
+                "Gave Gerk ice and a mop after dinner.",
+                "Explained that Mikkel was joking with Gerk.",
+                "Claims to have quite a few secrets of his own."
+            ],
+            "titles": [],
+            "personality": [
+                "Playfully teases Gerk but chooses not to antagonize him further."
+            ],
+            "quotesThemes": [
+                "\"Do you want to hear another secret then, Gerk? I've got quite a few myself.\""
+            ],
+            "openQuestions": []
+        },
+        "Mikkel": {
+            "existing": "Spymaster crew member.",
+            "entityType": "NPC",
+            "notes": [
+                "Played a joke on Gerk that Gerk didn't get.",
+                "Gerk calls him the master of secrets and suspects Mikkel has lied to him before to protect secrets.",
+                "Poured two more glasses of fine liquor for the party.",
+                "Has frequented the party's tavern many times over the last two to three weeks, talking with seemingly random citizens, farmers, and tradesmen.",
+                "Is cordial with Flavian but has not discussed anything in particular with her."
+            ],
+            "titles": [
+                "Master of secrets"
+            ],
+            "personality": [
+                "Jokester."
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Gerk": {
+            "existing": "Half-orc barbarian.",
+            "entityType": "PLAYER",
+            "notes": [
+                "Has repeatedly told Mikkel he doesn't want to be trusted with secrets.",
+                "Took Mikkel's joke literally."
+            ],
+            "titles": [],
+            "personality": [
+                "Literal-minded and wary of keeping secrets."
+            ],
+            "quotesThemes": [
+                "\"This is my concerned secret keeping voice.\""
+            ],
+            "openQuestions": []
+        },
+        "Ord": {
+            "existing": "",
+            "entityType": "PLAYER",
+            "notes": [
+                "Carried a chest to another room to set it down."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [
+                "His 'drama free space' isn't working out well so far."
+            ],
+            "openQuestions": []
+        },
+        "Ciri": {
+            "existing": "",
+            "entityType": "PLAYER",
+            "notes": [
+                "Manages the tavern with Flavian, reviewing records and sampling the beer for quality."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Flavian": {
+            "existing": "Woman recalled as the party's tavern manager.",
+            "entityType": "NPC",
+            "notes": [
+                "Confirmed as the tavern manager, working with Ciri on the tavern records.",
+                "Reported that Mikkel has been frequenting the bar."
+            ],
+            "titles": [
+                "Tavern manager"
+            ],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Walker": {
+            "existing": "",
+            "entityType": "PLAYER",
+            "notes": [
+                "Researched magic item creation and the Helm of Brilliance in the study tower.",
+                "Found Fenric Langdale's spellbook and left it in place."
+            ],
+            "titles": [],
+            "personality": [
+                "Jokes about becoming an author of a 'magic items for dummies' book."
+            ],
+            "quotesThemes": [],
+            "openQuestions": [
+                "What is a Helm of Brilliance?"
+            ]
+        },
+        "Fenric Langdale": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Namesake of the first half of the stronghold's name.",
+                "Authored works on enchanting items, shelved in the study among the alchemical tomes.",
+                "Owner of an early-stage wizard spellbook with about twelve spells, including shield, misty step, counterspell, fireball, dimension door, and teleport.",
+                "The teleport page is heavily scribbled with a tally of roughly 400 to 500 marks, suggesting frequent teleportation."
+            ],
+            "titles": [
+                "Wizard"
+            ],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "What do the hundreds of tally marks on the teleport page mean?"
+            ]
+        },
+        "Fenric Langdale's spellbook": {
+            "existing": "",
+            "entityType": "ITEM",
+            "notes": [
+                "Early-stage wizard spellbook of about twelve spells, found in the stronghold study tower library.",
+                "The teleport page bears roughly 400 to 500 tally marks in groups of five.",
+                "Left in the library."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Helm of Brilliance": {
+            "existing": "",
+            "entityType": "ITEM",
+            "notes": [
+                "Mentioned by Sylan; Walker wants to learn what it is.",
+                "No information about it was found in the stronghold library."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "What is the Helm of Brilliance?"
+            ]
+        },
+        "Troop markers": {
+            "existing": "",
+            "entityType": "ITEM",
+            "notes": [
+                "A similar set of troop token markers sits on the study tower desk alongside maps and recent studies."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Langdale Stronghold": {
+            "existing": "Party's central stronghold.",
+            "entityType": "Location",
+            "notes": [
+                "The study tower's first floor is lined wall-to-wall with books around a central desk; the library uses the Dewey Decimal system.",
+                "The library holds minor enchanting books, an alchemical guide to becoming an artificer, and tales of god-blessed items, including Bahamut and Feylords."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "New Navel": {
+            "existing": "",
+            "entityType": "Location",
+            "notes": [
+                "Its population is slowly growing, driving business at the party's tavern.",
+                "The post-war environment has stabilized and trade routes are opening.",
+                "Mountain mines are reopening, creating a boom-town situation.",
+                "A dwarven trading guild is on the rise."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        }
+    },
+    "misTranscriptions": [
+        {
+            "heard": "Maholly",
+            "likely": "Mahali",
+            "notes": ""
+        },
+        {
+            "heard": "Mikael",
+            "likely": "Mikkel",
+            "notes": ""
+        },
+        {
+            "heard": "Mikhail",
+            "likely": "Mikkel",
+            "notes": ""
+        },
+        {
+            "heard": "claving",
+            "likely": "Flavian",
+            "notes": ""
+        },
+        {
+            "heard": "Misty Zap",
+            "likely": "Misty Step",
+            "notes": "Spell"
+        },
+        {
+            "heard": "Bahamet",
+            "likely": "Bahamut",
+            "notes": ""
+        },
+        {
+            "heard": "Rita",
+            "likely": "",
+            "notes": "A place where the dwarven trading guild lives"
+        },
+        {
+            "heard": "outlast",
+            "likely": "",
+            "notes": "Mine name; the DM was unsure"
+        },
+        {
+            "heard": "outgrave",
+            "likely": "",
+            "notes": "Mine name; the DM was unsure"
+        },
+        {
+            "heard": "Frederick",
+            "likely": "Fenric",
+            "notes": "The DM corrected himself"
+        },
+        {
+            "heard": "blind knight speech",
+            "likely": "Token of blind eye speech",
+            "notes": ""
+        },
+        {
+            "heard": "silent",
+            "likely": "Sylan",
+            "notes": ""
+        }
+    ],
+    "openQuestions": [
+        "What is a Helm of Brilliance?",
+        "What do the tally marks on Fenric Langdale's teleport page mean?"
+    ],
+    "newTerms": [
+        {
+            "name": "Fenric Langdale",
+            "notes": [
+                "Wizard and namesake of the stronghold, whose spellbook is in the study."
+            ]
+        },
+        {
+            "name": "Helm of Brilliance",
+            "notes": [
+                "A magic item mentioned by Sylan that Walker is researching."
+            ]
+        },
+        {
+            "name": "Dwarven trading guild",
+            "notes": [
+                "A rising dwarven trading guild whose name the DM forgot."
+            ]
+        },
+        {
+            "name": "Outlast/Outgrave mines",
+            "notes": [
+                "Reopening mountain mines driving a boom; the exact name is uncertain."
+            ]
+        }
+    ]
+}

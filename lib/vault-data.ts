@@ -188,6 +188,9 @@ function sameNormalizedAliasList(a: string[] | undefined, b: string[]): boolean 
     return left.every((value, i) => value === b[i]);
 }
 
+/** Collision keys already warned about this process (avoid repeating on every index rebuild). */
+const warnedAliasCollisions = new Set<string>();
+
 /**
  * Map normalized form → entity. Colliding keys map to null (do not auto-match).
  */
@@ -201,7 +204,8 @@ export function buildNormalizedAliasIndex(
             if (!index.has(key)) {
                 index.set(key, entity);
             } else if (index.get(key) !== entity) {
-                if (index.get(key) !== null) {
+                if (index.get(key) !== null && !warnedAliasCollisions.has(key)) {
+                    warnedAliasCollisions.add(key);
                     console.warn(
                         `[vault] Normalized alias collision on "${key}" — refusing auto-match for that key`,
                     );
@@ -535,9 +539,10 @@ export async function getVaultProgress(
     const sessionData = JSON.parse(await fs.readFile(mergedPath, 'utf8')) as SessionChunkSummary;
     const names = Object.keys(sessionData.entities ?? {});
     const existingEntitiesList = await loadEntities(vaultDataFolder);
+    const index = buildNormalizedAliasIndex(existingEntitiesList);
     let entityProcessed = 0;
     for (const name of names) {
-        const existing = findExistingEntity(existingEntitiesList, name);
+        const existing = findExistingEntity(existingEntitiesList, name, index);
         if (existing && entityProcessedForSession(existing, date)) {
             entityProcessed++;
         }

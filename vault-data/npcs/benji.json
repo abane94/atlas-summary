@@ -53,6 +53,13 @@
         "He and Carlkin have known each other since about the time the Sunder Chase started. Benji claims he gave Carlkin the idea. He defends the other copper dragon when Carlkin calls that dragon a fool.",
         "The age-and-meditation remark between him and Elrus is inconsistent across accounts about which of them said the other looks old."
       ]
+    },
+    {
+      "date": "2026-11-23",
+      "summary": "Benji is believed to be the roommate of Carlkin, whom the party spoke with recently. He remains known as a familiar face at The Reach, which he has frequented many times.",
+      "notes": [
+        "Believed to be the roommate of Carlkin whom the party spoke with recently."
+      ]
     }
   ],
   "openQuestions": [
@@ -60,5 +67,5 @@
   ],
   "linkTargets": [],
   "createdAt": "2026-08-21T18:21:05.572Z",
-  "updatedAt": "2026-10-21T20:02:29.671Z"
+  "updatedAt": "2026-11-28T18:09:54.459Z"
 }

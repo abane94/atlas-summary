@@ -1,0 +1,313 @@
+{
+    "plotSections": [
+        {
+            "title": "Mikkel's Secrets and the Shadowgale Fledgling",
+            "bullets": [
+                "Mikkel reveals he has taken in a young fledgling Shadowgale, now living in the stronghold basement as Moxie's roommate. He says he found her lost in a field and 'adopted' her, though he admits he technically nicked her.",
+                "Walker reacts with alarm and hostility, since Shadowgales are the assassins that nearly killed him, ambushing him from a tauntaun right after he grabbed Gloom and Zag. This fledgling has not yet grown her blades.",
+                "Mikkel says Karoka is the leader of the Shadowgale, who are prevalent in the area. He asks the party not to mention the fledgling or Moxie to Karoka and insists 'it wasn't me' if asked.",
+                "Sylan wonders why the fledgling is alone. Mikkel guesses she has no handler yet or didn't make the cut, and notes that some blame beastfolk oddities on bad breeding and others on magic."
+            ],
+            "bullets_note": ""
+        },
+        {
+            "title": "Intelligence Report",
+            "bullets": [
+                "A dragon is interfering with Mikkel's spy network and outpaying him.",
+                "Rebellions are underway in Nyx, and orcs are smashing them.",
+                "Mikkel now styles himself 'Lord of Secrets' rather than spymaster, a self-given promotion.",
+                "Mikkel offers a big secret in trade for a big secret: he located someone who is well hidden, connected to Carlkin as Carlkin's 'other roommate' (technically not a roommate). Gerk might eventually find this person himself.",
+                "Mikkel hints that this hidden person also had a keystone.",
+                "Sylan says the party recently spoke with Carlkin and his roommate, believed to be Benji. Mikkel notes Benji's presence there.",
+                "Ord offers the secret that Mahali is actually a god. Mikkel says this was suspected but unconfirmed, since the party 'whispers loudly.'",
+                "Mikkel asks about the keystones handed out at the mountain and confirms that each party member was entrusted with one."
+            ]
+        }
+    ],
+    "chronologicalEvents": [
+        "Mikkel reveals a fledgling Shadowgale living in the basement as Moxie's roommate.",
+        "Walker objects, recalling a Shadowgale nearly killing him after he grabbed Gloom and Zag.",
+        "Mikkel explains he found her lost and asks the party not to tell Karoka, the Shadowgale leader.",
+        "Mikkel shares news: a dragon is disrupting his network, and rebellions are being crushed by orcs in Nyx.",
+        "Mikkel offers to trade a big secret about a well-hidden person tied to Carlkin.",
+        "Sylan reports talking to Carlkin and his roommate, believed to be Benji.",
+        "Ord trades the secret that Mahali is a god.",
+        "Mikkel confirms each party member holds one keystone and hints that the hidden person also had one."
+    ],
+    "entities": {
+        "Mikkel": {
+            "existing": "Spymaster crew member often left behind when the party departs",
+            "entityType": "NPC",
+            "notes": [
+                "Took in a lost fledgling Shadowgale and keeps her in the stronghold basement.",
+                "Knows Karoka leads the Shadowgale and wants the fledgling kept secret from Karoka.",
+                "His spy network is being disrupted by a dragon who pays informants better.",
+                "Reports rebellions in Nyx being crushed by orcs.",
+                "Trades secrets for secrets; found a well-hidden person connected to Carlkin who also had a keystone.",
+                "Suspected Mahali was a god before Ord confirmed it."
+            ],
+            "titles": [
+                "Lord of Secrets"
+            ],
+            "personality": [
+                "Playful and evasive",
+                "Self-promoting",
+                "Transactional with information"
+            ],
+            "quotesThemes": [
+                "\"My job title is Lord of Secrets.\"",
+                "\"Give old Mikkel a juicy secret, he gives you a juicy secret.\"",
+                "\"If you talk to Karoka, it wasn't me.\""
+            ],
+            "openQuestions": [
+                "Who is the hidden person connected to Carlkin, and what keystone did they have?"
+            ]
+        },
+        "Shadowgale fledgling": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "A young female Shadowgale found lost in a field by Mikkel and kept in the basement as Moxie's roommate.",
+                "Has not yet grown her blades.",
+                "May lack a handler or may have failed to make the cut."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Why was she alone without a handler?"
+            ]
+        },
+        "Shadowgale": {
+            "existing": "",
+            "entityType": "GROUP",
+            "notes": [
+                "Beastfolk assassins prevalent around the stronghold area.",
+                "Led by Karoka.",
+                "One nearly killed Walker by ambushing him from a tauntaun after he grabbed Gloom and Zag.",
+                "Young Shadowgales may be assigned handlers."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Karoka": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Leader of the Shadowgale.",
+                "Described as a friend of the party, especially of Sylan.",
+                "Sylan does not want to discuss the fledgling with Karoka."
+            ],
+            "titles": [
+                "Shadowgale leader"
+            ],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Moxie": {
+            "existing": "A semi-sentient amphibious beaverine who joined the stronghold staff and adopted Ord as its handler.",
+            "entityType": "NPC",
+            "notes": [
+                "Shares the basement with the fledgling Shadowgale.",
+                "Garrett was heard yelling about Moxie in the basement."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Mahali": {
+            "existing": "Elder god who serves as the party's chef",
+            "entityType": "NPC",
+            "notes": [
+                "Ord told Mikkel that Mahali is a god. Mikkel had suspected it but had no confirmation."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Carlkin": {
+            "existing": "Turtle-like person in New Navel",
+            "entityType": "NPC",
+            "notes": [
+                "Has a roommate, believed to be Benji, whom the party spoke with.",
+                "Is connected to a well-hidden 'other roommate' found by Mikkel, who reportedly had a keystone."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Who is Carlkin's hidden 'other roommate'?"
+            ]
+        },
+        "Benji": {
+            "existing": "Familiar with The Reach",
+            "entityType": "NPC",
+            "notes": [
+                "Believed to be Carlkin's roommate.",
+                "The party has talked with him there."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Nyx": {
+            "existing": "May hold hobgoblins who know where the lich is hiding",
+            "entityType": "Location",
+            "notes": [
+                "Rebellions are ongoing in Nyx, and orcs are crushing them."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Keystones": {
+            "existing": "Magical stones used to open and connect Atlas's Arch realms",
+            "entityType": "ITEM",
+            "notes": [
+                "Each party member holds one keystone.",
+                "Mikkel hints that a hidden person connected to Carlkin also had one."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Walker": {
+            "existing": "Half-elf dragon rider and fighter",
+            "entityType": "PLAYER",
+            "notes": [
+                "Was nearly killed by a Shadowgale ambush after grabbing Gloom and Zag.",
+                "Wants to kill the fledgling Shadowgale."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Dragon disrupting Mikkel's network": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "An unnamed female dragon who is interfering with Mikkel's spy network and paying informants better than he does."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        }
+    },
+    "misTranscriptions": [
+        {
+            "heard": "Shall gale",
+            "likely": "Shadowgale",
+            "notes": ""
+        },
+        {
+            "heard": "Marksy",
+            "likely": "Moxie",
+            "notes": ""
+        },
+        {
+            "heard": "Maxi",
+            "likely": "Moxie",
+            "notes": ""
+        },
+        {
+            "heard": "Garoka",
+            "likely": "Karoka",
+            "notes": "Spelling of the Shadowgale leader is uncertain."
+        },
+        {
+            "heard": "Girka",
+            "likely": "Gerk",
+            "notes": ""
+        },
+        {
+            "heard": "Mikel",
+            "likely": "Mikkel",
+            "notes": ""
+        },
+        {
+            "heard": "McKell",
+            "likely": "Mikkel",
+            "notes": ""
+        },
+        {
+            "heard": "Mikela",
+            "likely": "Mikkel",
+            "notes": ""
+        },
+        {
+            "heard": "Aud",
+            "likely": "Ord",
+            "notes": ""
+        },
+        {
+            "heard": "Karlkin",
+            "likely": "Carlkin",
+            "notes": ""
+        },
+        {
+            "heard": "Dollhurst",
+            "likely": "Dullhurst",
+            "notes": ""
+        },
+        {
+            "heard": "dollars",
+            "likely": "Dullhurst",
+            "notes": ""
+        },
+        {
+            "heard": "Gloom and Zag",
+            "likely": "",
+            "notes": "Something or someone Walker grabbed before the Shadowgale attack."
+        },
+        {
+            "heard": "Ericstow",
+            "likely": "",
+            "notes": "A place or topic Sylan asked about."
+        },
+        {
+            "heard": "Sarin",
+            "likely": "",
+            "notes": "Possibly the keystone giver; may refer to Plymouth or Kit Anger."
+        },
+        {
+            "heard": "Panchy",
+            "likely": "Ponchi",
+            "notes": ""
+        },
+        {
+            "heard": "Holmaster",
+            "likely": "spymaster",
+            "notes": ""
+        }
+    ],
+    "openQuestions": [
+        "Who is the well-hidden person connected to Carlkin who had a keystone?",
+        "Why was the fledgling Shadowgale alone without a handler?",
+        "Did the party fight the Yeti after dropping Mikkel off in Dullhurst?"
+    ],
+    "newTerms": [
+        {
+            "name": "Shadowgale",
+            "notes": [
+                "Beastfolk assassin group led by Karoka.",
+                "A fledgling now lives in the stronghold basement."
+            ]
+        },
+        {
+            "name": "Lord of Secrets",
+            "notes": [
+                "Mikkel's self-given title, replacing spymaster."
+            ]
+        }
+    ]
+}

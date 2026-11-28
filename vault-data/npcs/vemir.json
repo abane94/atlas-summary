@@ -1,0 +1,32 @@
+{
+  "name": "Vemir",
+  "tags": [],
+  "slug": "A tentacled one-eyed creature from Nyx who lives near Carlkin's lighthouse and has information for the party.",
+  "aliases": [],
+  "normalizedAliases": [
+    "vemir"
+  ],
+  "filename": "npcs/vemir.md",
+  "description": "Vemir is a one-eyed, Northic-like creature with many tentacles and two arms. He emerged alive from Nyx at the same time as the party. He lives in an underwater cave off the shore near Carlkin's lighthouse, and Mikkel calls him Carlkin's 'other roommate'. He comes out only at night and scares local children without meaning to.",
+  "type": "NPC",
+  "log": [
+    {
+      "date": "2026-11-23",
+      "summary": "Vemir has information for the party, whom he had met before, and he had things to say about them. He once owned a keystone but says he 'tripped, fell' and no longer has it. He is now known to live in an underwater cave near Carlkin's lighthouse, which is why Mikkel calls him Carlkin's 'other roommate'. He emerged alive from Nyx when the party did.",
+      "notes": [
+        "A one-eyed, Northic-like creature with many tentacles and two arms.",
+        "Emerged alive from Nyx when the party did.",
+        "Lives in an underwater cave off the shore near Carlkin's lighthouse. Mikkel calls him Carlkin's 'other roommate'.",
+        "Comes out only at night and unintentionally scares children.",
+        "Once owned a keystone but 'tripped, fell'.",
+        "The party met him before. He had things to say about them and has information for them."
+      ]
+    }
+  ],
+  "openQuestions": [
+    "What information does Vemir have for the party?"
+  ],
+  "linkTargets": [],
+  "createdAt": "2026-11-28T18:10:14.379Z",
+  "updatedAt": "2026-11-28T18:10:14.379Z"
+}

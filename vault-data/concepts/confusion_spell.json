@@ -1,28 +1,46 @@
 {
   "name": "Confusion Spell",
+  "type": "CONCEPT",
+  "aliases": [
+    "Confusion Effect"
+  ],
+  "normalizedAliases": [
+    "confusion spell",
+    "confusion effect"
+  ],
   "tags": [
     "spell"
   ],
-  "slug": "A confusion spell left Gerk unable to act.",
-  "aliases": [],
-  "normalizedAliases": [
-    "confusion spell"
-  ],
+  "slug": "A confusion spell that left Gerk unable to act and later warped his doorway destination.",
+  "description": "Confusion Spell is a spell that disrupts a creature's ability to think and act coherently, leaving it confused and unable to act normally. Gerk was affected by it after failing a Wisdom saving throw, and the effect persisted even when Sylan physically wrangled him aboard the invisible boat. It later interfered with Gerk opening a doorway, shifting the destination from the upstairs hallway he pictured to the loft of Bouncing Betty's barn.",
   "filename": "concepts/confusion_spell.md",
-  "description": "Confusion Spell is a spell that can cause a creature to become confused and unable to act normally.",
-  "type": "CONCEPT",
   "log": [
     {
       "date": "2026-08-17",
-      "summary": "During this session, Gerk was affected by Confusion Spell after failing a Wisdom saving throw. The effect left him dumbfounded and unable to move or take actions at the time described.",
+      "summary": "Gerk was affected by a confusion spell after failing a Wisdom saving throw. The effect left him dumbfounded and incoherent, unable to move or take meaningful actions at the time described.",
       "notes": [
-        "The magical event caused Gerk to be affected by a confusion spell after he failed his Wisdom saving throw.",
-        "The effect left Gerk dumbfounded and unable to move or take actions at the time described."
+        "Gerk was affected by a confusion spell after failing his Wisdom saving throw.",
+        "The effect left Gerk dumbfounded and incoherent, unable to move or take meaningful actions."
+      ]
+    },
+    {
+      "date": "2026-08-31",
+      "summary": "The confusion effect continues to afflict Gerk aboard the invisible boat even after Sylan physically wrangles him in an attempt to break it. Gerk fails a Wisdom save with a natural 1 during the struggle, remaining disoriented enough to grab back at unseen hands and later try to swing Sylan.",
+      "notes": [
+        "Still afflicts Gerk despite Sylan's physical attempts to shake him out of it.",
+        "Gerk fails a Wisdom save with a natural 1 during the attempt."
+      ]
+    },
+    {
+      "date": "2026-10-05",
+      "summary": "While Gerk opens a doorway, the confusion effect shifts the destination from the upstairs hallway he pictured to a more familiar memory, the loft of Bouncing Betty's barn, about twenty feet off.",
+      "notes": [
+        "While Gerk is opening a doorway, confusion shifts the destination from the pictured upstairs hallway to a more familiar memory, the loft of Bouncing Betty's barn, about twenty feet off."
       ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-08-21T18:48:46.567Z",
-  "updatedAt": "2026-08-21T18:48:46.567Z"
+  "updatedAt": "2026-11-28T18:03:29.057Z"
 }

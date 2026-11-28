@@ -1,0 +1,27 @@
+{
+  "name": "Lake Vogar",
+  "tags": [
+    "landmark"
+  ],
+  "slug": "A lake north of Langdale whose paths are charted in Langdale's atlas.",
+  "aliases": [],
+  "normalizedAliases": [
+    "lake vogar"
+  ],
+  "filename": "locations/lake_vogar.md",
+  "description": "Lake Vogar is a lake located north of Langdale. Paths leading to it are marked in Langdale's atlas.",
+  "type": "LOCATION",
+  "log": [
+    {
+      "date": "2026-11-23",
+      "summary": "Lake Vogar was identified as a lake lying north of Langdale, with the routes to reach it recorded in Langdale's atlas.",
+      "notes": [
+        "A lake north of Langdale. Paths to it are marked in Langdale's atlas."
+      ]
+    }
+  ],
+  "openQuestions": [],
+  "linkTargets": [],
+  "createdAt": "2026-11-28T18:10:04.865Z",
+  "updatedAt": "2026-11-28T18:10:04.865Z"
+}

@@ -1,0 +1,241 @@
+{
+    "plotSections": [
+        {
+            "title": "Grixto's War Table Markers",
+            "bullets": [
+                "The party examines a collection of gold, ebony, and silver troop marker tokens and documents that Ord pulled off the Emperor's (Grixto's) war table in the throne room of his palace after defeating him.",
+                "The documents are maps and war plans of Allenbu and much of Nyx, with hand-scrawled Goblin notes of next-step moves written as if-then contingencies, none of which anticipated the party attacking from below and blowing out the bottom of the keep.",
+                "Silver flag-like markers represented Elvish workers or groups; the hobgoblin troop markers are chess-like pieces similar to those Walker found in The Reach; a few higher-ranking pieces likely represented centurions.",
+                "Among the pieces is a singular golden eagle. Walker takes it and compares it to the golden eagle he found in The Reach: his Reach eagle is older and tarnished but less used, while the Nyx eagle is heavily used, scratched, hatched, with worn corners."
+            ]
+        },
+        {
+            "title": "Plan to Return to Allenbu",
+            "bullets": [
+                "Walker recalls that placing the Reach eagle on a map table in The Reach produced a hologram of the surrounding area, and proposes taking the new eagle back to Nyx and the Emperor's table in Allenbu to gain insight.",
+                "Sylan supports the plan as the first real lead in a while, even though it means returning to the council without success; Walker suggests sneaking in, and Sylan offers to bear the brunt, mentioning his brother.",
+                "An NPC voiced by the DM (apparently a travel companion with informants in Nyx) agrees, needing to touch base with informants there."
+            ]
+        },
+        {
+            "title": "State of Nyx After the Emperor's Fall",
+            "bullets": [
+                "Hobgoblins are not taking the defeat well; localized uprisings in splinter-cell, guerrilla-style attacks by squads of about eight or nine, hitting supply trains, postal services, and information lines.",
+                "There is no organized hobgoblin military outside the strongholds in the east; even centurions have not been seen since the fall, and there are no rumors of the Emperor returning.",
+                "Elves are enjoying administration and are retaliating heavily against hobgoblins; a truce technically exists but is lax at best, and hobgoblins are generally viewed as sympathizers.",
+                "Sylan's brother is probably doing fine.",
+                "Sylan notes hobgoblins historically massed into formal legions for campaigns and had heavy infighting before the Emperor; the small-group attacks suggest the infighting has returned, making it hard to unite them under one leadership.",
+                "Sylan suspects there is more to the Emperor's story in Allenbu than the party found."
+            ]
+        },
+        {
+            "title": "A Secret for a Secret",
+            "bullets": [
+                "The NPC examines the golden eagle, unimpressed, and presses Walker on how he got to and from The Reach so quickly, given the need to pass through a waterfall-like wormhole.",
+                "They agree to trade a secret for a secret; Walker shakes on it but only reveals that he has a 'cool item' that lets him travel, without specifics. The NPC's earlier report on Nyx is counted as one of the secrets he meant to share."
+            ]
+        }
+    ],
+    "chronologicalEvents": [
+        "The party examines gold and ebony troop markers and maps Ord took from the Emperor's war table in Allenbu after defeating him.",
+        "The DM describes Goblin-language if-then war plans for Allenbu and Nyx that never anticipated an attack from below.",
+        "A singular golden eagle is found among the markers; Walker takes it and compares it to his Reach eagle, finding the Nyx one far more used.",
+        "Walker proposes returning to the Emperor's map table in Nyx/Allenbu to use the eagle, recalling the Reach table produced a hologram map.",
+        "Sylan backs the plan despite having to face the council without success.",
+        "An NPC shares informant reports: hobgoblin guerrilla resistance, elves running administration and cracking down, a lax truce, and no rumor of the Emperor returning.",
+        "Sylan theorizes hobgoblin infighting has returned.",
+        "The NPC demands a secret for a secret about Walker's fast travel; Walker reveals only that he has an item that lets him travel."
+    ],
+    "entities": {
+        "Grixto": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Referred to as the Emperor; the party defeated him in his throne room in Allenbu, and Ord took the markers and maps from his war table.",
+                "His war plans were Goblin-language if-then contingencies that never anticipated an enemy coming from below and blowing out the bottom of his keep.",
+                "No rumors of the Emperor returning have surfaced in Nyx."
+            ],
+            "titles": [
+                "The Emperor"
+            ],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Is there more to the Emperor's story in Allenbu than the party found?"
+            ]
+        },
+        "Hunched eagle marker": {
+            "existing": "High-ranking hunched eagle Elrus calls a hobgoblin legion standard.",
+            "entityType": "ITEM",
+            "notes": [
+                "Walker's Reach golden eagle is older and tarnished but less used.",
+                "When placed on a map table in The Reach, it produced a hologram of the surrounding area.",
+                "A second, heavily used golden eagle was found among the Emperor's war table markers; Walker now holds both."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Will the Nyx eagle activate the Emperor's war table in Allenbu?"
+            ]
+        },
+        "Troop markers": {
+            "existing": "",
+            "entityType": "ITEM",
+            "notes": [
+                "The Emperor's war table set is gold and ebony chess-like hobgoblin pieces, silver flag markers for Elvish workers, and a few centurion-rank pieces.",
+                "Similar to the pieces Walker found in The Reach."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Walker": {
+            "existing": "",
+            "entityType": "PLAYER",
+            "notes": [
+                "Took the second golden eagle and proposed returning to Allenbu to use it on the Emperor's table.",
+                "Admitted under a secret-for-a-secret deal that he has an item that lets him travel, without specifics."
+            ],
+            "titles": [],
+            "personality": [
+                "Cagey about his travel method."
+            ],
+            "quotesThemes": [
+                "\"This is the first time in a while where I feel like there is some direction that we could follow.\""
+            ],
+            "openQuestions": []
+        },
+        "Sylan": {
+            "existing": "",
+            "entityType": "PLAYER",
+            "notes": [
+                "Studied the Emperor's documents; supports the Allenbu plan and offered to bear the brunt with the council.",
+                "Has a brother in Nyx who is reportedly doing fine.",
+                "Knows hobgoblins historically massed into legions and had heavy infighting before the Emperor."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Ord": {
+            "existing": "",
+            "entityType": "PLAYER",
+            "notes": [
+                "Took the markers and maps from the Emperor's war table after the Emperor's defeat, but doesn't remember doing so."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Nyx": {
+            "existing": "",
+            "entityType": "LOCATION",
+            "notes": [
+                "After the Emperor's fall, hobgoblins wage localized guerrilla attacks in squads of eight or nine on supply trains, postal services, and information lines.",
+                "No organized hobgoblin military outside eastern strongholds; centurions unseen since the fall.",
+                "Elves run administration and retaliate heavily; a lax truce exists and hobgoblins are seen as sympathizers."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Allenbu": {
+            "existing": "",
+            "entityType": "Location",
+            "notes": [
+                "Seat of the Emperor's palace and throne room in Nyx, where his war table stands.",
+                "The party plans to return to use the golden eagle on the table."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        }
+    },
+    "misTranscriptions": [
+        {
+            "heard": "Grick",
+            "likely": "Grixto",
+            "notes": "Sylan referring to where the Emperor could have been."
+        },
+        {
+            "heard": "Allen Boo",
+            "likely": "Allenbu",
+            "notes": "Capital in Nyx; spelling uncertain."
+        },
+        {
+            "heard": "Alibu",
+            "likely": "Allenbu",
+            "notes": ""
+        },
+        {
+            "heard": "Nyx's",
+            "likely": "Nyx",
+            "notes": "Often said with a possessive form."
+        },
+        {
+            "heard": "next",
+            "likely": "Nyx",
+            "notes": "\"easier to get to next than it is to reach\"."
+        },
+        {
+            "heard": "Mick Gar",
+            "likely": "",
+            "notes": "Walker naming the new eagle's origin; possibly Midgar or Nyx."
+        },
+        {
+            "heard": "Siren",
+            "likely": "Sylan",
+            "notes": ""
+        },
+        {
+            "heard": "Oura",
+            "likely": "Ord",
+            "notes": ""
+        },
+        {
+            "heard": "Odd",
+            "likely": "Ord",
+            "notes": ""
+        },
+        {
+            "heard": "walks",
+            "likely": "elves",
+            "notes": "\"walks are running amuck\"."
+        },
+        {
+            "heard": "true song",
+            "likely": "truce",
+            "notes": ""
+        },
+        {
+            "heard": "the rage",
+            "likely": "The Reach",
+            "notes": ""
+        }
+    ],
+    "openQuestions": [
+        "Which NPC is traveling with the party and has informants in Nyx?",
+        "Will the golden eagle reveal something on the Emperor's table in Allenbu?",
+        "What exactly is Walker's travel item?"
+    ],
+    "newTerms": [
+        {
+            "name": "Allenbu",
+            "notes": [
+                "The Emperor's palace city in Nyx, containing his war table; spelling uncertain."
+            ]
+        },
+        {
+            "name": "Secret for a secret",
+            "notes": [
+                "Exchange agreed between Walker and the NPC: information on Nyx in return for how Walker travels."
+            ]
+        }
+    ]
+}

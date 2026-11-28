@@ -1,0 +1,29 @@
+{
+  "name": "Fenric Langdale's atlas",
+  "tags": [],
+  "slug": "An atlas of the Langdale region that grants advantage on searches there.",
+  "aliases": [],
+  "normalizedAliases": [
+    "fenric langdales atlas"
+  ],
+  "filename": "items/fenric_langdale__s_atlas.md",
+  "description": "Fenric Langdale's atlas is an atlas of the Langdale region. It contains several pages on Rita and its surroundings, paths north to Lake Vogar, and many small flagged areas in the Trigash Forest. It grants advantage when searching within the Langdale region, aided by its holder's Outlander background.",
+  "type": "ITEM",
+  "log": [
+    {
+      "date": "2026-11-23",
+      "summary": "Walker took the atlas. Its pages cover Rita and its surroundings, paths north to Lake Vogar, and many small flagged areas in the Trigash Forest. Walker's Outlander background lets the atlas grant advantage on searches within the Langdale region.",
+      "notes": [
+        "An atlas of the Langdale region, taken by Walker.",
+        "Has several pages on Rita and its surroundings, paths north to Lake Vogar, and many small flagged areas in the Trigash Forest.",
+        "Gives advantage when searching within the Langdale region, aided by Walker's Outlander background."
+      ]
+    }
+  ],
+  "openQuestions": [
+    "What are the flagged areas in the Trigash Forest?"
+  ],
+  "linkTargets": [],
+  "createdAt": "2026-11-28T18:10:01.691Z",
+  "updatedAt": "2026-11-28T18:10:01.691Z"
+}

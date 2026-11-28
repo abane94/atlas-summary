@@ -97,6 +97,14 @@
         "He follows with Araden as the Carlkin group leaves the forest. Araden sets him down at Carlkin's door. He greets Benji with a cordial embrace.",
         "The accounts disagree about the age remark: one has Elrus saying Benji looks old for his age and asking whether he has been meditating; the other has Benji saying that of Elrus."
       ]
+    },
+    {
+      "date": "2026-11-23",
+      "summary": "Elrus is revealed as Walker's teacher, who made him study. He taught Walker about the Weave and urged him to meditate on it. Elrus also has a say in how long Araden stays in New Navel.",
+      "notes": [
+        "Walker's teacher, who made him study. He taught Walker about the Weave and urged him to meditate on it.",
+        "Has a say in how long Araden stays in New Navel."
+      ]
     }
   ],
   "openQuestions": [
@@ -104,5 +112,5 @@
   ],
   "linkTargets": [],
   "createdAt": "2026-08-21T18:09:04.587Z",
-  "updatedAt": "2026-10-21T19:59:40.409Z"
+  "updatedAt": "2026-11-28T18:09:48.660Z"
 }

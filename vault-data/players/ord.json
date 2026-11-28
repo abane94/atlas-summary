@@ -131,12 +131,24 @@
         "Believes the turquoise animal figurines came from the Sunder Chase.",
         "His aura granted Walker +4 on a Wisdom save within 30 feet."
       ]
+    },
+    {
+      "date": "2026-11-23",
+      "summary": "Ord is wary of Moxie, his energetic new female roommate in the basement bunk room, believing she is hunting him, though the DM suggests he may not be her target; he chose not to lock her up. He continues sleeping in the basement with Padi/Ponchi but moved his valuables chest up to tower room C2, which he uses as a day bed. After the Emperor's defeat, Ord took the markers and maps from the Emperor's war table, though he doesn't remember doing so. He told Mikkel that Mahali is a god. The source of his smites remains uncertain, possibly drawing on the Weave or on a celestial or godly power.",
+      "notes": [
+        "Wary of Moxie, his energetic new female roommate in the basement bunk room. He believes she is hunting him, though the DM suggests he may not be her target.",
+        "Keeps sleeping in the basement with Padi/Ponchi but moved his valuables chest up to tower room C2, which he uses as a day bed.",
+        "Did not lock Moxie up.",
+        "Took the markers and maps from the Emperor's war table after the Emperor's defeat but doesn't remember doing so.",
+        "Told Mikkel that Mahali is a god.",
+        "His smites may draw on the Weave or on a celestial or godly source."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-08-11T15:51:38.382Z",
-  "updatedAt": "2026-11-10T15:43:38.655Z",
+  "updatedAt": "2026-11-28T18:09:36.539Z",
   "normalizedAliases": [
     "ord"
   ]

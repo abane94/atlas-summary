@@ -37,6 +37,13 @@
         "Sylan asks whether her soul might still be in the book. No one answers.",
         "The morning recap refers to a sister-skin journal alongside the possible Barker-Vecna deal. The DM flags that journal as concerning. These scenes add no new description of the book itself."
       ]
+    },
+    {
+      "date": "2026-11-23",
+      "summary": "Walker refers to Raskina as the 'sister skin book' and believes it boosts Grixto's magic.",
+      "notes": [
+        "Walker calls it the 'sister skin book' and believes it boosts Grixto's magic."
+      ]
     }
   ],
   "openQuestions": [
@@ -45,5 +52,5 @@
   ],
   "linkTargets": [],
   "createdAt": "2026-09-29T18:46:27.532Z",
-  "updatedAt": "2026-10-21T19:53:03.818Z"
+  "updatedAt": "2026-11-28T18:09:46.922Z"
 }

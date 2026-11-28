@@ -1,0 +1,224 @@
+{
+    "plotSections": [
+        {
+            "title": "Stronghold Rooms",
+            "bullets": [
+                "Ord investigates the keep map and notes Sylan's room is much larger than everyone else's (Sylan also has the library below and a Raven Queen shrine closet).",
+                "Room C2, a tower, is unclaimed; Ord does not formally move in but uses it as a day bed for naps and starts moving important valuables there so Moxie won't eat them, while still keeping his bunk in the basement book room."
+            ]
+        },
+        {
+            "title": "Sylan Communes with the Raven Queen's Realm",
+            "bullets": [
+                "Sylan lights incense with raven feathers in his area and enters his sword, arriving on the gray field of the Raven Queen's world, with only a few vague colorless souls in the distance.",
+                "The gray field feels tonally very similar to Gilbrick, though Sylan cannot tell how the two places relate.",
+                "Sylan reaches for the soul fragment of Grixto again; it is extremely faint, like holding the finger of someone being pulled away in a river.",
+                "The raven emissary arrives and takes his hunched, long-nosed human form, asking why Sylan is pulling souls again.",
+                "The emissary explains the fragment is gone, pulled from the other side; it was a fragment, not part of a whole. Souls can be broken, on purpose or by accident, and both have happened before.",
+                "Told the fragment came from an object that belonged to a lich, the emissary urges Sylan to kill the lich, saying liches commonly play with and take souls.",
+                "Sylan realizes the emissary closely resembles the priest who sacrificed himself in front of the party to open the way in Nyx, though more hunched and birdlike.",
+                "The fragment is beyond reach, but the emissary says Sylan could ask for it back in a great trade; Sylan might have been able to take the fragment himself, but instead guided it over.",
+                "Sylan presents the lantern-staff, explaining that he and his companions used it to see souls and bring them on, and asks whether it has significance in the Raven Queen's purview; the emissary examines it and it jingles faintly, the only sound in the area, giving an ominous feel."
+            ]
+        }
+    ],
+    "chronologicalEvents": [
+        "Ord reviews the keep map and remarks on Sylan's large room.",
+        "Ord learns tower room C2 is unclaimed and uses it as a day bed and storage for valuables, keeping his basement bunk.",
+        "Sylan prepares incense and raven feathers and enters his sword to reach the gray field.",
+        "Sylan notes the gray field feels like Gilbrick.",
+        "Sylan pulls on the faint Grixto soul fragment, summoning the raven emissary.",
+        "The emissary says the fragment is gone, pulled from the other side, and that souls can be broken.",
+        "The emissary urges Sylan to kill the lich and says liches take and play with souls.",
+        "Sylan recognizes the emissary as resembling the priest who sacrificed himself in Nyx.",
+        "The emissary says the fragment could be regained through a great trade, and that Sylan guided it on rather than taking it.",
+        "Sylan shows the lantern-staff to the emissary, who examines it as it jingles ominously."
+    ],
+    "entities": {
+        "Raven emissary": {
+            "existing": "Unnamed raven who becomes a feather-draped person and calls Sylan Raven's razor.",
+            "entityType": "NPC",
+            "notes": [
+                "Appears as a hunched-over man with a long protruding nose, tilting his head like a raven.",
+                "Closely resembles the priest who sacrificed himself in front of the party in Nyx to open the way, but more hunched and birdlike.",
+                "Says the Grixto soul fragment is gone, pulled from the other side, and that souls can be broken on purpose or by accident.",
+                "Says liches commonly play with and take souls and urges Sylan to kill the lich.",
+                "Says the fragment could be regained by asking, as a great trade.",
+                "Examines the lantern-staff at Sylan's request."
+            ],
+            "titles": [],
+            "personality": [
+                "Speaks in broken, repetitive speech (\"yes, yes\").",
+                "Disapproves of Sylan pulling souls."
+            ],
+            "quotesThemes": [
+                "\"Why you pull and souls again\"",
+                "\"Not part of whole.\"",
+                "\"Great trade it would be.\""
+            ],
+            "openQuestions": [
+                "Is the emissary the same individual as the priest who died in Nyx?",
+                "Who would Sylan need to ask to trade for the fragment?"
+            ]
+        },
+        "Sylan": {
+            "existing": "Half-elf rogue and Gilbrick Gatekeeper with a cautious bond with the Raven Queen.",
+            "entityType": "PLAYER",
+            "notes": [
+                "Has the largest room in the keep, the library below, and a Raven Queen shrine closet.",
+                "Communes via incense, raven feathers, and entering his sword.",
+                "Still holds the lantern-staff and has not returned it to Ord.",
+                "Might have been able to take the Grixto soul fragment himself but guided it on instead."
+            ],
+            "titles": [],
+            "personality": [
+                "Describes himself as not a very good cleric."
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Ord": {
+            "existing": "Dragonborn paladin, Gatekeeper of Feldspar.",
+            "entityType": "PLAYER",
+            "notes": [
+                "Uses tower room C2 as a day bed and safe storage for valuables away from Moxie, while keeping his basement book room bunk."
+            ],
+            "titles": [],
+            "personality": [
+                "Wants some quiet, no-drama time."
+            ],
+            "quotesThemes": [
+                "\"I need a nap. Nobody bother me.\""
+            ],
+            "openQuestions": []
+        },
+        "Grixto": {
+            "existing": "Mobile antagonist proxy seeking Al Kurin.",
+            "entityType": "NPC",
+            "notes": [
+                "The Grixto soul fragment Sylan found in a lich's object is now gone, pulled from the other side; it was a fragment, not a whole soul."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Fused lantern-staff": {
+            "existing": "Fused lantern and staff that reveals the Ethereal Plane and draws nearby spirits.",
+            "entityType": "ITEM",
+            "notes": [
+                "Collapsible; stored in Ord's backpack.",
+                "Can be carried into the Raven Queen's gray field.",
+                "Jingles faintly when shaken there, the only sound in the area."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Does the staff have significance in the Raven Queen's purview?"
+            ]
+        },
+        "Langdale Stronghold": {
+            "existing": "Party's central stronghold and home base.",
+            "entityType": "Location",
+            "notes": [
+                "Room C2 is an unclaimed tower now used by Ord as a day bed.",
+                "There is a basement book room where Ord bunks.",
+                "Sylan has the largest room plus the library below."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Sylan's sword": {
+            "existing": "Opens a gray spirit field.",
+            "entityType": "ITEM",
+            "notes": [
+                "Can be sheathed while inside the gray field."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Gilbrick": {
+            "existing": "Scary Arch realm whose keystone Sylan holds.",
+            "entityType": "Location",
+            "notes": [
+                "The Raven Queen's gray field feels tonally very similar to Gilbrick, though how the two relate is unknown."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "How does the Raven Queen's gray field relate to Gilbrick?"
+            ]
+        }
+    },
+    "misTranscriptions": [
+        {
+            "heard": "Torix",
+            "likely": "",
+            "notes": "Name of a room or occupant on the keep map; Ord investigates it."
+        },
+        {
+            "heard": "Gorixto",
+            "likely": "Grixto",
+            "notes": "Soul fragment name."
+        },
+        {
+            "heard": "Ponti",
+            "likely": "",
+            "notes": "Possibly Ponchi or Padi, the book room roommate."
+        },
+        {
+            "heard": "Padi",
+            "likely": "",
+            "notes": "Ord's book room roommate; possibly a crab NPC reading a book."
+        },
+        {
+            "heard": "Alan Boo",
+            "likely": "",
+            "notes": "Town in Nyx where a priest sacrificed himself."
+        },
+        {
+            "heard": "seasement",
+            "likely": "",
+            "notes": "What the priest's sacrifice opened."
+        },
+        {
+            "heard": "Evanfall",
+            "likely": "Everfalls",
+            "notes": "Where Sylan brought souls."
+        },
+        {
+            "heard": "silent",
+            "likely": "Sylan",
+            "notes": "DM starting scene with Sylan."
+        },
+        {
+            "heard": "Heidi per closet",
+            "likely": "",
+            "notes": "Sylan's Raven Queen shrine closet."
+        }
+    ],
+    "openQuestions": [
+        "Does the lantern-staff have significance within the Raven Queen's purview?",
+        "Is the raven emissary the priest who died in Nyx?"
+    ],
+    "newTerms": [
+        {
+            "name": "Room C2",
+            "notes": [
+                "Unclaimed tower room in the keep, used by Ord as a day bed."
+            ]
+        },
+        {
+            "name": "Broken souls",
+            "notes": [
+                "Souls can be fragmented on purpose or by accident; liches commonly take and play with souls."
+            ]
+        }
+    ]
+}

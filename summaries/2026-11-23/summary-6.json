@@ -1,0 +1,285 @@
+{
+    "plotSections": [
+        {
+            "title": "Return to Langdale Stronghold",
+            "bullets": [
+                "The party has regrouped at Langdale Stronghold after dinner; Mikkel the spymaster has returned and is drinking liquor with Gerk, saying he has been 'playing the secret game' and has a scroll of parchment full of secrets to share with the party.",
+                "Mikkel returned riding with a pig salesman; Gerk is considering taking up animal husbandry.",
+                "Ord is moving a chest out of the bunk room to a new space after being introduced to a new, very energetic female roommate by the 'pawn tree'; Mikkel notes Ord doesn't recognize what she is, and Ord declines to have it explained. Ord says his 'drama free space' is not working out."
+            ]
+        },
+        {
+            "title": "Ice Fad from Tallinn",
+            "bullets": [
+                "Mahali keeps ice in the old root cellar, imported from the mountains, because icing drinks (especially liquor) is the biggest current fad in Tallinn; Mahali thinks it just adds a step.",
+                "Mahali gave Gerk a bucket of ice and a mop, assuring him the mop isn't needed since Mikkel was joking."
+            ]
+        },
+        {
+            "title": "Tavern and Regional Economy",
+            "bullets": [
+                "Ciri is at the party's tavern with Flavian reviewing records; business is good thanks to the new basement, which allows more cold food and liquor storage.",
+                "Population of New Navel is rising, driving business; a dwarven trading guild is on the rise.",
+                "The post-war environment has stabilized: trade routes are opening and mountain mines (Outlast or Outgrave) are reopening, creating a boom-town situation; no monster sightings nearby, though adventurer types pass through seeking jobs.",
+                "Flavian reports Mikkel visited the tavern frequently over the last two to three weeks, talking to seemingly random citizens, farmers, and tradesmen, cordial but not conversing much with her."
+            ]
+        },
+        {
+            "title": "Study Tower Research",
+            "bullets": [
+                "The lower floor of the stronghold's study tower is wall-to-wall books with a central desk holding books, maps, recent studies (likely Sylan's), and a set of troop token markers similar to ones the party has seen.",
+                "Walker searches for texts on making magical items and finds a few books on simple magical enchanting, such as imbuing small charms and magical effects into mundane items; Walker jokes about authoring a 'for dummies' guide."
+            ]
+        }
+    ],
+    "chronologicalEvents": [
+        "Ord carries a chest out of the bunk room after meeting a new energetic roommate.",
+        "Mikkel, back from his mission, offers Gerk liquor and secrets.",
+        "Gerk fetches ice and a mop from Mahali, who explains the Tallinn ice fad and the root cellar ice supply.",
+        "Mikkel pours drinks for the party for a reunion chat.",
+        "Ciri reviews tavern records with Flavian and learns of the economic boom and Mikkel's frequent visits.",
+        "Walker researches magic item crafting in the study tower and finds books on simple enchanting."
+    ],
+    "entities": {
+        "Mikkel": {
+            "existing": "Spymaster crew member often left behind when the party departs",
+            "entityType": "NPC",
+            "notes": [
+                "Returned to the stronghold riding with a pig salesman.",
+                "Carries a scroll of parchment of secrets gathered while 'playing the secret game' to share with the party.",
+                "Frequented the party's tavern over the past 2-3 weeks talking with random citizens, farmers, and tradesmen.",
+                "Shares fine liquor with Gerk and the party; knows what Ord's new roommate is."
+            ],
+            "titles": [
+                "Master of Secrets"
+            ],
+            "personality": [
+                "Teasing, enjoys pulling Gerk's leg"
+            ],
+            "quotesThemes": [
+                "You wanna know a secret?"
+            ],
+            "openQuestions": [
+                "What secrets has Mikkel gathered?"
+            ]
+        },
+        "Mahali": {
+            "existing": "Elder god and the party's stronghold chef",
+            "entityType": "NPC",
+            "notes": [
+                "Imports ice from the mountains and stores it in the old root cellar.",
+                "Finds the ice fad pointless but accommodates it."
+            ],
+            "titles": [],
+            "personality": [
+                "Practical, kindly"
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Ord": {
+            "existing": "Dragonborn paladin",
+            "entityType": "PLAYER",
+            "notes": [
+                "Was introduced to a new energetic female roommate in the bunk room and is relocating his chest to a new space."
+            ],
+            "titles": [],
+            "personality": [
+                "Wants a drama-free space"
+            ],
+            "quotesThemes": [],
+            "openQuestions": [
+                "What is Ord's new roommate?"
+            ]
+        },
+        "Gerk": {
+            "existing": "Half-orc barbarian",
+            "entityType": "PLAYER",
+            "notes": [
+                "Considering taking up animal husbandry with pigs.",
+                "Insists he should not be trusted with secrets."
+            ],
+            "titles": [],
+            "personality": [
+                "Literal-minded, misses jokes"
+            ],
+            "quotesThemes": [
+                "Loose lips liquored"
+            ],
+            "openQuestions": []
+        },
+        "Flavian": {
+            "existing": "Woman who manages the party's tavern",
+            "entityType": "NPC",
+            "notes": [
+                "Reviews tavern records with Ciri and reports on business and Mikkel's visits."
+            ],
+            "titles": [
+                "Tavern manager"
+            ],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Ord's new roommate": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Female, very energetic, introduced to Ord by the 'pawn tree'; Mikkel jokes the energy is genetic and that Ord doesn't recognize what she is."
+            ],
+            "titles": [],
+            "personality": [
+                "High energy"
+            ],
+            "quotesThemes": [],
+            "openQuestions": [
+                "What is she?"
+            ]
+        },
+        "Tallinn": {
+            "existing": "",
+            "entityType": "Location",
+            "notes": [
+                "A place where icing drinks is currently the biggest fad."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Outlast mines": {
+            "existing": "",
+            "entityType": "Location",
+            "notes": [
+                "Mountain mines (name uncertain: Outlast or Outgrave) reopening post-war, drawing miners and creating a boom town."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Is it Outlast or Outgrave?"
+            ]
+        },
+        "Langdale Stronghold": {
+            "existing": "Party's central stronghold",
+            "entityType": "Location",
+            "notes": [
+                "Has an old root cellar storing ice.",
+                "Study tower's lower floor is a wall-to-wall library with a desk holding maps, studies, and troop token markers."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Troop markers": {
+            "existing": "Cave-floor game pieces read as a landmark map",
+            "entityType": "ITEM",
+            "notes": [
+                "A similar set of troop token markers sits on the study tower desk."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Walker": {
+            "existing": "Half-elf dragon rider",
+            "entityType": "PLAYER",
+            "notes": [
+                "Researching magic item creation; found books on simple enchanting."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        }
+    },
+    "misTranscriptions": [
+        {
+            "heard": "Mikael",
+            "likely": "Mikkel",
+            "notes": "Spymaster/master of secrets"
+        },
+        {
+            "heard": "Mikhail",
+            "likely": "Mikkel",
+            "notes": "Spymaster/master of secrets"
+        },
+        {
+            "heard": "Maholly",
+            "likely": "Mahali",
+            "notes": "Stronghold chef"
+        },
+        {
+            "heard": "Holly",
+            "likely": "Mahali",
+            "notes": ""
+        },
+        {
+            "heard": "Maholly",
+            "likely": "Mahali",
+            "notes": ""
+        },
+        {
+            "heard": "claving",
+            "likely": "Flavian",
+            "notes": "Tavern manager"
+        },
+        {
+            "heard": "pawn tree",
+            "likely": "",
+            "notes": "Whoever introduced Ord to his roommate"
+        },
+        {
+            "heard": "talling",
+            "likely": "Tallinn",
+            "notes": "Place with ice fad"
+        },
+        {
+            "heard": "Rita",
+            "likely": "",
+            "notes": "Place where a dwarven trading guild lives"
+        },
+        {
+            "heard": "silence",
+            "likely": "Sylan",
+            "notes": ""
+        },
+        {
+            "heard": "silent",
+            "likely": "Sylan",
+            "notes": ""
+        },
+        {
+            "heard": "outgrave",
+            "likely": "",
+            "notes": "Mine name, DM unsure vs Outlast"
+        }
+    ],
+    "openQuestions": [
+        "What secrets has Mikkel gathered?",
+        "What is Ord's new roommate?",
+        "Are the mines named Outlast or Outgrave?"
+    ],
+    "newTerms": [
+        {
+            "name": "Ice fad",
+            "notes": [
+                "Icing drinks, especially liquor, is a current Tallinn trend now adopted at the stronghold."
+            ]
+        },
+        {
+            "name": "Dwarven trading guild",
+            "notes": [
+                "Unnamed dwarven guild (location possibly 'Rita') growing with New Navel's boom."
+            ]
+        },
+        {
+            "name": "Simple magical enchanting",
+            "notes": [
+                "Books in the stronghold library on imbuing charms and minor effects into mundane items."
+            ]
+        }
+    ]
+}

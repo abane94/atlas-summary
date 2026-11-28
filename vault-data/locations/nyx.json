@@ -57,12 +57,24 @@
         "The party tries and fails to name the capital. Walker expects Sylan to know it because he is teased as being from there. Sylan does not produce the name.",
         "Sylan sets Walker's Nyx lead after the ghost investigation. By the end of these scenes the party is planning to leave on its mission rather than pursue the lead immediately."
       ]
+    },
+    {
+      "date": "2026-11-23",
+      "summary": "Everyone alive in Nyx emerged when the party did. Since the Emperor's fall, hobgoblins have waged localized guerrilla attacks in squads of eight or nine against supply trains, postal services, and information lines. Outside their eastern strongholds they have no organized military, and no centurions have been seen since the fall. Elves run the administration and retaliate heavily against these attacks. A lax truce holds, though hobgoblins are viewed as sympathizers. Rebellions are ongoing, and orcs are crushing them. Sylan's brother lives in Nyx.",
+      "notes": [
+        "Everyone alive in Nyx emerged when the party did.",
+        "Since the Emperor's fall, hobgoblins have waged localized guerrilla attacks in squads of eight or nine on supply trains, postal services, and information lines.",
+        "Hobgoblins have no organized military outside their eastern strongholds, and no centurions have been seen since the fall.",
+        "Elves run the administration and retaliate heavily. A lax truce holds, and hobgoblins are seen as sympathizers.",
+        "Rebellions are ongoing, and orcs are crushing them.",
+        "Sylan's brother lives there."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-08-21T17:59:08.827Z",
-  "updatedAt": "2026-10-21T19:53:33.078Z",
+  "updatedAt": "2026-11-28T18:09:52.398Z",
   "marker": [
     {
       "mapName": "mit-gar-map",

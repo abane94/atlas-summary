@@ -30,10 +30,18 @@
         "Sylan believes it can cut souls in an abnormal way, and offered to use it to extract the soul from the helm.",
         "Its spirit realm resembles the lantern-staff's ethereal view, though that view is purely silent."
       ]
+    },
+    {
+      "date": "2026-11-23",
+      "summary": "Sylan believes that entering his sword is his only way to reach the Raven Queen's realm. The sword can also be sheathed while he is inside the gray spirit field.",
+      "notes": [
+        "Sylan believes entering his sword is his only way to reach the Raven Queen's realm.",
+        "Can be sheathed while inside the gray field."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-10-21T20:05:03.935Z",
-  "updatedAt": "2026-11-10T15:43:46.443Z"
+  "updatedAt": "2026-11-28T18:09:40.206Z"
 }

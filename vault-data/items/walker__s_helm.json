@@ -1,0 +1,30 @@
+{
+  "name": "Walker's helm",
+  "tags": [
+    "artifact"
+  ],
+  "slug": "Walker's helm, possibly Grixto's spent first phylactery, which Walker hopes to make a Helm of Brilliance.",
+  "aliases": [],
+  "normalizedAliases": [
+    "walkers helm"
+  ],
+  "filename": "items/walker__s_helm.md",
+  "description": "A helm belonging to Walker, possibly once Grixto's spent first phylactery.",
+  "type": "ITEM",
+  "log": [
+    {
+      "date": "2026-11-23",
+      "summary": "A Grixto soul fragment emerged from Walker's helm and has since moved on, suggesting the helm may have been Grixto's spent first phylactery. With the fragment gone, Walker now finds the helm less impressive and hopes to turn it into a Helm of Brilliance.",
+      "notes": [
+        "A Grixto soul fragment emerged from it and has since moved on. It may have been Grixto's spent first phylactery.",
+        "Walker now finds it less impressive and hopes to make it a Helm of Brilliance."
+      ]
+    }
+  ],
+  "openQuestions": [
+    "Did the soul come from the helm or from Walker?"
+  ],
+  "linkTargets": [],
+  "createdAt": "2026-11-28T18:09:57.746Z",
+  "updatedAt": "2026-11-28T18:09:57.747Z"
+}

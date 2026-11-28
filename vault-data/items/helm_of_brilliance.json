@@ -1,0 +1,30 @@
+{
+  "name": "Helm of Brilliance",
+  "tags": [],
+  "slug": "A rare magical helm that Walker hopes to have his own helmet transformed into.",
+  "aliases": [],
+  "normalizedAliases": [
+    "helm of brilliance"
+  ],
+  "filename": "items/helm_of_brilliance.md",
+  "description": "The Helm of Brilliance is a rare magical item. Sylan has seen one only once or twice. It may be available at a high-end magic shop or could be ordered through Shades and Trades at great expense.",
+  "type": "ITEM",
+  "log": [
+    {
+      "date": "2026-11-23",
+      "summary": "Walker wants his current helmet turned into a **Helm of Brilliance**. A wizard or magical smith might be able to do the work, and it will likely need more gems. Walker searched the stronghold library but found no direct information about the item. Other options are buying one at a high-end magic shop or ordering one through **Shades and Trades**, which would be very expensive.",
+      "notes": [
+        "A rare magical item that Sylan has seen once or twice.",
+        "Walker wants his current helmet made into one. A wizard or magical smith might do it, and it likely requires more gems.",
+        "Walker found no direct information on it in the stronghold library.",
+        "It could be found at a high-end magic shop or ordered through Shades and Trades at great expense."
+      ]
+    }
+  ],
+  "openQuestions": [
+    "Can an existing helm be changed into one?"
+  ],
+  "linkTargets": [],
+  "createdAt": "2026-11-28T18:09:56.628Z",
+  "updatedAt": "2026-11-28T18:09:56.628Z"
+}

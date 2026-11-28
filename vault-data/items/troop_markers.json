@@ -1,6 +1,8 @@
 {
   "name": "Troop markers",
-  "tags": [],
+  "tags": [
+    "artifact"
+  ],
   "slug": "Cave-floor game pieces Elrus calls toy soldiers until the table reads them as a landmark map.",
   "aliases": [],
   "normalizedAliases": [
@@ -17,6 +19,15 @@
         "Scattered on the cave floor, in black stone and ivory, or possibly dark metal or bronze. Shapes include knight-like cavalry pieces, small etched dragons, pawn-like pieces marked for rank or unit size, and flat poker-chip tokens in two matched varieties with roughly equal counts.",
         "One marker was removed from the table in the vision tied to the Raskina and is not in the room. Vecna's hunched eagle is a separate high-ranking piece, not one of the poker chips. Elrus treats the set as toy soldiers and sees no use for them without a map until the table reads them as a landmark map."
       ]
+    },
+    {
+      "date": "2026-11-23",
+      "summary": "The Emperor's set is made up of gold and ebony chess-like pieces that mark hobgoblin troops, a few of them centurions, along with silver flags that mark Elvish workers. The pieces resemble the ones Walker found in The Reach. The set now sits on the stronghold study desk alongside maps and recent studies.",
+      "notes": [
+        "The Emperor's set consists of gold and ebony chess-like pieces marking hobgoblin troops (including a few centurions) and silver flags marking Elvish workers.",
+        "Similar to the pieces Walker found in The Reach.",
+        "The set now sits on the stronghold study desk with maps and recent studies."
+      ]
     }
   ],
   "openQuestions": [
@@ -24,5 +35,5 @@
   ],
   "linkTargets": [],
   "createdAt": "2026-10-06T21:12:36.067Z",
-  "updatedAt": "2026-10-06T21:12:36.067Z"
+  "updatedAt": "2026-11-28T18:09:51.813Z"
 }

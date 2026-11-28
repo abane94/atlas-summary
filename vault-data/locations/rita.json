@@ -1,0 +1,28 @@
+{
+  "name": "Rita",
+  "tags": [
+    "settlement"
+  ],
+  "slug": "A Langdale town recorded in the regional atlas and home to Barlin.",
+  "aliases": [],
+  "normalizedAliases": [
+    "rita"
+  ],
+  "filename": "locations/rita.md",
+  "description": "Rita is a town in the Langdale region. It is documented across several pages of notes in Langdale's atlas and is the home of Barlin.",
+  "type": "LOCATION",
+  "log": [
+    {
+      "date": "2026-11-23",
+      "summary": "Rita was identified as a town in the Langdale region, with several pages of notes devoted to it in Langdale's atlas. It was also established as the home of Barlin.",
+      "notes": [
+        "A town in the Langdale region with several pages of notes in Langdale's atlas.",
+        "Home of Barlin."
+      ]
+    }
+  ],
+  "openQuestions": [],
+  "linkTargets": [],
+  "createdAt": "2026-11-28T18:10:02.062Z",
+  "updatedAt": "2026-11-28T18:10:02.062Z"
+}

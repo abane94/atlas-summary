@@ -1,0 +1,30 @@
+{
+  "name": "Fenric Langdale",
+  "tags": [],
+  "slug": "Wizard and former owner of the stronghold, namesake of the Langdale region, obsessed with teleportation.",
+  "aliases": [],
+  "normalizedAliases": [
+    "fenric langdale"
+  ],
+  "filename": "npcs/fenric_langdale.md",
+  "description": "Fenric Langdale is a wizard and the former owner of the stronghold, which bears his name in its first half; the Langdale region is also named after him. He authored works on enchanting items and an atlas of the Langdale region, and he studied teleportation obsessively.",
+  "type": "NPC",
+  "log": [
+    {
+      "date": "2026-11-23",
+      "summary": "Fenric Langdale was identified as the wizard who formerly owned the stronghold and as the namesake of both its first half and the surrounding region. His authored works on enchanting items were found shelved among the alchemical tomes in the study, along with his atlas of the Langdale region. Evidence suggests he studied teleportation obsessively and may have attempted to create a teleportation circle, possibly with success.",
+      "notes": [
+        "Wizard, former owner of the stronghold, and namesake of its first half and of the region.",
+        "Authored works on enchanting items, shelved among the alchemical tomes in the study, and an atlas of the Langdale region.",
+        "Studied teleportation obsessively and may have tried to create a teleportation circle, or succeeded."
+      ]
+    }
+  ],
+  "openQuestions": [
+    "Where was he teleporting to?",
+    "Did he create a teleportation circle?"
+  ],
+  "linkTargets": [],
+  "createdAt": "2026-11-28T18:10:02.677Z",
+  "updatedAt": "2026-11-28T18:10:02.677Z"
+}

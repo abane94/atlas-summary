@@ -1,0 +1,29 @@
+{
+  "name": "Outlast mines",
+  "tags": [
+    "landmark"
+  ],
+  "slug": "Mountain mines near New Navel reopening after the war and sparking a boom town.",
+  "aliases": [],
+  "normalizedAliases": [
+    "outlast mines"
+  ],
+  "filename": "locations/outlast_mines.md",
+  "description": "Mountain mines near New Navel, possibly named Outlast or Outgrave (name uncertain). Following the war, the mines are reopening.",
+  "type": "LOCATION",
+  "log": [
+    {
+      "date": "2026-11-23",
+      "summary": "The mines are **reopening after the war**, drawing miners to the area and creating a boom town near New Navel. The mines' name remains uncertain, recorded as either Outlast or Outgrave.",
+      "notes": [
+        "Mountain mines (name uncertain: Outlast or Outgrave) are reopening after the war, drawing miners and creating a boom town near New Navel."
+      ]
+    }
+  ],
+  "openQuestions": [
+    "Is the name Outlast or Outgrave?"
+  ],
+  "linkTargets": [],
+  "createdAt": "2026-11-28T18:09:58.933Z",
+  "updatedAt": "2026-11-28T18:09:58.933Z"
+}

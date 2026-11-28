@@ -51,6 +51,16 @@
         "Sylan says she cannot be cheated at the end of a life's allotment.",
         "Sylan tells Haldor he serves her as a cleric, assigned to find people who escaped their end and send them on. Haldor does not know the gods and does not pick up the theology."
       ]
+    },
+    {
+      "date": "2026-11-23",
+      "summary": "Raven Queen is Sylan's deity, and he reaches her gray field through his sword. She watches and listens, and Sylan may address her directly. She would permit Sylan to pull souls if he asks and the soul is needed for his quest. She could also trade the Grixto fragment to Sylan as a 'great trade'.",
+      "notes": [
+        "Sylan's deity. He reaches her gray field through his sword.",
+        "Watches and listens, and Sylan may address her directly.",
+        "Would permit Sylan to pull souls if he asks and the soul is needed for his quest.",
+        "Could trade the Grixto fragment to Sylan as a 'great trade'."
+      ]
     }
   ],
   "openQuestions": [
@@ -59,7 +69,7 @@
   ],
   "linkTargets": [],
   "createdAt": "2026-08-11T15:56:39.240Z",
-  "updatedAt": "2026-10-21T20:01:41.290Z",
+  "updatedAt": "2026-11-28T18:09:29.709Z",
   "normalizedAliases": [
     "raven queen"
   ]

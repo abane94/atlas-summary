@@ -1,0 +1,28 @@
+{
+  "name": "Lonely mountain gatehouse",
+  "tags": [
+    "landmark"
+  ],
+  "slug": "An unmapped mountain gatehouse beyond the Twin Peaks where the party was entrusted with the keystones.",
+  "aliases": [],
+  "normalizedAliases": [
+    "lonely mountain gatehouse"
+  ],
+  "filename": "locations/lonely_mountain_gatehouse.md",
+  "description": "A lonely mountain beyond the Twin Peaks range that does not appear on the party's map. It is a gatehouse where keystones were used in the past.",
+  "type": "LOCATION",
+  "log": [
+    {
+      "date": "2026-11-23",
+      "summary": "The party discovered that the lonely mountain beyond the Twin Peaks, absent from their map, is in fact a gatehouse where keystones were once used. It was here that the party was entrusted with the keystones.",
+      "notes": [
+        "A lonely mountain beyond the Twin Peaks range that is not on the party's map.",
+        "It turned out to be a gatehouse where keystones were used in the past, and it is where the party was entrusted with them."
+      ]
+    }
+  ],
+  "openQuestions": [],
+  "linkTargets": [],
+  "createdAt": "2026-11-28T18:10:08.265Z",
+  "updatedAt": "2026-11-28T18:10:08.265Z"
+}

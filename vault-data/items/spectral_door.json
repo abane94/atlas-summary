@@ -1,38 +1,36 @@
 {
   "name": "Spectral Door",
-  "tags": [
-    "artifact"
+  "type": "ITEM",
+  "aliases": [
+    "spectral door"
   ],
-  "slug": "A mysterious spectral door resembling Gerk's shield form",
-  "aliases": [],
   "normalizedAliases": [
     "spectral door"
   ],
+  "tags": [
+    "artifact"
+  ],
+  "slug": "Spectral door that followed Gerk after the Doorman event",
+  "description": "A giant, majestic, shining spectral door that appeared hovering over and slightly behind Gerk after a magical discharge, strongly resembling his door-shaped shield form in a more functional version. It is fully shut, frameless, translucent, and glowing, with no writing, markings, visible opening, or contents. Investigation showed it to be fake protective magic with no real opening function: hands pass through it into slightly thicker air without effect, and passing through does not restore suppressed sight or hearing. Gerk is physically separate from it, standing beside it rather than being part of it. It followed Gerk aboard the boat, staying near him and fixed on the ship as it moved, and could not be dismissed by Gerk or removed by Ord's dispel magic. Dana argued it was keystone-level Doorman magic manifested because Ord tried to open or thought of a door. It lasted about a day before vanishing on its own around the same time of day it had appeared, after which Gerk briefly felt less protected.",
   "filename": "items/spectral_door.md",
-  "description": "A giant spectral, shining door of unexplained nature that appears hovering near Gerk. It is closed, majestic, and strongly resembles Gerk's door-shaped shield form. The door has no visible opening or contents, and its exact nature, purpose, and connection to the Doorman event remain unknown.",
-  "type": "ITEM",
   "log": [
     {
       "date": "2026-08-17",
-      "summary": "A giant spectral door appeared near Gerk after the magical discharge and later aboard the boat. Sylan investigated it and discovered that Gerk was physically standing beside it rather than being part of the door itself. The door appears intangible or otherwise unusual, but its purpose and connection to the Doorman event remain unexplained.",
+      "summary": "A giant shining spectral door appeared hovering above Gerk after the magical discharge, while unseen forces were manipulating him, and later remained near him aboard the boat. Sylan directed Gerk toward it and, walking around it, discovered that the invisible Gerk was standing beside the door rather than being part of it. Its destination, purpose, and connection to the Doorman event remained unexplained.",
       "notes": [
-        "A giant spectral door appeared near the location where Gerk had been after the magical door closed and reality snapped back into cohesion.",
-        "A giant spectral, shining door appears hovering near where Gerk had been after the magical discharge.",
-        "The door is closed and has no visible opening or contents.",
-        "Its appearance is majestic and strongly resembles Gerk's door in shield form.",
-        "Its connection to the Doorman event is not yet explained.",
-        "A majestic, shining spectral door appears hovering near Sylan and Gerk.",
-        "The door is closed and does not appear to have anything visible behind or through it.",
-        "Its appearance is strongly reminiscent of Gerk's door-shaped shield form.",
-        "Sylan can walk around the door and physically encounter invisible Gerk, indicating that the door is not simply a visible representation of Gerk.",
-        "A spectral door appears aboard the boat and remains hovering above or near Gerk.",
-        "The door appears to be physically intangible or otherwise unusual, but its exact nature and purpose are not established in this chunk.",
-        "Sylan investigates the door by walking around it and discovers that Gerk is standing beside it rather than being part of the door itself."
+        "A giant spectral, shining door appeared hovering near where Gerk had been after the magical door closed and reality snapped back into cohesion.",
+        "It appeared above Gerk while unseen forces were manipulating him.",
+        "The door is closed and has no visible opening, contents, or anything visible behind or through it.",
+        "Its appearance is majestic and strongly resembles Gerk's door-shaped shield form.",
+        "Sylan directed Gerk toward the door, but its destination or function was not established.",
+        "Sylan walked around the door and physically encountered invisible Gerk, showing that Gerk was standing beside it rather than being part of it.",
+        "The door appeared aboard the boat and remained hovering above or near Gerk.",
+        "The door appears physically intangible or otherwise unusual; its connection to the Doorman event is not yet explained."
       ]
     },
     {
       "date": "2026-08-31",
-      "summary": "The spectral door reappears during the boat crisis floating over and slightly behind Gerk, fully shut and frameless and resembling his shield-door in a more functional form. Investigation confirms it is fake protective magic with no real opening: hands pass through into slightly thicker air without effect, and passing through does not restore the party's suppressed sight or hearing. It persists after Ord dispels the separate invisibility-and-silence effect, continues following Gerk when travel resumes, staying near him and fixed on the ship as it moves, and remains non-interactable despite Gerk's attempts to dismiss it.",
+      "summary": "The spectral door reappeared during the boat crisis floating over and slightly behind Gerk, fully shut and frameless and resembling his shield-door in a more functional form. Investigation confirmed it is fake protective magic with no real opening: hands pass through into slightly thicker air without effect, and passing through does not restore the party's suppressed sight or hearing. It persisted after Ord dispelled the separate invisibility-and-silence effect, kept following Gerk when travel resumed, staying near him and fixed on the ship as it moved, and remained non-interactable despite Gerk's attempts to dismiss it.",
       "notes": [
         "Floats over and slightly behind Gerk, fully shut and frameless, resembling his shield-door but more functional.",
         "Investigation confirms it is fake protective magic with no real opening function.",
@@ -44,7 +42,7 @@
     },
     {
       "date": "2026-09-21",
-      "summary": "The spectral door followed the ship toward the stronghold as a shut, corporeal, translucent glowing door with no frame, writing, or other markings. The party never opened it. Gerk refused to use it aboard after a previous use sank him and turned him invisible. Sylan suggested leaving it alone for about four hours and, if it remained, asking the spellcasters only once they were on solid ground. The dispel that ended the party's invisibility and silence did not remove it. Dana argued it was keystone-level Doorman magic, manifested because Ord tried to open a door or thought of one. It lasted about a day, then vanished on its own around the same time of day it had appeared. The space-altering effect ended, and Gerk briefly felt less protected before that feeling faded.",
+      "summary": "The spectral door followed the ship toward the stronghold as a shut, corporeal, translucent glowing door with no frame, writing, or other markings. The party never opened it; Gerk refused to use it aboard after a previous use sank him and turned him invisible. Sylan suggested leaving it alone for about four hours and consulting the spellcasters on solid ground if it remained. The dispel that ended the party's invisibility and silence did not remove it, and Dana argued it was keystone-level Doorman magic manifested because Ord tried to open or thought of a door. It lasted about a day, then vanished on its own around the same time of day it had appeared; the space-altering effect ended, and Gerk briefly felt less protected before that feeling faded.",
       "notes": [
         "It followed the ship toward the stronghold as a shut, corporeal, translucent glowing door with no frame, no writing, and no other markings.",
         "The party never opened it. Gerk refused to use it aboard after a previous use sank him and turned him invisible.",
@@ -58,9 +56,11 @@
     "What is the purpose or origin of the giant spectral door that appeared near Gerk?",
     "What is the relationship between the spectral door and Gerk's door-shaped shield form?",
     "What is the spectral door and why did it appear?",
-    "Why is it hovering above Gerk?"
+    "Why is it hovering above Gerk?",
+    "What is the spectral door and where does it lead?",
+    "Why has the spectral door appeared over Gerk?"
   ],
   "linkTargets": [],
   "createdAt": "2026-08-21T18:45:54.189Z",
-  "updatedAt": "2026-09-22T19:47:58.764Z"
+  "updatedAt": "2026-11-28T18:03:21.609Z"
 }

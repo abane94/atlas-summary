@@ -1,11 +1,18 @@
 {
-  "updatedAt": "2026-11-10T15:43:57.204Z",
+  "updatedAt": "2026-11-28T18:10:14.380Z",
   "suggestions": [
     {
       "tag": "ability",
       "reason": "A personal supernatural power that is explicitly not a spell, artifact, or other closed-catalog facet.",
       "exampleEntities": [
         "Doorway"
+      ]
+    },
+    {
+      "tag": "assassin",
+      "reason": "A recurring faction role for hired killers is not covered by the existing tags.",
+      "exampleEntities": [
+        "Shadow Gale"
       ]
     },
     {

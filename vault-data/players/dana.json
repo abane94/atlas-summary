@@ -141,6 +141,14 @@
         "Asked Sylan to close the blinds.",
         "When the helm's spirit residue appeared and Sylan performed the extraction, she froze stock-still, went deathly white, and silently mouthed words, appearing to recognize something."
       ]
+    },
+    {
+      "date": "2026-11-23",
+      "summary": "Dana panicked after the dinner interactions and withdrew to her tower to study. While there, she tapped into the Weave.",
+      "notes": [
+        "Panicked after the dinner interactions and withdrew to study in her tower.",
+        "Taps into the Weave."
+      ]
     }
   ],
   "openQuestions": [
@@ -148,7 +156,7 @@
   ],
   "linkTargets": [],
   "createdAt": "2026-08-11T14:54:14.175Z",
-  "updatedAt": "2026-11-10T15:43:52.086Z",
+  "updatedAt": "2026-11-28T18:09:26.779Z",
   "normalizedAliases": [
     "dana"
   ]

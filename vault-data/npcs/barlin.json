@@ -1,0 +1,25 @@
+{
+  "name": "Barlin",
+  "tags": [],
+  "slug": "A possible smith in Rita whom Walker plans to consult about a helmet.",
+  "aliases": [],
+  "normalizedAliases": [
+    "barlin"
+  ],
+  "filename": "npcs/barlin.md",
+  "description": "Barlin is a resident of Rita who is possibly a smith.",
+  "type": "NPC",
+  "log": [
+    {
+      "date": "2026-11-23",
+      "summary": "Walker plans to consult Barlin about his helmet, and Sylan believes Barlin could make him a nice one.",
+      "notes": [
+        "Lives in Rita and is possibly a smith. Walker plans to consult him about his helmet, and Sylan believes he could make a nice one."
+      ]
+    }
+  ],
+  "openQuestions": [],
+  "linkTargets": [],
+  "createdAt": "2026-11-28T18:10:05.045Z",
+  "updatedAt": "2026-11-28T18:10:05.045Z"
+}

@@ -64,12 +64,24 @@
         "Plans to turn Gerk's punched potatoes into a breakfast hash.",
         "Advises attempting contact with the helm's spirit late at night, after dinner, and wants to watch."
       ]
+    },
+    {
+      "date": "2026-11-23",
+      "summary": "Mahali, the stronghold cook, imports mountain ice and stores it in the old root cellar; he considers the iced-drink fad pointless but accommodates it anyway. He chided Gerk for gnawing on the table instead of asking for food, and after dinner handed Gerk ice, a mop, and hot water. He also explained to Gerk that Mikkel had been joking. Mahali claims to have quite a few secrets of his own. Ord told Mikkel that Mahali is a god; Mikkel had suspected as much but considered it unconfirmed.",
+      "notes": [
+        "The stronghold cook.",
+        "Imports mountain ice and stores it in the old root cellar. He finds the iced-drink fad pointless but accommodates it.",
+        "Chided Gerk for gnawing on the table instead of asking for food. After dinner he gave Gerk ice, a mop, and hot water.",
+        "Explained to Gerk that Mikkel was joking.",
+        "Claims to have quite a few secrets of his own.",
+        "Ord told Mikkel that Mahali is a god. Mikkel had suspected it but called it unconfirmed."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-08-11T15:54:38.743Z",
-  "updatedAt": "2026-11-10T15:43:39.748Z",
+  "updatedAt": "2026-11-28T18:09:42.810Z",
   "normalizedAliases": [
     "mahali"
   ]

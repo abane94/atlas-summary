@@ -63,12 +63,21 @@
       "notes": [
         "Walker is carrying his keystone along with the heat stone. Plymouth refuses to consider cramming additional magic into it. Walker jokes about modifying it and then drops the idea."
       ]
+    },
+    {
+      "date": "2026-11-23",
+      "summary": "Each party member holds one of the Keystones, which were entrusted to them at the lonely mountain gatehouse. Vemir once possessed a Keystone. Mikkel is aware that the Keystones have been distributed.",
+      "notes": [
+        "Each party member holds one. They were entrusted at the lonely mountain gatehouse.",
+        "Vemir once had one.",
+        "Mikkel knows they were distributed."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-08-11T16:07:27.725Z",
-  "updatedAt": "2026-10-19T20:28:34.578Z",
+  "updatedAt": "2026-11-28T18:09:54.989Z",
   "normalizedAliases": [
     "keystones",
     "eight keystones"

@@ -27,6 +27,20 @@
         "Calls Ord 'handler' and offered to hunt for him. Ord told it to hunt only outside the keep and to respect the keep's spaces.",
         "Is considered a roommate rather than a pet because it almost talks."
       ]
+    },
+    {
+      "date": "2026-11-23",
+      "summary": "Moxie is revealed to be a young female fledgling Shadowgale, technically a 'beastline' (likely beastling), after the party bet on her species before Mikkel explained. She shows the telltale signs of assassin training but is untrained and has not yet grown her blades or 'pointy bits'; as far as Mikkel can tell she has no handler, or she may have failed to make the cut. Mikkel found her about a week ago in the fields near the stronghold, likely by a tomato field near Kawaica, lost and looking as though she had not eaten in a long time. He says he 'nicked' her from someone who would disapprove, apparently Kuroka/Karoka, who likely does not know she has moved. She lives in the basement bunk room as Ord's roommate, gets on well with Ponchi, and plays with Bo. Ord did not lock her up, and Garrett was reportedly heard running through the basement yelling about her. Walker wants to kill her, and Sylan volunteered to deal with her.",
+      "notes": [
+        "Young female fledgling Shadowgale, technically a 'beastline' (likely beastling). She has the telltale signs of assassin training but is not yet trained and has not grown her blades or 'pointy bits'.",
+        "Mikkel found her about a week ago in the fields near the stronghold, likely by a tomato field near Kawaica. She was lost and looked as though she had not eaten in a long time.",
+        "Mikkel says he 'nicked' her from someone who would disapprove, apparently Kuroka/Karoka, who likely does not know she has moved.",
+        "As far as Mikkel can tell she has no handler yet, or she may have failed to make the cut.",
+        "Lives in the basement bunk room as Ord's roommate. She gets on well with Ponchi and plays with Bo.",
+        "Ord did not lock her up. Garrett was reportedly heard running through the basement yelling about her.",
+        "The party bet on what species she was before Mikkel revealed it.",
+        "Walker wants to kill her, and Sylan volunteered to deal with her."
+      ]
     }
   ],
   "openQuestions": [
@@ -35,5 +49,5 @@
   ],
   "linkTargets": [],
   "createdAt": "2026-11-10T15:43:57.203Z",
-  "updatedAt": "2026-11-10T15:43:57.203Z"
+  "updatedAt": "2026-11-28T18:09:37.475Z"
 }

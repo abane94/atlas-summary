@@ -1,0 +1,31 @@
+{
+  "name": "Fenric Langdale's spellbook",
+  "tags": [
+    "spell"
+  ],
+  "slug": "Fenric Langdale's early-stage spellbook, its teleport pages marked with hundreds of tally marks.",
+  "aliases": [],
+  "normalizedAliases": [
+    "fenric langdales spellbook"
+  ],
+  "filename": "items/fenric_langdale__s_spellbook.md",
+  "description": "Fenric Langdale's spellbook, an early-stage wizard spellbook containing about twelve spells, including shield, misty step, counterspell, fireball, magic missile, dimension door, and teleport. Its teleport pages hold the most casting notes and roughly 400 to 500 tally marks grouped in fives.",
+  "type": "ITEM",
+  "log": [
+    {
+      "date": "2026-11-23",
+      "summary": "Found among the alchemical tomes in the study tower library. The teleport pages stand out: they carry the most casting notes and roughly 400 to 500 tally marks in groups of five, which suggests repeated practice or use. Walker left the spellbook where it was found.",
+      "notes": [
+        "An early-stage wizard spellbook of about twelve spells, including shield, misty step, counterspell, fireball, magic missile, dimension door, and teleport.",
+        "Found among the alchemical tomes in the study tower library. Walker left it in place.",
+        "The teleport pages hold the most casting notes and roughly 400 to 500 tally marks in groups of five."
+      ]
+    }
+  ],
+  "openQuestions": [
+    "Do the tally marks count attempts or successful casts?"
+  ],
+  "linkTargets": [],
+  "createdAt": "2026-11-28T18:10:02.153Z",
+  "updatedAt": "2026-11-28T18:10:02.153Z"
+}

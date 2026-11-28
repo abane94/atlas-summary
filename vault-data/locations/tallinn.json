@@ -1,0 +1,25 @@
+{
+  "name": "Tallinn",
+  "tags": [],
+  "slug": "A place where iced drinks are all the rage.",
+  "aliases": [],
+  "normalizedAliases": [
+    "tallinn"
+  ],
+  "filename": "locations/tallinn.md",
+  "description": "Tallinn is a place where iced drinks are currently the biggest fad.",
+  "type": "LOCATION",
+  "log": [
+    {
+      "date": "2026-11-23",
+      "summary": "Iced drinks are currently the biggest fad in Tallinn.",
+      "notes": [
+        "Iced drinks are currently the biggest fad there."
+      ]
+    }
+  ],
+  "openQuestions": [],
+  "linkTargets": [],
+  "createdAt": "2026-11-28T18:09:57.770Z",
+  "updatedAt": "2026-11-28T18:09:57.770Z"
+}

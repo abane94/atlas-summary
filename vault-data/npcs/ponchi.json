@@ -40,10 +40,18 @@
         "Found Moxie and made it a roommate; Moxie repeats his name. He sent Ord with food to feed it.",
         "Carries a small gourd-like flask that he drinks from after meals."
       ]
+    },
+    {
+      "date": "2026-11-23",
+      "summary": "Ponchi shares a basement bunk area with Moxie and Ord, and he gets on well with Moxie. Ord mentioned a bunkmate called 'Padi' who 'has been good to me'; this is likely a mistranscription of Ponchi, which would mean Ord also regards him positively.",
+      "notes": [
+        "Basement bunkmate of Moxie and Ord. He gets on well with Moxie.",
+        "Ord's bunkmate 'Padi', who Ord says 'has been good to me', is likely a mistranscription of Ponchi."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-08-21T18:40:11.895Z",
-  "updatedAt": "2026-11-10T15:43:38.412Z"
+  "updatedAt": "2026-11-28T18:09:36.987Z"
 }

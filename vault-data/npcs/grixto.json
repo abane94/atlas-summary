@@ -2,7 +2,8 @@
   "name": "Grixto",
   "tags": [
     "antagonist",
-    "title"
+    "title",
+    "dragon-rider"
   ],
   "slug": "Grixto is a mobile antagonist proxy seeking Al Kurin and hiding his phylactery among mundane possessions.",
   "aliases": [],
@@ -86,6 +87,21 @@
         "In the extraction vision he appeared as a young, spry hobgoblin in his prime: 'the Emperor' of his cult's heyday, as Walker had seen him.",
         "The fragment nodded respectfully to Walker, then dissolved into Sylan."
       ]
+    },
+    {
+      "date": "2026-11-23",
+      "summary": "Grixto, also called the Emperor, was the fallen hobgoblin Emperor of Nyx. The party defeated him in his throne room in Allenbu by blowing out the bottom of his keep; his war plans, written as if-then contingencies in Goblin script, never anticipated an attack from below. The party theorizes that his helmet served as his phylactery the first time he died and was spent, with each spent phylactery leaving a remnant of him behind. His second phylactery remains unknown because he exploded on his second death. The soul fragment Sylan found was not part of a whole soul and has since been pulled to the other side. A younger Grixto glimpsed through the helm appeared more chivalrous and respectful than the one the party fought. He shares the dragon rider profession with Walker, seems more interested in Walker than in the rest of the party, and taps into the Weave as Walker does, more so with the Raskina. No rumors of the Emperor's return have surfaced in Nyx.",
+      "notes": [
+        "Also called the Emperor. He was the fallen hobgoblin Emperor of Nyx.",
+        "The party defeated him in his throne room in Allenbu by blowing out the bottom of his keep.",
+        "His war plans were if-then contingencies written in Goblin script. None of them anticipated an attack from below.",
+        "Party theory: his helmet was his phylactery the first time he died, it was spent, and each spent phylactery leaves a remnant of him behind. His second phylactery is unknown because he exploded on his second death.",
+        "The soul fragment Sylan found was not part of a whole soul and has since been pulled to the other side.",
+        "The younger Grixto glimpsed through the helm was more chivalrous and respectful than the one the party fought.",
+        "Shares the dragon rider profession with Walker and seems more interested in Walker than in the rest of the party.",
+        "Taps into the Weave the way Walker does, and more so with the Raskina.",
+        "No rumors of the Emperor's return have surfaced in Nyx."
+      ]
     }
   ],
   "openQuestions": [
@@ -99,5 +115,5 @@
   ],
   "linkTargets": [],
   "createdAt": "2026-08-21T18:10:14.833Z",
-  "updatedAt": "2026-11-10T15:43:51.046Z"
+  "updatedAt": "2026-11-28T18:09:28.320Z"
 }

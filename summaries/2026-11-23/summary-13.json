@@ -1,0 +1,293 @@
+{
+    "plotSections": [
+        {
+            "title": "Mikkel's Debrief and Grievances",
+            "bullets": [
+                "Mikkel, the party's spymaster, met the party at the Langdale Stronghold. He complained that they forgot him again, this time in Dullhurst, and that he had to make a journey of several days back from Dullhurst on a wagon or pig cart. He jokingly asked for a raise.",
+                "Mikkel confirmed as fact that Kuroka hired the attackers the party had been discussing. He said he had told the party this before.",
+                "Mikkel and Kuroka have a 'mutual understanding'. Mikkel asked that his name be left out if the party talks to Kuroka.",
+                "Mikkel hinted that Moxie has 'changed residence' and does not yet have a handler. He believes Kuroka does not know this.",
+                "Mikkel judged that Kuroka's people are not after the party, since otherwise they would have attacked at least once more.",
+                "Mikkel proposed a 'secret for a secret' exchange so everyone can share what they have learned."
+            ]
+        },
+        {
+            "title": "Sylan's Recap to Mikkel",
+            "bullets": [
+                "Sylan told Mikkel that after leaving Dullhurst the party went to a lonely mountain beyond the Twin Peaks range. The mountain turned out to be a gatehouse where the keystones were used in the past.",
+                "Sylan told Mikkel that the party has regained the keystones and has been fated as their guardians. Plymouth Gawater was part of the entourage and Juten Prime was present.",
+                "Mikkel said Juten Prime had been seeking the keystones for a long time. He said the party had sped up 'the old system' exponentially and that he finds it strange they now hold the keystones.",
+                "Sylan said the party has been trying to track down the lich and practicing their new powers, with Ord the most skilled."
+            ]
+        },
+        {
+            "title": "The Copper Dragon in New Navel",
+            "bullets": [
+                "Mikkel raised the issue of an adult copper dragon nesting outside the old lighthouse in New Navel.",
+                "Walker identified the dragon as Araden, a male, and said how long he stays is up to Araden and Elrus. Walker described Elrus as his teacher.",
+                "Mikkel explained that he pays off the local network so his own informants ('birds') can operate. Since the dragon arrived, nothing is coming through. He blames 'her', apparently referring to Glimmen, Walker's partner in flight, and accuses her of price gouging.",
+                "Mikkel asked Walker to persuade her to let his informants through. Walker, distracted by the war table, agreed absently."
+            ]
+        },
+        {
+            "title": "The War Table",
+            "bullets": [
+                "Pieces have been laid out on a table in the library, adjacent to Sylan's room, for two to three weeks. Some of the pieces are gold and shiny.",
+                "The table holds several maps and the contents of the Emperor's table, which Sylan and Ord had previously examined. Sylan noted that Ciri has spent time in the room."
+            ]
+        }
+    ],
+    "chronologicalEvents": [
+        "1. Sylan suggests Kuroka hired the attackers, and Mikkel confirms it as a fact he had already told them.",
+        "2. Mikkel complains about being left behind in Dullhurst and about his long wagon ride back.",
+        "3. Mikkel asks to be kept out of any talks with Kuroka and reveals that Moxie has changed residence and lacks a handler.",
+        "4. Mikkel proposes a secret-for-a-secret exchange.",
+        "5. Sylan recaps the lonely mountain gatehouse, the party's keystone guardianship, Plymouth, Juten Prime, the hunt for the lich, and the party's practice with their powers.",
+        "6. Mikkel asks about the copper dragon at New Navel's lighthouse and calls Walker out of the library.",
+        "7. Walker names the dragon Araden and says his stay depends on Araden and Elrus, his teacher.",
+        "8. Mikkel says the dragon's presence is blocking his informant network and asks Walker to have 'her' let his birds through.",
+        "9. Walker inspects the war table, which holds maps and the contents of the Emperor's table, and the party asks who set it up."
+    ],
+    "entities": {
+        "Mikkel": {
+            "existing": "Spymaster crew member often left behind",
+            "entityType": "NPC",
+            "notes": [
+                "Mikkel was left behind again, this time in Dullhurst, and travelled back for several days by wagon or pig cart.",
+                "He confirmed that Kuroka hired the attackers.",
+                "He has a mutual understanding with Kuroka and wants his name kept out of any dealings with Kuroka.",
+                "He pays off the local network in New Navel so his informants ('birds') can operate. The copper dragon's presence is now blocking them.",
+                "He has been aware of the keystones from overhearing the party.",
+                "He asked for a raise, and the players joked about giving him a bonus and a horse."
+            ],
+            "titles": [
+                "Spymaster",
+                "Secrets master"
+            ],
+            "personality": [
+                "Sarcastic and long-suffering about being forgotten"
+            ],
+            "quotesThemes": [
+                "Secret for a secret"
+            ],
+            "openQuestions": []
+        },
+        "Kuroka": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Kuroka hired the attackers the party discussed, as confirmed by Mikkel.",
+                "Kuroka has a mutual understanding with Mikkel.",
+                "Mikkel believes Kuroka is not currently after the party.",
+                "Sylan dislikes Kuroka and remarked sarcastically that Kuroka 'loves talking to us'."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Moxie": {
+            "existing": "Semi-sentient beaverine on stronghold staff",
+            "entityType": "NPC",
+            "notes": [
+                "Mikkel hints that Moxie changed residence, apparently away from Kuroka, and believes Kuroka does not know.",
+                "Moxie does not yet have a handler, according to Mikkel.",
+                "Moxie plays with Bo."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Araden": {
+            "existing": "Companion brought secretly to The Reach",
+            "entityType": "NPC",
+            "notes": [
+                "Araden is an adult copper dragon, male, currently nesting outside the old lighthouse in New Navel.",
+                "How long he stays is up to him and Elrus."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "How long will Araden remain in New Navel?"
+            ]
+        },
+        "Elrus": {
+            "existing": "Walker's hidden ally",
+            "entityType": "NPC",
+            "notes": [
+                "Walker describes Elrus as his teacher, the one who made him study."
+            ],
+            "titles": [
+                "Walker's teacher"
+            ],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Glimmen": {
+            "existing": "Walker's mind-linked dragon",
+            "entityType": "NPC",
+            "notes": [
+                "Glimmen is apparently the 'her' and 'partner in flight' whom Mikkel blames for blocking his informant network and price gouging."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Walker": {
+            "existing": "",
+            "entityType": "PLAYER",
+            "notes": [
+                "Walker has been reading in the library, a first according to Mikkel.",
+                "He paid Mikkel little attention while studying the war table."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Juten Prime": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Juten Prime was present at the gatehouse and, according to Mikkel, had sought the keystones for a long time."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Lonely mountain gatehouse": {
+            "existing": "",
+            "entityType": "Location",
+            "notes": [
+                "The gatehouse is a lonely mountain beyond the Twin Peaks range where keystones were used in the past.",
+                "It is not on the party's map."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "War table": {
+            "existing": "",
+            "entityType": "ITEM",
+            "notes": [
+                "The war table is in the stronghold library, adjacent to Sylan's room.",
+                "It holds maps and the contents of the Emperor's table, including gold and non-gold pieces.",
+                "It has been set up for two to three weeks.",
+                "Ciri has spent time there."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Who set up the war table?"
+            ]
+        }
+    },
+    "misTranscriptions": [
+        {
+            "heard": "Karoka",
+            "likely": "Kuroka",
+            "notes": "Same NPC"
+        },
+        {
+            "heard": "Dalha's",
+            "likely": "Dullhurst",
+            "notes": "Where Mikkel was left"
+        },
+        {
+            "heard": "Dallas",
+            "likely": "Dullhurst",
+            "notes": ""
+        },
+        {
+            "heard": "Dalhurst",
+            "likely": "Dullhurst",
+            "notes": ""
+        },
+        {
+            "heard": "Hawaka",
+            "likely": "Walker",
+            "notes": ""
+        },
+        {
+            "heard": "slitch",
+            "likely": "lich",
+            "notes": ""
+        },
+        {
+            "heard": "Al Rus",
+            "likely": "Elrus",
+            "notes": ""
+        },
+        {
+            "heard": "El rays",
+            "likely": "Elrus",
+            "notes": ""
+        },
+        {
+            "heard": "silent",
+            "likely": "Sylan",
+            "notes": ""
+        },
+        {
+            "heard": "Sirlin",
+            "likely": "Sylan",
+            "notes": ""
+        },
+        {
+            "heard": "Mikeld",
+            "likely": "Mikkel",
+            "notes": ""
+        },
+        {
+            "heard": "Michael",
+            "likely": "Mikkel",
+            "notes": ""
+        },
+        {
+            "heard": "Bow",
+            "likely": "Bo",
+            "notes": "Stronghold guard"
+        },
+        {
+            "heard": "token of line I speech",
+            "likely": "Token of blind eye speech",
+            "notes": ""
+        },
+        {
+            "heard": "bleeding necks",
+            "likely": "",
+            "notes": "A place Mikkel was previously forgotten"
+        }
+    ],
+    "openQuestions": [
+        "Who set up the war table in the library?",
+        "How long will Araden stay in New Navel?"
+    ],
+    "newTerms": [
+        {
+            "name": "Kuroka",
+            "notes": [
+                "Kuroka is the employer of the attackers and has a mutual understanding with Mikkel."
+            ]
+        },
+        {
+            "name": "Emperor's table",
+            "notes": [
+                "The Emperor's table is a set of contents, now laid out on the library war table, that Sylan and Ord previously examined."
+            ]
+        },
+        {
+            "name": "Birds",
+            "notes": [
+                "'Birds' is what Mikkel's informants call themselves."
+            ]
+        }
+    ]
+}

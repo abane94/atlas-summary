@@ -1,0 +1,32 @@
+{
+  "name": "Hobgoblins",
+  "tags": [
+    "people",
+    "antagonist"
+  ],
+  "slug": "Once-united legion-fighters now waging scattered guerrilla raids since the Emperor's fall.",
+  "aliases": [],
+  "normalizedAliases": [
+    "hobgoblins"
+  ],
+  "filename": "groups/hobgoblins.md",
+  "description": "Hobgoblins are a martial people who traditionally massed into legions for campaigns and fought among themselves until the Emperor united them. They hold strongholds in the east.",
+  "type": "GROUP",
+  "log": [
+    {
+      "date": "2026-11-23",
+      "summary": "Since the Emperor's fall, hobgoblins have waged localized guerrilla uprisings in squads of eight or nine, striking supply trains, postal services, and information lines. Outside their eastern strongholds they have no organized military, and no centurions have been seen since the fall. Before the Emperor united them, they traditionally massed into legions for campaigns and fought among themselves.",
+      "notes": [
+        "Since the Emperor's fall, they have waged localized guerrilla uprisings in squads of eight or nine against supply trains, postal services, and information lines.",
+        "They have no organized military outside their eastern strongholds, and no centurions have been seen since the fall.",
+        "They traditionally massed into legions for campaigns and fought among themselves before the Emperor united them."
+      ]
+    }
+  ],
+  "openQuestions": [
+    "Will anyone unite them again?"
+  ],
+  "linkTargets": [],
+  "createdAt": "2026-11-28T18:10:12.329Z",
+  "updatedAt": "2026-11-28T18:10:12.329Z"
+}

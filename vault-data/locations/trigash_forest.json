@@ -27,10 +27,17 @@
         "From town the beacon was a giant column of light. Erwin watched the party fly in with a dragon and fly back about an hour later. Gerk and Sylan walked back. The others flew.",
         "Haldor tells Gerk to practice doorway magic out there because doors are banned in the city. Gerk had already practiced doors that day in a clearing away from people."
       ]
+    },
+    {
+      "date": "2026-11-23",
+      "summary": "Many small areas within Trigash Forest are flagged in Langdale's atlas.",
+      "notes": [
+        "Many small areas in the forest are flagged in Langdale's atlas."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-10-19T20:35:54.550Z",
-  "updatedAt": "2026-10-21T20:03:54.116Z"
+  "updatedAt": "2026-11-28T18:09:45.480Z"
 }

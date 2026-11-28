@@ -1,0 +1,196 @@
+{
+    "plotSections": [
+        {
+            "title": "Downtime at Langdale Stronghold",
+            "bullets": [
+                "After a meal with Mahali, the party splits up for downtime at the stronghold.",
+                "Sylan mentions a book in his library on how to make a Helm of Brilliance and invites Walker to look through it; Walker had been upset that his helmet was 'less cool now' and goes to read in the library.",
+                "Sylan goes up to his room and prayer area to commune with the Raven Queen. He lights incense, sets out raven feathers as he has before, and enters his sword, which he believes is his only way to reach her realm.",
+                "Ciri goes to the tavern, which she helps run, to talk with Flavian.",
+                "Gerk stays at the table eating whatever is left and chewing on the mahogany table.",
+                "Ord avoids the basement bunk room because Moxie is there and seems to be hunting something. He will keep sleeping in the bunk room with Padi but moves some valuables upstairs so Moxie doesn't ruin them. He takes a blanket and pillow to the unclaimed tower room C2 to use as a day bed and nap spot."
+            ]
+        }
+    ],
+    "chronologicalEvents": [
+        "Sylan tells Walker about a Helm of Brilliance crafting book in his library, and Walker goes to read it.",
+        "Sylan heads to his room and prayer area to commune with the Raven Queen.",
+        "Gerk, Ord, and Ciri remain at the table with Mahali.",
+        "Ciri goes to the tavern to talk with Flavian.",
+        "Gerk eats leftovers and chews on the mahogany table.",
+        "Ord, avoiding Moxie in the basement, looks over the keep map, learns that tower room C2 is unclaimed, and remarks on how large Sylan's room is.",
+        "Ord quietly moves valuables upstairs and sets up C2 as a day bed while keeping his spot in the bunk room.",
+        "Sylan prepares incense and raven feathers and enters his sword to reach the Raven Queen's realm."
+    ],
+    "entities": {
+        "Sylan": {
+            "existing": "",
+            "entityType": "PLAYER",
+            "notes": [
+                "Sylan's library holds a book on making a Helm of Brilliance.",
+                "Sylan's room is the largest in the keep, sits above the library, and includes a prayer area or closet devoted to the Raven Queen.",
+                "Sylan communes with the Raven Queen using incense and raven feathers, then enters his sword to reach her realm."
+            ],
+            "titles": [],
+            "personality": [
+                "Sylan describes himself as 'not a very good cleric.'"
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Sylan's sword": {
+            "existing": "",
+            "entityType": "ITEM",
+            "notes": [
+                "Sylan believes entering his sword is the only way he has to reach the Raven Queen's realm."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Walker": {
+            "existing": "",
+            "entityType": "PLAYER",
+            "notes": [
+                "Walker is upset that his helmet is less impressive now and is interested in the Helm of Brilliance book."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Ord": {
+            "existing": "",
+            "entityType": "PLAYER",
+            "notes": [
+                "Ord avoids the basement bunk room because of Moxie but keeps sleeping there with Padi.",
+                "Ord moves his valuables upstairs and uses tower room C2 as a day bed."
+            ],
+            "titles": [],
+            "personality": [
+                "Ord wants a little 'no drama time.'"
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Moxie": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Moxie lives in the basement bunk room and appears to be hunting something. The DM suggested Ord may not be its target."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "What is Moxie hunting?"
+            ]
+        },
+        "Padi": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Padi is Ord's bunkmate in the basement bunk room, who Ord says 'has been good to me.'",
+                "The name may be a mistranscription of Ponchi."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "C2": {
+            "existing": "",
+            "entityType": "Location",
+            "notes": [
+                "C2 is an unclaimed tower room in Langdale Stronghold.",
+                "Ord now uses C2 as a day bed."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Torix's room": {
+            "existing": "",
+            "entityType": "Location",
+            "notes": [
+                "Sylan believes Torix's room in the keep is open. The occupant may be a crab-like figure who reads books."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Helm of Brilliance": {
+            "existing": "",
+            "entityType": "ITEM",
+            "notes": [
+                "Sylan's library contains a book on how to make a Helm of Brilliance."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        }
+    },
+    "misTranscriptions": [
+        {
+            "heard": "Steery",
+            "likely": "Ciri",
+            "notes": "Listed among the characters left at the table."
+        },
+        {
+            "heard": "Ponti",
+            "likely": "Ponchi",
+            "notes": "The DM names someone Ord is leaving behind in the basement."
+        },
+        {
+            "heard": "Padi",
+            "likely": "Ponchi",
+            "notes": "Ord's bunk room companion."
+        },
+        {
+            "heard": "Torix",
+            "likely": "",
+            "notes": "Name of a room or occupant in the keep."
+        },
+        {
+            "heard": "Orden",
+            "likely": "Ord",
+            "notes": ""
+        },
+        {
+            "heard": "silent",
+            "likely": "Sylan",
+            "notes": ""
+        },
+        {
+            "heard": "Heidi per closet",
+            "likely": "",
+            "notes": "Possibly a 'prayer closet' or 'hidey-hole' for Sylan's Raven Queen shrine."
+        },
+        {
+            "heard": "Little strowing holding",
+            "likely": "Langdale Stronghold",
+            "notes": ""
+        }
+    ],
+    "openQuestions": [
+        "What is Moxie hunting?"
+    ],
+    "newTerms": [
+        {
+            "name": "Helm of Brilliance",
+            "notes": [
+                "A magic helm Walker may want to craft, using a book from Sylan's library."
+            ]
+        },
+        {
+            "name": "C2",
+            "notes": [
+                "An unclaimed tower room in the keep, now used by Ord as a day bed."
+            ]
+        }
+    ]
+}

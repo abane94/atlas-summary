@@ -1,0 +1,31 @@
+{
+  "name": "Kuroka",
+  "tags": [
+    "antagonist"
+  ],
+  "slug": "Leader of the Shadow Gale who hired them against the party and is likely Moxie's original owner.",
+  "aliases": [],
+  "normalizedAliases": [
+    "kuroka"
+  ],
+  "filename": "npcs/kuroka.md",
+  "description": "Kuroka (also spelled Karoka) is the leader of the Shadow Gale, who hired them to act against the party. He is likely Moxie's original owner and has a mutual understanding with Mikkel.",
+  "type": "NPC",
+  "log": [
+    {
+      "date": "2026-11-23",
+      "summary": "Mikkel confirmed that **Kuroka** (also spelled Karoka) leads the Shadow Gale and was the one who hired them against the party. Mikkel has a mutual understanding with Kuroka and believes he is not currently after the party. Kuroka is likely Moxie's original owner and probably does not know she has moved. The party sarcastically calls him a friend, especially of Sylan. Sylan dislikes him and does not want to discuss Moxie with him, quipping that 'he loves talking to us'.",
+      "notes": [
+        "Also spelled Karoka.",
+        "Leader of the Shadow Gale and the one who hired them against the party, as Mikkel confirms.",
+        "Has a mutual understanding with Mikkel, who believes Kuroka is not currently after the party.",
+        "Likely Moxie's original owner, and likely unaware that she has moved.",
+        "Sarcastically called a friend of the party, especially Sylan. Sylan dislikes him and does not want to discuss Moxie with him ('he loves talking to us')."
+      ]
+    }
+  ],
+  "openQuestions": [],
+  "linkTargets": [],
+  "createdAt": "2026-11-28T18:10:06.554Z",
+  "updatedAt": "2026-11-28T18:10:06.554Z"
+}

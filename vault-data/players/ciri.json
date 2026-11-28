@@ -80,12 +80,20 @@
       "notes": [
         "Hung back warily as Ord investigated Moxie, then brought the scrap bucket over to feed it."
       ]
+    },
+    {
+      "date": "2026-11-23",
+      "summary": "Ciri manages the tavern alongside Flavian, reviewing its records and sampling the beer to check its quality. She has also spent time at the war table.",
+      "notes": [
+        "Manages the tavern with Flavian, reviewing records and sampling the beer for quality.",
+        "Has spent time at the war table."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-08-11T15:50:08.559Z",
-  "updatedAt": "2026-11-10T15:43:44.203Z",
+  "updatedAt": "2026-11-28T18:09:39.314Z",
   "normalizedAliases": [
     "ciri"
   ]

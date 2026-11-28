@@ -1,0 +1,216 @@
+{
+    "plotSections": [
+        {
+            "title": "After Dinner at the Stronghold",
+            "bullets": [
+                "Dana panicked after the dinner interactions; she excused herself, saying she needed to study in her tower, and left the others to talk.",
+                "Sylan wants to speak to the Raven Queen right away, before Grixto can slip into the afterlife through Everfalls. He feels he should question Grixto.",
+                "Walker plans to make a new helmet, an idea Araden gave him. He goes to the stronghold library, beneath Sylan's bedroom, to research the Helm of Brilliance that Sylan mentioned, including how to make one."
+            ]
+        },
+        {
+            "title": "Theories on Grixto's Phylactery",
+            "bullets": [
+                "Sylan theorizes that Grixto's helmet was his phylactery the first time the party killed him, and that it was spent then.",
+                "Under this theory, each phylactery Grixto uses is spent but leaves a little of him behind. That would fit his habit of keeping it among his possessions.",
+                "Grixto exploded the second time, so it is hard to tell what his phylactery was then.",
+                "Gerk questioned why Grixto wouldn't simply return in the same location. The party admits they don't know how phylacteries work and guesses that liches keep this knowledge secret.",
+                "Sylan recalled that a phylactery is a vessel that contains the soul and tethers it to the mortal world."
+            ]
+        }
+    ],
+    "chronologicalEvents": [
+        "After dinner, Dana excuses herself to study in her tower following her panic.",
+        "Sylan declares he needs to talk to the Raven Queen immediately, before Grixto escapes into the afterlife.",
+        "Walker announces he will make a new helmet, inspired by Araden.",
+        "Sylan theorizes that Grixto's helmet was a spent phylactery and that each phylactery leaves a bit of him behind.",
+        "Gerk asks why Grixto wouldn't come back in the same place, and the party admits they don't understand phylacteries.",
+        "The DM offers to fast forward to the next day, but Sylan insists on speaking to the Raven Queen tonight.",
+        "Walker asks about a library and learns there is one under Sylan's bedroom.",
+        "Walker begins researching the Helm of Brilliance and how to make it."
+    ],
+    "entities": {
+        "Dana": {
+            "existing": "",
+            "entityType": "PLAYER",
+            "notes": [
+                "Panicked after the dinner interactions and withdrew to study in her tower."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "What caused Dana's panic?"
+            ]
+        },
+        "Sylan": {
+            "existing": "",
+            "entityType": "PLAYER",
+            "notes": [
+                "Wants to talk to the Raven Queen urgently, at night, before Grixto can enter the afterlife via Everfalls.",
+                "Theorizes that Grixto's helmet was a spent phylactery.",
+                "His bedroom sits above the stronghold library, which he has never looked through."
+            ],
+            "titles": [],
+            "personality": [
+                "Feels the Raven Queen is 'more of a nighttime' deity."
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Walker": {
+            "existing": "",
+            "entityType": "PLAYER",
+            "notes": [
+                "Plans to make a new helmet, an idea given to him by Araden.",
+                "Is researching the Helm of Brilliance in the stronghold library, including how to make one."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Grixto": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Party theory: his helmet was his phylactery the first time he died, and it was spent.",
+                "Theory: each spent phylactery leaves a little of him behind.",
+                "He exploded on his second death, so what his phylactery was then is unclear.",
+                "Sylan fears he may slip into the afterlife through Everfalls."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Why wouldn't Grixto return at the same location if a phylactery revived him?"
+            ]
+        },
+        "Raven Queen": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Sylan seeks to consult her immediately about Grixto."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Phylactery": {
+            "existing": "",
+            "entityType": "CONCEPT",
+            "notes": [
+                "A vessel that contains the soul and tethers it to the mortal world.",
+                "The party suspects liches deliberately keep how phylacteries work secret."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "How do phylacteries work, and are they spent on use?"
+            ]
+        },
+        "Langdale Stronghold": {
+            "existing": "",
+            "entityType": "Location",
+            "notes": [
+                "Has a library located beneath Sylan's bedroom.",
+                "Dana has a tower there."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Araden": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Gave Walker the idea to make a new helmet."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        }
+    },
+    "misTranscriptions": [
+        {
+            "heard": "Roman Queen",
+            "likely": "Raven Queen",
+            "notes": ""
+        },
+        {
+            "heard": "Garyxto",
+            "likely": "Grixto",
+            "notes": ""
+        },
+        {
+            "heard": "evenfall",
+            "likely": "Everfalls",
+            "notes": "Possible afterlife route"
+        },
+        {
+            "heard": "flactery",
+            "likely": "phylactery",
+            "notes": ""
+        },
+        {
+            "heard": "factory",
+            "likely": "phylactery",
+            "notes": ""
+        },
+        {
+            "heard": "phlactories",
+            "likely": "phylacteries",
+            "notes": ""
+        },
+        {
+            "heard": "Darren",
+            "likely": "Araden",
+            "notes": "Gave Walker the helmet idea"
+        },
+        {
+            "heard": "silent bedroom",
+            "likely": "Sylan's bedroom",
+            "notes": ""
+        },
+        {
+            "heard": "glitches",
+            "likely": "liches",
+            "notes": ""
+        },
+        {
+            "heard": "Sick Helmet",
+            "likely": "",
+            "notes": "Possibly 'six helmet' or 'his helmet'"
+        }
+    ],
+    "openQuestions": [
+        "How do phylacteries work?",
+        "Was Grixto's helmet his phylactery?",
+        "What caused Dana's panic?"
+    ],
+    "newTerms": [
+        {
+            "name": "Helm of Brilliance",
+            "notes": [
+                "A magic helm Sylan mentioned; Walker is researching how to make one.",
+                "Its crafting may require more gems."
+            ]
+        },
+        {
+            "name": "Dana's tower",
+            "notes": [
+                "Dana's study tower at the stronghold."
+            ]
+        },
+        {
+            "name": "Stronghold library",
+            "notes": [
+                "The library beneath Sylan's bedroom."
+            ]
+        }
+    ]
+}

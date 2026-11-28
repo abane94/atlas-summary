@@ -1,0 +1,385 @@
+{
+    "plotSections": [
+        {
+            "title": "Trading Secrets with Mikkel",
+            "bullets": [
+                "Mikkel, now styling himself 'Lord of Secrets', trades information with the party secret-for-secret.",
+                "Mikkel shared local news: Shadow Gale is prevalent in the area and is led by the party's acquaintance Karoka (need-to-know information).",
+                "Mikkel asked the party not to mention Moxie.",
+                "Rebellions are underway in Nyx; orcs are crushing them, but the rebellions persist.",
+                "Ord offered the secret that Mahali is actually a god. Mikkel said this was not confirmed but noted the party 'whispers quite loudly'.",
+                "Mikkel asked about the keystones handed out at the mountain and confirmed that each party member holds one."
+            ]
+        },
+        {
+            "title": "Vemir, the Lake Creature",
+            "bullets": [
+                "Mikkel's big secret is a hidden being he calls Carlkin's other 'roommate'. The being is technically not a roommate and lives in an underwater cave just off the shoreline near Carlkin's lighthouse.",
+                "The being emerged alive from Nyx when the party did, alongside everyone else who was alive there. He has been in the lake a long time.",
+                "He is a tentacled Northic-like creature with one eye, many tentacles, and two arms. He stays in his cave by day and comes out at night.",
+                "He unintentionally scares local children, who go to see 'the monster in the cave'.",
+                "Mikkel hinted that this being once owned one of the keystones but 'tripped, fell' and did not handle it well.",
+                "Mikkel says Carlkin thinks the being is a big secret, but Mikkel, his birds, and probably Glimmen have known for a while.",
+                "Mikkel suggested Gerk talk to Vemir, who has been lonely. Sylan recalled that Vemir had information and had said things about the party when they met him before.",
+                "Sylan plans to deal with the scared-children situation, and the party aims to set sail next week after talking to Vemir."
+            ]
+        },
+        {
+            "title": "Glimmen's Price Gouging",
+            "bullets": [
+                "Mikkel is not mad at the copper dragon, but is annoyed that the dragon is interfering with his network and outbidding him for informants.",
+                "Mikkel is more upset with Glimmen, who has her own informants in New Navel and makes them charge Mikkel double whenever she is around, citing her hoard.",
+                "Walker claims ignorance. The dragon-parenting discussion is deferred to next session."
+            ]
+        },
+        {
+            "title": "Recap of Recent Activities",
+            "bullets": [
+                "The DM recapped the recent activities: a long talk with Mikkel and scholarly research on Fenric in Langdale.",
+                "The party also spoke with another follower of the Raven Queen.",
+                "The party revisited the Emperor's war table and found among the tokens a golden eagle, similar to Walker's but more worn.",
+                "Sylan wants to wrap up current business and mentions taking someone to Gilbrick. Walker declares his goal is to become a god."
+            ]
+        }
+    ],
+    "chronologicalEvents": [
+        "1. Mikkel offers local news: Shadow Gale is prevalent and led by Karoka, the party should not mention Moxie, and a dragon is interfering with his network.",
+        "2. Mikkel reports rebellions in Nyx being crushed by orcs.",
+        "3. Mikkel demands a juicy secret in exchange for a big one and declares himself Lord of Secrets.",
+        "4. Ord offers that Mahali is a god; Mikkel says it was unconfirmed but overheard.",
+        "5. Mikkel confirms each party member holds a keystone and hints that Carlkin's other 'roommate' once held one.",
+        "6. Mikkel reveals Vemir, a one-eyed tentacled creature from Nyx, lives in an underwater cave near the lighthouse and scares children.",
+        "7. Mikkel complains that Glimmen price-gouges his informants; the matter is deferred to next session.",
+        "8. The DM recaps recent activities: research on Fenric, talk with a Raven Queen follower, and the worn golden eagle token found on the Emperor's war table.",
+        "9. The party plans to talk to Vemir and set sail next week."
+    ],
+    "entities": {
+        "Mikkel": {
+            "existing": "Spymaster crew member",
+            "entityType": "NPC",
+            "notes": [
+                "Trades secrets one-for-one.",
+                "Has a bird informant network that the copper dragon is interfering with.",
+                "Has occasional chats with 'the doctor'.",
+                "Knew about Vemir and knew the keystones were distributed."
+            ],
+            "titles": [
+                "Lord of Secrets"
+            ],
+            "personality": [
+                "Possessive of his secrets",
+                "Self-promoting",
+                "Aggrieved at being outbid for informants"
+            ],
+            "quotesThemes": [
+                "\"My job title is Lord of Secrets.\"",
+                "\"I'm just a one trick pony.\""
+            ],
+            "openQuestions": []
+        },
+        "Vemir": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "A tentacled Northic-like creature with one eye, many tentacles, and two arms.",
+                "Emerged alive from Nyx when the party did.",
+                "Lives in an underwater cave off the shore near Carlkin's lighthouse; Mikkel calls him Carlkin's other roommate.",
+                "Comes out only at night and scares children unintentionally.",
+                "Reportedly lonely.",
+                "Once owned a keystone but 'tripped, fell'.",
+                "The party met him before; he had things to say about them and had information."
+            ],
+            "titles": [],
+            "personality": [
+                "Lonely"
+            ],
+            "quotesThemes": [],
+            "openQuestions": [
+                "What information does Vemir have for the party?"
+            ]
+        },
+        "Glimmen": {
+            "existing": "Walker's mind-linked dragon",
+            "entityType": "NPC",
+            "notes": [
+                "Has her own informants in New Navel.",
+                "Makes those informants charge Mikkel double when she is around, citing her hoard.",
+                "Probably knows about Vemir.",
+                "Sylan says she has been rebellious lately."
+            ],
+            "titles": [],
+            "personality": [
+                "Hoard-focused",
+                "Rebellious"
+            ],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Why is Glimmen price-gouging Mikkel?"
+            ]
+        },
+        "Karoka": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "A friend or acquaintance of the party.",
+                "Revealed to be the leader of Shadow Gale."
+            ],
+            "titles": [
+                "Leader of Shadow Gale"
+            ],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Shadow Gale": {
+            "existing": "",
+            "entityType": "GROUP",
+            "notes": [
+                "Prevalent in the local area.",
+                "Led by Karoka."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Nyx": {
+            "existing": "May hold hobgoblins who know where the lich is hiding",
+            "entityType": "Location",
+            "notes": [
+                "Rebellions are ongoing there, with orcs crushing them.",
+                "Everyone alive in Nyx emerged when the party did."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Benji": {
+            "existing": "Familiar with The Reach",
+            "entityType": "NPC",
+            "notes": [
+                "Sylan believes Benji is the roommate of Carlkin that the party spoke to recently."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Mahali": {
+            "existing": "Elder god and stronghold chef",
+            "entityType": "NPC",
+            "notes": [
+                "Ord told Mikkel that Mahali is a god.",
+                "Mikkel had already overheard this, though he called it unconfirmed."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Hunched eagle marker": {
+            "existing": "Hobgoblin legion standard",
+            "entityType": "ITEM",
+            "notes": [
+                "A golden eagle token found on the Emperor's war table.",
+                "Similar to the one Walker has, but more worn."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Fenric": {
+            "existing": "",
+            "entityType": "OTHER",
+            "otherEntityType": "Research subject",
+            "notes": [
+                "The party researched information on Fenric in Langdale."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Walker": {
+            "existing": "Half-elf dragon rider",
+            "entityType": "PLAYER",
+            "notes": [
+                "Claims to be unaware of Glimmen's activities in New Navel.",
+                "Raised Glimmen from young."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [
+                "\"I'm gonna become a god. That's my goal.\""
+            ],
+            "openQuestions": []
+        },
+        "Sylan": {
+            "existing": "Half-elf rogue",
+            "entityType": "PLAYER",
+            "notes": [
+                "Wants to resolve all current matters.",
+                "Feels obligated as a 'hero of the realm' to address the scared children.",
+                "Mentions taking someone to Gilbrick."
+            ],
+            "titles": [
+                "Hero of the realm"
+            ],
+            "personality": [
+                "Weary of obligations"
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        }
+    },
+    "misTranscriptions": [
+        {
+            "heard": "Vemir",
+            "likely": "",
+            "notes": "Name of the lake creature; also heard as Mamir."
+        },
+        {
+            "heard": "Mamir",
+            "likely": "Vemir",
+            "notes": ""
+        },
+        {
+            "heard": "McKell",
+            "likely": "Mikkel",
+            "notes": ""
+        },
+        {
+            "heard": "Mikela",
+            "likely": "Mikkel",
+            "notes": ""
+        },
+        {
+            "heard": "Mikhail",
+            "likely": "Mikkel",
+            "notes": ""
+        },
+        {
+            "heard": "Girka",
+            "likely": "Gerk",
+            "notes": ""
+        },
+        {
+            "heard": "Karlkin",
+            "likely": "Carlkin",
+            "notes": ""
+        },
+        {
+            "heard": "Kalkin",
+            "likely": "Carlkin",
+            "notes": ""
+        },
+        {
+            "heard": "Karhoken",
+            "likely": "Carlkin",
+            "notes": "Uncertain."
+        },
+        {
+            "heard": "Clemens",
+            "likely": "Glimmen",
+            "notes": ""
+        },
+        {
+            "heard": "glimming",
+            "likely": "Glimmen",
+            "notes": ""
+        },
+        {
+            "heard": "Dollhurst",
+            "likely": "Dullhurst",
+            "notes": ""
+        },
+        {
+            "heard": "new novelle",
+            "likely": "New Navel",
+            "notes": ""
+        },
+        {
+            "heard": "Northic",
+            "likely": "Nothic",
+            "notes": "A D&D one-eyed aberration."
+        },
+        {
+            "heard": "Knicks",
+            "likely": "Nyx",
+            "notes": ""
+        },
+        {
+            "heard": "Ericstow",
+            "likely": "",
+            "notes": "A place Sylan asked about; unknown."
+        },
+        {
+            "heard": "Karoka",
+            "likely": "",
+            "notes": "Leader of Shadow Gale; spelling unverified."
+        },
+        {
+            "heard": "Shadow Gale",
+            "likely": "",
+            "notes": "Faction name; spelling unverified."
+        },
+        {
+            "heard": "Fenric",
+            "likely": "",
+            "notes": "Research subject; spelling unverified."
+        },
+        {
+            "heard": "Sarin",
+            "likely": "",
+            "notes": "Possibly the person who handed out the keystones."
+        },
+        {
+            "heard": "Holmaster",
+            "likely": "Spymaster",
+            "notes": ""
+        },
+        {
+            "heard": "Aud",
+            "likely": "Ord",
+            "notes": ""
+        },
+        {
+            "heard": "the mere",
+            "likely": "Vemir",
+            "notes": "Possibly."
+        },
+        {
+            "heard": "Tyler",
+            "likely": "Sylan",
+            "notes": ""
+        }
+    ],
+    "openQuestions": [
+        "What information does Vemir have for the party?",
+        "Why is Glimmen price-gouging Mikkel's informants? Deferred to next session.",
+        "What is Ericstow, and is there news about it?",
+        "Did the party fight the Yeti after dropping Mikkel off in Dullhurst?"
+    ],
+    "newTerms": [
+        {
+            "name": "Shadow Gale",
+            "notes": [
+                "A local faction led by Karoka."
+            ]
+        },
+        {
+            "name": "Lord of Secrets",
+            "notes": [
+                "Mikkel's self-given title."
+            ]
+        },
+        {
+            "name": "Nothic",
+            "notes": [
+                "Vemir appears to be a tentacled variant of this one-eyed creature."
+            ]
+        }
+    ]
+}

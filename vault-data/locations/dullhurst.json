@@ -1,6 +1,8 @@
 {
   "name": "Dullhurst",
-  "tags": [],
+  "tags": [
+    "settlement"
+  ],
   "slug": "A place traders come from, or pass beyond, on the way to New Navel.",
   "aliases": [],
   "normalizedAliases": [
@@ -16,10 +18,19 @@
       "notes": [
         "Named as a place travelers or traders come from, or pass beyond, on the way to trade at New Navel."
       ]
+    },
+    {
+      "date": "2026-11-23",
+      "summary": "Dullhurst lies several days' journey from the stronghold by wagon. Mikkel was left behind there. Shadow Gale operatives are currently present throughout Dullhurst, making it an active area of that group's operations. It remains known as a trade waypoint near New Navel.",
+      "notes": [
+        "Several days' journey from the stronghold by wagon.",
+        "Mikkel was left behind there.",
+        "Shadow Gale operatives are currently all through Dullhurst."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-10-06T21:14:56.823Z",
-  "updatedAt": "2026-10-06T21:14:56.823Z"
+  "updatedAt": "2026-11-28T18:09:49.053Z"
 }

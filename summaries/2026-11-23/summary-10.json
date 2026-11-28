@@ -1,0 +1,291 @@
+{
+    "plotSections": [
+        {
+            "title": "Aftermath of the Helm",
+            "bullets": [
+                "Sylan checked on the soul that came out of the helm and found it had already moved on; it seemed to be a fragment of a soul, consistent with the party's understanding, and Sylan believes he can question more such fragments in the future.",
+                "Sylan thought he saw the soul come out of Walker, but Walker insists it came out of the helmet and says he feels fine, only sad that his helmet is no longer as cool as it was.",
+                "Walker plans to talk to Barlin in Rita tomorrow about a new helmet."
+            ]
+        },
+        {
+            "title": "Walker, Gems, and the Weave",
+            "bullets": [
+                "Walker is now heavily adorned with gems (earrings, a necklace, gem-embedded bracers, and a bejeweled belt), explaining that dragon riders use gems to store magical energy.",
+                "Walker shares what he recently learned about the Weave: sorcerers, Dana, and possibly Ord's smites tap into it, though Ord's may be celestial or godly. Walker taps into it differently than others.",
+                "Walker is certain Grixto taps into magic the same way he does, and even more so now that Grixto has the 'sister skin book' (the Raskina)."
+            ]
+        },
+        {
+            "title": "Grixto",
+            "bullets": [
+                "Sylan notes Grixto has been more interested in Walker than in the rest of the party. Walker attributes this to their shared dragon rider profession.",
+                "Sylan chose not to bargain to speak with Grixto's soul, feeling it is not something to take lightly.",
+                "Walker says the version of Grixto they saw was not the man they fought: it seemed younger, and more chivalrous and respectful. He understood they were enemies but was not hostile in the same way.",
+                "Walker says he has had only one conversation with Grixto, the one he already told the party about. Sylan suspects there have been more."
+            ]
+        },
+        {
+            "title": "Helm of Brilliance",
+            "bullets": [
+                "Walker wants to learn about the Helm of Brilliance that Sylan mentioned. Sylan says it is a rare magical item that he has seen once or twice in his long life.",
+                "Sylan suggests a high-end magic shop, or Shades and Trades ordering one at great expense, or having one made by a skilled wizard or magical smith.",
+                "Walker wants his current helmet to become the Helm of Brilliance. Sylan is unsure whether a magic item's appearance can be changed but suggests asking."
+            ]
+        },
+        {
+            "title": "Moxie's Origin",
+            "bullets": [
+                "In the great hall, Ord and Gerk are drinking with Mikkel. Gerk drinks the strongest alcohol.",
+                "Mikkel reveals he brought Moxie to the stronghold. He 'nicked' her from someone who would not approve, though the party probably would. He says she was alone and seemed lost, so he gave her a home. The party is taking bets on what Moxie is.",
+                "When Gerk asks, Mikkel indicates Moxie lived next to a tomato field, likely connecting her to Kawaica. Gerk gets up, pours a drink with ice, and walks toward the pond."
+            ]
+        }
+    ],
+    "chronologicalEvents": [
+        "Sylan reports the helm's soul fragment has moved on, and says he can question future fragments.",
+        "Walker insists the soul came from the helmet, not from him, and mourns the helmet's lost coolness.",
+        "Walker plans to visit Barlin in Rita about a helmet.",
+        "Walker shows off his gems and explains that they store magical energy and that he taps into the Weave in his own way.",
+        "Walker says Grixto uses magic like he does, and more now with the Raskina.",
+        "Sylan and Walker discuss Grixto's interest in Walker. Walker describes the Grixto they saw as younger and more respectful than the one they fought.",
+        "Sylan declines to bargain for further communication with Grixto's soul.",
+        "Sylan and Walker discuss the Helm of Brilliance and ways to acquire one or have one made. Walker wants his current helm transformed into one.",
+        "Sylan joins Ord, Gerk, and Mikkel in the great hall, where the party bets on what Moxie is.",
+        "Mikkel reveals he took Moxie, who seemed lost, from someone and that she lived near a tomato field. Gerk walks off toward the pond with a drink."
+    ],
+    "entities": {
+        "Walker": {
+            "existing": "",
+            "entityType": "PLAYER",
+            "notes": [
+                "Insists the soul came out of the helmet, not out of him, and feels fine.",
+                "Plans to talk to Barlin in Rita about a helmet.",
+                "Wears earrings, a necklace, gem-embedded bracers, and a bejeweled belt; dragon riders use gems to store magical energy.",
+                "Has learned about the Weave and taps into it differently than others.",
+                "Has had only one conversation with Grixto, per his own account.",
+                "Wants his current helmet to become a Helm of Brilliance."
+            ],
+            "titles": [],
+            "personality": [
+                "Vain about his look; 'gemmed out'."
+            ],
+            "quotesThemes": [
+                "\"It's not magic. But it is magic.\"",
+                "\"This is gonna be the helmet.\""
+            ],
+            "openQuestions": [
+                "Has Walker had more conversations with Grixto than he admits?"
+            ]
+        },
+        "Sylan": {
+            "existing": "",
+            "entityType": "PLAYER",
+            "notes": [
+                "Found the helm soul fragment had already moved on; believes he can question future fragments.",
+                "Declined to bargain to speak further with the soul.",
+                "Has seen a Helm of Brilliance once or twice in his long life."
+            ],
+            "titles": [],
+            "personality": [
+                "Cautious about bargaining, consistent with his Raven Queen bond.",
+                "Suspicious of Walker's relationship with Grixto."
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Grixto": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Shares the dragon rider profession with Walker and seems more interested in Walker than the rest of the party.",
+                "The version seen through the helm seemed younger, more chivalrous and respectful, unlike the Grixto the party fought.",
+                "Taps the Weave like Walker, and more so with the Raskina."
+            ],
+            "titles": [
+                "Emperor Grixto"
+            ],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Helm": {
+            "existing": "",
+            "entityType": "ITEM",
+            "notes": [
+                "A soul fragment emerged from it and has since moved on.",
+                "It is now less impressive in Walker's eyes; he hopes to make it a Helm of Brilliance."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Did the soul come from the helm or from Walker?"
+            ]
+        },
+        "Helm of Brilliance": {
+            "existing": "",
+            "entityType": "ITEM",
+            "notes": [
+                "A rare magical item that Sylan has seen once or twice.",
+                "It may be found at a high-end magic shop, ordered through Shades and Trades at great expense, or crafted by a wizard or magical smith."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Can an existing helm's appearance be changed to become one?"
+            ]
+        },
+        "Barlin": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "A person in Rita whom Walker plans to consult about a helmet, possibly a smith."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Rita": {
+            "existing": "",
+            "entityType": "Location",
+            "notes": [
+                "The place where Barlin is located."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "The Weave": {
+            "existing": "",
+            "entityType": "CONCEPT",
+            "notes": [
+                "Sorcerers and Dana tap into it, and possibly Ord's smites, though those may be celestial or godly. Walker taps into it differently. Elrus taught Walker to meditate on it."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Moxie": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Brought to the stronghold by Mikkel, who 'nicked' her from someone who would disapprove; she seemed lost and alone.",
+                "Lived next to a tomato field, likely Kawaica.",
+                "The party is betting on what species she is."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "What is Moxie?",
+                "Who did Mikkel take her from?"
+            ]
+        },
+        "Mikkel": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Drinking with Ord and Gerk in the great hall.",
+                "Admits he brought Moxie to the stronghold."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Gerk": {
+            "existing": "",
+            "entityType": "PLAYER",
+            "notes": [
+                "Drinks the strongest alcohol.",
+                "On hearing Moxie lived by a tomato field, he walked off toward the pond with a drink."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Raskina": {
+            "existing": "",
+            "entityType": "ITEM",
+            "notes": [
+                "Walker calls it the 'sister skin book' and believes it boosts Grixto's magic."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        }
+    },
+    "misTranscriptions": [
+        {
+            "heard": "Grickstar",
+            "likely": "Grixto",
+            "notes": "Sylan asking about Walker's magic."
+        },
+        {
+            "heard": "Birk",
+            "likely": "Gerk",
+            "notes": ""
+        },
+        {
+            "heard": "Mikhail",
+            "likely": "Mikkel",
+            "notes": ""
+        },
+        {
+            "heard": "Mikael",
+            "likely": "Mikkel",
+            "notes": ""
+        },
+        {
+            "heard": "Mikel",
+            "likely": "Mikkel",
+            "notes": ""
+        },
+        {
+            "heard": "beaver eed",
+            "likely": "beaverine",
+            "notes": "Moxie"
+        },
+        {
+            "heard": "I've had a next to mate you'll feel",
+            "likely": "I found her next to a tomato field",
+            "notes": "Mikkel answering Gerk"
+        },
+        {
+            "heard": "Barlin",
+            "likely": "",
+            "notes": "Helmet contact"
+        },
+        {
+            "heard": "Rita",
+            "likely": "",
+            "notes": "Location of Barlin"
+        }
+    ],
+    "openQuestions": [
+        "What is Moxie?",
+        "Did the soul come out of Walker or the helm?",
+        "Has Walker talked to Grixto more than once?"
+    ],
+    "newTerms": [
+        {
+            "name": "Helm of Brilliance",
+            "notes": [
+                "Rare magic helm that Walker wants."
+            ]
+        },
+        {
+            "name": "Dragon rider gems",
+            "notes": [
+                "Gems worn by dragon riders to store magical energy."
+            ]
+        }
+    ]
+}

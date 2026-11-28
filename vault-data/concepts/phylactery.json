@@ -69,6 +69,15 @@
         "The party wonders whether a phylactery can be fragmented, for example across a set of armor.",
         "The party suspects it may be a mundane item, possibly already in their own inventories."
       ]
+    },
+    {
+      "date": "2026-11-23",
+      "summary": "A phylactery is described as a vessel that contains a soul and tethers it to the mortal world. The party suspects that liches deliberately keep the workings of phylacteries secret. The Raven emissary advises that any phylactery that is found should be destroyed, summed up in the instruction to 'find and kill.'",
+      "notes": [
+        "A vessel that contains a soul and tethers it to the mortal world.",
+        "The party suspects liches deliberately keep how phylacteries work secret.",
+        "The Raven emissary says a found phylactery should be destroyed ('find and kill')."
+      ]
     }
   ],
   "openQuestions": [
@@ -76,5 +85,5 @@
   ],
   "linkTargets": [],
   "createdAt": "2026-08-21T18:18:44.879Z",
-  "updatedAt": "2026-11-10T15:43:49.821Z"
+  "updatedAt": "2026-11-28T18:09:33.789Z"
 }

@@ -65,12 +65,27 @@
         "Has a guard house used by Koji, Bo, and the stone mill mercenaries.",
         "Too small inside for Araden. Glimmen fits only through the front door and great hall."
       ]
+    },
+    {
+      "date": "2026-11-23",
+      "summary": "Langdale Stronghold's name is partly tied to Fenric Langdale. The keep has a Great Hall with a mezzanine, a bunk room, a dining table, a kitchen, and an old root cellar where Mahali stores ice. Sylan has the largest room in the keep, directly above the library. The first floor of the study tower is a wall-to-wall library arranged around a central desk that holds maps, recent studies, troop markers, and the war table contents. The library uses a Dewey Decimal-style system and contains minor enchanting primers, an alchemical guide to becoming an artificer, tales of god-blessed items (including Bahamut and Feylords), and Fenric Langdale's works. Dana has a tower there. Tower room C2, previously unclaimed, is now Ord's day bed and safe storage for his valuables. Ord, Ponchi/Padi, and Moxie share the basement bunk room. No teleport area has been noticed in the castle.",
+      "notes": [
+        "Fenric Langdale is tied to the first half of the stronghold's name.",
+        "Has a Great Hall with a mezzanine, a bunk room, a dining table, a kitchen, and an old root cellar where Mahali stores ice.",
+        "Sylan has the largest room in the keep, directly above the library.",
+        "The study tower's first floor is a wall-to-wall library around a central desk that holds maps, recent studies, troop markers, and the war table contents.",
+        "The library uses a Dewey Decimal-style system. It holds minor enchanting primers, an alchemical guide to becoming an artificer, tales of god-blessed items (including Bahamut and Feylords), and Fenric Langdale's works.",
+        "Dana has a tower there.",
+        "Tower room C2 was unclaimed and is now Ord's day bed and safe storage for his valuables.",
+        "The basement bunk room is shared by Ord, Ponchi/Padi, and Moxie.",
+        "No teleport area has been noticed in the castle."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-08-11T17:23:29.829Z",
-  "updatedAt": "2026-11-10T15:43:45.130Z",
+  "updatedAt": "2026-11-28T18:09:35.226Z",
   "normalizedAliases": [
     "langdale stronghold",
     "stronghold",

@@ -51,10 +51,21 @@
         "No recent missing persons. Deaths over the last six or seven months are a handful, maybe a dozen including travelers. Haldor calls it a frontier town on a rough road. Mines on the other side of the lake are opening again and drawing competition and traffic.",
         "Sylan suspects either that the town traps souls or that he has failed to find lost souls. He decides he does not have time to pursue that now."
       ]
+    },
+    {
+      "date": "2026-11-23",
+      "summary": "New Navel's population is slowly growing, which drives business at the party's tavern in Langdale. The post-war environment has stabilized and trade routes are opening, and a dwarven trading guild is on the rise in the settlement. Araden nests outside the old lighthouse, and Mikkel's informant network in New Navel is blocked by Araden and Glimmen.",
+      "notes": [
+        "Its population is slowly growing, which drives business at the party's tavern.",
+        "The post-war environment has stabilized and trade routes are opening.",
+        "A dwarven trading guild is on the rise.",
+        "Araden nests outside the old lighthouse.",
+        "Mikkel's informant network there is blocked by Araden and Glimmen."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-09-22T20:01:14.777Z",
-  "updatedAt": "2026-10-21T19:48:42.411Z"
+  "updatedAt": "2026-11-28T18:09:43.805Z"
 }

@@ -1,0 +1,30 @@
+{
+  "name": "War table",
+  "tags": [],
+  "slug": "The stronghold library's war table, holding the maps and markers Ord took from the Emperor in Allenbu.",
+  "aliases": [],
+  "normalizedAliases": [
+    "war table"
+  ],
+  "filename": "items/war_table.md",
+  "description": "A war table set up in the stronghold library, next to Sylan's room. It holds the maps and markers Ord took from the Emperor's war table in Allenbu, including both gold and non-gold pieces.",
+  "type": "ITEM",
+  "log": [
+    {
+      "date": "2026-11-23",
+      "summary": "The war table has been in place in the stronghold library, beside Sylan's room, for two to three weeks. It displays the maps and markers Ord took from the Emperor's war table in Allenbu, with gold and non-gold pieces among them. Ciri has spent time at the table, and Walker studied it.",
+      "notes": [
+        "Stands in the stronghold library, next to Sylan's room.",
+        "Holds the maps and markers Ord took from the Emperor's war table in Allenbu, including gold and non-gold pieces.",
+        "Has been set up for two to three weeks.",
+        "Ciri has spent time there, and Walker studied it."
+      ]
+    }
+  ],
+  "openQuestions": [
+    "Who set up the war table?"
+  ],
+  "linkTargets": [],
+  "createdAt": "2026-11-28T18:10:08.636Z",
+  "updatedAt": "2026-11-28T18:10:08.636Z"
+}

@@ -72,10 +72,20 @@
         "Has produced a large inventory of books and chats with Glimmen.",
         "About a dozen village children gather near him and Glimmen."
       ]
+    },
+    {
+      "date": "2026-11-23",
+      "summary": "Araden is confirmed as a male adult copper dragon, though Mikkel once referred to him as bronze. He gave Walker the idea to make a new helmet. Araden is currently nesting outside the old lighthouse in New Navel, and how long he stays there is up to him and Elrus. His presence in town blocks Mikkel's informants.",
+      "notes": [
+        "Male adult copper dragon. Mikkel once called him bronze.",
+        "Gave Walker the idea to make a new helmet.",
+        "Is nesting outside the old lighthouse in New Navel. How long he stays is up to him and Elrus.",
+        "His presence in town blocks Mikkel's informants."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-08-21T18:15:19.932Z",
-  "updatedAt": "2026-11-10T15:43:47.320Z"
+  "updatedAt": "2026-11-28T18:09:33.294Z"
 }

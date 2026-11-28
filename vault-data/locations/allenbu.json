@@ -1,0 +1,29 @@
+{
+  "name": "Allenbu",
+  "tags": [
+    "region"
+  ],
+  "slug": "A region of Nyx that holds the Emperor's palace, throne room, and war table.",
+  "aliases": [],
+  "normalizedAliases": [
+    "allenbu"
+  ],
+  "filename": "locations/allenbu.md",
+  "description": "Allenbu is a region in Nyx and the seat of the Emperor's palace, which contains his throne room and war table.",
+  "type": "LOCATION",
+  "log": [
+    {
+      "date": "2026-11-23",
+      "summary": "The party blew out Grixto's keep from below and proposed Allenbu as their next destination, intending to use the golden eagle on the Emperor's war table there.",
+      "notes": [
+        "A region in Nyx and the seat of the Emperor's palace and throne room, where his war table stands.",
+        "The party blew out Grixto's keep from below.",
+        "It is the party's proposed next destination, so they can use the golden eagle on the table."
+      ]
+    }
+  ],
+  "openQuestions": [],
+  "linkTargets": [],
+  "createdAt": "2026-11-28T18:10:11.109Z",
+  "updatedAt": "2026-11-28T18:10:11.109Z"
+}

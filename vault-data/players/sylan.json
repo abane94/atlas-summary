@@ -204,6 +204,32 @@
         "Carries a fancy gold bar of unknown origin.",
         "Carries a broken longsword from the crashed skyship in the swamp."
       ]
+    },
+    {
+      "date": "2026-11-23",
+      "summary": "Sylan has the largest room in the keep, above the stronghold library he had never explored, with a prayer closet devoted to the Raven Queen. He communes with her using incense and raven feathers, entering his sword to reach her gray field, and urgently sought her at night before Grixto could slip into the afterlife via Everfalls. He theorizes Grixto's helmet was a spent first phylactery leaving a remnant behind. The Grixto soul fragment had already moved on; he guided it onward rather than keeping it and declined to bargain for it, but wants future fragments held for questioning. He can see and send on souls without Ord's lantern-staff, which he still carries, though the staff helps; the Raven Queen asks that he seek permission before pulling souls, granted if needed for his quest. He could destroy a lich's phylactery. He told Walker about a book on making a Helm of Brilliance and suspects Walker has spoken with Grixto more than admitted. He supports the Allenbu plan, offered to handle the hobgoblin issue with the council, drawing on past experience, mentioned a brother in Nyx, and suspects more to the Emperor's story. He volunteered to deal with Moxie, feels obligated to address children scared by Vemir, holds Gilbrick's keystone, and dislikes Kuroka.",
+      "notes": [
+        "Has the largest room in the keep. It sits above the stronghold library, which he had never looked through, and includes a prayer closet devoted to the Raven Queen.",
+        "Communes with the Raven Queen using incense and raven feathers, then enters his sword to reach her gray field.",
+        "Wanted to question the Raven Queen urgently, at night, before Grixto could slip into the afterlife via Everfalls.",
+        "Theorizes that Grixto's helmet was his first, spent phylactery and that each spent phylactery leaves a remnant behind.",
+        "Found that the Grixto soul fragment had already moved on. He could likely have kept it himself but guided it on instead, and he declined to bargain for it.",
+        "Believes he can question future soul fragments and wants any further Grixto fragment held for questioning.",
+        "Can see souls and send them on without the staff if he can interact with them. The staff makes seeing them easier.",
+        "Was told to ask the Raven Queen's permission before pulling souls. She would allow it if it is needed for his quest.",
+        "Could destroy a lich's phylactery if he found it.",
+        "Still carries Ord's lantern-staff.",
+        "Has seen a Helm of Brilliance once or twice in his long travels and told Walker about a book on making one.",
+        "Suspects Walker has had more conversations with Grixto than he admits.",
+        "Studied the Emperor's documents, supports the Allenbu plan, and offered to bear the brunt of the hobgoblin issue with the council.",
+        "Has past experience with hobgoblins and knows they historically massed into legions and fought among themselves before the Emperor.",
+        "Has a brother in Nyx, in hobgoblin and elf territory, who is reportedly doing fine.",
+        "Suspects there is more to the Emperor's story.",
+        "Volunteered to deal with Moxie.",
+        "Feels obligated as a 'hero of the realm' to address the children scared by Vemir.",
+        "Holds the keystone to Gilbrick and mentioned taking someone there.",
+        "Dislikes Kuroka."
+      ]
     }
   ],
   "openQuestions": [
@@ -213,7 +239,7 @@
   ],
   "linkTargets": [],
   "createdAt": "2026-08-11T14:02:08.336Z",
-  "updatedAt": "2026-11-10T15:43:38.970Z",
+  "updatedAt": "2026-11-28T18:09:30.236Z",
   "normalizedAliases": [
     "sylan"
   ]

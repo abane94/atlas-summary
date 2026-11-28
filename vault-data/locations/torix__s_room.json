@@ -1,0 +1,25 @@
+{
+  "name": "Torix's room",
+  "tags": [],
+  "slug": "Torix's room in the keep, possibly home to a book-reading crab-like figure.",
+  "aliases": [],
+  "normalizedAliases": [
+    "torixs room"
+  ],
+  "filename": "locations/torix__s_room.md",
+  "description": "A room in the keep belonging to Torix. Its occupant may be a crab-like figure who reads books.",
+  "type": "LOCATION",
+  "log": [
+    {
+      "date": "2026-11-23",
+      "summary": "Sylan believes Torix's room in the keep is open. The party learned that the room's occupant may be a crab-like figure who reads books.",
+      "notes": [
+        "Sylan believes Torix's room in the keep is open. Its occupant may be a crab-like figure who reads books."
+      ]
+    }
+  ],
+  "openQuestions": [],
+  "linkTargets": [],
+  "createdAt": "2026-11-28T18:09:55.517Z",
+  "updatedAt": "2026-11-28T18:09:55.517Z"
+}

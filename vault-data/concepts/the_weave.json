@@ -25,10 +25,19 @@
         "Each caster type accesses it differently. Wizards use study, ingredients, and incantations; sorcerers are born with it; bards use their voices; druids have their own means.",
         "Combined with belief, it forms deities."
       ]
+    },
+    {
+      "date": "2026-11-23",
+      "summary": "Sorcerers and Dana tap into the Weave, while Ord's smites may also draw on it, though they may instead be celestial or godly in origin. Walker and Grixto tap into the Weave differently than others do. Elrus taught Walker about the Weave and told him to meditate on it.",
+      "notes": [
+        "Sorcerers and Dana tap into it. Ord's smites may also draw on it, or they may be celestial or godly in origin.",
+        "Walker and Grixto tap into it differently than others.",
+        "Elrus taught Walker about it and told him to meditate on it."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-10-06T21:11:09.658Z",
-  "updatedAt": "2026-11-10T15:43:42.065Z"
+  "updatedAt": "2026-11-28T18:09:46.679Z"
 }
