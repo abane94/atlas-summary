@@ -1,172 +1,149 @@
 {
     "plotSections": [
         {
-            "title": "Langdale's Library",
+            "title": "Fenric Langdale's Library",
             "bullets": [
-                "Walker searches the stronghold library for anything left by Langdale; Langdale's only contributions appear to be a spell book and an atlas of the Langdale region.",
-                "Langdale was a wizard: his spell book includes shield, misty step, fireball, and magic missile, with by far the most notes on teleport, covering its casting and usage.",
-                "The teleport pages include a spread of tick marks, counting either his attempts to cast the spell or the number of successful casts.",
-                "The notes suggest Langdale was either trying to make a teleportation circle himself or had succeeded in some way; there is no clear sign of success. Sylan notes he has not seen a teleport area in the castle and suggests consulting a wizard.",
-                "The atlas covers the Langdale region and gives the party an advantage when searching it. It holds several pages of notes on Rita and its surroundings, paths north toward Lake Vogar, and quite a few small flagged areas in the Trigash Forest.",
-                "Walker (Outlander background) studies the map for the evening before going to bed."
+                "Walker examines Fenric Langdale's spellbook in the stronghold library. The teleport page holds the most notes and a spread of tally marks. The marks count either his casting attempts or his successful casts. The book does not mention the Helm of Brilliance, and Walker leaves it behind.",
+                "The rest of the spellbook contains common spells such as shield, misty step, fireball, and magic missile. The teleport notes cover casting and usage. They suggest Langdale was trying to make a teleportation circle, or had succeeded in some way, but this is unconfirmed.",
+                "Langdale contributed only two works to the library: his spellbook and an atlas of the Langdale region.",
+                "Walker takes the atlas. It has several pages of notes on Rita and its surroundings, paths north toward Lake Vogar, and many small flagged areas in the Trigash Forest. It grants a leg up on searches in the Langdale region.",
+                "Sylan reviews the spellbook and suggests they find a wizard to understand it. He notes he has seen no teleport area in the stronghold."
             ]
         },
         {
-            "title": "Sylan's Soul Contact and the Helmet",
+            "title": "Spirit Fragment and Walker's Helm",
             "bullets": [
-                "Sylan reports that the spirit or soul he tried to contact had already moved on. It seemed to be some sort of soul fragment, and he believes he can question more such fragments in the future if he finds them.",
-                "Sylan says he saw it come out of Walker; Walker insists it came out of the helmet and says he feels fine, only sad that his helmet is not as cool as it once was.",
-                "Sylan says he could have bargained to reach the spirit but chose not to, saying it is not something to do or take lightly.",
-                "Walker says the version of Grixto they encountered was not the man they fought: younger, more chivalrous and respectful, understanding they were enemies. Walker claims he had only the one conversation with him, though Sylan suspects there were more.",
-                "Sylan observes that Grixto has been more interested in Walker than in the rest of the party; Walker attributes this to sharing a profession (dragon rider)."
+                "Sylan reports that the soul he checked on had already moved on and seemed to be a fragment. He believes that if he finds more fragments, he can question them in the future.",
+                "Sylan worries that the soul came out of Walker. Walker insists it came from his helm and says he feels fine, only sad that his helm is less impressive now.",
+                "Walker plans to visit Barlin in Rita tomorrow about the helm."
             ]
         },
         {
-            "title": "Walker's Gear and the Weave",
+            "title": "Walker's Gems and the Weave",
             "bullets": [
-                "Walker is now heavily adorned with gems (earrings, a necklace, gems embedded in his bracers, and a bejeweled belt), which he says dragon riders use to store magical energy. He describes it as 'not magic, but it is magic.'",
-                "Walker shares that he recently learned about the Weave from Elrus: magic users such as sorcerers, Dana, and possibly Ord when he smites (which might instead be celestial or godly) tap into it, while Walker taps into it differently.",
-                "Walker believes Grixto can tap into the Weave the same way he does, and even more now that he holds the Raskina (the 'sister skin book').",
-                "Walker plans to talk to Barlin in Rita tomorrow about his helmet.",
-                "Walker wants to learn about the Helm of Brilliance, which Sylan mentioned. Sylan believes it is a rare magical item he has seen once or twice, and suggests a high-end magic shop such as Shades and Trades, which could order one at great expense.",
-                "Walker wants his current helmet itself to become the Helm of Brilliance and names a wizard or a magical smith as his two leads for making it."
+                "Walker is now heavily adorned with gems: earrings, a necklace, gem-embedded bracers, and a bejeweled belt. He calls it the look of a dragon rider, because dragon riders use the gems to store magical energy.",
+                "Walker explains the Weave to Sylan, crediting Elrus's teaching. Walker believes casters tap into the Weave, possibly including Dana and Ord's smites, though Ord's power may be celestial. Walker taps into it differently from others.",
+                "Walker believes Grixto uses magic the same way he does, and even more so now that Grixto holds the Raskina.",
+                "Sylan observes that Grixto has been more focused on Walker than on the rest of the party. Walker attributes this to something they share, possibly their profession as dragon riders."
             ]
         }
     ],
     "chronologicalEvents": [
-        "Walker continues searching Langdale's library and finds an atlas of the Langdale region alongside Langdale's spell book.",
-        "The atlas shows notes on Rita, paths north to Lake Vogar, and many flagged small areas in the Trigash Forest.",
-        "Walker studies the map for the evening.",
-        "Sylan joins Walker; Walker reveals Langdale was a wizard obsessed with teleport.",
-        "Sylan examines the spell book and finds extensive teleport notes and tick marks, suggesting an attempted or successful teleportation circle.",
-        "Sylan reports that the soul he contacted had already moved on and was likely a fragment, and that he declined to bargain to reach it.",
-        "Walker and Sylan disagree over whether the spirit came out of Walker or out of his helmet.",
-        "Walker shows off his gem adornments and explains dragon riders store magical energy in gems, then explains the Weave as he learned it from Elrus.",
-        "They discuss Grixto: his interest in Walker, his use of the Weave and the Raskina, and how his younger version was more respectful.",
-        "Walker plans to see Barlin in Rita and asks about the Helm of Brilliance; Sylan suggests Shades and Trades, but Walker wants his current helmet made into one."
+        "Walker learns that the tally marks in Fenric Langdale's spellbook are on the teleport page.",
+        "Walker searches the library for more of Langdale's work and finds an atlas of the Langdale region.",
+        "Walker studies the atlas, which notes Rita, the paths to Lake Vogar, and flagged areas in the Trigash Forest.",
+        "Sylan joins Walker and reviews the spellbook, which suggests Langdale was attempting a teleportation circle.",
+        "Sylan reports that the soul has moved on and appears to be a fragment.",
+        "Walker says the soul came from his helm and plans to see Barlin in Rita tomorrow.",
+        "Walker describes his gem adornments and explains the Weave to Sylan.",
+        "The two discuss Grixto's focus on Walker."
     ],
     "entities": {
-        "Walker": {
-            "existing": "Half-elf dragon rider and fighter bonded to Glimmen.",
-            "entityType": "PLAYER",
-            "notes": [
-                "Has the Outlander background, which aids him with the Langdale atlas.",
-                "Took Langdale's atlas from the library.",
-                "Wears many gems (earrings, necklace, gem-embedded bracers, bejeweled belt) to store magical energy as dragon riders do.",
-                "Learned about the Weave from Elrus and believes he taps into it differently than other casters.",
-                "Says the spirit came out of his helmet, not out of him; his helmet is diminished as a result.",
-                "Plans to visit Barlin in Rita and wants his current helmet turned into a Helm of Brilliance."
-            ],
-            "titles": [],
-            "personality": [
-                "Holds a grudge over Grixto's acquisition of the Raskina ('I'm not letting that one go').",
-                "Somewhat guarded about his conversations with Grixto."
-            ],
-            "quotesThemes": [
-                "\"It's not magic. But it is magic.\"",
-                "\"It's the look of a dragon rider.\""
-            ],
-            "openQuestions": [
-                "Did the spirit come out of Walker or out of the helmet?"
-            ]
-        },
-        "Sylan": {
-            "existing": "Half-elf rogue and Gilbrick Gatekeeper.",
-            "entityType": "PLAYER",
-            "notes": [
-                "Contacted a soul that had already moved on and seemed to be a soul fragment; believes he can question more fragments in the future.",
-                "Could have bargained to reach the soul but declined.",
-                "Claims to have seen the Helm of Brilliance once or twice in his long travels.",
-                "Suspects Walker has had more conversations with Grixto than he admits."
-            ],
-            "titles": [],
-            "personality": [
-                "Cautious about bargaining in spiritual matters."
-            ],
-            "quotesThemes": [],
-            "openQuestions": []
-        },
-        "Langdale": {
-            "existing": "",
+        "Fenric Langdale": {
+            "existing": "Wizard and former owner of the stronghold, obsessed with teleportation.",
             "entityType": "NPC",
             "notes": [
-                "Langdale, the former owner of the stronghold and namesake of the region, was a wizard.",
-                "His spell book contains shield, misty step, fireball, magic missile, and teleport.",
-                "He studied teleport extensively, leaving tick marks counting attempts or casts, and may have tried to create a teleportation circle or succeeded in some way.",
-                "He left an atlas of the Langdale region with notes on Rita, Lake Vogar paths, and flagged Trigash Forest areas."
+                "Langdale contributed only his spellbook and an atlas of the region to the library.",
+                "His teleport notes suggest he was making a teleportation circle or had succeeded in some way."
             ],
-            "titles": [
-                "Wizard"
-            ],
+            "titles": [],
             "personality": [],
             "quotesThemes": [],
             "openQuestions": [
-                "Where was Langdale teleporting to?",
-                "Did Langdale succeed in making a teleportation circle?"
+                "Did Langdale succeed at making a teleportation circle?"
             ]
         },
-        "Langdale's spell book": {
+        "Fenric Langdale's spellbook": {
             "existing": "",
             "entityType": "ITEM",
             "notes": [
-                "Contains shield, misty step, fireball, magic missile, and teleport.",
-                "The teleport pages hold the most notes, plus tick marks counting attempts or casts."
+                "Contains shield, misty step, fireball, and magic missile.",
+                "The teleport pages hold the most notes and tally marks, which count either attempts or successful casts.",
+                "Walker left the book in the library, and Sylan suggests consulting a wizard about it."
             ],
             "titles": [],
             "personality": [],
             "quotesThemes": [],
             "openQuestions": []
         },
-        "Langdale atlas": {
+        "Fenric Langdale's atlas": {
             "existing": "",
             "entityType": "ITEM",
             "notes": [
-                "An atlas of the Langdale region, taken by Walker.",
-                "Includes several pages on Rita, paths north to Lake Vogar, and many flagged small areas in the Trigash Forest.",
-                "Gives an advantage when searching within the Langdale region."
+                "Has several pages on Rita, paths north to Lake Vogar, and many flagged small areas in the Trigash Forest.",
+                "Walker took the atlas and studied it."
             ],
             "titles": [],
             "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Walker": {
+            "existing": "Half-elf dragon rider and fighter.",
+            "entityType": "PLAYER",
+            "notes": [
+                "Walker has an Outlander background.",
+                "He wears gem earrings, a necklace, gem-embedded bracers, and a bejeweled belt to store magical energy.",
+                "He taps into the Weave differently from other casters.",
+                "He took Fenric Langdale's atlas."
+            ],
+            "titles": [],
+            "personality": [
+                "Walker is downcast that his helm is less impressive now."
+            ],
+            "quotesThemes": [
+                "\"It's not magic. But it is magic.\""
+            ],
+            "openQuestions": []
+        },
+        "Walker's helm": {
+            "existing": "",
+            "entityType": "ITEM",
+            "notes": [
+                "Walker insists the soul fragment came out of the helm rather than out of him.",
+                "He plans to consult Barlin in Rita tomorrow."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Sylan": {
+            "existing": "Half-elf rogue.",
+            "entityType": "PLAYER",
+            "notes": [
+                "Sylan found that the soul he checked on had moved on and seemed to be a fragment.",
+                "He believes he can question future fragments.",
+                "He worries the soul came out of Walker."
+            ],
+            "titles": [],
+            "personality": [
+                "Sylan is caring toward Walker and offers to talk with him about losing the helm."
+            ],
             "quotesThemes": [],
             "openQuestions": []
         },
         "Grixto": {
-            "existing": "Mobile antagonist proxy who holds the Raskina.",
+            "existing": "",
             "entityType": "NPC",
             "notes": [
-                "Shows more interest in Walker than the rest of the party, possibly because both are dragon riders.",
-                "Walker believes he taps into the Weave the same way Walker does, and more now with the Raskina.",
-                "The younger version of Grixto that Walker encountered was more chivalrous and respectful than the one the party fought."
+                "Sylan calls him Emperor Grixto.",
+                "Walker believes Grixto taps the Weave the way Walker does, and more so now that he holds the Raskina.",
+                "Grixto has focused more on Walker than on the rest of the party, possibly because of their shared profession."
             ],
             "titles": [
-                "Emperor (per Sylan)"
+                "Emperor"
             ],
             "personality": [],
             "quotesThemes": [],
             "openQuestions": []
         },
         "The Weave": {
-            "existing": "The magical network around everything.",
+            "existing": "",
             "entityType": "CONCEPT",
             "notes": [
-                "Sorcerers and Dana tap into it, and possibly Ord when he smites (which might instead be celestial or godly power).",
-                "Walker taps into it differently than others.",
-                "Elrus taught Walker about it and told him to meditate on it."
-            ],
-            "titles": [],
-            "personality": [],
-            "quotesThemes": [],
-            "openQuestions": [
-                "Is Ord's smite drawn from the Weave or from a celestial source?"
-            ]
-        },
-        "Helm of Brilliance": {
-            "existing": "",
-            "entityType": "ITEM",
-            "notes": [
-                "A rare magical item Sylan has seen once or twice.",
-                "Could be ordered through Shades and Trades at great expense.",
-                "Walker wants his current helmet made into one, by a wizard or a magical smith."
+                "Walker learned about the Weave from Elrus.",
+                "Casters tap into the Weave, possibly including clerics and paladin smites."
             ],
             "titles": [],
             "personality": [],
@@ -177,65 +154,7 @@
             "existing": "",
             "entityType": "NPC",
             "notes": [
-                "Located in Rita; Walker plans to talk to him about his helmet. Sylan believes he could make a nice helmet."
-            ],
-            "titles": [],
-            "personality": [],
-            "quotesThemes": [],
-            "openQuestions": []
-        },
-        "Rita": {
-            "existing": "",
-            "entityType": "Location",
-            "notes": [
-                "A town in the Langdale region with several pages of notes in Langdale's atlas.",
-                "Home of Barlin."
-            ],
-            "titles": [],
-            "personality": [],
-            "quotesThemes": [],
-            "openQuestions": []
-        },
-        "Lake Vogar": {
-            "existing": "",
-            "entityType": "Location",
-            "notes": [
-                "Lies to the north of Langdale; paths to it are marked in the atlas."
-            ],
-            "titles": [],
-            "personality": [],
-            "quotesThemes": [],
-            "openQuestions": []
-        },
-        "Trigash Forest": {
-            "existing": "Forest outskirts with a beacon and spirits.",
-            "entityType": "Location",
-            "notes": [
-                "Many small areas in the forest are flagged in Langdale's atlas."
-            ],
-            "titles": [],
-            "personality": [],
-            "quotesThemes": [],
-            "openQuestions": [
-                "What are the flagged areas in the Trigash Forest?"
-            ]
-        },
-        "Raskina": {
-            "existing": "Vecna's red-skinned tome, made from his sister and held by Grixto.",
-            "entityType": "ITEM",
-            "notes": [
-                "Walker calls it the 'sister skin book' and believes it boosts Grixto's magic."
-            ],
-            "titles": [],
-            "personality": [],
-            "quotesThemes": [],
-            "openQuestions": []
-        },
-        "Elrus": {
-            "existing": "Walker's hidden ally.",
-            "entityType": "NPC",
-            "notes": [
-                "Taught Walker about the Weave and urges him to meditate on it."
+                "Walker plans to visit Barlin in Rita tomorrow about his helm."
             ],
             "titles": [],
             "personality": [],
@@ -247,66 +166,39 @@
         {
             "heard": "tri-gast forest",
             "likely": "Trigash Forest",
-            "notes": "Forest in the Langdale region."
+            "notes": "The DM was describing flagged areas in the atlas."
         },
         {
             "heard": "Grickstar",
             "likely": "Grixto",
-            "notes": "Possibly Galixtar, but the context concerns Grixto and the Weave."
-        },
-        {
-            "heard": "B man",
-            "likely": "",
-            "notes": "Walker's nickname (Bee Man)? Likely Brennan or Walker."
+            "notes": "Sylan used this name in the discussion of the Weave."
         },
         {
             "heard": "Bee Man",
             "likely": "",
-            "notes": "Seems to address Walker or Brennan."
+            "notes": "The DM refers to something Sylan was communicating with. This may be the spirit fragment or an NPC, possibly Ben."
         },
         {
-            "heard": "Barlin",
+            "heard": "B man",
             "likely": "",
-            "notes": "A smith in Rita; spelling unconfirmed."
-        },
-        {
-            "heard": "Rita",
-            "likely": "",
-            "notes": "A town in the Langdale region; spelling unconfirmed."
-        },
-        {
-            "heard": "Lake Vogar",
-            "likely": "",
-            "notes": "Possibly related to Volga."
+            "notes": "Same reference as Bee Man, heard separately."
         },
         {
             "heard": "Ms. Langdale",
-            "likely": "Langdale",
-            "notes": "Possibly 'Mr. Langdale'."
+            "likely": "Fenric Langdale",
+            "notes": "Walker refers to Langdale, who is otherwise Mr. Langdale."
         }
     ],
     "openQuestions": [
-        "Where was Langdale teleporting to, and did he build a teleportation circle?",
-        "Did the spirit come out of Walker or out of his helmet?",
-        "Can Walker's helmet be made into a Helm of Brilliance?"
+        "Was the teleport tally counting Fenric Langdale's attempts or his successful casts?",
+        "Is there a teleportation circle in the stronghold?"
     ],
     "newTerms": [
         {
-            "name": "Helm of Brilliance",
-            "notes": [
-                "A rare magical helm that Walker wants his own helmet turned into."
-            ]
-        },
-        {
-            "name": "Soul fragment",
-            "notes": [
-                "The spirit Sylan contacted seemed to be a fragment of a soul; Sylan may be able to question more fragments in the future."
-            ]
-        },
-        {
             "name": "Dragon rider gems",
             "notes": [
-                "Gems that dragon riders wear to store magical energy."
+                "Gems worn by dragon riders to store magical energy.",
+                "Walker wears gem earrings, a necklace, bracers, and a belt."
             ]
         }
     ]

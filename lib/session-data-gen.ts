@@ -153,6 +153,37 @@ export function generateSessionData(date: string): { summaries: SessionChunkSumm
     return { summaries };
 }
 
+/**
+ * merged.json for a session that was summarized as one chunk. The merge
+ * prompts only combine duplicates across chunk summaries, so with one summary
+ * there is nothing for them to do. Only misTranscriptions change shape: rows
+ * with the same intended term are grouped in code.
+ */
+export function mergeSingleSummary(summary: SessionChunkSummary): MergedSessionData {
+    const groups = new Map<string, DedupedMisTranscription>();
+    for (const row of summary.misTranscriptions) {
+        const likely = row.likely.trim();
+        const heard = row.heard.trim();
+        const key = (likely || `?${heard}`).toLowerCase().replace(/[\s\p{P}]+/gu, " ").trim();
+        const group = groups.get(key) ?? { likely, heard: [], notes: "" };
+        if (heard && !group.heard.includes(heard)) group.heard.push(heard);
+        const notes = row.notes.trim();
+        if (notes && !group.notes.includes(notes)) {
+            group.notes = group.notes ? `${group.notes} ${notes}` : notes;
+        }
+        groups.set(key, group);
+    }
+    return cleanMergedSessionData({
+        plotSections: summary.plotSections,
+        chronologicalEvents: summary.chronologicalEvents,
+        entities: summary.entities,
+        dedupedEntities: {},
+        misTranscriptions: [...groups.values()],
+        openQuestions: summary.openQuestions,
+        newTerms: summary.newTerms,
+    });
+}
+
 export async function mergeSessionData(pool: AiPool, sessionData: { summaries: SessionChunkSummary[] }): Promise<MergedSessionData> {
     const flatMisTranscriptions: MisTranscription[] = [];
     const merged: MergedSessionData = {
@@ -195,14 +226,27 @@ export async function mergeSessionData(pool: AiPool, sessionData: { summaries: S
         merged.newTerms = dedupedNewTerms;
     }
 
+    const glossary = buildGlossary(flatMisTranscriptions);
+    const glossaryBlock = glossary
+        ? `Known mishearings in this transcript (heard → intended). Use the intended spelling wherever a misheard one appears:\n${glossary}\n`
+        : "";
+
     const plotSectionsP = pool.run((ai) => ai.runJsonPrompt(`
-        This json blob below is a list of plot sections that have been updated in the session.
-        They were the outcome of baches of transcription summerization that was done prgramatically,
-        There are likely many duplicates in the list, that may have similar but different names, or descriptions, or other information.
-        and you are tasked with reviewing the list and combining any plot sections that are similar and removing any duplicates.
-        and making sure that the plot sections are correct and the information is consistent, not duplicated, and concise.
-        Can you please return a new json blob that matches the original format, but mergeing any common plot sections and removing any duplicate information
-        The out put should be json and only json following this iterface
+        ${MERGE_PREAMBLE}
+        The json blob below is every plot section from the chunk summaries, in session order.
+        Merge them into one set of thematic plot sections for the whole session.
+
+        Rules:
+        - Combine sections that cover the same scene or thread, even when their titles differ. A scene that spans a chunk boundary appears twice: keep one copy.
+        - Keep every distinct fact, decision, reveal, plan, and plot hook. Do not compress away detail to make the output shorter; only remove repetition.
+        - When one section leaves a detail vague or unknown and another names it (for example "a town in Nyx" versus "Allenbu"), keep the specific version.
+        - When later sections correct or resolve something earlier, keep the resolved version and drop the stale one.
+        - Drop sections that only restate the session, such as an end-of-session DM recap, unless they add a fact found nowhere else.
+        - When a character retells news to someone who missed it, state the facts once, where they were first revealed. At the retelling, only say who learned it and how they reacted.
+        - Combining sections must never lose a detail. Before you drop a bullet as repeated, check that every fact in it, however small (a name mentioned in passing, a plan, a wish to go somewhere or meet someone), is already stated elsewhere. If not, move that fact into the bullet you keep.
+        - Order sections in the order their events happened.
+        ${glossaryBlock}
+        The output should be json and only json following this interface
         \`\`\`typescript
         export interface PlotSection {
             /** Section heading; use "Overview" if the source had no thematic headers. */
@@ -218,25 +262,37 @@ export async function mergeSessionData(pool: AiPool, sessionData: { summaries: S
     `, { timeout: 60_000, effort: "medium" }));
 
     const chronologicalEventsP = pool.run((ai) => ai.runJsonPrompt(`
-        This json blob below is a list of chronological events that have been updated in the session. This merge was done prgramatically,
-        Can you please return a new json blob that matches the original format, but mergeing any common chronological events and removing any duplicate information
-        The out put should be json and only json following this iterface
+        ${MERGE_PREAMBLE}
+        The json blob below is the chronological event list from every chunk summary, concatenated in session order.
+
+        Rules:
+        - Keep the order. Do not reorder events.
+        - Neighbouring chunks overlap, so the same event can appear at the end of one chunk and the start of the next. Keep one copy.
+        - An event that genuinely happened twice (for example a secret told to one character and later retold to another) stays twice.
+        - Keep each event to one sentence. Drop events that only describe table talk or a DM recap.
+        ${glossaryBlock}
+        The output should be json and only json following this interface
         \`\`\`typescript
-        export interface ChronologicalEvent {
+        export interface Output {
             events: string[];
         }
         \`\`\`
-        ${JSON.stringify(merged.chronologicalEvents, null, 4)}  
+        ${JSON.stringify(merged.chronologicalEvents, null, 4)}
     `, { timeout: 60_000, effort: "medium" }));
 
     const entitiesP = pool.run((ai) => ai.runJsonPrompt(`
-        This json blob below is a list of entities that have been updated in the session.
-        They were the outcome of baches of transcription summerization that was done prgramatically,
-        There are likely many duplicates in the list, that may have similar but different names, or descriptions, or other information.
-        and you are tasked with reviewing the list and combining any entities that are similar and removing any duplicates.
-        and making sure that the entities are correct and the information is consistent, not duplicated, and concise.
-        Can you please return a new json blob that matches the original format,
-        The out put should be json and only json following this iterface
+        ${MERGE_PREAMBLE}
+        The json blob below maps entity names to the updates every chunk summary reported for them.
+        Keys may be different spellings of the same entity; combine those under the best spelling.
+
+        Rules:
+        - Combine entities that are the same person, place, item, or group. Keep the best-known spelling as the key.
+        - Keep every distinct fact. Drop repeated facts, keeping the most specific wording.
+        - Correct misheard names inside notes to their intended spelling. If a note only makes sense because of a mishearing and you cannot tell what was meant, drop it.
+        - Drop an entity's open questions that its own notes, or another entity's notes, already answer.
+        - Drop entities that have no useful information.
+        ${glossaryBlock}
+        The output should be json and only json following this interface
         \`\`\`typescript
         export interface EntityUpdate {
             /**
@@ -244,29 +300,29 @@ export async function mergeSessionData(pool: AiPool, sessionData: { summaries: S
              * (e.g. "Half-orc barbarian, party ambassador"). Empty string if none.
              */
             existing: string;
-        
+
             /** Entity type that is being described **/
             entityType: 'Location' | 'NPC' | 'ITEM' | 'GROUP' | 'PLAYER' | 'CONCEPT' | 'OTHER';
-        
+
             /** A description of the entity if it does not match an existing entityType option **/
             otherEntityType?: string;
-        
+
             /**
-             * Facts established or reinforced in this chunk.
+             * Facts established or reinforced in this session.
              * Covers "New Information", "Updates", and "Confirmed Information".
              */
             notes: string[];
-        
+
             /** Titles, roles, epithets gained or confirmed (e.g. "Child of the Tree"). */
             titles: string[];
-        
-            /** Personality, philosophy, motives stated this chunk. */
+
+            /** Personality, philosophy, motives stated this session. */
             personality: string[];
-        
+
             /** Notable quotes or recurring themes attributed to this entity. */
             quotesThemes: string[];
-        
-            /** Unresolved questions specifically about this entity. */
+
+            /** Unresolved questions specifically about this entity, still open at the end of the session. */
             openQuestions: string[];
         }
 
@@ -279,18 +335,21 @@ export async function mergeSessionData(pool: AiPool, sessionData: { summaries: S
     `, { timeout: 60_000, effort: "medium" }));
 
     const termsP = pool.run((ai) => ai.runJsonPrompt(`
-        This json blob below is a list of terms that have been updated in the session.
-        They were the outcome of baches of transcription summerization that was done prgramatically,
-        There are likely many duplicates in the list, that may have similar but different names, or descriptions, or other information.
-        and you are tasked with reviewing the list and combining any terms that are similar and removing any duplicates.
-        and making sure that the terms are correct and the information is consistent, not duplicated, and concise.
-        Can you please return a new json blob that matches the original format, but mergeing any common terms and removing any duplicate information
-        The out put should be json and only json following this iterface
+        ${MERGE_PREAMBLE}
+        The json blob below is every new term reported by the chunk summaries.
+        A new term is a concept, custom, piece of jargon, or setting detail worth adding to campaign notes.
+
+        Rules:
+        - Combine terms that are the same concept, including spelling variants and mishearings of one name (for example "Rita" and "Ritter").
+        - Drop terms that are named people, places, items, or groups. Those are entities and are tracked separately. Entity names this session: ${JSON.stringify(Object.keys(merged.entities))}
+        - Drop repeated notes, keeping the most important information.
+        ${glossaryBlock}
+        The output should be json and only json following this interface
         \`\`\`typescript
         export interface Term {
             /** The name of the term or concept, normalized if possible **/
             name: string;
-            /** Short definition / why it matters.  List could have duplicate information, remove any thing that is repeated, but keep the most important information*/
+            /** Short definition / why it matters. */
             notes: string[];
         }
 
@@ -303,6 +362,7 @@ export async function mergeSessionData(pool: AiPool, sessionData: { summaries: S
     `, { timeout: 60_000, effort: "medium" }));
 
     const misTranscriptionsP = pool.run((ai) => ai.runJsonPrompt(`
+        ${MERGE_PREAMBLE}
         This json blob is every mis-transcription reported from the chunk summaries of one session.
         Each row is one hearing: what the transcript said (heard), the best guess (likely, or "" if unknown), and why (notes).
         The same term was often reported more than once, with a different heard spelling and a repeated or conflicting note.
@@ -313,11 +373,12 @@ export async function mergeSessionData(pool: AiPool, sessionData: { summaries: S
         - Group by the intended term, not by the heard string. "Carlton", "Carl can", and "Carla Kid" with likely "Carlkin" are one group.
         - Treat likely values as the same term when they differ only by case, spacing, or punctuation.
         - If one row stuffed several terms into heard and likely with slashes (heard "horde room / Haven Horde", likely "hoard room / Haven Hold"), split them into separate groups. Pair each heard fragment with the likely fragment in the same position.
-        - Rows with an empty likely stay unknown. Group those only when they are the same phrase or obvious variants of one unknown. Do not put every unknown into one group.
-        - heard is the list of distinct transcript strings for that one term. Drop exact duplicates. Keep meaningfully different spellings.
+        - Move an unknown row into another group only when its heard string sounds like that group's likely term ("Karoka" sounds like "Kuroka"). A guess in a row's notes is not enough: "beastline" with notes "possibly beaverine" does not sound like "beaverine", so it stays unknown.
+        - heard is the list of distinct transcript strings for that one term. Drop exact duplicates and drop the correct spelling itself. Keep meaningfully different spellings.
         - likely is the best spelling already present in the inputs. Use "" when the inputs never named one. Do not invent a correction.
-        - notes is a single string. Join the useful context, drop repeated sentences, and keep disagreements when the inputs conflict.
-        - Leave out rows that are not transcription issues.
+        - notes is a single short string about the term (who or what it is). Drop repeated sentences. When guesses disagree, state the alternatives ("possibly X or Y").
+        - Only keep names, places, game terms, and campaign jargon. Leave out misheard ordinary words and phrases, and rows that are not transcription issues.
+        - likely must be the whole intended term, not a fragment or a plain English word. Heard "Holmaster" with likely "Master" is not useful: drop it unless the full term ("spymaster") is known.
 
         The output should be json and only json following this interface
         \`\`\`typescript
@@ -338,18 +399,215 @@ export async function mergeSessionData(pool: AiPool, sessionData: { summaries: S
         ${JSON.stringify(flatMisTranscriptions, null, 4)}
     `, { timeout: 90_000, effort: "medium" }));
 
-    const [plotSections, chronologicalEvents, entities, terms, misTranscriptions] = await pool.settle([
+    // Runs after the entity merge so it can also prune each entity's open
+    // questions against the whole-session plot (the entity prompt never sees it).
+    const openQuestionsP = entitiesP.then((entitiesRaw) => {
+        const entityQuestions: Record<string, string[]> = {};
+        for (const [name, entity] of Object.entries(parseEntities(entitiesRaw))) {
+            if (entity.openQuestions?.length) entityQuestions[name] = entity.openQuestions;
+        }
+        return pool.run((ai) => ai.runJsonPrompt(`
+        ${MERGE_PREAMBLE}
+        Below are the session-level open questions every chunk summary reported, then each entity's open questions, then the plot of the whole session.
+        Each chunk only saw part of the session, so many questions were answered later in the session.
+
+        Rules (apply to both lists):
+        - Drop questions the session plot answers, even partly. For example, "What is Moxie?" is answered if the plot says what Moxie is, and "Did Moxie come from the tomato field?" is answered if the plot says the timing rules it out.
+        - Combine questions that ask the same thing in different words into one question.
+        - Drop questions about table talk, rules, or the transcript itself (for example "How is this name spelled?").
+        - Drop vague questions that would be true of any character, such as "What other secrets does Mikkel have?"
+        - Keep the questions that still matter for the story going forward, phrased as one clear sentence each.
+        - In entityOpenQuestions, return every entity name given below, exactly as given, with [] when none of its questions survive.
+        ${glossaryBlock}
+        The output should be json and only json following this interface
+        \`\`\`typescript
+        export interface Output {
+            openQuestions: string[];
+            entityOpenQuestions: Record<string, string[]>;
+        }
+        \`\`\`
+
+        Session open questions:
+        ${JSON.stringify(merged.openQuestions, null, 4)}
+
+        Entity open questions:
+        ${JSON.stringify(entityQuestions, null, 4)}
+
+        Session plot:
+        ${JSON.stringify(merged.plotSections, null, 4)}
+    `, { timeout: 60_000, effort: "medium" }));
+    });
+
+    const [plotSections, chronologicalEvents, entities, terms, misTranscriptions, openQuestions] = await pool.settle([
         plotSectionsP,
         chronologicalEventsP,
         entitiesP,
         termsP,
         misTranscriptionsP,
+        openQuestionsP,
     ]);
-    console.log(plotSections);
+    const questions = JSON.parse(openQuestions);
     merged.plotSections = JSON.parse(plotSections).plotSections;
     merged.chronologicalEvents = JSON.parse(chronologicalEvents).events;
-    merged.entities = JSON.parse(entities).entities;
+    merged.entities = applyEntityQuestions(parseEntities(entities), questions.entityOpenQuestions);
     merged.newTerms = JSON.parse(terms).terms;
     merged.misTranscriptions = JSON.parse(misTranscriptions).misTranscriptions;
-    return merged;
+    merged.openQuestions = questions.openQuestions;
+    return cleanMergedSessionData(merged);
 }
+
+function parseEntities(raw: string): Record<string, EntityUpdate> {
+    return JSON.parse(raw).entities ?? {};
+}
+
+/**
+ * Replace each entity's open questions with the pruned list. Entities the
+ * response left out keep their questions, so a dropped key loses nothing.
+ */
+export function applyEntityQuestions(
+    entities: Record<string, EntityUpdate>,
+    pruned: Record<string, string[]> | undefined,
+): Record<string, EntityUpdate> {
+    if (!pruned || typeof pruned !== "object") return entities;
+    const out: Record<string, EntityUpdate> = {};
+    for (const [name, entity] of Object.entries(entities)) {
+        const questions = pruned[name];
+        out[name] = Array.isArray(questions) ? { ...entity, openQuestions: questions } : entity;
+    }
+    return out;
+}
+
+/** Shared opening for every merge prompt. */
+const MERGE_PREAMBLE = `
+        You are merging the output of a D&D session summarizer. The session transcript was split into chunks and each chunk was summarized separately.
+        Write the result as campaign notes about the session. Never mention chunks, rows, inputs, batches, summaries, or the merge itself.
+        Keep only what happens in the game world. Drop out-of-character details: which players were absent, real-world dates, the DM's notes or prep, rules talk, and fourth-wall jokes.
+`;
+
+/**
+ * "heard → likely" lines the merge prompts use to rewrite misheard names.
+ * A hearing gets a line only when every row that reported it agrees on one
+ * intended term. If any chunk left it unknown or guessed something else, the
+ * guess is too shaky to rewrite the notes with (one chunk guessing "Gloom and
+ * Zag" was "Glimmen" turned a real item into Walker's dragon). A guess whose
+ * own notes hedge it ("possibly", "uncertain") counts as unknown too.
+ */
+const HEDGED_NOTE = /\b(possibly|uncertain|unsure|maybe|might be|not sure)\b/i;
+
+export function buildGlossary(rows: MisTranscription[]): string {
+    const byHeard = new Map<string, { heard: string; likely: Set<string>; display: string; unknown: boolean }>();
+    for (const row of rows) {
+        const heard = row.heard.trim();
+        if (!heard) continue;
+        const key = normalizeKey(heard);
+        const entry = byHeard.get(key) ?? { heard, likely: new Set<string>(), display: "", unknown: false };
+        const likely = row.likely.trim();
+        if (likely && !HEDGED_NOTE.test(row.notes ?? "")) {
+            entry.likely.add(normalizeKey(likely));
+            entry.display ||= likely;
+        } else {
+            entry.unknown = true;
+        }
+        byHeard.set(key, entry);
+    }
+    const lines: string[] = [];
+    for (const [key, entry] of byHeard) {
+        if (entry.unknown || entry.likely.size !== 1) continue;
+        if (entry.likely.has(key)) continue;
+        lines.push(`- ${entry.heard} → ${entry.display}`);
+    }
+    return lines.join("\n");
+}
+
+//#region post-processing
+/** Lowercase, drop punctuation, collapse whitespace: the key used to spot duplicates. */
+export function normalizeKey(text: string): string {
+    return text.toLowerCase().replace(/[\p{P}\p{S}]+/gu, " ").replace(/\s+/g, " ").trim();
+}
+
+/** A likely value this long is a misheard phrase, not a name or term. */
+const MAX_LIKELY_WORDS = 5;
+
+function uniqueByKey(items: string[]): string[] {
+    const seen = new Set<string>();
+    const out: string[] = [];
+    for (const item of items) {
+        const trimmed = typeof item === "string" ? item.trim() : "";
+        const key = normalizeKey(trimmed);
+        if (!key || seen.has(key)) continue;
+        seen.add(key);
+        out.push(trimmed);
+    }
+    return out;
+}
+
+function cleanMisTranscriptions(rows: DedupedMisTranscription[]): DedupedMisTranscription[] {
+    const groups = new Map<string, DedupedMisTranscription>();
+    for (const row of rows ?? []) {
+        const likely = (row.likely ?? "").trim();
+        if (!likely || likely.split(/\s+/).length > MAX_LIKELY_WORDS) continue;
+        const key = normalizeKey(likely);
+        const group = groups.get(key) ?? { likely, heard: [], notes: "" };
+        group.heard.push(...(row.heard ?? []));
+        const notes = (row.notes ?? "").trim();
+        if (notes && !group.notes.includes(notes)) {
+            group.notes = group.notes ? `${group.notes} ${notes}` : notes;
+        }
+        groups.set(key, group);
+    }
+    const out: DedupedMisTranscription[] = [];
+    for (const [key, group] of groups) {
+        group.heard = uniqueByKey(group.heard).filter((h) => normalizeKey(h) !== key);
+        if (group.heard.length > 0) out.push(group);
+    }
+    return out;
+}
+
+function cleanEntities(entities: Record<string, EntityUpdate>): Record<string, EntityUpdate> {
+    const out: Record<string, EntityUpdate> = {};
+    for (const [name, entity] of Object.entries(entities ?? {})) {
+        out[name] = {
+            ...entity,
+            notes: uniqueByKey(entity.notes ?? []),
+            titles: uniqueByKey(entity.titles ?? []),
+            personality: uniqueByKey(entity.personality ?? []),
+            quotesThemes: uniqueByKey(entity.quotesThemes ?? []),
+            openQuestions: uniqueByKey(entity.openQuestions ?? []),
+        };
+    }
+    return out;
+}
+
+/** Merge terms with the same name and drop terms that are already entities. */
+function cleanNewTerms(terms: NewTerm[], entities: Record<string, EntityUpdate>): NewTerm[] {
+    const entityKeys = new Set(Object.keys(entities).map(normalizeKey));
+    const byKey = new Map<string, NewTerm>();
+    for (const term of terms ?? []) {
+        const name = (term.name ?? "").trim();
+        const key = normalizeKey(name);
+        if (!key || entityKeys.has(key)) continue;
+        const existing = byKey.get(key);
+        if (existing) existing.notes.push(...(term.notes ?? []));
+        else byKey.set(key, { name, notes: [...(term.notes ?? [])] });
+    }
+    return [...byKey.values()].map((t) => ({ ...t, notes: uniqueByKey(t.notes) }));
+}
+
+/**
+ * Deterministic cleanup after the merge, for what the prompts cannot be
+ * trusted to do: drop mis-transcriptions with no intended term (or a whole
+ * misheard phrase as the "term"), drop exact duplicates, and drop new terms
+ * that are already entities.
+ */
+export function cleanMergedSessionData(data: MergedSessionData): MergedSessionData {
+    const entities = cleanEntities(data.entities);
+    return {
+        ...data,
+        chronologicalEvents: (data.chronologicalEvents ?? []).filter((e) => typeof e === "string" && e.trim()),
+        entities,
+        misTranscriptions: cleanMisTranscriptions(data.misTranscriptions),
+        openQuestions: uniqueByKey(data.openQuestions ?? []),
+        newTerms: cleanNewTerms(data.newTerms, entities),
+    };
+}
+//#endregion

@@ -1,12 +1,15 @@
 import fs from "fs";
 import path from "path";
 import type { AiPool } from "./ai.js";
+import { noteUsagePhase, phaseUsageRecord, type UsageRecord } from "./ai/usage.js";
 import { checkChunkSummary } from "./chunk-summary.ts";
-import { generateSessionData, mergeSessionData } from "./session-data-gen.ts";
+import { setting } from "./config.ts";
+import { generateSessionData, mergeSessionData, mergeSingleSummary } from "./session-data-gen.ts";
 import {
-  divideTranscriptIntoChunks,
   generateTranscriptChunks,
   loadTranscript,
+  splitEvenly,
+  transcriptMessages,
 } from "./transcript.js";
 import { ENTITY_TYPE_FOLDER_NAMES } from "./vault-data.ts";
 
@@ -70,19 +73,58 @@ export function ensureTranscripts(date: string): void {
   }
 }
 
-function countExistingChunks(date: string): number {
+function existingChunkFiles(date: string): string[] {
   const dir = summariesDir(date);
-  if (!fs.existsSync(dir)) return 0;
-  return fs
-    .readdirSync(dir)
-    .filter((name) => /^summary-\d+\.json$/.test(name)).length;
+  if (!fs.existsSync(dir)) return [];
+  return fs.readdirSync(dir).filter((name) => /^summary-\d+\.json$/.test(name));
 }
 
-function expectedChunkCount(date: string): number | null {
+function countExistingChunks(date: string): number {
+  return existingChunkFiles(date).length;
+}
+
+/**
+ * How a session's chunk summaries were made, saved as summaries/<date>/chunks.json
+ * when the chunks step starts. Sessions summarized before this file existed
+ * have none ("legacy": old chunker, 101 messages per chunk, final partial chunk dropped).
+ */
+export interface ChunkMeta {
+  chunkSize: number;
+  chunkCount: number;
+  messageCount: number;
+  /** AI usage of the chunk calls, summed over resumed runs. */
+  usage?: UsageRecord;
+}
+
+export function chunkMetaPath(date: string): string {
+  return path.join(summariesDir(date), "chunks.json");
+}
+
+export function readChunkMeta(date: string): ChunkMeta | undefined {
+  const metaPath = chunkMetaPath(date);
+  if (!fs.existsSync(metaPath)) return undefined;
+  return JSON.parse(fs.readFileSync(metaPath, "utf8")) as ChunkMeta;
+}
+
+/** Chunks the current CHUNK_SIZE gives for this session's transcript. */
+export function chunkPlan(date: string): ChunkMeta | null {
   const transcriptPath = transcriptMarkdownPath(date);
   if (!fs.existsSync(transcriptPath)) return null;
-  const transcript = fs.readFileSync(transcriptPath, "utf8");
-  return divideTranscriptIntoChunks(transcript).length;
+  const chunkSize = setting("chunkSize");
+  const messageCount = transcriptMessages(fs.readFileSync(transcriptPath, "utf8")).length;
+  return { chunkSize, chunkCount: Math.ceil(messageCount / chunkSize), messageCount };
+}
+
+/**
+ * Existing summaries made at a different chunk size than the current setting,
+ * or by the legacy chunker. These count as complete; --force regenerates them.
+ */
+export function chunkSizeMismatch(date: string): { was: number | "legacy"; now: number } | null {
+  if (countExistingChunks(date) === 0) return null;
+  const meta = readChunkMeta(date);
+  const now = setting("chunkSize");
+  if (!meta) return { was: "legacy", now };
+  return meta.chunkSize === now ? null : { was: meta.chunkSize, now };
 }
 
 export interface SessionStatus {
@@ -91,17 +133,25 @@ export interface SessionStatus {
   transcriptMd: boolean;
   chunksDone: number;
   chunksExpected: number | null;
+  /** Chunk size the summaries were made with, when it differs from the current one. */
+  chunksMadeWith?: number | "legacy";
   mergedJson: boolean;
   vaultLog: boolean;
 }
 
 export function getSessionStatus(date: string): SessionStatus {
+  const mismatch = chunkSizeMismatch(date);
+  const meta = readChunkMeta(date);
   return {
     date,
     recapMd: fs.existsSync(recapMarkdownPath(date)),
     transcriptMd: fs.existsSync(transcriptMarkdownPath(date)),
     chunksDone: countExistingChunks(date),
-    chunksExpected: expectedChunkCount(date),
+    // Summaries made at another size are complete at their own count.
+    chunksExpected: mismatch
+      ? (meta?.chunkCount ?? countExistingChunks(date))
+      : (chunkPlan(date)?.chunkCount ?? null),
+    chunksMadeWith: mismatch?.was,
     mergedJson: fs.existsSync(mergedJsonPath(date)),
     vaultLog: fs.existsSync(path.join("vault-data", "log", `${date}.json`)),
   };
@@ -118,6 +168,12 @@ export function formatSessionStatus(status: SessionStatus): string {
     status.chunksExpected > 0
       ? `✓ ${chunkPart}`
       : chunkPart;
+  const madeWith =
+    status.chunksMadeWith === undefined
+      ? ""
+      : status.chunksMadeWith === "legacy"
+        ? " (legacy chunker)"
+        : ` (size ${status.chunksMadeWith})`;
   const merge = status.mergedJson ? "✓" : "✗";
   const vault = status.vaultLog ? "✓" : "✗";
   const inputs =
@@ -129,7 +185,7 @@ export function formatSessionStatus(status: SessionStatus): string {
         ]
           .filter(Boolean)
           .join(", ")})`;
-  return `${status.date}  chunks ${chunks}  merge ${merge}  vault ${vault}${inputs}`;
+  return `${status.date}  chunks ${chunks}${madeWith}  merge ${merge}  vault ${vault}${inputs}`;
 }
 
 function buildExistingEntitiesTable(): string {
@@ -170,13 +226,31 @@ function toPromptHtml(text: string): string {
 
 export function chunksNeedWork(date: string, force: boolean): boolean {
   if (force) return true;
-  const expected = expectedChunkCount(date);
-  if (expected == null) return true;
-  return countExistingChunks(date) < expected;
+  // Made at another size (or by the legacy chunker): complete until --force.
+  if (chunkSizeMismatch(date)) return false;
+  const plan = chunkPlan(date);
+  if (plan == null) return true;
+  return countExistingChunks(date) < plan.chunkCount;
 }
 
 export function mergeNeedsWork(date: string, force: boolean): boolean {
   return force || !fs.existsSync(mergedJsonPath(date));
+}
+
+/** Delete a session's chunk summaries and everything derived from them. */
+function clearChunkOutputs(date: string): void {
+  const dir = summariesDir(date);
+  const removed: string[] = [];
+  for (const name of [...existingChunkFiles(date), "shape-retries.json", "chunks.json", "merged.json"]) {
+    const file = path.join(dir, name);
+    if (fs.existsSync(file)) {
+      fs.unlinkSync(file);
+      removed.push(name);
+    }
+  }
+  if (removed.length > 0) {
+    console.log(`[chunks] Removed ${removed.length} old file(s) from ${dir} (chunk summaries, merged.json)`);
+  }
 }
 
 const SHAPE_ATTEMPTS = 3;
@@ -228,16 +302,45 @@ export async function generateChunks(
     console.warn(`[chunks] Warning: ${recapPath} is missing, skipping recap input`);
   }
 
+  const mismatch = chunkSizeMismatch(date);
+  if (mismatch && !options.force) {
+    console.log(
+      `[chunks] ${date} was summarized with ${mismatch.was === "legacy" ? "the legacy chunker" : `CHUNK_SIZE=${mismatch.was}`} (now ${mismatch.now}); use --force to regenerate`,
+    );
+    return "skipped";
+  }
+
   const recapPrompt = buildRecapPrompt();
   const { transcript } = await loadTranscript(date);
-  const expected = divideTranscriptIntoChunks(transcript).length;
+  const chunkSize = setting("chunkSize");
+  const messageCount = transcriptMessages(transcript).length;
+  const expected = splitEvenly(transcriptMessages(transcript), chunkSize).length;
+
+  // A fresh run replaces every chunk, so drop files a different split left behind.
+  const previousMeta = readChunkMeta(date);
+  const fresh = options.force || !previousMeta;
+  if (fresh) clearChunkOutputs(date);
+  const meta: ChunkMeta = { chunkSize, chunkCount: expected, messageCount };
+  const previousUsage = fresh ? undefined : previousMeta?.usage;
+  if (previousUsage) meta.usage = previousUsage;
+  const writeMeta = () =>
+    fs.writeFileSync(chunkMetaPath(date), `${JSON.stringify(meta, null, 2)}\n`);
+  writeMeta();
+  console.log(
+    `[chunks] CHUNK_SIZE=${chunkSize}: ${messageCount} messages → ${expected} chunk${expected === 1 ? "" : "s"}`,
+  );
+  noteUsagePhase(
+    "chunks",
+    `${date}: CHUNK_SIZE=${chunkSize}, ${messageCount} messages → ${expected} chunk${expected === 1 ? "" : "s"}`,
+  );
+
   let skipped = 0;
   let index = 0;
   const pending: { index: number; fileName: string; chunk: string }[] = [];
 
-  for (const chunk of generateTranscriptChunks(transcript)) {
+  for (const chunk of generateTranscriptChunks(transcript, chunkSize)) {
     const fileName = summaryChunkPath(date, index);
-    if (!options.force && fs.existsSync(fileName)) {
+    if (fs.existsSync(fileName)) {
       console.log(`[chunks] ${fileName} already exists, skipping...`);
       skipped++;
     } else {
@@ -265,9 +368,13 @@ export async function generateChunks(
       console.log(
         `[chunks] Generating ${job.fileName} (started ${startedAt}, finished ${finished} of ${pending.length})`,
       );
+      const part =
+        expected === 1
+          ? "the full transcript"
+          : `${job.index ? "a" : "the first"} sub- section`;
       const aiPrompt = `
   # Input
-  This is ${job.index ? "a" : "the first"} sub- section of the DND session.
+  This is ${part} of the DND session.
   <br/>
   <br/>
   ${toPromptHtml(recapPrompt)}
@@ -314,6 +421,12 @@ export async function generateChunks(
   } catch (error) {
     if (shapeRetries.length > 0) recordShapeRetries(date, shapeRetries);
     throw error;
+  } finally {
+    const usage = phaseUsageRecord("chunks", previousUsage);
+    if (usage) {
+      meta.usage = usage;
+      writeMeta();
+    }
   }
 
   recordShapeRetries(date, shapeRetries);
@@ -332,16 +445,32 @@ export async function generateMerged(
     return "skipped";
   }
 
-  if (countExistingChunks(date) === 0) {
+  const found = countExistingChunks(date);
+  if (found === 0) {
     throw new Error(
       `Cannot merge ${date}: no summary-*.json files in ${summariesDir(date)}. Run the chunks step first.`,
     );
   }
+  const meta = readChunkMeta(date);
+  if (meta && found < meta.chunkCount) {
+    throw new Error(
+      `Cannot merge ${date}: ${found} of ${meta.chunkCount} chunk summaries exist. Finish the chunks step first.`,
+    );
+  }
 
   ensureSummariesFolder(date);
-  console.log(`[merge] Merging chunk summaries for ${date} (${pool.size} at a time)...`);
   const allData = await generateSessionData(date);
-  const mergedData = await mergeSessionData(pool, allData);
+  let mergedData;
+  if (allData.summaries.length === 1) {
+    // Nothing to deduplicate across chunks: the one summary already covers the session.
+    console.log(`[merge] ${date} has one chunk summary; writing merged.json without AI`);
+    noteUsagePhase("merge", `${date}: 1 chunk, merged without AI`);
+    mergedData = mergeSingleSummary(allData.summaries[0]);
+  } else {
+    console.log(`[merge] Merging ${allData.summaries.length} chunk summaries for ${date} (${pool.size} at a time)...`);
+    noteUsagePhase("merge", `${date}: ${allData.summaries.length} chunk summaries`);
+    mergedData = await mergeSessionData(pool, allData);
+  }
   fs.writeFileSync(outPath, JSON.stringify(mergedData, null, 2));
   console.log(`[merge] Wrote ${outPath}`);
   return "wrote";

@@ -1,162 +1,106 @@
 {
     "plotSections": [
         {
-            "title": "Moxie Revealed as a Shadow Gale Beastling",
+            "title": "Moxie's Origins",
             "bullets": [
-                "Mikkel explains that he found Moxie wandering lost and starving in the fields about a week ago and brought her back to Langdale Stronghold, where she lives in the basement and gets along well with her roommate Ponchi.",
-                "Mikkel identifies Moxie as a Shadow Gale creature, which he calls a 'beastline' (likely beastling). She is an adolescent who shows the telltale signs of assassin training but is not yet a trained assassin.",
-                "Gerk did not know the stronghold had Moxie, and the party jokingly wonders whether she is connected to the tomato patch Gerk disrupted. Mikkel rules this out because Moxie arrived about a week ago.",
-                "Mikkel says that, as far as he can tell, Moxie has no handler yet. Sylan suggests she could become part of the crew."
+                "At Langdale Stronghold, Mikkel explains that he brought Moxie home about a week ago after finding her alone in the fields near the stronghold. She looked lost and as if she had not eaten in a long time, so he housed her in the basement.",
+                "Mikkel says Moxie is a Shadow Gale creature, which he thinks is called a beastline. She is an adolescent with the telltale signs of assassin training but is not yet trained.",
+                "Mikkel says he 'nicked' Moxie from someone the party would approve of him taking her from, implying Kuroka. He insists she was lost rather than stolen.",
+                "From what Mikkel can gather, Moxie does not have a handler yet. Sylan suggests she could become part of the crew.",
+                "Gerk suspected Moxie came from the tomato field he disrupted, but the timing does not match because Moxie has lived at the stronghold for about a week. Gerk had not known about the creature in the basement."
             ]
         },
         {
-            "title": "Shadow Gale Activity and Kuroka",
+            "title": "Shadow Gale Activity",
             "bullets": [
-                "The Shadow Gale are reputed to be the best assassins on Glaive and possibly in all of Midgard, and they were after the party at some point. Sylan recalls having a rather final run-in with them.",
-                "Many Shadow Gale operatives are active around Langdale and in and around 'the veil'. They avoid the stronghold, have been seen in Ritter, and are currently all through Dullhurst.",
-                "Mikkel says the Shadow Gale are probably done with the party but not with the area, because a 'grand poopoo' is sitting right outside the party's doorstep.",
-                "Mikkel knows that Kuroka hired the Shadow Gale and says he has told the party this before. He asks them to leave his name out of it if they speak to Kuroka, citing a 'mutual understanding' between the two of them. Kuroka likely does not know that Moxie has changed residence.",
-                "Mikkel notes that if the Shadow Gale were still after the party, they would have attacked at least one more time."
+                "Mikkel describes the Shadow Gale as a group of assassins touted as the best in the region, if not in most or all of Midgar. He reminds the party that the group was after all of them at some point.",
+                "Mikkel confirms as fact, not suspicion, that Kuroka hired the Shadow Gale against the party, and notes he has told them before.",
+                "Many Shadow Gale members are moving around the Langdale area. They stay clear of the stronghold, but Mikkel has seen them in Rita a couple of times, and they are all through Dullhurst.",
+                "Mikkel says they remain in the area because their 'grand poobah' is right outside the party's doorstep. He also believes that if they were still after the party, they would have attacked at least once more.",
+                "Mikkel has a mutual understanding with Kuroka and asks the party to leave his name out of it if they speak to Kuroka. He does not think Kuroka knows Moxie has changed residence."
             ]
         },
         {
-            "title": "Mikkel's Grievances and Secret Exchange",
+            "title": "Mikkel Catches Up",
             "bullets": [
-                "Mikkel complains that the party forgot him again, this time in Dullhurst. He had to ride back on a pig cart, a journey of several days by wagon. Ord suggests he deserves a bonus and a horse.",
-                "Mikkel proposes a 'secret for a secret' exchange to get everyone on the same page.",
-                "Sylan gives a recap: after Dullhurst, the party went to a lonely mountain beyond the Twin Peaks range that turned out to be a gatehouse for the keystones. They regained the keystones and were entrusted with guarding them, with Plymouth Gawater and the Juten Prime present.",
-                "Mikkel says the Juten Prime had been seeking the keystones for a long time, that the party has 'expedited the system exponentially', and that he finds it strange the party now holds them."
+                "Mikkel teases the party for forgetting things, including forgetting him in Dullhurst this time, and asks to hear their secrets.",
+                "He jokes about having to ride back on a pig cart, apparently from Dullhurst."
             ]
         }
     ],
     "chronologicalEvents": [
-        "Mikkel describes finding Moxie lost in the fields near the stronghold about a week ago.",
-        "The party jokes about Gerk's stolen tomato, which he ate on the walk back, and Mikkel rules out a link because of the timing.",
-        "Mikkel asks whether the term 'Shadow Gale' means anything to the party, and Sylan recalls that they are a group of assassins.",
-        "Mikkel identifies Moxie as an adolescent Shadow Gale beastling, not yet a trained assassin.",
-        "Mikkel reports Shadow Gale activity around Langdale, Ritter and Dullhurst, and an important figure near the party's doorstep.",
-        "Mikkel confirms that Kuroka hired the Shadow Gale and asks the party to keep his name out of any talks with Kuroka.",
-        "Mikkel complains about being left behind in Dullhurst and riding home on a pig cart.",
-        "Mikkel proposes a secret-for-a-secret exchange.",
-        "Sylan recaps the lonely mountain gatehouse and the party's keystone guardianship, and Mikkel comments on the Juten Prime's long search for the keystones."
+        "1. Ord and Gerk talk with Mikkel at the stronghold about Moxie while Gerk focuses on drinking.",
+        "2. Mikkel explains that he found Moxie lost and starving in the fields and brought her to the basement about a week ago.",
+        "3. Gerk wonders whether Moxie came from the tomato field, but the timing does not fit.",
+        "4. Mikkel reveals that Moxie is an untrained adolescent Shadow Gale creature with no handler, possibly called a beastline.",
+        "5. Mikkel confirms that Kuroka hired the Shadow Gale and reports its members active around Langdale, Rita, and Dullhurst.",
+        "6. Mikkel asks the party to keep his name out of it with Kuroka, citing a mutual understanding between them.",
+        "7. Mikkel asks the party to catch him up on their secrets."
     ],
     "entities": {
         "Moxie": {
-            "existing": "Semi-sentient amphibious beaverine on the stronghold staff",
+            "existing": "Semi-sentient amphibious beaverine living in the stronghold basement.",
             "entityType": "NPC",
             "notes": [
-                "Mikkel identifies Moxie as a Shadow Gale creature, technically a 'beastline' (likely beastling).",
-                "Moxie is an adolescent with the signs of assassin training who is not yet a trained assassin.",
-                "Mikkel found her about a week ago in the fields near the stronghold, lost and looking as though she had not eaten in a long time.",
-                "She lives in the stronghold basement and gets along well with Ponchi, and she plays a little with Bo.",
-                "As far as Mikkel can tell, she has no handler yet.",
-                "Kuroka likely does not know that she has changed residence."
+                "Mikkel found her lost and starving in the fields and brought her to the stronghold about a week ago.",
+                "She is a Shadow Gale creature, possibly called a beastline.",
+                "She is an adolescent with signs of assassin training but is not yet trained.",
+                "She has no handler yet.",
+                "She gets along with her basement roommate and plays with Bo.",
+                "Kuroka likely does not know she has changed residence."
             ],
-            "titles": [
-                "Shadow Gale beastling"
-            ],
+            "titles": [],
             "personality": [
-                "Seems unaware of her situation"
+                "Seems not very aware of her situation."
             ],
             "quotesThemes": [],
             "openQuestions": []
         },
         "Mikkel": {
-            "existing": "Spymaster crew member often left behind",
+            "existing": "Spymaster crew member often left behind when the party departs.",
             "entityType": "NPC",
             "notes": [
-                "Mikkel was forgotten in Dullhurst and rode back on a pig cart, a journey of several days by wagon.",
-                "He has a 'mutual understanding' with Kuroka and wants his name kept out of any conversation with Kuroka.",
-                "He knows that Kuroka hired the Shadow Gale.",
-                "He proposed a secret-for-a-secret exchange with the party."
+                "Brought Moxie to the stronghold.",
+                "Knows as fact that Kuroka hired the Shadow Gale.",
+                "Has a mutual understanding with Kuroka and wants his name kept out of any talk with Kuroka.",
+                "Was forgotten in Dullhurst this time and joked about riding back on a pig cart."
             ],
             "titles": [
                 "Spymaster",
                 "Secrets master"
             ],
             "personality": [
-                "Sardonic about being forgotten",
-                "Well-informed"
+                "Teasing about the party's forgetfulness.",
+                "Resigned to being overlooked."
             ],
             "quotesThemes": [
-                "Secret for a secret"
+                "It's not really suspecting if you were told a fact and then forgot it."
             ],
-            "openQuestions": []
-        },
-        "Ponchi": {
-            "existing": "Stronghold guard",
-            "entityType": "NPC",
-            "notes": [
-                "Ponchi is Moxie's roommate and gets along well with her."
-            ],
-            "titles": [],
-            "personality": [],
-            "quotesThemes": [],
             "openQuestions": []
         },
         "Shadow Gale": {
-            "existing": "",
+            "existing": "Elite assassin group led by Kuroka.",
             "entityType": "GROUP",
             "notes": [
-                "The Shadow Gale are reputed to be the best assassins on Glaive and possibly in all of Midgard.",
-                "They were after the party at one point, and Sylan had a 'rather final' run-in with them.",
-                "Kuroka hired them.",
-                "Many of them are active around Langdale and the veil, and they avoid the stronghold.",
-                "They have been seen in Ritter and are currently all through Dullhurst.",
-                "They likely remain in the area because an important figure is right outside the party's doorstep."
+                "Touted as the best assassins in the region, if not in most or all of Midgar.",
+                "Members are active around Langdale but avoid the stronghold.",
+                "They have been seen in Rita and are all through Dullhurst.",
+                "Their 'grand poobah' is near the party's doorstep.",
+                "Mikkel believes they are no longer targeting the party.",
+                "They use trained beast creatures such as Moxie."
             ],
             "titles": [],
             "personality": [],
             "quotesThemes": [],
-            "openQuestions": [
-                "Who is the 'grand poopoo' outside the party's doorstep?"
-            ]
+            "openQuestions": []
         },
         "Kuroka": {
-            "existing": "",
+            "existing": "Leader of the Shadow Gale.",
             "entityType": "NPC",
             "notes": [
-                "Kuroka hired the Shadow Gale against the party, which Mikkel confirms.",
-                "Kuroka has a mutual understanding with Mikkel.",
-                "Sylan dislikes Kuroka and says sarcastically that 'he loves talking to us.'"
-            ],
-            "titles": [],
-            "personality": [],
-            "quotesThemes": [],
-            "openQuestions": []
-        },
-        "Juten Prime": {
-            "existing": "Original keeper of the keystones",
-            "entityType": "NPC",
-            "notes": [
-                "The Juten Prime had been looking for the keystones for a long time.",
-                "She was present when the party was entrusted with the keystones at the lonely mountain gatehouse."
-            ],
-            "titles": [],
-            "personality": [],
-            "quotesThemes": [],
-            "openQuestions": []
-        },
-        "Lonely mountain": {
-            "existing": "",
-            "entityType": "Location",
-            "notes": [
-                "The lonely mountain lies beyond the Twin Peaks mountain range and is not on the party's map.",
-                "It turned out to be a gatehouse where the keystones were used in the past.",
-                "It is where the party was entrusted with the keystones."
-            ],
-            "titles": [],
-            "personality": [],
-            "quotesThemes": [],
-            "openQuestions": []
-        },
-        "Dullhurst": {
-            "existing": "A place traders come from on the way to New Navel",
-            "entityType": "Location",
-            "notes": [
-                "Mikkel was left behind in Dullhurst.",
-                "It is several days' journey from the stronghold by wagon.",
-                "Shadow Gale operatives are currently all through Dullhurst."
+                "Confirmed to have hired the Shadow Gale against the party.",
+                "Has a mutual understanding with Mikkel.",
+                "Likely unaware that Moxie is at the stronghold."
             ],
             "titles": [],
             "personality": [],
@@ -166,84 +110,34 @@
     },
     "misTranscriptions": [
         {
+            "heard": "Mikael",
+            "likely": "Mikkel",
+            "notes": "Gerk addressing the spymaster."
+        },
+        {
             "heard": "Ponchy",
             "likely": "Ponchi",
-            "notes": "Moxie's roommate"
+            "notes": "Ord refers to Ponchi."
         },
         {
             "heard": "Pawn she",
             "likely": "Ponchi",
-            "notes": ""
+            "notes": "Moxie's roommate."
         },
         {
-            "heard": "mock C",
-            "likely": "Moxie",
-            "notes": ""
-        },
-        {
-            "heard": "Shadow Grail",
-            "likely": "Shadow Gale",
-            "notes": "The DM confirmed 'Gale'"
-        },
-        {
-            "heard": "shadowgale",
-            "likely": "Shadow Gale",
-            "notes": ""
-        },
-        {
-            "heard": "beastline",
-            "likely": "beastling",
-            "notes": "The type of creature Moxie is"
-        },
-        {
-            "heard": "Kuroka",
-            "likely": "",
-            "notes": "Name of the person who hired the Shadow Gale; spelling unconfirmed"
-        },
-        {
-            "heard": "Karoka",
-            "likely": "Kuroka",
-            "notes": ""
-        },
-        {
-            "heard": "Dillhurst",
-            "likely": "Dullhurst",
-            "notes": ""
-        },
-        {
-            "heard": "Dalhurst",
-            "likely": "Dullhurst",
-            "notes": ""
-        },
-        {
-            "heard": "Dalha's",
-            "likely": "Dullhurst",
-            "notes": ""
-        },
-        {
-            "heard": "Dallas",
-            "likely": "Dullhurst",
-            "notes": ""
-        },
-        {
-            "heard": "Glaive",
-            "likely": "",
-            "notes": "Possibly a region or continent name"
-        },
-        {
-            "heard": "Mit-gard",
-            "likely": "Midgard",
-            "notes": ""
-        },
-        {
-            "heard": "Ritter",
-            "likely": "",
-            "notes": "Unknown place where Shadow Gale operatives were seen"
+            "heard": "Bow",
+            "likely": "Bo",
+            "notes": "Plays with Moxie."
         },
         {
             "heard": "Silene",
             "likely": "Sylan",
-            "notes": ""
+            "notes": "Mikkel addressing Sylan."
+        },
+        {
+            "heard": "Lane",
+            "likely": "Sylan",
+            "notes": "Mikkel addressing Sylan."
         },
         {
             "heard": "Gark",
@@ -251,33 +145,75 @@
             "notes": ""
         },
         {
-            "heard": "Bow",
-            "likely": "Bo",
+            "heard": "Garakyf",
+            "likely": "Gerk",
+            "notes": "Sylan addressing Gerk."
+        },
+        {
+            "heard": "Karoka",
+            "likely": "Kuroka",
             "notes": ""
+        },
+        {
+            "heard": "shadowgale",
+            "likely": "Shadow Gale",
+            "notes": ""
+        },
+        {
+            "heard": "Shadow Grail",
+            "likely": "Shadow Gale",
+            "notes": "The DM corrects it to Gale."
+        },
+        {
+            "heard": "Mit-gard",
+            "likely": "Midgar",
+            "notes": ""
+        },
+        {
+            "heard": "Ritter",
+            "likely": "Rita",
+            "notes": "Langdale town."
+        },
+        {
+            "heard": "Dillhurst",
+            "likely": "Dullhurst",
+            "notes": ""
+        },
+        {
+            "heard": "Dalha's",
+            "likely": "Dullhurst",
+            "notes": "Where Mikkel was forgotten."
+        },
+        {
+            "heard": "Dallas",
+            "likely": "Dullhurst",
+            "notes": "Pig cart ride back."
+        },
+        {
+            "heard": "beastline",
+            "likely": "",
+            "notes": "The creature-type name for Moxie; the DM was unsure himself."
+        },
+        {
+            "heard": "Glaive",
+            "likely": "",
+            "notes": "Possibly a region or plane name; unclear."
+        },
+        {
+            "heard": "the veil",
+            "likely": "the vale",
+            "notes": "Possibly refers to the Langdale vale."
         }
     ],
     "openQuestions": [
-        "Who is the important figure ('grand poopoo') sitting outside the party's doorstep?",
-        "Who will become Moxie's handler?"
+        "What exactly is Moxie's creature type? Mikkel thinks it may be called a beastline.",
+        "Who is the Shadow Gale's 'grand poobah' sitting near the party's doorstep?"
     ],
     "newTerms": [
         {
-            "name": "Shadow Gale",
+            "name": "Beastline",
             "notes": [
-                "Elite assassin group hired by Kuroka",
-                "Moxie is one of their beastlings"
-            ]
-        },
-        {
-            "name": "Beastling",
-            "notes": [
-                "The type of Shadow Gale creature Moxie is, heard as 'beastline'"
-            ]
-        },
-        {
-            "name": "Kuroka",
-            "notes": [
-                "The person who hired the Shadow Gale against the party"
+                "Possible name for Moxie's creature type: Shadow Gale beasts trained as assassins."
             ]
         }
     ]

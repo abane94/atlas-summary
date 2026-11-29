@@ -1,84 +1,72 @@
 {
     "plotSections": [
         {
-            "title": "Sylan's Return to the Raven Queen's Gray Field",
+            "title": "Sylan Consults the Raven Emissary",
             "bullets": [
-                "Sylan activates his sword and enters the gray field of the Raven Queen's realm. It is nearly empty except for a few distant colorless figures and feels tonally the same as Gilbrick, though its relation to Gilbrick is unclear.",
-                "Sylan tries again to pull on the soul fragment of Grixto, but it is extremely faint, like grabbing the finger of someone being swept down a river.",
-                "The Raven emissary appears again as a raven that turns into a hunched, long-nosed man. He asks why Sylan is pulling souls again and explains the fragment is gone, pulled from the other side, and was only a fragment, not part of a whole.",
-                "The emissary confirms souls can be broken, both on purpose and by accident, and that liches commonly play with and take souls. On learning the fragment came from an object that belonged to a lich, he urges Sylan to kill the lich.",
-                "Sylan realizes the emissary closely resembles the priest who sacrificed himself in front of the party to open a passage in a town in Nyx (name possibly 'Alan Boo'), though the emissary is more hunched and birdlike.",
-                "The fragment could be recovered by asking the Raven Queen, described as a 'great trade'. Sylan could likely have kept the fragment himself, but he guided it onward instead.",
-                "The emissary examines the fused lantern-staff, which jingles faintly. He says it is not the Queen's work and only simplifies seeing souls. Sylan can send souls on without it, but he must be able to interact with them.",
-                "The emissary confirms that if Sylan finds a lich's phylactery, he should find and kill it.",
-                "When Sylan says he will refrain from pulling souls, the emissary corrects him: he should ask the Raven Queen's permission, which she would give if the soul is needed for his quest. Sylan can tell her directly, because 'She listens. She sees.'",
-                "Sylan looks past the emissary to acknowledge the Raven Queen, then leaves the field and heads downstairs to check on Walker and a book he told him about."
+                "Sylan activates his sword and steps into the gray field of the Raven Queen's realm, which feels tonally the same as Gilbrick, though he cannot tell how the two places relate.",
+                "Sylan tries again to pull on the faint soul fragment of Grixto he found in Walker's helm. The raven emissary appears and asks why he is pulling souls again.",
+                "The emissary explains that the fragment is gone, pulled from the other side. It was a fragment, not part of a whole soul.",
+                "Souls can be broken, and this has happened both on purpose and by accident. Liches commonly play with souls and take them. The emissary urges Sylan to kill the lich.",
+                "Sylan could have kept the fragment himself, but he sent it on its way instead. The emissary says Sylan could ask the Raven Queen for it, and it would be a 'great trade'.",
+                "Sylan notices the emissary closely resembles the priest in Allenbu who sacrificed himself to open the way, though the emissary is more hunched and birdlike.",
+                "The emissary examines the fused lantern-staff and says it is not the Queen's work. It only simplifies seeing souls. Sylan can already send souls on, but he must be able to interact with them.",
+                "Asked about a lich's phylactery, the emissary answers: find it and kill it.",
+                "Sylan says he will refrain from pulling souls. The emissary tells him he does not need to refrain, only to ask the Raven Queen's permission. She would grant it if a soul is needed for his quest, and she listens and sees, so Sylan can ask her directly. Sylan acknowledges the Raven Queen and leaves."
             ]
         },
         {
-            "title": "Back at Langdale Stronghold",
+            "title": "Return to the Stronghold",
             "bullets": [
-                "Ord crosses the Great Hall mezzanine carrying his valuables or coin chest, while Gerk is in the living room munching on the table.",
-                "Mahali enters with the evening breeze carrying a bundle of tiny parchment scrolls and a fine bottle of brown liquor sealed with purple wax. He chides Gerk for gnawing on the table instead of asking for food and remarks that the group is back home again.",
-                "Gerk says he didn't want to bother Mahali, who looked busy and seemed to be having a bad day."
+                "Sylan heads downstairs to check whether Walker has found the book Sylan told him about.",
+                "Ord crosses the Great Hall mezzanine carrying his valuables chest of coinage while Gerk eats at the table.",
+                "Mahali (likely) enters the Great Hall on the evening breeze. He carries a bundle of tiny parchment scrolls and a fine bottle of brown liquor sealed with purple wax, and seems unusually jovial."
             ]
         }
     ],
     "chronologicalEvents": [
-        "Sylan enters the gray field through his sword; it feels like Gilbrick.",
-        "Sylan pulls on the Grixto soul fragment and finds it very faint.",
-        "The Raven emissary appears and says the fragment is gone, pulled from the other side.",
-        "The emissary confirms souls can be fragmented on purpose or by accident, says liches do this, and urges Sylan to kill the lich.",
-        "Sylan recognizes that the emissary resembles the self-sacrificing priest from Nyx.",
-        "The emissary says the fragment could be traded for from the Raven Queen and that Sylan could have kept it but sent it on.",
-        "The emissary examines the lantern-staff and says it is not the Queen's work and only simplifies seeing souls.",
-        "The emissary confirms a phylactery should be found and killed and tells Sylan to ask the Raven Queen's permission before pulling souls.",
-        "Sylan acknowledges the Raven Queen and returns to check on Walker.",
-        "Mahali enters the Great Hall with scrolls and fine liquor and chides Gerk for gnawing on the table, while Ord crosses the mezzanine with his chest."
+        "Sylan enters the Raven Queen's gray field through his sword; it feels like Gilbrick.",
+        "Sylan pulls on the Grixto soul fragment, and the raven emissary appears.",
+        "The emissary explains the fragment is gone and was a broken piece of a soul, and says liches toy with souls.",
+        "Sylan notes the emissary resembles the priest who sacrificed himself in Allenbu.",
+        "The emissary judges the lantern-staff not to be the Queen's work and says it only helps Sylan see souls.",
+        "The emissary advises Sylan to ask the Raven Queen's permission before pulling souls; Sylan acknowledges her and leaves.",
+        "Ord crosses the mezzanine with his valuables chest, and Gerk eats in the Great Hall.",
+        "Mahali (likely) arrives at the stronghold with tiny scrolls and a purple-wax-sealed bottle of liquor."
     ],
     "entities": {
         "Raven emissary": {
-            "existing": "Raven who becomes a feather-draped person and calls Sylan Raven's razor.",
+            "existing": "Raven that becomes a feather-draped person; calls Sylan Raven's razor",
             "entityType": "NPC",
             "notes": [
-                "Appears again when Sylan pulls on souls in the gray field.",
-                "Strongly resembles the priest who sacrificed himself before the party in a town in Nyx, but is more hunched and birdlike.",
-                "Says the Grixto fragment is gone, pulled from the other side, and could be obtained from the Raven Queen as a 'great trade'.",
+                "Appears as a raven, then turns into a hunched man with a long nose who tilts his head like a bird.",
+                "Closely resembles the priest who sacrificed himself in Allenbu to open the way, but is more hunched and birdlike.",
+                "Says the Grixto fragment is gone and was pulled from the other side.",
+                "Says souls can be broken on purpose or by accident, and that liches commonly take and play with souls.",
                 "Says the lantern-staff is not the Queen's work.",
-                "Tells Sylan to ask the Queen's permission rather than refrain from pulling souls."
+                "Tells Sylan to ask the Raven Queen's permission before pulling souls rather than refraining altogether."
             ],
             "titles": [],
             "personality": [
-                "Speaks in broken, repetitive speech ('yes, yes').",
-                "Disapproves of liches."
+                "Speaks in broken, repetitive speech ('yes, yes')",
+                "Hostile toward liches"
             ],
             "quotesThemes": [
                 "\"Why you pull and souls again\"",
+                "\"Much is common in liches. They play with souls.\"",
+                "\"Just ask permission... She would if asked.\"",
                 "\"She listens. She sees.\""
             ],
             "openQuestions": [
-                "Is he the same individual as the priest who died in Nyx?"
+                "Is the emissary the same individual as the priest who died in Allenbu?"
             ]
         },
         "Raven Queen": {
-            "existing": "",
+            "existing": "Elder god of death",
             "entityType": "NPC",
             "notes": [
-                "Would permit Sylan to pull souls if he asks and the soul is needed for his quest.",
-                "Listens and sees; Sylan can address her directly.",
-                "Could trade the Grixto fragment to Sylan."
-            ],
-            "titles": [],
-            "personality": [],
-            "quotesThemes": [],
-            "openQuestions": []
-        },
-        "Grixto": {
-            "existing": "",
-            "entityType": "NPC",
-            "notes": [
-                "The soul fragment Sylan found was not part of a whole and has now been pulled to the other side.",
-                "Sylan wants any future fragment held so he can question it."
+                "Her realm's gray field feels tonally like Gilbrick.",
+                "According to her emissary, she listens and sees, so Sylan can address her directly.",
+                "She may grant permission to pull souls if a soul is needed for Sylan's quest; the Grixto fragment could be obtained from her through a trade."
             ],
             "titles": [],
             "personality": [],
@@ -86,13 +74,25 @@
             "openQuestions": []
         },
         "Sylan": {
-            "existing": "",
+            "existing": "Half-elf rogue, Gilbrick Gatekeeper",
             "entityType": "PLAYER",
             "notes": [
+                "Enters the Raven Queen's realm through his sword.",
                 "Can send souls on without the staff, but must be able to interact with them.",
-                "Could likely have kept the soul fragment himself.",
-                "Still carries Ord's lantern-staff.",
-                "Acknowledged the Raven Queen directly."
+                "Could have kept the Grixto fragment himself, but sent it on instead.",
+                "Plans to kill Grixto's phylactery and wants to question any future Grixto fragment."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Grixto": {
+            "existing": "Antagonist lich proxy",
+            "entityType": "NPC",
+            "notes": [
+                "The soul fragment found in his former object (Walker's helm) was a broken piece of his soul.",
+                "The fragment is now gone, pulled from the other side."
             ],
             "titles": [],
             "personality": [],
@@ -100,23 +100,14 @@
             "openQuestions": []
         },
         "Fused lantern-staff": {
-            "existing": "",
+            "existing": "Reveals the Ethereal Plane and draws spirits",
             "entityType": "ITEM",
             "notes": [
-                "Not the Raven Queen's work; it simplifies seeing souls.",
-                "Jingles faintly.",
-                "Collapsible and stored in Ord's backpack."
-            ],
-            "titles": [],
-            "personality": [],
-            "quotesThemes": [],
-            "openQuestions": []
-        },
-        "Phylactery": {
-            "existing": "",
-            "entityType": "CONCEPT",
-            "notes": [
-                "The emissary says a found phylactery should be destroyed ('find and kill')."
+                "Not the Raven Queen's work.",
+                "Only simplifies seeing souls.",
+                "Jingles faintly when shaken.",
+                "Collapsible; it fits in a backpack.",
+                "Still held by Sylan."
             ],
             "titles": [],
             "personality": [],
@@ -124,19 +115,18 @@
             "openQuestions": []
         },
         "Mahali": {
-            "existing": "",
+            "existing": "Elder god, stronghold chef",
             "entityType": "NPC",
             "notes": [
-                "Returned to the stronghold carrying tiny parchment scrolls and a fine brown liquor with a purple wax seal.",
-                "Chided Gerk for gnawing on the table instead of asking for food."
+                "Name uncertain in the transcript; identified from context.",
+                "Arrives at the Great Hall with a bundle of tiny parchment scrolls and a fine bottle of brown liquor sealed with purple wax.",
+                "Unusually jovial on arrival."
             ],
             "titles": [],
-            "personality": [
-                "Lives to cook."
-            ],
+            "personality": [],
             "quotesThemes": [],
             "openQuestions": [
-                "What are the scrolls and liquor for?"
+                "What are the scrolls and the liquor for?"
             ]
         }
     },
@@ -144,7 +134,7 @@
         {
             "heard": "Gorixto",
             "likely": "Grixto",
-            "notes": ""
+            "notes": "Soul fragment name"
         },
         {
             "heard": "Garixo",
@@ -152,46 +142,34 @@
             "notes": ""
         },
         {
-            "heard": "McHell",
-            "likely": "Mahali",
-            "notes": ""
-        },
-        {
-            "heard": "Mikael",
-            "likely": "Mahali",
-            "notes": "Context suggests Mahali, though Mikkel is possible."
-        },
-        {
-            "heard": "Hollywood",
-            "likely": "Mahali",
-            "notes": ""
+            "heard": "Alan Boo",
+            "likely": "Allenbu",
+            "notes": "Town in Nyx"
         },
         {
             "heard": "Evanfall",
             "likely": "Everfalls",
-            "notes": ""
+            "notes": "Where souls are sent"
         },
         {
-            "heard": "Alan Boo",
-            "likely": "",
-            "notes": "Name of a town in Nyx where a priest sacrificed himself."
+            "heard": "McHell",
+            "likely": "Mahali",
+            "notes": "NPC entering the Great Hall; guessed from context"
         },
         {
             "heard": "seasement",
             "likely": "",
-            "notes": "The thing the priest opened by sacrificing himself."
+            "notes": "What the Allenbu priest sacrificed himself to open"
         }
     ],
     "openQuestions": [
-        "What was the name of the town in Nyx where the priest sacrificed himself?",
-        "Did Walker find the book Sylan told him about?"
+        "Why has Mahali arrived with scrolls and liquor?"
     ],
     "newTerms": [
         {
             "name": "Soul fragment",
             "notes": [
-                "A piece of a soul that is not part of a whole.",
-                "Souls can be broken on purpose or by accident; liches commonly do this."
+                "A broken piece of a soul rather than a whole one; souls can be broken on purpose or by accident, and liches commonly do this."
             ]
         }
     ]

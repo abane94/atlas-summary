@@ -1,62 +1,73 @@
 {
     "plotSections": [
         {
-            "title": "Research in the Langdale Stronghold Library",
+            "title": "Evening at the Langdale Stronghold",
             "bullets": [
-                "Walker searches the stronghold library for an encyclopedia of magic items, hoping to learn what a Helm of Brilliance is after Sylan mentioned it; no such catalog exists and nothing on the Helm of Brilliance is found.",
-                "The library holds beginner guides to minor enchantments and an alchemical guide to becoming an artificer, which could grant artificer levels only after long study.",
-                "Knowledge of magic items comes either from the personal notes of gifted arcanists, alchemical enchanters, or runesmiths, or from the divine route of blessed items; recounting tomes tell of items blessed by gods of light (including Bahamut) and some granted by Feylords."
+                "Ciri spends the evening at the party's tavern chatting with Claving and patrons and sampling the beers to check quality.",
+                "Walker searches the first floor of the stronghold's tower study, a wall-to-wall library with a central desk holding troop token markers like those seen before, maps, and recent studies left by Sylan or others.",
+                "Walker looks for writings on making magic items and for any reference to the Helm of Brilliance, which Sylan had mentioned, but finds nothing on the helm."
             ]
         },
         {
-            "title": "Fenric Langdale's Spell Book and Atlas",
+            "title": "Magic Item Research",
             "bullets": [
-                "Walker finds an early-stage spell book owned by Fenric Langdale, founder of the first half of the stronghold, shelved among the alchemical tomes; it holds about twelve spells including shield, misty step, counterspell, fireball, magic missile, dimension door, and teleport.",
-                "The teleport page and following pages are heavily annotated with casting and usage study, plus roughly 400-500 tally marks in groups of five, counting either attempts or successful casts; he may have been trying to make a teleportation circle or may have succeeded.",
-                "Fenric Langdale's only other contribution to the library is an atlas of the Langdale region with notes on Rita, paths north toward Lake Vogar, and many small flagged areas in the Trigash Forest; Walker takes it, which aids his Outlander background in the region.",
-                "Walker leaves the spell book; Sylan reads it, notes no teleport area has been seen in the castle, and suggests finding a wizard to investigate, then offers to tell Walker what he experienced."
+                "The library holds a few beginner books on minor enchanting (imbuing small charms and effects into mundane items) and an alchemical guide to becoming an artificer, which could grant artificer levels only after long study.",
+                "No encyclopedia of known magic items exists; the closest sources are notes from gifted arcanists, alchemical enchanters, or runesmiths, or the divine route of blessed items.",
+                "Walker finds recounting tomes of divine items blessed by gods, mostly of light-aligned domains, including several tales involving Bahamut, plus a few stories of Feylords granting similar power."
+            ]
+        },
+        {
+            "title": "Fenric Langdale's Legacy",
+            "bullets": [
+                "Walker finds an early-stage spellbook owned by Fenric Langdale, the namesake of the first half of the stronghold's name, shelved among the enchanting and alchemical tomes.",
+                "The spellbook holds about twelve spells of widely varying level, including shield, misty step, counterspell, fireball, dimension door, and teleport.",
+                "The teleport page is heavily scribbled on and carries roughly 400 to 500 tally marks in groups of five, suggesting Fenric teleported very often; Walker wonders where he was going.",
+                "Walker leaves the spellbook but takes Fenric's atlas of the Langdale region, which grants advantage on searches within the region.",
+                "The atlas has several pages of notes on Rita and its surroundings, paths north toward Lake Vogar, and many small flagged areas in the Trigash Forest; it has no treasure markings.",
+                "Walker studies the atlas, which suits his Outlander background, before bed. Sylan joins him and learns that Langdale was a wizard."
             ]
         }
     ],
     "chronologicalEvents": [
-        "Walker searches the library for a magic item encyclopedia and information on the Helm of Brilliance; none exists.",
-        "Walker finds enchantment primers, an alchemical guide to becoming an artificer, and tales of divinely blessed items.",
-        "Walker discovers Fenric Langdale's spell book with a heavily tallied teleport page.",
-        "Walker searches for more Langdale works and finds only an atlas of the Langdale region, which he takes and studies before bed.",
-        "Sylan joins Walker, examines the spell book, and suggests consulting a wizard.",
-        "Sylan offers to tell Walker what he saw."
+        "Ciri chats with Claving and patrons at the tavern and samples the beers.",
+        "Walker enters the lower floor of the tower study while Sylan goes upstairs.",
+        "Walker finds troop token markers, maps, and recent studies on the central desk.",
+        "Walker searches for magic-item crafting books and finds beginner enchanting books and an alchemical guide to becoming an artificer.",
+        "Walker finds no encyclopedia of magic items and nothing on the Helm of Brilliance, only tales of god-blessed items tied to Bahamut and to Feylords.",
+        "Walker discovers Fenric Langdale's early spellbook of about twelve spells, with roughly 400 to 500 tally marks on the teleport page.",
+        "Walker leaves the spellbook and takes Fenric's atlas of the Langdale region.",
+        "The atlas notes Rita, paths north to Lake Vogar, and flagged areas in the Trigash Forest.",
+        "Walker studies the atlas before bed. Sylan comes down and Walker tells him Langdale was a wizard."
     ],
     "entities": {
         "Fenric Langdale": {
-            "existing": "",
+            "existing": "Wizard and former owner of the stronghold, namesake of the Langdale region, obsessed with teleportation.",
             "entityType": "NPC",
             "notes": [
-                "Wizard credited with the first half of the Langdale Stronghold.",
-                "Authored an early-stage spell book of about twelve spells: shield, misty step, counterspell, fireball, magic missile, dimension door, teleport, and others.",
-                "Studied teleportation extensively; the teleport page holds about 400-500 tally marks.",
-                "Possibly tried to create a teleportation circle, or succeeded.",
-                "Also contributed an atlas of the Langdale region to the library."
+                "Authored an early-stage spellbook and an atlas of the Langdale region, his only known contributions to the stronghold library.",
+                "His spellbook includes shield, misty step, counterspell, fireball, dimension door, and teleport, about twelve spells in all.",
+                "He teleported extensively, shown by roughly 400 to 500 tally marks on his teleport page."
             ],
             "titles": [
                 "Wizard"
             ],
             "personality": [
-                "Obsessive interest in teleportation"
+                "The spread of his spells is described as telling of his person."
             ],
-            "quotesThemes": [],
+            "quotesThemes": [
+                "Teleportation obsession"
+            ],
             "openQuestions": [
-                "Do the tally marks count attempts or successful casts of teleport?",
-                "Where was he teleporting to?",
-                "Did he create a teleportation circle?"
+                "Where was Fenric Langdale teleporting to?"
             ]
         },
-        "Fenric Langdale's spell book": {
-            "existing": "",
+        "Fenric Langdale's spellbook": {
+            "existing": "Fenric Langdale's early-stage spellbook, its teleport pages marked with hundreds of tally marks.",
             "entityType": "ITEM",
             "notes": [
-                "Early-stage wizard spell book of about twelve spells, found among alchemical tomes in the stronghold library.",
-                "Teleport section has extensive casting notes and around 400-500 tally marks.",
-                "Walker left it behind."
+                "About twelve spells of varying level: shield, misty step, counterspell, fireball, dimension door, and teleport, among others.",
+                "The teleport page is heavily scribbled with roughly 400 to 500 tally marks in groups of five.",
+                "Found among the enchanting and alchemical tomes on the tower's first floor; Walker left it there."
             ],
             "titles": [],
             "personality": [],
@@ -64,40 +75,23 @@
             "openQuestions": []
         },
         "Fenric Langdale's atlas": {
-            "existing": "",
+            "existing": "An atlas of the Langdale region that grants advantage on searches there.",
             "entityType": "ITEM",
             "notes": [
-                "Atlas of the Langdale region, taken by Walker.",
                 "Has several pages on Rita and its surroundings, paths north toward Lake Vogar, and many small flagged areas in the Trigash Forest.",
-                "Gives an advantage when searching the Langdale region."
+                "Has no treasure markings.",
+                "Taken by Walker."
             ],
             "titles": [],
             "personality": [],
             "quotesThemes": [],
-            "openQuestions": [
-                "What are the flagged areas in the Trigash Forest?"
-            ]
+            "openQuestions": []
         },
         "Helm of Brilliance": {
-            "existing": "",
+            "existing": "A rare magical helm that Walker hopes to have his own helmet transformed into.",
             "entityType": "ITEM",
             "notes": [
-                "Magic item Sylan mentioned; Walker found no information on it in the library."
-            ],
-            "titles": [],
-            "personality": [],
-            "quotesThemes": [],
-            "openQuestions": [
-                "What is the Helm of Brilliance?"
-            ]
-        },
-        "Langdale Stronghold": {
-            "existing": "Party's central stronghold and home base",
-            "entityType": "Location",
-            "notes": [
-                "Its library uses a Dewey Decimal-style system and holds enchanting primers, an artificer alchemical guide, divine item tales, and Fenric Langdale's works.",
-                "Fenric Langdale is tied to the first half of the stronghold.",
-                "No teleport area has been noticed in the castle."
+                "Walker learned of it from Sylan; no information on it exists in the stronghold library."
             ],
             "titles": [],
             "personality": [],
@@ -105,44 +99,24 @@
             "openQuestions": []
         },
         "Walker": {
-            "existing": "Half-elf dragon rider and fighter",
+            "existing": "Half-elf dragon rider and fighter bonded to Glimmen.",
             "entityType": "PLAYER",
             "notes": [
-                "Background is Outlander.",
-                "Took Fenric Langdale's atlas and studied it before bed."
+                "Researched magic-item crafting and the Helm of Brilliance in the stronghold library.",
+                "Found Fenric Langdale's spellbook and took his atlas.",
+                "Has the Outlander background."
             ],
             "titles": [],
             "personality": [],
             "quotesThemes": [],
             "openQuestions": []
         },
-        "Rita": {
-            "existing": "",
+        "Langdale Stronghold": {
+            "existing": "Party's central stronghold and home base",
             "entityType": "Location",
             "notes": [
-                "Location in the Langdale region with several pages of notes in Fenric Langdale's atlas."
-            ],
-            "titles": [],
-            "personality": [],
-            "quotesThemes": [],
-            "openQuestions": []
-        },
-        "Lake Vogar": {
-            "existing": "",
-            "entityType": "Location",
-            "notes": [
-                "Lake north of Langdale reached by paths marked in Fenric Langdale's atlas."
-            ],
-            "titles": [],
-            "personality": [],
-            "quotesThemes": [],
-            "openQuestions": []
-        },
-        "Trigash Forest": {
-            "existing": "Forest outskirts with a beacon and spirits",
-            "entityType": "Location",
-            "notes": [
-                "Many small areas are flagged in it in Fenric Langdale's atlas."
+                "The tower's first floor is a wall-to-wall library with a central desk holding troop token markers and maps; a study occupies the upper part.",
+                "The library holds beginner enchanting books, an alchemical artificer guide, and tales of divine blessed items."
             ],
             "titles": [],
             "personality": [],
@@ -152,66 +126,61 @@
     },
     "misTranscriptions": [
         {
-            "heard": "tri-gast forest",
-            "likely": "Trigash Forest",
-            "notes": "Forest flagged in the atlas"
+            "heard": "claving",
+            "likely": "",
+            "notes": "A person Ciri chats with at the tavern; possibly Flavian, the tavern manager."
         },
         {
-            "heard": "blind knight speech",
-            "likely": "Token of blind eye speech",
-            "notes": "Party communication tokens"
+            "heard": "tri-gast forest",
+            "likely": "Trigash Forest",
+            "notes": "Forest flagged in the atlas."
         },
         {
             "heard": "Misty Zap",
             "likely": "Misty Step",
-            "notes": "Spell list"
-        },
-        {
-            "heard": "Frederick",
-            "likely": "Fenric",
-            "notes": "DM corrected himself to Fenric Langdale"
+            "notes": "A spell in Fenric's spellbook."
         },
         {
             "heard": "Bahamet",
             "likely": "Bahamut",
-            "notes": "Good-aligned dragon god"
+            "notes": "A god in the tales of blessed items."
+        },
+        {
+            "heard": "blind knight speech",
+            "likely": "Token of blind eye speech",
+            "notes": "The party's communication tokens."
+        },
+        {
+            "heard": "Frederick",
+            "likely": "Fenric Langdale",
+            "notes": "The DM corrected himself."
         },
         {
             "heard": "B man",
             "likely": "",
-            "notes": "Who Sylan was going to communicate with; possibly Walker or Ben"
-        },
-        {
-            "heard": "Rita",
-            "likely": "",
-            "notes": "Atlas location; name uncertain"
-        },
-        {
-            "heard": "Lake Vogar",
-            "likely": "",
-            "notes": "Possibly related to Volga"
-        },
-        {
-            "heard": "Ms. Langdale",
-            "likely": "Mr. Langdale",
-            "notes": "Refers to Fenric Langdale"
+            "notes": "Someone Sylan planned to communicate with; possibly Ben or Benji."
         }
     ],
     "openQuestions": [
-        "What is a Helm of Brilliance?",
-        "Was Fenric Langdale counting teleport attempts or successes, and where was he teleporting?"
+        "Where was Fenric Langdale teleporting to?"
     ],
     "newTerms": [
         {
             "name": "Alchemical guide to becoming an artificer",
             "notes": [
-                "Beginner tome in the stronghold library; long study could grant artificer levels."
+                "A beginner tome in the stronghold library that could grant artificer levels only after long study."
             ]
         },
         {
-            "name": "Blessed items",
+            "name": "Bahamut",
             "notes": [
-                "Divine route to magic items; tales include items from gods of light like Bahamut and from Feylords."
+                "A light-aligned god featured in the library's tales of divinely blessed items."
+            ]
+        },
+        {
+            "name": "Feylords",
+            "notes": [
+                "Fey rulers who, in the library's stories, have granted blessed items."
             ]
         }
     ]

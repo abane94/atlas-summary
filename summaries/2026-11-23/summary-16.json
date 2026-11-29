@@ -1,106 +1,67 @@
 {
     "plotSections": [
         {
-            "title": "Hobgoblin Unrest After the Emperor's Fall",
+            "title": "Emperor's War Table Documents",
             "bullets": [
-                "An NPC voiced by the DM, apparently Mikkel or another informant-connected ally, shares a secret: hobgoblins are not taking their defeat well and localized uprisings have broken out.",
-                "Elves have taken to the administrative side of things and are also eagerly 'smashing' the old hobgoblins. A truce technically exists but is lax at best, and hobgoblins are generally seen as sympathizers.",
-                "There are no rumors of the Emperor returning. Hobgoblins have no organized military outside their strongholds in the east.",
-                "Attacks are splinter-cell guerrilla strikes by squads of about eight or nine hobgoblins, hitting supply trains, postal services and information lines. Nothing larger than a Centurion's hundred has been seen, and even Centurions have not been seen since the fall.",
-                "Historically hobgoblins massed into formal legions to go on campaign. Sylan concludes that the old pre-Emperor infighting has likely returned, which would make uniting them under one leadership difficult.",
-                "Sylan says he will bear the brunt of this and mentions his brother. The NPC believes Sylan's brother is probably doing fine."
+                "Sylan reviews documents and markers taken from the Emperor's war table in Allenbu: the maps he used, hand-scrawled Goblin notes of next-step moves full of if-then contingencies, none of which anticipated an enemy attacking from below and blowing out the bottom of his keep.",
+                "The troop marker tokens are gold and ebony, with a few silver flag-like markers likely representing Elvish troops; the hobgoblin pieces are chess-like, similar to those Walker found in The Reach.",
+                "Higher-ranking pieces include ones likely representing centurions, plus a single golden eagle marker."
             ]
         },
         {
-            "title": "The Golden Eagle Marker",
+            "title": "The Second Golden Eagle",
             "bullets": [
-                "Sylan suspects there is more to the Emperor's story than the party found, and he raises the golden eagle.",
-                "The NPC examines it. It is a small, old, used-looking gold eagle, which he taps on the table. Walker and Sylan explain that it unlocks a map when placed on a special magic map table.",
-                "The NPC questions how Walker reached that table in The Reach so quickly. Walker says this is the first real direction the party has had in a while."
+                "Walker takes the golden eagle from the Emperor's markers and compares it to the one he found in The Reach: the Reach eagle is older and tarnished but barely used, while the Emperor's eagle is heavily used, scratched, hatched, and worn at the corners.",
+                "Walker recalls that placing the Reach eagle on a map table produced a hologram of the surrounding area, and proposes taking the new eagle to the war table in Nyx (Allenbu) to gain insight.",
+                "Sylan supports the plan as the first real lead in a while, even though it means returning to the Council of Nyx without success; Walker suggests sneaking in, and Sylan says he will bear the brunt of it."
             ]
         },
         {
-            "title": "Secret for a Secret: Moxie Is a Shadowgale",
+            "title": "Hobgoblin Unrest in Nyx",
             "bullets": [
-                "The NPC offers a trade: a secret for a secret. Walker shakes on it and reveals only that he has a 'cool item' that lets him travel to far away lands.",
-                "In return the NPC reveals that Ord's roommate, Moxie, is a young Shadowgale, a fledgling now living in the stronghold basement.",
-                "The NPC claims he found her lost in a field and brought her in, calling it adoption rather than theft. He insists that if Karoka asks, it wasn't him.",
-                "Walker is furious. Shadowgales are the assassins, and one nearly killed him when it burst out of a tauntaun shortly after he grabbed Gloom and Zag. He wants to kill Moxie.",
-                "Sylan wonders why she was alone. The NPC suspects she has no handler yet or didn't make the cut. He says beast folk are strange, possibly due to bad breeding or magic.",
-                "Ord says he didn't lock Moxie up and last saw her in the basement. Gerk refuses to check, calling it Ord's problem. Sylan says he'll deal with it."
+                "The NPC (likely Mikkel, the spymaster) has informants in Nyx and shares news as one of his secrets: hobgoblins are not taking the Emperor's defeat well and have staged localized uprisings.",
+                "The elves have taken to administration and are also violently cracking down on the old hobgoblins; a nominal truce exists but is lax at best, and hobgoblins are widely viewed as sympathizers.",
+                "There are no rumors of the Emperor returning and no organized military outside the eastern strongholds; attacks come from splinter cells of about eight or nine hobgoblins hitting supply trains, postal services, and information lines in guerrilla style, and even centurions have not been seen since the fall.",
+                "Historically hobgoblins massed into formal legions to campaign; Sylan suspects the pre-Emperor infighting has returned, making it hard to unite them, and suspects there is more to the Emperor's story in Allenbu.",
+                "The NPC assures Sylan his brother is probably doing fine."
+            ]
+        },
+        {
+            "title": "Secret for a Secret: Moxie",
+            "bullets": [
+                "The NPC presses Walker on how he travels so quickly to The Reach; Walker shakes on a secret-for-a-secret deal and admits only that he has an item that lets him travel to far-away lands.",
+                "In exchange, the NPC reveals that Ord's roommate, Moxie, is a young fledgling Shadow Gale living in the basement; he admits he 'adopted' her because she was lost.",
+                "Walker is alarmed and wants to kill it, recognizing the Shadow Gale as the assassins who have targeted the party; the NPC thinks she is cute."
             ]
         }
     ],
     "chronologicalEvents": [
-        "The NPC shares informant reports of hobgoblin guerrilla uprisings, elf administration, and no sign of the Emperor returning.",
-        "Sylan theorizes that hobgoblin infighting has resumed.",
-        "Sylan raises the golden eagle, and the NPC examines it while Walker explains the map table.",
-        "The NPC proposes a secret for a secret. Walker vaguely reveals his travel item.",
-        "The NPC reveals that Moxie is a fledgling Shadowgale that he took in.",
-        "Walker reacts angrily. The party debates what to do with Moxie in the basement, and Sylan volunteers to deal with it.",
-        "Banter about the NPC's bank account password ensues."
+        "Sylan reviews the Emperor's war table maps, Goblin contingency notes, and troop markers.",
+        "Walker takes the single golden eagle marker and compares it to his Reach eagle, noting the Emperor's is far more worn from use.",
+        "Walker proposes taking the eagle to the war table in Nyx; Sylan agrees it is their first real lead.",
+        "The NPC shares informant intelligence about hobgoblin guerrilla attacks and elven crackdowns in Nyx.",
+        "The NPC proposes a secret for a secret; Walker reveals only that he has a travel item.",
+        "The NPC reveals Moxie is a fledgling Shadow Gale he adopted; Walker reacts with alarm."
     ],
     "entities": {
-        "Moxie": {
-            "existing": "Semi-sentient creature on the stronghold staff who adopted Ord as handler.",
-            "entityType": "NPC",
+        "Golden eagle markers": {
+            "existing": "Hobgoblin legion standards that unlock hologram maps on special war tables.",
+            "entityType": "ITEM",
             "notes": [
-                "Revealed to be a young, fledgling Shadowgale, a type of assassin beast, without blades or pointy bits yet.",
-                "Female, and called Ord's roommate.",
-                "Found lost in a field by the DM-voiced NPC, who brought her to the stronghold basement.",
-                "May have no handler yet or may have failed to make the cut.",
-                "Ord did not lock her up. She was last seen in the basement, and Garrett reportedly ran through yelling about her."
-            ],
-            "titles": [
-                "Fledgling Shadowgale"
-            ],
-            "personality": [
-                "Described as cute."
-            ],
-            "quotesThemes": [],
-            "openQuestions": [
-                "Why was she alone without a handler?",
-                "What will the party do with her?"
-            ]
-        },
-        "Walker": {
-            "existing": "Half-elf dragon rider and fighter.",
-            "entityType": "PLAYER",
-            "notes": [
-                "Was nearly killed by a Shadowgale that came out of a tauntaun shortly after he grabbed Gloom and Zag.",
-                "Wants to kill Moxie upon learning she is a Shadowgale.",
-                "Revealed to the NPC only that he has an item that lets him travel to far away lands."
-            ],
-            "titles": [],
-            "personality": [
-                "Cagey about his travel method."
-            ],
-            "quotesThemes": [
-                "\"This is the first time in a while where I feel like there is some direction that we could follow.\""
-            ],
-            "openQuestions": []
-        },
-        "Sylan": {
-            "existing": "Half-elf rogue.",
-            "entityType": "PLAYER",
-            "notes": [
-                "Has a brother in hobgoblin and elf territory, who is reportedly probably doing fine.",
-                "Has past experience with hobgoblins.",
-                "Says he will bear the brunt of the hobgoblin issue.",
-                "Suspects there is more to the Emperor's story.",
-                "Volunteered to deal with Moxie."
+                "A second golden eagle was found among the Emperor's war table markers and taken by Walker.",
+                "The Emperor's eagle is heavily used (scratched, hatched, worn corners), while Walker's Reach eagle is older, tarnished, and little used.",
+                "Walker plans to place it on the war table in Nyx to see what it reveals."
             ],
             "titles": [],
             "personality": [],
             "quotesThemes": [],
             "openQuestions": []
         },
-        "Hunched eagle marker": {
-            "existing": "Hobgoblin legion standard.",
+        "Troop markers": {
+            "existing": "",
             "entityType": "ITEM",
             "notes": [
-                "A small, old, used-looking gold eagle.",
-                "Unlocks a map when placed on a special map table in The Reach."
+                "The Emperor's tokens are gold and ebony; a few silver flag-like ones likely represent Elvish troops; hobgoblin pieces are chess-like, matching those in The Reach; some represent centurions."
             ],
             "titles": [],
             "personality": [],
@@ -108,99 +69,120 @@
             "openQuestions": []
         },
         "Hobgoblins": {
-            "existing": "",
+            "existing": "Once-united legion-fighters now waging scattered guerrilla raids since the Emperor's fall.",
             "entityType": "GROUP",
             "notes": [
-                "Waging localized guerrilla uprisings after the Emperor's fall.",
-                "Squads of eight or nine hit supply trains, postal services and information lines.",
-                "Have no organized military outside their eastern strongholds.",
-                "No Centurions have been seen since the fall.",
-                "Traditionally massed into legions for campaigns, and had infighting before the Emperor."
-            ],
-            "titles": [],
-            "personality": [],
-            "quotesThemes": [],
-            "openQuestions": [
-                "Will anyone unite them again?"
-            ]
-        },
-        "Emperor": {
-            "existing": "",
-            "entityType": "NPC",
-            "notes": [
-                "Fallen hobgoblin Emperor.",
-                "There are no rumors of his return.",
-                "Sylan suspects there is more to his story."
-            ],
-            "titles": [],
-            "personality": [],
-            "quotesThemes": [],
-            "openQuestions": [
-                "Is there more to the Emperor's story?"
-            ]
-        },
-        "Shadowgale": {
-            "existing": "",
-            "entityType": "OTHER",
-            "otherEntityType": "Creature type",
-            "notes": [
-                "Assassin beast folk with swords and pointy bits.",
-                "Normally paired with a handler.",
-                "One once burst from a tauntaun and nearly killed Walker."
+                "Squads of eight or nine strike supply trains, postal services, and information lines; no organized military outside eastern strongholds.",
+                "No centurions seen since the fall and no rumors of the Emperor returning.",
+                "Traditionally massed into legions for campaigns; Sylan suspects old infighting has returned.",
+                "Treated as sympathizers under a lax truce while elves crack down on them."
             ],
             "titles": [],
             "personality": [],
             "quotesThemes": [],
             "openQuestions": []
         },
-        "Karoka": {
-            "existing": "",
+        "Moxie": {
+            "existing": "A semi-sentient amphibious beaverine who joined the stronghold staff and adopted Ord as its handler.",
             "entityType": "NPC",
             "notes": [
-                "Someone the NPC does not want told that he took Moxie, possibly Moxie's original owner.",
-                "Sylan doesn't want to talk to Karoka."
+                "Revealed to be a young fledgling Shadow Gale living in the stronghold basement.",
+                "The NPC who brought her in says she was lost and he 'adopted' her.",
+                "Walker wants to kill her on learning this."
+            ],
+            "titles": [
+                "Fledgling Shadow Gale"
+            ],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Mikkel": {
+            "existing": "Spymaster crew member often left behind when the party departs",
+            "entityType": "NPC",
+            "notes": [
+                "Likely the NPC in this scene: has informants in Nyx and plans to touch base with them.",
+                "Trades a secret for a secret with Walker and reveals he brought Moxie in."
+            ],
+            "titles": [],
+            "personality": [
+                "Curious and probing about how Walker travels so quickly."
+            ],
+            "quotesThemes": [
+                "Secret for a secret."
+            ],
+            "openQuestions": [
+                "How does Walker travel to The Reach so quickly?"
+            ]
+        },
+        "Walker": {
+            "existing": "Half-elf dragon rider and fighter bonded to Glimmen.",
+            "entityType": "PLAYER",
+            "notes": [
+                "Admits to having an item that lets him travel to far-away lands, without naming it.",
+                "Drives the plan to take the golden eagle to the war table in Nyx."
+            ],
+            "titles": [],
+            "personality": [
+                "Hostile toward anything tied to the Shadow Gale."
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Sylan": {
+            "existing": "Half-elf rogue and Gilbrick Gatekeeper.",
+            "entityType": "PLAYER",
+            "notes": [
+                "Has a brother in Nyx, reportedly doing fine.",
+                "Has past experience with hobgoblins; suspects there is more to the Emperor's story in Allenbu."
             ],
             "titles": [],
             "personality": [],
             "quotesThemes": [],
-            "openQuestions": [
-                "Who is Karoka?"
-            ]
+            "openQuestions": []
         },
-        "Mikkel": {
-            "existing": "Spymaster crew member.",
-            "entityType": "NPC",
+        "Shadow Gale": {
+            "existing": "Elite assassin group led by Kuroka.",
+            "entityType": "GROUP",
             "notes": [
-                "Likely the NPC sharing informant secrets.",
-                "Joked that his bank password is 'my large bronze tail forever', ending in 6969.",
-                "Possibly a white dragonborn with tanned or painted scales, with the last name Bronze Tan."
+                "Moxie is described as a fledgling Shadow Gale."
             ],
             "titles": [],
-            "personality": [
-                "Trades secrets.",
-                "Playful."
-            ],
-            "quotesThemes": [
-                "Secret for a secret"
-            ],
+            "personality": [],
+            "quotesThemes": [],
             "openQuestions": []
         }
     },
     "misTranscriptions": [
         {
-            "heard": "young lane Shadowgale",
-            "likely": "young Shadowgale",
+            "heard": "Allen Boo",
+            "likely": "Allenbu",
+            "notes": "Walker naming the destination"
+        },
+        {
+            "heard": "Alibu",
+            "likely": "Allenbu",
+            "notes": "Sylan on the Emperor's story"
+        },
+        {
+            "heard": "next",
+            "likely": "Nyx",
+            "notes": "Walker: easier to get to Nyx than The Reach"
+        },
+        {
+            "heard": "Nyx's",
+            "likely": "Nyx",
             "notes": ""
         },
         {
-            "heard": "shall gale",
-            "likely": "Shadowgale",
-            "notes": ""
+            "heard": "Mick Gar",
+            "likely": "Midgar",
+            "notes": "Walker describing the second eagle's origin; uncertain"
         },
         {
-            "heard": "shadow girls",
-            "likely": "Shadowgales",
-            "notes": ""
+            "heard": "Panchy",
+            "likely": "Ponchi",
+            "notes": "Walker guessing who the Shadow Gale is"
         },
         {
             "heard": "Marksy",
@@ -208,85 +190,45 @@
             "notes": ""
         },
         {
-            "heard": "Maxi",
-            "likely": "Moxie",
+            "heard": "shall gale",
+            "likely": "Shadow Gale",
             "notes": ""
         },
         {
-            "heard": "Panchy",
-            "likely": "Ponchi",
-            "notes": "May refer to the stronghold guard."
+            "heard": "shadow girls",
+            "likely": "Shadow Gale",
+            "notes": ""
         },
         {
-            "heard": "Garoka",
-            "likely": "Karoka",
-            "notes": "Unknown NPC name."
+            "heard": "Paul's roommate",
+            "likely": "Ord's roommate",
+            "notes": "Referring to Moxie"
         },
         {
-            "heard": "Gloom and Zag",
-            "likely": "",
-            "notes": "Unknown name."
-        },
-        {
-            "heard": "Alibu",
-            "likely": "",
-            "notes": "Place tied to the Emperor's story."
+            "heard": "young lane Shadowgale",
+            "likely": "young fledgling Shadow Gale",
+            "notes": ""
         },
         {
             "heard": "true song",
             "likely": "truce",
-            "notes": ""
+            "notes": "Elf-hobgoblin truce"
         },
         {
             "heard": "walks",
             "likely": "elves",
-            "notes": ""
-        },
-        {
-            "heard": "the rage",
-            "likely": "The Reach",
-            "notes": ""
-        },
-        {
-            "heard": "Aud",
-            "likely": "Ord",
-            "notes": ""
-        },
-        {
-            "heard": "Mikel",
-            "likely": "Mikkel",
-            "notes": ""
-        },
-        {
-            "heard": "Bronze Tan",
-            "likely": "",
-            "notes": "Possible surname of the NPC, also heard as 'Warren'."
+            "notes": "Elves running amok in Nyx"
         }
     ],
     "openQuestions": [
-        "How did Walker reach the map table in The Reach so quickly?",
-        "What should be done with Moxie?",
-        "Is there more to the Emperor's story?"
+        "What will the Emperor's golden eagle reveal on the war table in Nyx?",
+        "Is there more to the Emperor's story in Allenbu?"
     ],
     "newTerms": [
         {
-            "name": "Shadowgale",
-            "notes": [
-                "Assassin beast creature.",
-                "Moxie is a fledgling Shadowgale."
-            ]
-        },
-        {
             "name": "Centurion",
             "notes": [
-                "Hobgoblin commander of 100.",
-                "None have been seen since the fall."
-            ]
-        },
-        {
-            "name": "Beast folk",
-            "notes": [
-                "Beastlings, whose strangeness is attributed to breeding or magic."
+                "Hobgoblin officer commanding about one hundred; none seen since the Emperor's fall."
             ]
         }
     ]

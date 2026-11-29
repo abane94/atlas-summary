@@ -92,7 +92,18 @@ npm start -- status
 
 Website markdown (`vault/**/*.md`) is **not** part of the local pipeline. Preview it with `npm run markdown` if you want; CI still generates it on push to `main`.
 
+## Benchmarking prompt changes
+
+`npm run bench` scores one version of a session's `merged.json` against a reviewed answer key (one AI call), saves the result, and compares saved results for free. See [bench/README.md](bench/README.md).
+
+```bash
+npm run bench -- score summaries/2026-11-23 --label v4-my-change
+npm run bench -- compare bench/results/2026-11-23
+```
+
 ## Environment variables
+
+Pipeline settings (currently `CHUNK_SIZE`) live in one registry, [lib/config.ts](lib/config.ts). Each can be set in the shell, in `.env`, or for one run with `--set NAME=value` (which wins). `npm start -- config` lists them with their current values and sources.
 
 | Variable | Default | Description |
 |----------|---------|-------------|
@@ -102,3 +113,5 @@ Website markdown (`vault/**/*.md`) is **not** part of the local pipeline. Previe
 | `CLAUDE_MODEL` | `claude-opus-5-5` (API) / CLI default | Default model for the `claude` and `claude-cli` backends. |
 | `CLAUDE_CLI_PATH` | `claude` | Executable for the `claude-cli` backend. |
 | `AI_LOG_DIR` | `.ai-log/` | Where the last run's prompt log goes. |
+| `CHUNK_SIZE` | `100` | Max transcript messages per summarize chunk. Chunks are evened out (1938 messages at 100 → 20 chunks of ~97). At or above the message count the session is one chunk and merge writes `merged.json` without AI. Recorded per session in `summaries/<date>/chunks.json`; summaries made at another size count as complete until you rerun with `--force`. |
+| `AI_USAGE` | off | `1` to print per-phase token totals at the end of the run (same as `--usage`). The CLI always tracks usage: `phase` and `usage` in each call's `meta.json`, token counts in `index.log`, and the chunk calls' totals (context, output, thinking, max ctx, cost, call time) under `usage` in `summaries/<date>/chunks.json`. Cost is shown only for `claude-cli` (Claude Code reports list-price cost); the API and Cursor give tokens only, or nothing if the backend reports no usage. |

@@ -2,6 +2,9 @@ import fs from "node:fs";
 import { fileURLToPath } from "node:url";
 import { withAiPool as withAiPoolUnlogged, type AiPool } from "../lib/ai.js";
 import { startPromptLog } from "../lib/ai/prompt-log.js";
+import { aiBackend } from "../lib/ai.js";
+import { formatUsageSummary, startUsageTracking, usageRequested, withUsagePhase } from "../lib/ai/usage.js";
+import { applySettingOverride, formatSettings, settingsSummaryLine } from "../lib/config.ts";
 
 /**
  * Every command that runs AI goes through here: the first call empties the
@@ -15,6 +18,8 @@ import {
   DATE_RE,
   PIPELINE_STEPS,
   PROCESS_STEPS,
+  chunkPlan,
+  chunkSizeMismatch,
   chunksNeedWork,
   formatSessionStatus,
   generateChunks,
@@ -23,6 +28,7 @@ import {
   latestTranscriptDate,
   listDatedFolders,
   mergeNeedsWork,
+  readChunkMeta,
   type PipelineStep,
 } from "../lib/summarize.ts";
 import { findDuplicateEntities, formatDedupReport, previewEntityTable, runInteractiveDedup } from "../lib/dedup-entities.ts";
@@ -60,6 +66,7 @@ Usage:
   npm start -- dedup                Find likely duplicate vault entities (not part of process)
   npm start -- dedup --interactive  Confirm duplicates, then AI-merge approved groups
   npm start -- tags                 Assign closed-catalog tags to existing vault entities
+  npm start -- config               Show every setting, its value, and where it came from
 
 Options:
   --force            Redo selected steps even if output already exists
@@ -70,10 +77,15 @@ Options:
   --with-vault       Include vault after merge (off by default)
   --dry-run          Print what would run, without calling the AI
   --interactive      For dedup: review each group and merge approved ones
+  --set NAME=value   Override a setting for this run (repeatable), e.g. --set CHUNK_SIZE=300.
+                     Settings also come from env vars / .env; see "npm start -- config"
+  --usage            Print per-phase token usage at the end (same as AI_USAGE=1).
+                     Usage is always tracked: per call in .ai-log/, chunks in chunks.json
   --help, -h         Show this help
 
 Examples:
   npm start -- 2026-08-17 --dry-run
+  npm start -- 2026-11-23 --force --set CHUNK_SIZE=2000 --usage
   npm start -- 2026-08-17 --only merge
   npm start -- 2026-08-17 --with-vault
   npm start -- vault 2026-08-17
@@ -93,6 +105,7 @@ interface ParsedArgs {
   dryRun: boolean;
   withVault: boolean;
   interactive: boolean;
+  usage: boolean;
   command: string;
   date?: string;
   from?: PipelineStep;
@@ -130,6 +143,16 @@ function parseArgs(argv: string[]): ParsedArgs {
       flags.add("interactive");
     } else if (arg === "--with-vault") {
       flags.add("with-vault");
+    } else if (arg === "--usage") {
+      flags.add("usage");
+    } else if (arg === "--set") {
+      const value = argv[++i];
+      if (!value || value.startsWith("-")) {
+        throw new Error("--set requires NAME=value");
+      }
+      applySettingOverride(value);
+    } else if (arg.startsWith("--set=")) {
+      applySettingOverride(arg.slice("--set=".length));
     } else if (arg === "--from" || arg === "--only") {
       const value = argv[++i];
       if (!value || value.startsWith("-")) {
@@ -151,6 +174,7 @@ function parseArgs(argv: string[]): ParsedArgs {
     "dedup",
     "tags",
     "status",
+    "config",
     "help",
   ]);
 
@@ -189,6 +213,7 @@ function parseArgs(argv: string[]): ParsedArgs {
     dryRun: flags.has("dry-run"),
     withVault: flags.has("with-vault"),
     interactive: flags.has("interactive"),
+    usage: flags.has("usage"),
     command,
     date,
     from,
@@ -262,7 +287,24 @@ async function printStatus(date?: string): Promise<void> {
   }
 }
 
-async function describeStep(step: PipelineStep, date: string, force = false): Promise<string> {
+async function describeStep(
+  step: PipelineStep,
+  date: string,
+  force = false,
+  chunksRunFirst = false,
+): Promise<string> {
+  if (step === "chunks") {
+    const plan = chunkPlan(date);
+    if (!plan) return step;
+    return `${step} (CHUNK_SIZE=${plan.chunkSize}: ${plan.messageCount} messages → ${plan.chunkCount} chunk${plan.chunkCount === 1 ? "" : "s"})`;
+  }
+  if (step === "merge") {
+    // When chunks run first in this command, the new plan decides the count.
+    const count = chunksRunFirst
+      ? chunkPlan(date)?.chunkCount
+      : (readChunkMeta(date)?.chunkCount ?? chunkPlan(date)?.chunkCount);
+    return count === 1 ? `${step} (1 chunk: no AI)` : step;
+  }
   if (step === "vault") {
     if (force) {
       const preview = await getVaultForcePreview(date);
@@ -294,7 +336,11 @@ async function runSelectedSteps(
     if (await stepNeedsWork(step, date, force)) {
       needed.push(step);
     } else {
-      console.log(`[${step}] already complete, skipping`);
+      const mismatch = step === "chunks" ? chunkSizeMismatch(date) : null;
+      const madeWith = mismatch
+        ? ` (made with ${mismatch.was === "legacy" ? "the legacy chunker" : `CHUNK_SIZE=${mismatch.was}`}, now ${mismatch.now}; --force to regenerate)`
+        : "";
+      console.log(`[${step}] already complete, skipping${madeWith}`);
     }
   }
 
@@ -305,16 +351,18 @@ async function runSelectedSteps(
 
   const described: string[] = [];
   for (const step of needed) {
-    described.push(await describeStep(step, date, force));
+    described.push(await describeStep(step, date, force, needed.includes("chunks")));
   }
   console.log(`${dryRun ? "Would run" : "Running"}: ${described.join(" → ")}`);
   if (dryRun) return;
 
   await withAiPool(async (pool) => {
     for (const step of needed) {
-      if (step === "chunks") await generateChunks(pool, date, { force });
-      else if (step === "merge") await generateMerged(pool, date, { force });
-      else await generateVaultData(pool, "summaries", "vault-data", { date, force });
+      await withUsagePhase(step, async () => {
+        if (step === "chunks") await generateChunks(pool, date, { force });
+        else if (step === "merge") await generateMerged(pool, date, { force });
+        else await generateVaultData(pool, "summaries", "vault-data", { date, force });
+      });
     }
   });
 }
@@ -330,10 +378,19 @@ async function main(): Promise<void> {
     return;
   }
 
+  startUsageTracking();
+  if (args.usage) process.env.AI_USAGE = "1";
+
   if (args.help) {
     console.log(HELP);
     console.log("");
     await printStatus();
+    return;
+  }
+
+  if (args.command === "config") {
+    console.log("Settings (--set NAME=value > env / .env > default):");
+    console.log(formatSettings());
     return;
   }
 
@@ -348,7 +405,7 @@ async function main(): Promise<void> {
       throw new Error("dedup does not take a session date");
     }
     if (args.interactive) {
-      await runInteractiveDedup({ dryRun: args.dryRun });
+      await withUsagePhase("dedup", () => runInteractiveDedup({ dryRun: args.dryRun }));
       return;
     }
     if (args.dryRun) {
@@ -356,7 +413,9 @@ async function main(): Promise<void> {
       return;
     }
     await withAiPool(async (pool) => {
-      const result = await pool.run((ai) => findDuplicateEntities(ai));
+      const result = await withUsagePhase("dedup", () =>
+        pool.run((ai) => findDuplicateEntities(ai)),
+      );
       console.log(formatDedupReport(result));
     });
     return;
@@ -371,7 +430,9 @@ async function main(): Promise<void> {
       return;
     }
     await withAiPool(async (pool) => {
-      const result = await pool.run((ai) => backfillEntityTags(ai));
+      const result = await withUsagePhase("tags", () =>
+        pool.run((ai) => backfillEntityTags(ai)),
+      );
       console.log(formatTagsBackfillReport(result));
     });
     return;
@@ -399,7 +460,9 @@ async function main(): Promise<void> {
     console.log(`Vault work needed for: ${needed.join(", ")}`);
     if (args.dryRun) return;
     await withAiPool(async (pool) => {
-      await generateVaultData(pool, "summaries", "vault-data", {});
+      await withUsagePhase("vault", () =>
+        generateVaultData(pool, "summaries", "vault-data", {}),
+      );
     });
     return;
   }
@@ -446,4 +509,19 @@ try {
 } catch (error) {
   printError(error);
   process.exitCode = 1;
+} finally {
+  printUsage();
+}
+
+/** Per-phase token totals, when AI_USAGE / --usage is on and any AI call ran. */
+function printUsage(): void {
+  if (!usageRequested()) return;
+  const table = formatUsageSummary();
+  if (!table) return;
+  const backend = aiBackend();
+  const model = backend === "cursor" ? "" : `  model=${process.env.CLAUDE_MODEL || "(backend default)"}`;
+  console.log(
+    `\nAI usage (context = all input tokens read; call time = summed per call; wall = elapsed)` +
+      `\nSettings: ${settingsSummaryLine()}  (* = not default)  backend=${backend}${model}\n${table}`,
+  );
 }

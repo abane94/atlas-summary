@@ -1,0 +1,261 @@
+{
+    "plotSections": [
+        {
+            "title": "Trading Secrets with Mikkel",
+            "bullets": [
+                "Mikkel, now styling himself Lord of Secrets, offers to trade secrets with the party and demands a big secret in return for a big one.",
+                "Mikkel mentions rebellions in Nyx, which orcs are currently crushing.",
+                "Ord offers the secret that Mahali is actually a god; Mikkel says it was unconfirmed but the party whispers loudly.",
+                "Mikkel asks about the keystones handed to the party at the mountain gatehouse and confirms each party member was entrusted with one."
+            ]
+        },
+        {
+            "title": "Vemir, Carlkin's Hidden Roommate",
+            "bullets": [
+                "Mikkel reveals Carlkin's other 'roommate' is Vemir, a one-eyed, tentacled creature with two arms, possibly a tentacled Northic, who came out of Nyx alive when the party did.",
+                "Vemir lives in an underwater cave just off the shoreline near Carlkin's lighthouse, stays in during the day and comes out at night; local children go to see the 'monster in the cave' and are frightened, though not intentionally.",
+                "Mikkel hints Vemir once held or owned a keystone but handled it poorly ('kinda tripped, fell'); Sylan connects this to Plymouth Gawater and Mikkel agrees.",
+                "Mikkel says Carlkin thinks Vemir is a secret, but Mikkel, his birds, and likely Glimmen have known for a while; Vemir is lonely and Mikkel suggests Gerk visit him.",
+                "Sylan recalls Vemir had information about the party."
+            ]
+        },
+        {
+            "title": "Glimmen's Price Gouging",
+            "bullets": [
+                "Mikkel is not mad at the copper dragon (Hanzuni) but is angry that Glimmen jacks up prices among his bird informants in New Navel whenever she is around, citing her hoard.",
+                "Sylan says Glimmen has been rebellious lately; the matter is deferred to a later discussion with Walker."
+            ]
+        },
+        {
+            "title": "Recap and Next Steps",
+            "bullets": [
+                "Recap: the party talked with Mikkel, researched Fenric Langdale, spoke with another follower of the Raven Queen, and revisited the Emperor's war table, finding a golden eagle marker similar to but more worn than Walker's.",
+                "The party has a direction and may set sail after talking to Vemir.",
+                "Walker declares his goal of becoming a god, claiming a growing following as the best shot in the West."
+            ]
+        }
+    ],
+    "chronologicalEvents": [
+        "Mikkel reports rebellions in Nyx being crushed by orcs.",
+        "Mikkel, Lord of Secrets, demands a big secret in exchange for a big one.",
+        "Ord reveals Mahali is a god.",
+        "Mikkel confirms each party member holds one keystone and hints another person once had one.",
+        "Mikkel reveals Vemir lives in an underwater cave near Carlkin's lighthouse, having emerged from Nyx with the party.",
+        "Mikkel links Vemir's keystone mishap to Plymouth Gawater.",
+        "Mikkel complains Glimmen price-gouges his bird informants; issue deferred.",
+        "DM recaps the session; party plans to talk to Vemir and then set sail.",
+        "Walker announces his ambition to become a god."
+    ],
+    "entities": {
+        "Mikkel": {
+            "existing": "Spymaster crew member often left behind when the party departs",
+            "entityType": "NPC",
+            "notes": [
+                "Trades secrets for secrets.",
+                "Knows of rebellions in Nyx.",
+                "Uses birds as informants in New Navel.",
+                "Has occasional chats with Vemir.",
+                "Annoyed that Glimmen makes his informants charge double when she is around."
+            ],
+            "titles": [
+                "Lord of Secrets"
+            ],
+            "personality": [
+                "Self-promoting, transactional, dislikes unfair play"
+            ],
+            "quotesThemes": [
+                "\"My job title is Lord of Secrets.\"",
+                "\"Give old Mikkel a juicy secret, he gives you a juicy secret.\""
+            ],
+            "openQuestions": []
+        },
+        "Vemir": {
+            "existing": "A tentacled one-eyed creature from Nyx who lives near Carlkin's lighthouse and has information for the party.",
+            "entityType": "NPC",
+            "notes": [
+                "One eye, many tentacles, two arms; possibly a tentacled Northic.",
+                "Emerged alive from Nyx when the party did.",
+                "Lives in an underwater cave off the shoreline near Carlkin's lighthouse; out mostly at night.",
+                "Unintentionally frightens local children who come to see the cave monster.",
+                "Lonely; considered Carlkin's other 'roommate'.",
+                "Hinted to have once owned a keystone and mishandled it, connected to Plymouth Gawater."
+            ],
+            "titles": [],
+            "personality": [
+                "Lonely, reclusive"
+            ],
+            "quotesThemes": [],
+            "openQuestions": [
+                "What was Vemir's connection to a keystone and Plymouth Gawater?"
+            ]
+        },
+        "Glimmen": {
+            "existing": "Walker's mind-linked dragon companion",
+            "entityType": "NPC",
+            "notes": [
+                "Drives up prices among Mikkel's bird informants in New Navel, citing her hoard.",
+                "Described by Sylan as rebellious lately.",
+                "Likely knows about Vemir."
+            ],
+            "titles": [],
+            "personality": [
+                "Greedy, rebellious"
+            ],
+            "quotesThemes": [],
+            "openQuestions": [
+                "What has Glimmen been up to in New Navel?"
+            ]
+        },
+        "Mahali": {
+            "existing": "Elder god serving as the party's chef",
+            "entityType": "NPC",
+            "notes": [
+                "Ord shared with Mikkel that Mahali is a god; Mikkel had suspected but not confirmed it."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Walker": {
+            "existing": "Half-elf dragon rider and fighter bonded to Glimmen",
+            "entityType": "PLAYER",
+            "notes": [
+                "Declares a goal of becoming a god, claiming a growing following as the best shot in the West; says he has talked to Vecna and Mahali."
+            ],
+            "titles": [],
+            "personality": [
+                "Ambitious"
+            ],
+            "quotesThemes": [
+                "\"I'm gonna become a god.\""
+            ],
+            "openQuestions": []
+        },
+        "Nyx": {
+            "existing": "Region possibly holding hobgoblins",
+            "entityType": "Location",
+            "notes": [
+                "Rebellions are ongoing in Nyx, being crushed by orcs."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        }
+    },
+    "misTranscriptions": [
+        {
+            "heard": "McKell",
+            "likely": "Mikkel",
+            "notes": "Mikkel speaking of himself"
+        },
+        {
+            "heard": "Mikela",
+            "likely": "Mikkel",
+            "notes": ""
+        },
+        {
+            "heard": "Mikhail",
+            "likely": "Mikkel",
+            "notes": ""
+        },
+        {
+            "heard": "Mikel",
+            "likely": "Mikkel",
+            "notes": ""
+        },
+        {
+            "heard": "Kelly",
+            "likely": "Mikkel",
+            "notes": ""
+        },
+        {
+            "heard": "Dollhurst",
+            "likely": "Dullhurst",
+            "notes": ""
+        },
+        {
+            "heard": "dollars",
+            "likely": "Dullhurst",
+            "notes": ""
+        },
+        {
+            "heard": "Karlkin",
+            "likely": "Carlkin",
+            "notes": ""
+        },
+        {
+            "heard": "Kalkin",
+            "likely": "Carlkin",
+            "notes": ""
+        },
+        {
+            "heard": "Karhoken",
+            "likely": "Carlkin",
+            "notes": ""
+        },
+        {
+            "heard": "Girka",
+            "likely": "Gerk",
+            "notes": ""
+        },
+        {
+            "heard": "Mamir",
+            "likely": "Vemir",
+            "notes": ""
+        },
+        {
+            "heard": "Knicks",
+            "likely": "Nyx",
+            "notes": ""
+        },
+        {
+            "heard": "glimming",
+            "likely": "Glimmen",
+            "notes": ""
+        },
+        {
+            "heard": "Clemens",
+            "likely": "Glimmen",
+            "notes": ""
+        },
+        {
+            "heard": "new novelle",
+            "likely": "New Navel",
+            "notes": ""
+        },
+        {
+            "heard": "Aud",
+            "likely": "Ord",
+            "notes": ""
+        },
+        {
+            "heard": "Northic",
+            "likely": "",
+            "notes": "Creature type for Vemir; possibly 'nothic'"
+        },
+        {
+            "heard": "Sarin",
+            "likely": "",
+            "notes": "Possibly the keeper who handed over the keystones"
+        },
+        {
+            "heard": "Holmaster",
+            "likely": "spymaster",
+            "notes": "Mikkel's prior title"
+        }
+    ],
+    "openQuestions": [
+        "What secret does Mikkel give in exchange?",
+        "What information does Vemir have for the party?"
+    ],
+    "newTerms": [
+        {
+            "name": "Lord of Secrets",
+            "notes": [
+                "Mikkel's self-given title, upgraded from spymaster."
+            ]
+        }
+    ]
+}

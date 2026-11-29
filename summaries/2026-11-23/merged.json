@@ -3,590 +3,584 @@
     {
       "title": "After Dinner at Langdale Stronghold",
       "bullets": [
-        "After dinner with Mahali, the party splits up for downtime at the stronghold.",
-        "Dana (player absent) panics after the dinner interactions, says she must study in her tower, and leaves the others to talk.",
-        "Sylan goes to his room and prayer area to commune with the Raven Queen right away, wanting to question Grixto's soul fragment before it slips into the afterlife (Everfalls).",
-        "Walker, upset that his helmet is 'less cool now', decides to make a new one. He goes to research the Helm of Brilliance in the stronghold library beneath Sylan's bedroom after Sylan mentions a book there on how to make one. Araden gave Walker the idea.",
-        "Ciri heads to the tavern she helps run to talk with Flavian.",
-        "Gerk stays at the table eating leftovers and chewing on the mahogany table.",
-        "Ord avoids the basement bunk room because Moxie is there and seems to be hunting something. The DM hints that Ord may not be her target."
+        "After a meal with Mahali, Dana, still visibly panicked by recent revelations, excused herself to study in her tower, leaving the rest of the party to talk.",
+        "Sylan theorized that Walker's helm was Grixto's first phylactery, spent when the party first killed him, and that each spent phylactery leaves a little of Grixto behind. This fits Grixto always keeping his phylactery among his personal possessions. The second phylactery is hard to identify because Grixto exploded that time.",
+        "Gerk asked why Grixto would not simply reform in the same location. The party admitted they do not understand how phylacteries work and suspect liches keep that knowledge secret. Sylan described a phylactery as a vessel that contains the soul and tethers it to the mortal world.",
+        "Sylan resolved to commune with the Raven Queen that night, before Grixto can slip into the afterlife or Everfalls, and to question him. He thinks the Raven Queen would likely allow Grixto to go there anyway.",
+        "Walker, saddened that his helmet is less impressive now, plans to make a new helmet and credits Araden with the idea. He asked whether the stronghold has a library. One exists beneath Sylan's bedroom, though Sylan has never looked through it. Sylan said he had seen a book there on making a Helm of Brilliance and invited Walker to look. Walker noted he will need more gems.",
+        "Ciri headed to the tavern to check in with Flavian and help run it. Gerk stayed at the table eating whatever was left and jokingly chewed on the mahogany table.",
+        "Ord avoids the basement bunk room he shares with Ponchi because Moxie is there and seems to be hunting something, though it was hinted that Ord may be wrong to assume he is her target. Gerk suggested Ord make his own room, and Ciri suggested a tavern room.",
+        "Ord checked Torix's room and found a crab-like figure in the corner reading a book. He loudly remarked that Sylan's room, with the library below it, is bigger than everyone else's. Tower C2 in the keep is an unclaimed, empty tower.",
+        "Ord decided not to fully leave the bunk room, saying its occupant has been good to him. He quietly moved his important and valuable belongings out so Moxie cannot ruin them, and took a blanket and pillow up to C2 to use as a daybed for naps."
       ]
     },
     {
-      "title": "Stronghold Rooms",
+      "title": "Sylan Communes with the Raven Queen",
       "bullets": [
-        "Ord studies the keep map and notes that Sylan's room is much larger than everyone else's. Sylan also has the library below it and a Raven Queen shrine closet.",
-        "Tower room C2 is unclaimed. Ord does not formally move in but takes a blanket and pillow there to use as a day bed and nap spot.",
-        "Ord moves his valuables chest to C2 so Moxie won't ruin or eat its contents. He keeps his bunk in the basement bunk room with Padi and says his 'drama free space' isn't working out."
-      ]
-    },
-    {
-      "title": "Grixto's Phylactery Theory",
-      "bullets": [
-        "Sylan recalls that a phylactery is a vessel that contains the soul and tethers it to the mortal world.",
-        "Sylan theorizes that Grixto's helmet was his phylactery the first time the party killed him, and that it was spent then.",
-        "Under this theory, each spent phylactery leaves a little of Grixto behind. This would fit his habit of keeping his phylactery among his possessions.",
-        "Grixto exploded the second time he died, so the party cannot tell what his vessel was then.",
-        "Gerk asks why Grixto wouldn't simply revive in the same location. Nobody knows how phylacteries work, and Sylan suggests liches deliberately keep that knowledge secret."
-      ]
-    },
-    {
-      "title": "Sylan Communes with the Raven Queen's Realm",
-      "bullets": [
-        "Sylan lights incense, sets out raven feathers, and enters his sword, which he believes is his only way to reach the Raven Queen's realm.",
-        "He arrives on her gray field, which is nearly empty apart from a few distant, colorless souls. The field feels tonally like Gilbrick, though Sylan cannot tell how the two places relate.",
-        "Sylan reaches for Grixto's soul fragment again. It is extremely faint, like grabbing the finger of someone being swept away down a river.",
-        "The raven emissary arrives and takes the form of a hunched, long-nosed man. He asks why Sylan is pulling souls again.",
-        "The emissary explains that the fragment is gone, pulled from the other side. It was only a fragment and not part of a whole.",
-        "Souls can be broken, both on purpose and by accident. Liches commonly play with and take souls.",
-        "Learning that the fragment came from a lich's object, the emissary urges Sylan to kill the lich. He confirms that if Sylan finds a lich's phylactery, he should find and destroy it.",
-        "Sylan realizes the emissary closely resembles the priest who sacrificed himself to open the way in a town in Nyx, though the emissary is more hunched and birdlike.",
-        "The fragment could only be recovered by asking the Raven Queen in a 'great trade'. Sylan could likely have kept the fragment himself but guided it onward instead.",
-        "The emissary examines the fused lantern-staff, which jingles faintly, the only sound in the realm. He says it is not the Queen's work and only makes souls easier to see. Sylan can send souls on without it, as long as he can interact with them.",
-        "When Sylan says he will refrain from pulling souls, the emissary corrects him. Sylan should ask the Raven Queen's permission, which she would grant if a soul is needed for his quest.",
-        "Sylan asks that any further fragment of Grixto be held for questioning. The emissary tells him to ask her himself: 'She listens. She sees.'",
-        "Sylan acknowledges the Raven Queen and leaves the realm, then goes down to check on Walker."
+        "In his prayer area above the library, Sylan lit incense and laid out raven feathers. He then activated his sword and stepped into the gray field of the Raven Queen's realm.",
+        "The field holds a few vague, colorless figures in the distance. It feels tonally the same as Gilbrick, though Sylan can't tell how the two places relate.",
+        "Sylan reached toward the horizon for the soul fragment of Grixto he had pulled from Walker's helm. It was extremely faint, like grabbing the finger of someone being pulled away by a river.",
+        "The raven emissary arrived in the form of a hunched, long-nosed man and asked why Sylan was pulling souls again. Sylan realized the emissary closely resembles the priest in Allenbu who sacrificed himself to open the way, only more hunched and birdlike.",
+        "The emissary said the fragment is gone, pulled from the other side. It was only a fragment, not part of a whole soul.",
+        "He confirmed that souls can be broken, both on purpose and by accident, and that liches commonly play with souls and take them. He urged Sylan to kill the lich.",
+        "Sylan might have collected the fragment himself with his sword but had instead guided it onward. The emissary said Sylan could ask the Raven Queen for it back, but it would require a great trade.",
+        "Sylan showed the emissary the fused lantern-staff, explained that the party uses it to see souls and send them to the Everfalls, and asked whether it is corporeal in this realm and falls under the Raven Queen's purview. It jingled faintly and ominously as the emissary examined it. He said it is not necessarily the Queen's work and only simplifies seeing souls. Sylan can already send souls on without it, but he must be able to interact with them.",
+        "Asked whether he could send a lich's phylactery on its way, the emissary answered yes: find it and kill it.",
+        "When Sylan offered to refrain from pulling souls, the emissary said he only needs to ask the Raven Queen's permission. She would grant it, especially when a soul is needed for his quest.",
+        "Sylan asked that any further fragment of Grixto be held so he could question it. The emissary told him to ask the Raven Queen himself, because she listens and sees. Sylan gave a gesture of acknowledgement and left, then headed downstairs to check whether Walker had found the book."
       ]
     },
     {
       "title": "Mikkel Returns to the Stronghold",
       "bullets": [
-        "As Ord carries his chest across the Great Hall mezzanine, Mikkel walks in carrying a bundle of tiny parchment scrolls full of secrets and a fine bottle of brown liquor sealed with purple wax.",
-        "Mikkel teases Gerk for gnawing on the table instead of asking for food. Gerk says Mahali looked busy and seemed to be having a bad day.",
-        "Mikkel asks Ord about the chest, and Ord deflects with 'interior designing'.",
-        "Mikkel mentions Ord's new, very energetic roommate Moxie ('genetics') and hints that Ord doesn't recognize what she is. Ord declines to have it explained.",
-        "Mikkel rode back with a pig salesman. Gerk is considering taking up animal husbandry.",
-        "Mahali brings Gerk a mop, hot water, and a small keg of ice. Mikkel's joke about needing the mop went over Gerk's head.",
-        "Gerk reasons that Mikkel, as master of secrets, has probably lied to him before. Gerk has always said he doesn't want secrets.",
-        "Mahali offers to tell Gerk one of his own secrets, and Gerk reluctantly agrees in his 'concerned secret keeping voice'. Mahali declines to antagonize him further.",
-        "Mahali keeps ice imported from the mountains in the old root cellar. Iced drinks, especially liquor, are the current fad in Tallinn, though Mahali thinks it just adds a step.",
-        "Mikkel pours drinks for the party and invites them to trade secrets."
+        "While Ord carried his chest of coinage across the Great Hall mezzanine and Gerk ate at the table, Mikkel, the party's spymaster, walked in on the evening breeze. He seemed unusually jovial and carried a bundle of tiny parchment scrolls and a fine bottle of brown liquor sealed with purple wax.",
+        "The party had left Mikkel behind in Dullhurst, and he had ridden back for several days on a pig salesman's cart. He teased them for forgetting him. Ord wondered whether they are becoming Mahali's villain origin story.",
+        "Mikkel teased Gerk for gnawing on the table instead of asking Mahali for food. He then questioned Ord about the chest. Ord deflected by calling it interior design and admitted his 'drama-free space' is not working out.",
+        "Mikkel mentioned Ord's new high-energy bunk-room roommate, a 'her', and attributed her energy to genetics. He asked whether Ord recognizes what she is. Ord said he does not and asked Mikkel to explain.",
+        "Mikkel offered to share the drink and asked for ice. Mahali produced a mop, a bucket of steaming water, and a small keg-like ice bucket. He explained that iced drinks are the biggest fad in Tallinn right now, and that he imports ice from the mountains and stores it in the stronghold's root cellar.",
+        "Mikkel announced that he has been 'playing the secret game' and has parchment rolls of secrets to share. He proposed trading 'a secret for a secret.' Gerk was reluctant to hear secrets because he worries he cannot keep them.",
+        "Ord set his chest in a room and returned to the group."
       ]
     },
     {
-      "title": "Tavern Business and Regional Recovery",
+      "title": "Tavern and Regional News",
       "bullets": [
-        "Ciri reviews tavern records with Flavian and samples the beer. Business is good because the new basement allows more cold food and liquor storage.",
-        "New Navel's population is rising, and a dwarven trading guild associated with Rita is on the rise.",
-        "The post-war region has stabilized. Trade routes are opening and the mountain mines (possibly 'Outlast' or 'Outgrave') are reopening, creating a boom town.",
-        "There have been no monster sightings nearby, though adventurer types pass through looking for jobs.",
-        "Flavian reports that Mikkel visited the tavern often over the last two to three weeks. He chatted with seemingly random citizens, farmers, and tradesmen, and was cordial with Flavian without discussing anything in particular."
+        "Ciri spent the evening at the party's tavern going over business records with Flavian, chatting with patrons, and sampling the beers to check quality.",
+        "Business is good. The new basement expansion allows more cold food and liquor storage.",
+        "The population of New Navel is slowly growing, which is driving trade. A dwarven trading guild based in Rita is also on the rise.",
+        "Some adventurers have passed through looking for work, but there have been no monster sightings nearby.",
+        "The post-war region is stabilizing and trade routes are reopening. The Outlast mines in the mountains are reopening, drawing miners and creating a boom-town situation.",
+        "Flavian reports that Mikkel has visited the tavern many times over the last two to three weeks. He chatted with seemingly random citizens, farmers, and tradesmen, and was cordial to her but discussed nothing in particular."
       ]
     },
     {
-      "title": "Walker's Research in the Study Tower",
+      "title": "Walker's Research and Fenric Langdale's Legacy",
       "bullets": [
-        "The study tower's lower floor is lined wall-to-wall with books, organized by the Dewey Decimal system, around a central desk. The desk holds maps, recent studies, and the troop markers from the Emperor's war table.",
-        "Walker looks for an encyclopedia of magic items, but no comprehensive catalog exists. Nothing on the Helm of Brilliance is found.",
-        "Knowledge of magic items comes either from the notes of gifted arcanists, alchemical enchanters, or runesmiths, or from the divine route of blessed items.",
-        "The library holds beginner guides to minor enchanting of mundane items and an alchemical guide to becoming an artificer, which could grant artificer levels only after long study. Walker jokes about writing a 'for dummies' guide.",
-        "Tale-style tomes recount items blessed by gods of light, including Bahamut, and a few boons granted by Feylords.",
-        "Walker finds an early-stage spellbook belonging to the wizard Fenric Langdale, namesake of the first half of the stronghold's name. It holds about twelve spells, including shield, misty step, counterspell, fireball, magic missile, dimension door, and teleport.",
-        "The teleport pages are heavily annotated on casting and usage and include roughly 400 to 500 tally marks in groups of five, counting either attempts or successful casts.",
-        "The notes suggest Fenric was trying to make a teleportation circle or had succeeded in some way. Sylan reads the book, notes he has seen no teleport area in the castle, and suggests consulting a wizard. The spellbook is left in place.",
-        "Fenric's only other contribution to the library is an atlas of the Langdale region. It contains notes on Rita and its surroundings, paths north toward Lake Vogar, and many small flagged areas in the Trigash Forest.",
-        "Walker takes the atlas, which grants advantage when searching the region and aids his Outlander background. He studies it for the evening before bed."
+        "Walker searched the first floor of the stronghold's tower library while Sylan was upstairs. It is wall-to-wall books, with a central desk holding troop token markers like those seen before, maps, and recent studies, likely Sylan's.",
+        "Walker found no reference to the Helm of Brilliance. He did find a few beginner books on minor enchanting, which covers imbuing small charms and effects into mundane items. He also found an alchemical guide to becoming an artificer, which could grant artificer levels only after long study.",
+        "No comprehensive encyclopedia of magic items exists. The best sources would be notes from gifted arcanists, alchemical enchanters, or runesmiths. There are also tomes recounting divine items blessed by gods, mostly of light-aligned domains, with several tales involving Bahamut, plus a few stories of Feylords granting similar power.",
+        "Shelved among the enchanting and alchemical tomes, Walker found an early-stage spellbook owned by Fenric Langdale, the namesake of the first half of the stronghold's name. It holds about twelve spells of widely varying level, including Shield, Misty Step, Magic Missile, Counterspell, Fireball, Dimension Door, and Teleport.",
+        "The Teleport page is heavily scribbled on and has the most casting and usage notes, spread across several pages. It also carries roughly 400–500 tally marks in groups of five, counting either his casting attempts or his successful casts. Walker wonders where Fenric was going.",
+        "The notes suggest Fenric was trying to make his own teleportation circle, or had succeeded in some way, but this is unconfirmed. Sylan suggested finding a wizard to get to the bottom of it and noted he has seen no teleport area in the stronghold.",
+        "Fenric contributed only two works to the library: the spellbook and an atlas of the Langdale region. Walker left the spellbook but took the atlas, which grants advantage on searches within the region.",
+        "The atlas has several pages of notes on Rita and its surroundings, paths north toward Lake Vogar, and many small flagged areas in the Trigash Forest. It has no treasure markings. Walker studied it before bed, which suits his Outlander background, and Sylan joined him and learned that Langdale was a wizard."
       ]
     },
     {
-      "title": "Grixto's Soul Fragment and Walker's Helmet",
+      "title": "Walker and Sylan on Grixto, the Helm, and the Weave",
       "bullets": [
-        "Sylan reports that the soul fragment had already moved on. He believes he can question more such fragments if he finds them.",
-        "Sylan thought he saw the fragment come out of Walker. Walker insists it came out of the helmet and says he feels fine, only sad that the helmet is less cool now.",
-        "Sylan explains that he chose not to bargain for the fragment, since it is not something to take lightly.",
-        "Walker says the Grixto he encountered was not the man they fought. That Grixto was younger, more chivalrous, and respectful, and understood they were enemies.",
-        "Walker claims he had only the one conversation with Grixto that he already told the party about. Sylan suspects there were more.",
-        "Sylan notes that Grixto has been more interested in Walker than in the rest of the party. Walker attributes this to their shared profession of dragon rider."
+        "Sylan reported that the soul he checked on had already moved on and seemed to be a fragment of Grixto. He believes he can question any future fragments he finds. He admitted he could have bargained with the Raven Queen to speak with Grixto but feels that is not something to do lightly.",
+        "Sylan worried the soul had come out of Walker. Walker insisted it came from his helm and said he feels fine, only sad that the helm is less impressive now.",
+        "Walker said the Grixto he spoke with was not the man the party fought, but a younger, more chivalrous and respectful version who was aware they were enemies. Walker claims he had only the one conversation he already told the party about. Sylan suspects there were more but keeps this to himself.",
+        "Sylan observed that Grixto has been more focused on Walker than on the rest of the party. Walker attributes this to something they share, possibly their profession as dragon riders.",
+        "Walker is now heavily adorned with gems: earrings, a necklace, gem-embedded bracers, and a bejeweled belt. He calls it the look of a dragon rider, since dragon riders use gems to store magical energy, which he describes as 'not magic, but it is magic.'",
+        "Walker explained the Weave to Sylan, crediting Elrus's teaching. Spellcasters such as Dana and sorcerers tap into it, and possibly Ord when he smites, though that may be celestial or godly power. Walker taps into it differently from others. He believes Grixto uses magic the same way he does, even more so now that Grixto holds the Raskina.",
+        "Walker plans to visit Barlin in Rita tomorrow about the helm.",
+        "Sylan described the Helm of Brilliance as a rare magical item he has seen once or twice in his long travels. Getting one would likely need a high-end magic shop, a skilled wizard, or a magical smith, and Shades and Trades could perhaps order one at great expense.",
+        "Walker insists he wants his current helm transformed into a Helm of Brilliance. Sylan is unsure whether a magic item's appearance can be changed, though magic items can adapt to their user, and he suggested asking."
       ]
     },
     {
-      "title": "Walker, Gems, and the Weave",
+      "title": "Moxie's Origins",
       "bullets": [
-        "Walker now wears many gems: earrings, a necklace, gem-embedded bracers, and a bejeweled belt. He explains that dragon riders use gems to store magical energy, calling it 'not magic, but it is magic.'",
-        "Walker recently learned about the Weave from Elrus. Sorcerers, Dana, and possibly Ord's smites tap into it, though Ord's power may be celestial instead. Walker taps into it differently.",
-        "Walker is certain Grixto taps into magic the same way he does, and even more so now that Grixto holds the Raskina (the 'sister skin book').",
-        "Walker plans to talk to Barlin in Rita tomorrow about his helmet."
+        "Sylan left Walker and entered the great hall to check on everyone before turning in, saying the party needs a plan for tomorrow. Ord, Gerk, and Mikkel were at the great table mid-conversation over a bottle a third to half gone.",
+        "Mikkel revealed that he brought Moxie to the stronghold about a week ago. He found her alone in the fields near the stronghold, by a tomato field, looking lost and as if she had not eaten in a long time, and housed her in the basement. He said he recognized what she is immediately.",
+        "Mikkel said Moxie is a Shadow Gale beast creature, which he thinks is called a beastline. She is an adolescent with the telltale signs of assassin training but is not yet trained. She gets along well with Ponchi and plays with Bo.",
+        "Mikkel said he 'nicked' Moxie from someone the party would approve of him taking her from, implying Kuroka, but insists she was lost rather than stolen. As far as he can tell she has no handler yet. Sylan suggested she could become part of the crew.",
+        "Hearing about the tomato field, Gerk realized he knows whose creature Moxie is, though not what she is, and fled toward the pond and then up toward the roof. He had not known about the creature in the basement, and he ate the tomato he took on the walk back.",
+        "Sylan noted that Gerk had disrupted a tomato patch while trading. Mikkel said the timing does not fit, since Moxie has been at the stronghold for about a week. There is only one Moxie at the stronghold, though more of her kind exist.",
+        "Mikkel urged Ord to tell Ponchi, Moxie's roommate, what she is. The party is taking bets on Moxie's species."
       ]
     },
     {
-      "title": "Helm of Brilliance",
+      "title": "Shadow Gale Activity",
       "bullets": [
-        "Sylan describes the Helm of Brilliance as a rare magic item he has seen once or twice in his long life.",
-        "He suggests a high-end magic shop such as Shades and Trades, which could order one at great expense, or a skilled wizard or magical smith who could make one.",
-        "Walker wants his current helmet itself to become the Helm of Brilliance. Sylan believes magic items can adapt to their user but is unsure whether their appearance can be changed, and suggests asking."
+        "Mikkel described the Shadow Gale as assassins touted as the best on Glaive, if not in all of Midgard. He reminded the party that the group was after all of them at some point.",
+        "Mikkel confirmed as fact, not suspicion, that Kuroka, the Shadow Gale's leader, hired them against the party, and noted he has told them this before.",
+        "Many Shadow Gale members are moving around the Langdale area. They stay clear of the stronghold, but Mikkel has seen them in Rita a couple of times, and they are all through Dullhurst right now.",
+        "Mikkel believes they are no longer after the party, since they would have attacked at least once more if they were. They remain in the area because their 'grand poobah' is right outside the party's doorstep.",
+        "Mikkel has a mutual understanding with Kuroka and asks the party to leave his name out of it if they speak to Kuroka. He does not think Kuroka knows Moxie has changed residence."
       ]
     },
     {
-      "title": "Moxie Revealed as a Shadow Gale Beastling",
+      "title": "Keystones Recap for Mikkel",
       "bullets": [
-        "In the great hall, Ord, Gerk, and Sylan drink with Mikkel, who has the party betting on what Moxie is. Gerk drinks the strongest alcohol.",
-        "About a week ago, Mikkel found Moxie wandering lost and starving in the fields and brought her to the stronghold basement. She gets along well with Ponchi.",
-        "Mikkel says he 'nicked' or 'adopted' her from someone who would not approve, though he thinks the party would.",
-        "Moxie is a young Shadow Gale 'beastline' (beastling). She is an adolescent fledgling who shows the signs of assassin training but is not yet trained and has not grown her blades.",
-        "Mikkel believes she has no handler yet or didn't make the cut. He notes that some blame beastfolk oddities on bad breeding and others on magic. Sylan suggests she could join the crew.",
-        "Gerk worries Moxie came from the tomato field he disrupted and flees toward the pond and the roof. Mikkel rules this out because she arrived a week ago.",
-        "Walker is furious. A Shadow Gale nearly killed him when it burst out of a tauntaun shortly after he grabbed Gloom and Zag, and he wants Moxie dead.",
-        "Ord says he didn't lock Moxie up and last saw her in the basement. Gerk calls it Ord's problem, and Sylan says he will deal with it."
+        "Sylan gave Mikkel the cliff notes of recent events. After leaving Dullhurst, the party went to the Lonely mountain gatehouse beyond the Twin Peaks, which is not on the map. With Plymouth Gawater and Juten Prime present, they regained the keystones and through fate became their guardians, entrusted with them as very dangerous items. Each party member holds one.",
+        "Mikkel already knew of the keystones from overhearing the party. He noted that Juten Prime had been seeking them for a long time and that the party expedited the old system exponentially, and he finds it strange that they now hold them.",
+        "Sylan said the party has mainly been tracking the lich Grixto and practicing their new keystone powers, with Ord being the best at it."
       ]
     },
     {
-      "title": "Shadow Gale Activity and Kuroka",
+      "title": "The Copper Dragon in New Navel",
       "bullets": [
-        "The Shadow Gale are reputed to be the best assassins on Glaive and possibly in all of Midgard. They were once after the party, and Sylan recalls a 'rather final' run-in with them.",
-        "Many Shadow Gale operatives are active around Langdale and the veil. They avoid the stronghold but have been seen in Ritter and are all through Dullhurst.",
-        "Mikkel confirms, as he has said before, that Kuroka hired and leads the Shadow Gale. This is need-to-know information.",
-        "Mikkel believes the Shadow Gale are done with the party, since otherwise they would have attacked at least once more. They are not done with the area, though, because the 'grand poopoo' is sitting right outside the party's doorstep.",
-        "Mikkel and Kuroka have a 'mutual understanding'. He asks the party to keep his name and Moxie out of any talk with Kuroka and to say 'it wasn't me' if asked. Kuroka likely doesn't know Moxie has changed residence."
+        "Mikkel confronted Walker in the library, remarking that he had never seen Walker in that room or reading a book. He complained about Araden, an adult copper (or bronze) dragon now nestled outside Carlkin's old lighthouse in New Navel.",
+        "Walker confirmed Araden is male and said that how long he stays is up to Araden and Elrus, whom Walker calls his teacher.",
+        "Mikkel is not mad at the dragon himself. He has been paying off the local information network in New Navel so his own can prosper, but nothing gets through anymore. Whenever Glimmen, Walker's 'partner in flight', is around, she blocks his informants, whom he calls 'birds', and jacks up their prices, citing her hoard.",
+        "Mikkel asked Walker to have a word with Glimmen and let his informants through, and also angled for a raise. Walker, distracted by the war table, nodded along and said pay is not his job. Sylan said Glimmen has been rebellious lately, and the matter was deferred to a later discussion with Walker."
       ]
     },
     {
-      "title": "Mikkel's Grievances and the Party's Recap",
+      "title": "The Emperor's War Table and the Second Golden Eagle",
       "bullets": [
-        "Mikkel complains that the party forgot him again, this time in Dullhurst. He had to make a journey of several days back on a pig cart.",
-        "He jokingly asks for a raise, and Ord suggests he deserves a bonus and a horse. Mikkel now styles himself 'Lord of Secrets' rather than spymaster, a self-given promotion.",
-        "Sylan gives a recap. After Dullhurst, the party went to a lonely mountain beyond the Twin Peaks range, which turned out to be a gatehouse for the keystones.",
-        "The party regained the keystones and were fated as their guardians, with Plymouth Gawater and the Juten Prime present. Mikkel confirms that each party member holds one.",
-        "Mikkel notes that the Juten Prime sought the keystones for a long time and that the party 'expedited the system exponentially'. He finds it strange that the party now holds them.",
-        "Sylan adds that the party has been tracking the lich and practicing their new powers, with Ord the most skilled."
+        "The library table had been strewn with gold and finer-material marker tokens, maps, and war plans for two to three weeks. Mikkel assumed Walker or Sylan was responsible.",
+        "Ord had pulled these from the Emperor's war table in the Allenbu throne room after defeating the Emperor, likely to locate Grixto, though he does not recall setting it up. They did not come from Gilbrick, which was destroyed. Sylan once spent time studying the documents.",
+        "The maps cover Allenbu and most of Nyx, but the original placements and troop movements have been lost. Hand-scrawled Goblin notes lay out next-step moves full of if-then contingencies. None of them anticipated an enemy attacking from below and blowing out the bottom of the keep.",
+        "The markers are gold and ebony. A few silver flags represent Elvish workers or groups, and the hobgoblin pieces are chess-like, similar to those Walker found in The Reach. Higher-ranking pieces likely represent centurions.",
+        "Among the markers is a single golden eagle. Walker compared it to the one he found in The Reach. The Reach eagle is older and tarnished but barely used. The Emperor's eagle is heavily used: scratched, hatched, and worn at the corners.",
+        "Walker recalled that placing the Reach eagle on a map table there produced a hologram of the surrounding area, revealing part of the bay. Mikkel examined the new eagle and tapped it on a table, but nothing happened. Sylan and Mikkel wondered whether the eagle is a key or a teleportation device.",
+        "Walker proposed taking the eagle to the war table in Allenbu for insight. Sylan backed this as the first real lead in a while, even though it means returning to the Council of Nyx without success. Walker suggested sneaking in, and Sylan said he will bear the brunt of it."
       ]
     },
     {
-      "title": "The Copper Dragon and Glimmen",
+      "title": "State of Nyx",
       "bullets": [
-        "Mikkel raises the issue of Araden, an adult male copper dragon nesting outside the old lighthouse in New Navel.",
-        "Walker says how long Araden stays is up to Araden and Elrus, his teacher.",
-        "Mikkel pays off the local network so his informants ('birds') can operate. Since the dragon arrived, nothing has come through, and the dragon outbids him for informants.",
-        "Mikkel is more upset with Glimmen, Walker's partner in flight. She has her own informants in New Navel and has them charge Mikkel double whenever she is around, citing her hoard.",
-        "Mikkel asks Walker to have a word with Glimmen. Walker, distracted by the war table, agrees absently and claims ignorance. The dragon-parenting discussion is deferred to next session."
+        "Mikkel's informants report that the hobgoblins have not taken the Emperor's defeat well and have staged localized uprisings, which orcs are currently crushing.",
+        "The elves have taken to administering Nyx and are also violently cracking down on the hobgoblins, who are widely treated as sympathizers. A truce technically exists but is lax at best.",
+        "There are no rumors of the Emperor returning. Outside the eastern strongholds there is no organized hobgoblin military, and no centurions have been seen since the fall. Instead, splinter squads of eight or nine hobgoblins carry out guerrilla strikes on supply trains, postal services, and information lines.",
+        "Hobgoblins historically massed into formal legions to campaign. Sylan concludes the pre-Emperor infighting has likely returned, making them hard to unite, and suspects there is more to the Emperor's story in Allenbu.",
+        "Mikkel assured Sylan that his brother is probably doing fine."
       ]
     },
     {
-      "title": "The Emperor's War Table and the Golden Eagle",
+      "title": "Secret for a Secret: Walker Learns of Moxie",
       "bullets": [
-        "For two to three weeks, the library table has held maps, war plans, and gold, ebony, and silver troop markers. Ord took them from the Emperor's (Grixto's) war table in his throne room after the party defeated him. Ciri has spent time in the room.",
-        "The documents cover Allenbu and much of Nyx. They include Goblin-script if-then contingency plans, none of which anticipated the party attacking from below and blowing out the bottom of the keep.",
-        "Silver flags mark Elvish workers or groups. Hobgoblin troops are chess-like pieces similar to those Walker found in The Reach, and a few higher pieces represent centurions.",
-        "Among the markers is a single golden eagle. Walker's eagle from The Reach is older and tarnished but less used, while this one is scratched, hatched, and worn at the corners from heavy use.",
-        "When placed on a battle table in The Reach, Walker's eagle projected a hologram map of the surrounding area.",
-        "Walker proposes taking the new eagle to the Emperor's table in Allenbu to learn the lich's location. Sylan supports the plan as their first real lead in a while, though it means returning to the council without success.",
-        "Walker suggests sneaking in. Sylan offers to bear the brunt with the council, mentioning his brother. Mikkel wants to come to meet his informants in Nyx."
+        "Mikkel pressed Walker on how he could reach The Reach and return so quickly. Walker shook on a secret-for-a-secret deal and admitted only that he has an item that lets him travel to far-away lands.",
+        "In exchange, Mikkel told Walker about Moxie and asked that it not be mentioned to Kuroka. Walker reacted with hostility and wanted to kill her, since the Shadow Gale nearly killed him right after he grabbed Glimmen. Mikkel thinks she is cute and called taking her in 'adopting' her.",
+        "Mikkel guessed Moxie either has no handler yet or did not make the cut. Her pointed bits do not yet hold swords. He noted that beastfolk are strange, with their nature attributed to either bad breeding or magic.",
+        "Sylan suggested leaving Moxie in the basement, where Ord last saw her. Ord had not locked her up. Gerk refused to check on her and called her Ord's problem."
       ]
     },
     {
-      "title": "State of Nyx After the Emperor's Fall",
+      "title": "The Lord of Secrets and Vemir",
       "bullets": [
-        "Hobgoblins are not taking their defeat well. Localized uprisings have broken out in the form of guerrilla attacks by squads of about eight or nine, hitting supply trains, postal services, and information lines.",
-        "There is no organized hobgoblin military outside the eastern strongholds. Nothing larger than a centurion's hundred has been seen, centurions have not been seen since the fall, and there are no rumors of the Emperor returning.",
-        "The elves have taken over administration and are retaliating heavily. A truce technically exists but is lax at best, and hobgoblins are generally treated as sympathizers. The rebellions persist despite the crackdown.",
-        "Historically, hobgoblins massed into formal legions for campaigns and fought among themselves before the Emperor. Sylan concludes the infighting has returned, which will make them hard to unite under one leader.",
-        "Sylan's brother is probably fine. Sylan suspects there is more to the Emperor's story in Allenbu than the party found."
+        "Mikkel now calls himself the Lord of Secrets, a self-granted promotion from spymaster, and demands a big secret in return for a big one.",
+        "Ord offered the secret that Mahali is actually a god. Mikkel said this was unconfirmed but noted the party whispers loudly through the sending stone.",
+        "In return, Mikkel revealed that Carlkin has another 'roommate', technically not a roommate: Vemir. He is a one-eyed, tentacled creature with two arms, possibly a tentacled Northic, who came out of Nyx alive when the party did.",
+        "Vemir lives in an underwater cave just off the shoreline near Carlkin's lighthouse. He stays in by day and comes out at night. Local children go to see the 'monster in the cave' and are frightened, though not intentionally.",
+        "Mikkel hinted that Vemir once held a keystone but kept it poorly ('kinda tripped, fell'). Sylan connected this to Plymouth Gawater, and Mikkel agreed. Sylan recalled that Vemir had information about the party.",
+        "Carlkin thinks Vemir is a secret, but Mikkel, his birds, and likely Glimmen have known for a while. Vemir is lonely, and Mikkel suggested Gerk visit him. Sylan, as a hero of the realm, intends to deal with it."
       ]
     },
     {
-      "title": "Secrets Traded with Mikkel",
+      "title": "Next Steps",
       "bullets": [
-        "Mikkel questions how Walker reached The Reach and returned so quickly, given that the route passes through a waterfall-like wormhole. They shake on a secret for a secret, but Walker only reveals that he has a 'cool item' that lets him travel to far-away lands.",
-        "Mikkel's secrets include the Nyx report, the Shadow Gale activity, and Moxie's true nature.",
-        "Ord reveals that Mahali is actually a god. Mikkel says this was suspected but unconfirmed, since the party 'whispers loudly'."
-      ]
-    },
-    {
-      "title": "Vemir, the Lake Creature",
-      "bullets": [
-        "Mikkel trades his big secret: a well-hidden being he calls Carlkin's other 'roommate', though it is technically not a roommate. Benji is also with Carlkin, and the party spoke with both recently.",
-        "The being is Vemir, a one-eyed, tentacled Northic-like creature with two arms. He lives in an underwater cave just off the shore near Carlkin's lighthouse, stays in by day, and comes out at night.",
-        "Vemir emerged alive from Nyx alongside the party and has been in the lake a long time. He unintentionally scares local children, who go to see 'the monster in the cave'.",
-        "Mikkel hints that Vemir once had a keystone but 'tripped, fell' and did not handle it well.",
-        "Carlkin thinks Vemir is a big secret, but Mikkel, his birds, and probably Glimmen have known for a while.",
-        "Mikkel suggests Gerk talk to the lonely Vemir, and notes Gerk might have found him eventually anyway. Sylan recalls that Vemir had information about the party when they met before.",
-        "Sylan plans to deal with the scared children, and the party aims to set sail next week after talking to Vemir."
-      ]
-    },
-    {
-      "title": "Session Recap",
-      "bullets": [
-        "The DM recaps the session: a long talk with Mikkel, research on Fenric Langdale, Sylan's meeting with the Raven Queen's emissary, and the golden eagle found on the Emperor's war table.",
-        "Sylan wants to wrap up current business and mentions taking someone to Gilbrick. Walker declares that his goal is to become a god."
+        "The party now has a direction and may set sail after talking to Vemir.",
+        "Walker declared his goal of becoming a god, claiming a growing following as the best shot in the West."
       ]
     }
   ],
   "chronologicalEvents": [
-    "After dinner, Dana excuses herself to study in her tower following her panic.",
-    "Sylan declares he needs to talk to the Raven Queen immediately, before Grixto escapes into the afterlife.",
-    "Walker announces he will make a new helmet, inspired by Araden.",
-    "Sylan theorizes that Grixto's helmet was his first, now spent, phylactery and that each spent phylactery leaves a bit of him behind.",
-    "Gerk asks why Grixto wouldn't come back in the same place, and the party admits it does not understand how phylacteries work.",
-    "The DM offers to fast forward to the next day, but Sylan insists on speaking to the Raven Queen tonight.",
-    "Walker asks about a library and learns there is one beneath Sylan's bedroom, with a book on crafting a Helm of Brilliance. Walker goes there to research it.",
-    "Sylan heads to his room and prayer area to commune with the Raven Queen.",
-    "Ciri goes to the tavern to talk with Flavian.",
-    "Gerk stays at the table with Mahali, eating leftovers and chewing on the mahogany table.",
-    "Ord avoids Moxie in the basement bunk room. He reviews the keep map, remarks on how large Sylan's room is, and learns that tower room C2 is unclaimed.",
-    "Ord quietly moves his valuables upstairs and sets up C2 as a day bed and storage while keeping his spot in the basement bunk room.",
-    "Sylan prepares incense and raven feathers and enters his sword to reach the gray field, which feels like Gilbrick.",
-    "Sylan pulls on the Grixto soul fragment, finds it very faint, and summons the Raven emissary.",
-    "The emissary says the fragment is gone, pulled from the other side. He confirms that souls can be fragmented on purpose or by accident and that liches take and play with souls, and he urges Sylan to kill the lich.",
-    "Sylan recognizes that the emissary resembles the priest who sacrificed himself in Nyx.",
-    "The emissary says the fragment could be regained through a great trade with the Raven Queen, and that Sylan could have kept it but guided it on instead.",
-    "Sylan shows the lantern-staff to the emissary, who examines it as it jingles ominously. He says it is not the Queen's work and only simplifies seeing souls, and that Sylan can see and send souls without it if he can interact with them.",
-    "The emissary confirms that a lich's phylactery should be found and destroyed and that Sylan could destroy one.",
-    "The emissary returns the staff and advises Sylan to ask the Raven Queen's permission before pulling souls. He tells Sylan to speak to the Raven Queen directly about holding Grixto fragments.",
-    "Sylan acknowledges the Raven Queen and leaves to check on Walker.",
-    "Ord meets a new energetic roommate and carries his valuables chest out of the bunk room, across the Great Hall mezzanine, and sets it in another room.",
-    "Mikkel, back from his mission, arrives at the stronghold with parchment scrolls and fine liquor. He banters with Gerk and Ord, hints at Moxie's true nature, and offers to share secrets.",
-    "Gerk fetches ice and a mop from Mahali, who chides him for gnawing on the table and explains the Tallinn iced-drink fad and his root-cellar ice supply.",
-    "Mahali explains that Mikkel was joking with Gerk, then offers Gerk a secret of his own but lets him go without telling it.",
-    "Mikkel pours drinks for a reunion chat.",
-    "Ciri reviews tavern records with Flavian. She learns business is booming from the basement expansion, New Navel's growth, the rising dwarven trading guild, and reopening mines.",
-    "Flavian tells Ciri that Mikkel has been frequenting the bar over the last two to three weeks, talking with random locals.",
-    "Walker searches the study tower library for a magic item encyclopedia and information on the Helm of Brilliance, but none exists.",
-    "Walker finds enchantment primers, a beginner alchemical guide to becoming an artificer, and tales of god-blessed items.",
-    "Walker discovers Fenric Langdale's spellbook, whose teleport page bears roughly 400 to 500 tally marks, and leaves it in place.",
-    "Walker searches for more Langdale works and finds only an atlas of the Langdale region. It shows notes on Rita, paths north to Lake Vogar, and many flagged small areas in the Trigash Forest. He takes it and studies it for the evening.",
-    "Sylan joins Walker, who reveals Langdale was a wizard obsessed with teleport.",
-    "Sylan examines the spellbook and finds extensive teleport notes and tally marks, suggesting an attempted or successful teleportation circle. He suggests consulting a wizard.",
-    "Sylan reports that the soul he contacted had already moved on and was likely a fragment, and that he declined to bargain to reach it. He says he can question future fragments.",
-    "Walker and Sylan disagree over whether the spirit came out of Walker or out of his helmet. Walker insists it came from the helmet and mourns the helmet's lost coolness.",
-    "Walker shows off his gem adornments and explains that dragon riders store magical energy in gems. He then explains the Weave as he learned it from Elrus and how he taps into it in his own way.",
-    "Walker and Sylan discuss Grixto's interest in Walker and his use of the Weave, which he now uses more with the Raskina. Walker describes the Grixto they saw as younger and more respectful than the one they fought.",
-    "Walker plans to visit Barlin in Rita about a helmet and asks about the Helm of Brilliance. Sylan suggests Shades and Trades, but Walker wants his current helmet transformed into one.",
-    "Sylan says he is unsure whether a magic item's appearance can change and suggests asking someone, then leaves to check on the others.",
-    "Sylan finds Ord, Gerk, and Mikkel drinking in the great hall.",
-    "Ord asks Mikkel about Moxie, and Mikkel opens bets on what she is.",
-    "Mikkel explains he found Moxie lost and starving in the fields near the stronghold about a week ago, took her in, and housed her in the basement.",
-    "Gerk asks whether Moxie lived in a tomato field. The party jokes about the tomato Gerk stole and ate on the walk back, and Mikkel rules out a link because of the timing.",
-    "Gerk walks off with a drink toward the pond and then the roof.",
-    "Mikkel asks whether the term 'Shadow Gale' means anything to the party, and Sylan recalls that they are a group of assassins.",
-    "Mikkel identifies Moxie as an adolescent Shadow Gale beastling, not yet a trained assassin, who has changed residence and lacks a handler.",
-    "Mikkel warns that the Shadow Gale are active around Langdale, Rita, and Dullhurst because someone important to them is just outside the party's doorstep.",
-    "Sylan suggests Kuroka hired the attackers, and Mikkel confirms that Kuroka, the Shadow Gale leader, hired them, as he had already told the party.",
-    "Mikkel asks the party to keep his name and Moxie out of any talks with Kuroka.",
-    "Mikkel complains about being left behind in Dullhurst and riding home on a pig cart.",
-    "Mikkel proposes a secret-for-a-secret exchange.",
-    "Sylan recaps the Lonely Mountain gatehouse, the party's keystone guardianship, Plymouth, the Juten Prime, the hunt for the lich, and the party's practice with their powers. Mikkel comments on the Juten Prime's long search for the keystones.",
-    "Mikkel asks about the copper dragon at New Navel's lighthouse and calls Walker out of the library.",
-    "Walker names the dragon Araden and says his stay depends on Araden and Elrus, his teacher.",
-    "Mikkel says the dragon's presence is blocking his informant network and asks Walker to have 'her' let his birds through. Walker dodges his demands, including a request for a raise.",
-    "The party examines the gold and ebony troop markers and maps that Ord took from the Emperor's war table in Grixto's throne room in Allenbu after defeating him, and asks who set up the war table.",
-    "The DM describes Goblin-language if-then war plans for Allenbu and Nyx that never anticipated an attack from below.",
-    "A single heavily used golden eagle marker is found among the pieces. Walker takes it and compares it to his Reach eagle, finding the Nyx one far more used.",
-    "Walker proposes returning to the Emperor's map table in Allenbu/Nyx to use the eagle, recalling that the Reach table produced a hologram map.",
-    "Sylan backs the plan despite having to face the council without success.",
-    "Sylan raises the golden eagle, and Mikkel examines it while Walker explains the map table.",
-    "Mikkel shares informant reports: hobgoblin guerrilla uprisings, elves running the administration and cracking down, a lax truce, rebellions in Nyx being crushed by orcs, and no rumor of the Emperor returning.",
-    "Sylan theorizes that hobgoblin infighting has resumed.",
-    "Mikkel demands a secret in exchange for one about Walker's fast travel. Walker reveals only that he has an item that lets him travel.",
-    "Mikkel reveals that the fledgling Shadow Gale he took in, Moxie, lives in the basement as a roommate.",
-    "Walker reacts angrily, recalling a Shadow Gale nearly killing him after he grabbed Gloom and Zag.",
-    "The party debates what to do with Moxie in the basement, and Sylan volunteers to deal with it.",
-    "Banter about Mikkel's bank account password ensues.",
-    "Mikkel declares himself Lord of Secrets and offers to trade a big secret about a well-hidden person tied to Carlkin in exchange for a juicy one.",
-    "Sylan reports talking to Carlkin and his roommate, believed to be Benji.",
-    "Ord trades the secret that Mahali is a god. Mikkel says it was unconfirmed but that he had overheard it.",
-    "Mikkel confirms each party member holds one keystone and hints that Carlkin's other hidden 'roommate' once held one.",
-    "Mikkel reveals that Vemir, a one-eyed tentacled creature from Nyx, lives in an underwater cave near the lighthouse and scares children.",
-    "Mikkel complains that Glimmen price-gouges his informants. The matter is deferred to next session.",
-    "The DM recaps recent activities: the research on Fenric, the talk with a Raven Queen follower, and the worn golden eagle token found on the Emperor's war table.",
-    "The party plans to talk to Vemir and set sail next week."
+    "After dinner, Dana, still panicked, withdraws to her tower to study.",
+    "Walker announces he will make a new helmet, an idea Araden gave him.",
+    "Sylan theorizes that Walker's helm was Grixto's first, spent phylactery and that each spent phylactery leaves a remnant behind.",
+    "Gerk questions why Grixto would not reform in the same place, and the party admits it does not understand how phylacteries work.",
+    "Sylan insists on speaking to the Raven Queen tonight, before Grixto can escape into the afterlife via Everfalls.",
+    "Walker asks about a library and learns that one exists beneath Sylan's bedroom, unexplored by Sylan himself.",
+    "Walker resolves to research making a Helm of Brilliance in the library.",
+    "Ciri heads off to the tavern to see Flavian and help run it.",
+    "Gerk stays at the table eating leftovers and gnawing on the mahogany table.",
+    "Ord avoids Moxie in the basement bunk room and reviews the keep map, spotting a book-reading crab in Torix's room and teasing Sylan about the size of his room.",
+    "Ord confirms that C2 is an empty, unclaimed tower, adopts it as a day bed, and moves his valuables up out of Moxie's reach without fully abandoning the bunk room.",
+    "Sylan lights incense, sets out raven feathers, and enters the Raven Queen's gray field through his sword, which feels like Gilbrick.",
+    "Sylan reaches for Grixto's soul fragment and finds it very faint, and a raven emissary appears.",
+    "The emissary says the fragment is gone, taken from the other side, and was only a broken piece of a soul.",
+    "The emissary explains that souls can be broken deliberately or by accident, that liches commonly toy with them this way, and urges Sylan to kill the lich.",
+    "The emissary offers to retrieve the fragment at the cost of a great trade and says Sylan might have caught it with his sword but guided it onward instead.",
+    "Sylan recognizes that the emissary resembles the priest who sacrificed himself in Allenbu.",
+    "Sylan presents the fused lantern-staff, and the emissary judges it not to be the Raven Queen's work, saying it only helps Sylan see souls.",
+    "The emissary confirms that Sylan can send souls onward without the staff.",
+    "The emissary confirms that Sylan could destroy a lich's phylactery: find it and kill.",
+    "The emissary tells Sylan he need only ask the Raven Queen's permission to pull souls or hold Grixto's fragments, and Sylan acknowledges her and leaves.",
+    "Ord carries his valuables chest across the mezzanine while Gerk eats in the Great Hall.",
+    "Mikkel arrives at Langdale Stronghold with tiny parchment scrolls and a fine purple-wax-sealed bottle of liquor and finds Ord and Gerk.",
+    "Mikkel teases Ord about his chest and his energetic new bunk-room roommate, hinting that Ord does not recognize what she is.",
+    "Mikkel pours the liquor and asks Gerk to fetch ice.",
+    "Gerk fetches a mop, hot water, and ice from Mahali, who explains the Tallinn iced-drink fad and his supply of mountain ice in the root cellar.",
+    "Mikkel jabs about being left behind and offers to share the secrets he has gathered, though Gerk hesitates to hear them.",
+    "Ord drops off his chest and returns, and the group settles in for drinks with Mikkel, who traveled back with a pig salesman.",
+    "At the tavern, Flavian reviews the records with Ciri and shares news of strong business, New Navel's growth, the Rita dwarven trading guild, the reopening mines, and Mikkel's frequent visits over the past two to three weeks.",
+    "Ciri chats with Flavian and the patrons and samples the beers.",
+    "Walker enters the lower floor of the tower study and finds troop token markers, maps, and recent studies on the central desk.",
+    "Walker searches for crafting books and finds beginner enchanting texts and an alchemical guide to becoming an artificer.",
+    "Walker finds no encyclopedia of magic items and nothing on the Helm of Brilliance, only tales of god-blessed items tied to Bahamut and to Feylords.",
+    "Walker discovers Fenric Langdale's early spellbook of about twelve spells, with roughly 400 to 500 tally marks on the Teleport page.",
+    "Walker leaves the spellbook and takes Fenric's atlas of the Langdale region, which notes Rita, the paths north to Lake Vogar, and flagged areas in the Trigash Forest.",
+    "Sylan comes down, and Walker tells him that Langdale was a wizard.",
+    "Sylan examines the spellbook's extensive teleport notes, concludes Langdale was attempting a teleportation circle, and recommends consulting a wizard.",
+    "Sylan reports that Grixto's soul fragment had already moved on, and Walker insists the soul came from his helm, not from himself.",
+    "Sylan tells Walker he could have bargained for the fragment but chose not to take such a trade lightly.",
+    "Walker describes his new gem adornments and explains what he has learned about the Weave.",
+    "Walker describes the Grixto he spoke to as younger and more respectful than the one they fought, and Sylan suspects more conversations took place.",
+    "Sylan explains the Helm of Brilliance and suggests Shades and Trades, but Walker wants his own helm transformed and plans to see Barlin in Rita tomorrow.",
+    "Sylan joins Ord, Gerk, and Mikkel drinking in the great hall.",
+    "Mikkel asks whether the name Shadow Gale means anything to the party, and Sylan recalls that they are a group of assassins.",
+    "Mikkel explains that he found Moxie lost and starving in the fields about a week ago and brought her to the stronghold basement.",
+    "Gerk wonders whether Moxie came from the tomato field, but the timing does not fit.",
+    "Mikkel reveals that Moxie is an untrained adolescent Shadow Gale trainee with no handler, possibly called a beastline.",
+    "Gerk realizes whose creature Moxie is and flees toward the pond and the roof.",
+    "Mikkel urges Ord to tell Ponchi what Moxie is, and Ord admits he does not know.",
+    "Mikkel reports Shadow Gale activity around Langdale, in Rita, and throughout Dullhurst, saying they are present because someone important to them is nearby.",
+    "Mikkel confirms that Kuroka hired the Shadow Gale and asks the party to keep his name out of any dealings with Kuroka, citing a mutual understanding between them.",
+    "Mikkel complains about being left behind in Dullhurst and proposes a secret-for-a-secret exchange.",
+    "Sylan recaps the Lonely Mountain gatehouse, the regained keystones, and the party's guardianship, and Mikkel notes Juten Prime's long search for them.",
+    "Sylan says the party is hunting the lich and practicing new powers, with Ord the best of them.",
+    "Mikkel calls Walker out of the library to explain Araden, the copper dragon outside the New Navel lighthouse, and Walker says Araden's stay depends on Araden and on Elrus, his teacher.",
+    "Mikkel complains that Glimmen has blocked and price-gouged his informant birds since the dragon's arrival, asks Walker to intervene, and requests a raise.",
+    "At the war table, the group works out that Ord took its maps and markers from the Emperor's war table in the Allenbu throne room.",
+    "The table holds maps, Goblin contingency notes, and gold, ebony, and silver troop markers.",
+    "Walker takes the single golden eagle marker and compares it to his Reach eagle, noting the Emperor's is far more worn from use.",
+    "Walker proposes bringing the eagle to the war table in Nyx, and Sylan agrees it is their first real lead.",
+    "Mikkel reports guerrilla hobgoblin attacks, elven crackdowns, and a lax truce in Nyx.",
+    "Sylan theorizes that hobgoblin infighting has returned and that there is more to the Emperor's story.",
+    "Mikkel asks whether the eagle is a teleportation key, and Sylan and Walker explain that it unlocks a map on a special table.",
+    "Mikkel questions how Walker travels to and from The Reach so quickly.",
+    "Mikkel proposes a secret for a secret, and Walker reveals only that he has an item allowing travel to far-away lands.",
+    "Mikkel reveals to Walker that Moxie is a fledgling Shadow Gale, the same kind of assassin beast that nearly killed him.",
+    "Walker is furious and wants Moxie dead, and Mikkel asks the party not to tell Kuroka.",
+    "The party confirms Moxie is roaming free in the basement, and Gerk declares her Ord's problem.",
+    "Mikkel speculates on why Moxie was alone and on the nature of beastfolk.",
+    "Mikkel shares that the Shadow Gale is prevalent locally under Kuroka's leadership, that the dragon is disrupting his network, and that rebellions in Nyx are being crushed by orcs.",
+    "Mikkel proclaims himself Lord of Secrets and demands a big secret in exchange for a big one.",
+    "Ord reveals that Mahali is a god.",
+    "Mikkel learns that each party member holds a keystone and hints that someone else once had one.",
+    "Mikkel reveals that Vemir, a lake-dwelling creature who once held a keystone and emerged from Nyx alongside the party, lives in an underwater cave near Carlkin's lighthouse.",
+    "Mikkel links Vemir's keystone mishap to Plymouth Gawater.",
+    "Sylan resolves to deal with the creature that has been scaring children.",
+    "Mikkel's complaint about Glimmen price-gouging his informant birds is deferred.",
+    "The party plans to speak with Vemir and then set sail.",
+    "Walker announces his ambition to become a god."
   ],
   "entities": {
     "Dana": {
-      "existing": "",
+      "existing": "Half-elf cleric, Gatekeeper of Pitel",
       "entityType": "PLAYER",
       "notes": [
-        "Panicked after the dinner interactions and withdrew to study in her tower.",
-        "Taps into the Weave."
+        "Panicked after the dinner interactions and retreated to study in her tower at the stronghold."
       ],
       "titles": [],
       "personality": [],
       "quotesThemes": [],
-      "openQuestions": [
-        "What caused Dana's panic?"
-      ]
-    },
-    "Sylan": {
-      "existing": "",
-      "entityType": "PLAYER",
-      "notes": [
-        "Has the largest room in the keep. It sits above the stronghold library, which he had never looked through, and includes a prayer closet devoted to the Raven Queen.",
-        "Communes with the Raven Queen using incense and raven feathers, then enters his sword to reach her gray field.",
-        "Wanted to question the Raven Queen urgently, at night, before Grixto could slip into the afterlife via Everfalls.",
-        "Theorizes that Grixto's helmet was his first, spent phylactery and that each spent phylactery leaves a remnant behind.",
-        "Found that the Grixto soul fragment had already moved on. He could likely have kept it himself but guided it on instead, and he declined to bargain for it.",
-        "Believes he can question future soul fragments and wants any further Grixto fragment held for questioning.",
-        "Can see souls and send them on without the staff if he can interact with them. The staff makes seeing them easier.",
-        "Was told to ask the Raven Queen's permission before pulling souls. She would allow it if it is needed for his quest.",
-        "Could destroy a lich's phylactery if he found it.",
-        "Still carries Ord's lantern-staff.",
-        "Has seen a Helm of Brilliance once or twice in his long travels and told Walker about a book on making one.",
-        "Suspects Walker has had more conversations with Grixto than he admits.",
-        "Studied the Emperor's documents, supports the Allenbu plan, and offered to bear the brunt of the hobgoblin issue with the council.",
-        "Has past experience with hobgoblins and knows they historically massed into legions and fought among themselves before the Emperor.",
-        "Has a brother in Nyx, in hobgoblin and elf territory, who is reportedly doing fine.",
-        "Suspects there is more to the Emperor's story.",
-        "Volunteered to deal with Moxie.",
-        "Feels obligated as a 'hero of the realm' to address the children scared by Vemir.",
-        "Holds the keystone to Gilbrick and mentioned taking someone there.",
-        "Dislikes Kuroka."
-      ],
-      "titles": [
-        "Hero of the realm",
-        "Raven's razor"
-      ],
-      "personality": [
-        "Sees the Raven Queen as 'more of a nighttime' deity and feels it is not his place to ask about her nature.",
-        "Describes himself as 'not a very good cleric.'",
-        "Polite and grateful toward the Raven emissary.",
-        "Cautious about bargaining in spiritual matters.",
-        "Suspicious of Walker's relationship with Grixto.",
-        "Weary of his obligations but wants to resolve all current matters."
-      ],
-      "quotesThemes": [
-        "Wants to question the Raven Queen before Grixto slips into the afterlife."
-      ],
       "openQuestions": []
     },
+    "Sylan": {
+      "existing": "Half-elf rogue, Gilbrick Gatekeeper",
+      "entityType": "PLAYER",
+      "notes": [
+        "Wanted to speak with the Raven Queen urgently, before Grixto could escape into the afterlife or Everfalls, and wants to question Grixto.",
+        "Theorizes that Walker's helm was Grixto's spent first phylactery and that each spent phylactery leaves a remnant of Grixto behind.",
+        "Has the largest room in the keep, with a small prayer area, directly above a library he had never looked through.",
+        "His library contains a book on how to make a Helm of Brilliance.",
+        "Communed with the Raven Queen at night about Grixto, using incense, raven feathers, and his sword, which is his way into her realm.",
+        "Found that the Grixto soul fragment he checked on had already moved on and was only a broken piece of a soul. He worries it came out of Walker.",
+        "Could have kept the Grixto fragment himself with his sword, but guided it onward instead.",
+        "Could have bargained to retrieve and speak with the fragment, but declined to take a bargain lightly.",
+        "Learned he can send souls on without the lantern-staff, which only helps him see and interact with them, but he must be able to interact with the souls.",
+        "Was told he can destroy a lich's phylactery, and plans to destroy Grixto's.",
+        "Was told to ask the Raven Queen's permission before pulling souls, and to ask her directly to hold future Grixto fragments for questioning. He expects to question future fragments.",
+        "Still carries the fused lantern-staff and has not returned it to Ord.",
+        "Offered to talk with Walker about losing his helm.",
+        "Suspects Walker has had more conversations with Grixto than he admits.",
+        "Has seen a Helm of Brilliance once or twice in his long travels.",
+        "Has a brother in Nyx who is reportedly doing fine.",
+        "Has past experience with hobgoblins and suspects there is more to the Emperor's story in Allenbu.",
+        "Will bear the brunt of returning to the council without success."
+      ],
+      "titles": [],
+      "personality": [
+        "Urgent and proactive about pursuing Grixto.",
+        "Respectful and cautious toward the Raven Queen; feels it is not his place to ask about her nature.",
+        "Describes himself as not a very good cleric.",
+        "Caring toward Walker.",
+        "Cautious about bargains."
+      ],
+      "quotesThemes": [
+        "\"I feel like she's more of a nighttime deity than a daytime deity.\""
+      ],
+      "openQuestions": [
+        "What more is there to the Emperor's story in Allenbu?"
+      ]
+    },
     "Walker": {
-      "existing": "",
+      "existing": "Half-elf dragon rider and fighter",
       "entityType": "PLAYER",
       "notes": [
         "Has the Outlander background.",
-        "Is upset that his helmet is less impressive now. He insists the spirit came out of the helmet, not out of him, and says he feels fine.",
-        "Plans to have his current helmet made into a Helm of Brilliance, an idea that came from Araden, and plans to consult Barlin in Rita about it.",
-        "Researched magic item creation and the Helm of Brilliance in the study tower library, where he found books on simple enchanting. Mikkel says this is the first time Walker has read there.",
-        "Found Fenric Langdale's spellbook and left it in place. He took Langdale's atlas and studied it before bed.",
-        "Wears earrings, a necklace, gem-embedded bracers, and a bejeweled belt, because dragon riders use gems to store magical energy.",
-        "Learned about the Weave from Elrus and believes he taps into it differently than other casters.",
-        "Says he has had only one conversation with Grixto.",
-        "Took the worn golden eagle marker from the Emperor's war table and proposed returning to Allenbu to use it on the war table there.",
-        "Under a secret-for-a-secret deal with Mikkel, he admitted only that he has an item that lets him travel to far-off lands.",
-        "Was nearly killed by a Shadowgale that burst from a tauntaun shortly after he grabbed Gloom and Zag.",
-        "Wants to kill Moxie after learning she is a Shadowgale.",
-        "Raised Glimmen from a young age but claims to be unaware of her activities in New Navel."
+        "Is downcast that his helmet is less impressive now, and plans to make a new one soon, crediting Araden with the idea.",
+        "Researched magic-item crafting and the Helm of Brilliance in the stronghold library, at Elrus's direction.",
+        "Found Fenric Langdale's spellbook, left it in the library, and took Fenric's atlas.",
+        "Now wears gem earrings, a necklace, gem-embedded bracers, and a jeweled belt. The gems store magical energy.",
+        "Learned about the Weave from Elrus and taps into it differently from other casters.",
+        "Wants his current helm made into a Helm of Brilliance by a wizard or magical smith, and plans to see Barlin in Rita about it tomorrow.",
+        "Claims he has had only one conversation with Grixto, with a younger, chivalrous, respectful version unlike the one the party fought.",
+        "Deflects Mikkel's complaints and requests for a raise.",
+        "Traded secrets with Mikkel, admitting he has an item that lets him travel to far-away lands, without naming it.",
+        "Took the Emperor's golden eagle and drives the plan to bring it to the war table in Nyx.",
+        "Wants to kill Moxie because a Shadow Gale nearly killed him.",
+        "Declares a goal of becoming a god, claiming a growing following as the best shot in the West, and says he has talked to Vecna and Mahali."
       ],
-      "titles": [
-        "Dragon rider"
-      ],
+      "titles": [],
       "personality": [
-        "Jokes about writing a 'magic items for dummies' book.",
-        "Holds a grudge over Grixto acquiring the Raskina ('I'm not letting that one go').",
-        "Guarded about his conversations with Grixto.",
-        "Vain about his 'gemmed out' look.",
-        "Cagey about his travel method."
+        "Attached to his helm.",
+        "Hostile toward anything tied to the Shadow Gale.",
+        "Ambitious."
       ],
       "quotesThemes": [
+        "\"Yes, I know how to read.\"",
         "\"It's not magic. But it is magic.\"",
-        "\"It's the look of a dragon rider.\"",
-        "\"This is gonna be the helmet.\"",
-        "\"This is the first time in a while where I feel like there is some direction that we could follow.\"",
-        "\"I'm gonna become a god. That's my goal.\""
+        "That version of Grixto was not the man we fought.",
+        "\"I'm gonna become a god.\""
       ],
       "openQuestions": [
-        "Did the spirit come out of Walker or out of the helmet?",
-        "Has Walker had more conversations with Grixto than he admits?"
+        "What is the item that lets Walker travel to far-away lands so quickly?"
       ]
     },
-    "Grixto": {
-      "existing": "",
-      "entityType": "NPC",
+    "Walker's helm": {
+      "existing": "Possibly Grixto's spent first phylactery",
+      "entityType": "ITEM",
       "notes": [
-        "Also called the Emperor. He was the fallen hobgoblin Emperor of Nyx.",
-        "The party defeated him in his throne room in Allenbu by blowing out the bottom of his keep.",
-        "His war plans were if-then contingencies written in Goblin script. None of them anticipated an attack from below.",
-        "Party theory: his helmet was his phylactery the first time he died, it was spent, and each spent phylactery leaves a remnant of him behind. His second phylactery is unknown because he exploded on his second death.",
-        "The soul fragment Sylan found was not part of a whole soul and has since been pulled to the other side.",
-        "The younger Grixto glimpsed through the helm was more chivalrous and respectful than the one the party fought.",
-        "Shares the dragon rider profession with Walker and seems more interested in Walker than in the rest of the party.",
-        "Taps into the Weave the way Walker does, and more so with the Raskina.",
-        "No rumors of the Emperor's return have surfaced in Nyx."
+        "Sylan theorizes it was Grixto's phylactery, spent when he was first killed, and that it retained a remnant of him.",
+        "A fragment of Grixto's soul emerged around it; Walker insists the fragment came out of the helm rather than out of him.",
+        "Walker wants it turned into a Helm of Brilliance, which would need more gems, and plans to consult Barlin in Rita tomorrow."
       ],
-      "titles": [
-        "Emperor",
-        "Emperor Grixto"
-      ],
+      "titles": [],
       "personality": [],
       "quotesThemes": [],
-      "openQuestions": [
-        "Why wouldn't Grixto revive in the same location after a phylactery is spent?",
-        "Is there more to the Emperor's story in Allenbu than the party found?"
-      ]
-    },
-    "Raven Queen": {
-      "existing": "",
-      "entityType": "NPC",
-      "notes": [
-        "Sylan's deity. He reaches her gray field through his sword.",
-        "Watches and listens, and Sylan may address her directly.",
-        "Would permit Sylan to pull souls if he asks and the soul is needed for his quest.",
-        "Could trade the Grixto fragment to Sylan as a 'great trade'."
-      ],
-      "titles": [],
-      "personality": [],
-      "quotesThemes": [
-        "\"She listens. She sees.\""
-      ],
       "openQuestions": []
     },
-    "Raven emissary": {
-      "existing": "Unnamed raven who becomes a feather-draped person and calls Sylan Raven's razor.",
+    "Grixto": {
+      "existing": "Mobile antagonist proxy who hides his phylactery among mundane possessions",
       "entityType": "NPC",
       "notes": [
-        "Appears as a hunched man with a long protruding nose who tilts his head like a raven.",
-        "Strongly resembles the priest who sacrificed himself in front of the party in a town in Nyx to open the way, but is more hunched and birdlike.",
-        "Appears when Sylan pulls on souls in the gray field.",
-        "Says the Grixto fragment is gone, pulled from the other side, and that souls can be broken on purpose or by accident.",
-        "Says the fragment could be regained from the Queen by asking, as a 'great trade'.",
-        "Says liches commonly play with and take souls. He urges Sylan to find and destroy the phylactery and kill the lich.",
-        "Examined the lantern-staff and said that neither it nor Sylan's soul-sending ability is necessarily the Queen's work. He then returned the staff.",
-        "Told Sylan to ask the Queen's permission rather than refrain from pulling souls."
+        "Sylan calls him Emperor Grixto.",
+        "The party fears he may escape into the afterlife via Everfalls before he can be questioned.",
+        "Sylan theorizes his old helm, now Walker's, was his first phylactery, spent when he was first killed, and that each spent phylactery leaves some of him behind.",
+        "His second phylactery is unknown because he exploded that time.",
+        "A broken fragment of his soul, not a whole soul, emerged around Walker's helm. It has since been pulled from the other side and is gone.",
+        "Walker believes Grixto taps the Weave the way Walker does, and more so now that he holds the Raskina.",
+        "He has shown more interest in Walker than in the rest of the party, possibly because of their shared profession.",
+        "Walker's conversation was with a younger, chivalrous, respectful version who understood they were enemies."
       ],
-      "titles": [],
+      "titles": [
+        "Emperor"
+      ],
       "personality": [
-        "Speaks in broken, repetitive speech ('yes, yes').",
-        "Disapproves of Sylan pulling souls.",
-        "Disapproves of liches."
+        "His younger self was respectful toward enemies."
       ],
-      "quotesThemes": [
-        "\"Why you pull and souls again\"",
-        "\"Not part of whole.\"",
-        "\"Great trade it would be.\"",
-        "\"She listens. She sees.\""
-      ],
+      "quotesThemes": [],
       "openQuestions": [
-        "Is the emissary the same individual as the priest who died in Nyx?"
+        "Why doesn't Grixto reform in the same place after a phylactery is spent?",
+        "What was Grixto's second phylactery?",
+        "Who or what pulled Grixto's soul fragment from the other side?",
+        "How many conversations has Walker really had with Grixto?"
       ]
     },
     "Phylactery": {
-      "existing": "",
+      "existing": "A vessel containing a lich's soul",
       "entityType": "CONCEPT",
       "notes": [
-        "A vessel that contains a soul and tethers it to the mortal world.",
-        "The party suspects liches deliberately keep how phylacteries work secret.",
-        "The Raven emissary says a found phylactery should be destroyed ('find and kill')."
+        "Sylan describes it as a vessel that contains the soul and tethers it to the mortal world.",
+        "Liches keep how phylacteries work secret, so the party does not understand their mechanics.",
+        "The party theorizes that a spent phylactery leaves a remnant of the lich behind."
       ],
       "titles": [],
       "personality": [],
       "quotesThemes": [],
       "openQuestions": [
-        "How do phylacteries work? Are they spent on use, and where does a lich revive?"
+        "How do phylacteries actually work, including where a lich reforms?"
+      ]
+    },
+    "Raven Queen": {
+      "existing": "Elder god of death",
+      "entityType": "NPC",
+      "notes": [
+        "Sylan sought an urgent audience with her about Grixto and believes she would likely allow Grixto into the afterlife anyway.",
+        "Her realm's gray field feels tonally like Gilbrick.",
+        "According to her emissary, she listens and sees, so Sylan can address her directly.",
+        "She would permit Sylan to pull souls if asked, especially souls needed for his quest.",
+        "The Grixto fragment could be obtained from her through a great trade."
+      ],
+      "titles": [],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": []
+    },
+    "Raven emissary": {
+      "existing": "Raven that becomes a feather-draped person and calls Sylan Raven's razor.",
+      "entityType": "NPC",
+      "notes": [
+        "Appears as a raven, then becomes a slightly hunched, long-nosed man who tilts his head like a bird.",
+        "Closely resembles the priest in Allenbu who sacrificed himself to open the way, but is more hunched and birdlike.",
+        "Speaks in broken phrases with a verbal tic of 'yes, yes.'",
+        "Says the Grixto soul fragment is gone, pulled from the other side, and was not part of a whole soul.",
+        "Says souls can be broken on purpose or by accident, and that liches commonly take and play with souls.",
+        "Offers retrieval of the fragment in exchange for a great trade.",
+        "Says Sylan might have taken the fragment himself, but guided it onward instead.",
+        "Says the lantern-staff is not necessarily the Raven Queen's work.",
+        "Tells Sylan to ask the Raven Queen's permission before pulling souls, rather than refraining altogether.",
+        "Says the Raven Queen listens and sees."
+      ],
+      "titles": [],
+      "personality": [
+        "Disapproves of Sylan pulling souls.",
+        "Hostile toward liches."
+      ],
+      "quotesThemes": [
+        "\"Why you pull on souls again?\"",
+        "\"Yes, kill it, yes, yes.\"",
+        "\"Great trade it would be.\"",
+        "\"Much is common in liches. They play with souls.\"",
+        "\"Just ask permission. Yes, yes... She would if asked.\"",
+        "\"She listens. She sees.\""
+      ],
+      "openQuestions": [
+        "Is the raven emissary the same individual as the priest who sacrificed himself in Allenbu?"
+      ]
+    },
+    "Sylan's sword": {
+      "existing": "Opens a gray spirit field.",
+      "entityType": "ITEM",
+      "notes": [
+        "Is Sylan's only known way into the Raven Queen's realm.",
+        "Can be sheathed while he is inside the realm.",
+        "Could have been used to collect the Grixto soul fragment."
+      ],
+      "titles": [],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": []
+    },
+    "Gilbrick": {
+      "existing": "Arch realm held by Sylan.",
+      "entityType": "Location",
+      "notes": [
+        "The Raven Queen's gray field shares Gilbrick's tone, though how the two places relate is unknown."
+      ],
+      "titles": [],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": []
+    },
+    "Fused lantern-staff": {
+      "existing": "Reveals the Ethereal Plane and draws spirits",
+      "entityType": "ITEM",
+      "notes": [
+        "Not necessarily the Raven Queen's work.",
+        "Only simplifies seeing and interacting with souls; Sylan can send souls on without it.",
+        "Collapsible, so it fits in a backpack.",
+        "Jingles faintly when shaken.",
+        "Still held by Sylan rather than returned to Ord."
+      ],
+      "titles": [],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": [
+        "Whose work is the fused lantern-staff, if not the Raven Queen's?"
+      ]
+    },
+    "Helm of Brilliance": {
+      "existing": "",
+      "entityType": "ITEM",
+      "notes": [
+        "A book on how to make one is in Sylan's library, and Walker researched it.",
+        "Walker found no encyclopedia describing it. Knowledge of such items lives in notes from arcanists, enchanters, and runesmiths, or in tales of divinely blessed items.",
+        "Very rare; Sylan has seen one once or twice in his travels.",
+        "Making one requires gems and a skilled wizard or magical smith.",
+        "Probably sold only in high-end magic shops; Shades and Trades might order one at great expense."
+      ],
+      "titles": [],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": [
+        "Can Walker's existing helm be transformed into a Helm of Brilliance?"
       ]
     },
     "Langdale Stronghold": {
       "existing": "",
       "entityType": "Location",
       "notes": [
-        "Fenric Langdale is tied to the first half of the stronghold's name.",
-        "Has a Great Hall with a mezzanine, a bunk room, a dining table, a kitchen, and an old root cellar where Mahali stores ice.",
-        "Sylan has the largest room in the keep, directly above the library.",
-        "The study tower's first floor is a wall-to-wall library around a central desk that holds maps, recent studies, troop markers, and the war table contents.",
-        "The library uses a Dewey Decimal-style system. It holds minor enchanting primers, an alchemical guide to becoming an artificer, tales of god-blessed items (including Bahamut and Feylords), and Fenric Langdale's works.",
-        "Dana has a tower there.",
-        "Tower room C2 was unclaimed and is now Ord's day bed and safe storage for his valuables.",
-        "The basement bunk room is shared by Ord, Ponchi/Padi, and Moxie.",
-        "No teleport area has been noticed in the castle."
+        "Has Sylan's large room with a library beneath it, a basement bunk room, Dana's tower, the unclaimed C2 tower, a Great Hall, and an adjoining tavern with rooms.",
+        "The tower's first floor is a wall-to-wall library with a central desk holding troop markers, maps, and recent studies; a study occupies the upper part.",
+        "The library holds beginner enchanting books, a beginner's alchemical guide to becoming an artificer, tales of divinely blessed items, and Fenric Langdale's spellbook and atlas.",
+        "Has a root cellar stocked with ice that Mahali imports from the mountains."
       ],
       "titles": [],
       "personality": [],
       "quotesThemes": [],
-      "openQuestions": []
-    },
-    "Torix's room": {
-      "existing": "",
-      "entityType": "Location",
-      "notes": [
-        "Sylan believes Torix's room in the keep is open. Its occupant may be a crab-like figure who reads books."
-      ],
-      "titles": [],
-      "personality": [],
-      "quotesThemes": [],
-      "openQuestions": []
-    },
-    "Araden": {
-      "existing": "",
-      "entityType": "NPC",
-      "notes": [
-        "Male adult copper dragon. Mikkel once called him bronze.",
-        "Gave Walker the idea to make a new helmet.",
-        "Is nesting outside the old lighthouse in New Navel. How long he stays is up to him and Elrus.",
-        "His presence in town blocks Mikkel's informants."
-      ],
-      "titles": [],
-      "personality": [],
-      "quotesThemes": [],
-      "openQuestions": [
-        "How long will Araden stay in New Navel?"
-      ]
-    },
-    "Ord": {
-      "existing": "",
-      "entityType": "PLAYER",
-      "notes": [
-        "Wary of Moxie, his energetic new female roommate in the basement bunk room. He believes she is hunting him, though the DM suggests he may not be her target.",
-        "Keeps sleeping in the basement with Padi/Ponchi but moved his valuables chest up to tower room C2, which he uses as a day bed.",
-        "Did not lock Moxie up.",
-        "Took the markers and maps from the Emperor's war table after the Emperor's defeat but doesn't remember doing so.",
-        "Told Mikkel that Mahali is a god.",
-        "His smites may draw on the Weave or on a celestial or godly source."
-      ],
-      "titles": [],
-      "personality": [
-        "Wants a quiet, drama-free space."
-      ],
-      "quotesThemes": [
-        "\"I need a nap. Nobody bother me.\"",
-        "His 'drama free space' isn't working out well so far."
-      ],
       "openQuestions": []
     },
     "Moxie": {
       "existing": "",
       "entityType": "NPC",
       "notes": [
-        "Young female fledgling Shadowgale, technically a 'beastline' (likely beastling). She has the telltale signs of assassin training but is not yet trained and has not grown her blades or 'pointy bits'.",
-        "Mikkel found her about a week ago in the fields near the stronghold, likely by a tomato field near Kawaica. She was lost and looked as though she had not eaten in a long time.",
-        "Mikkel says he 'nicked' her from someone who would disapprove, apparently Kuroka/Karoka, who likely does not know she has moved.",
-        "As far as Mikkel can tell she has no handler yet, or she may have failed to make the cut.",
-        "Lives in the basement bunk room as Ord's roommate. She gets on well with Ponchi and plays with Bo.",
-        "Ord did not lock her up. Garrett was reportedly heard running through the basement yelling about her.",
-        "The party bet on what species she was before Mikkel revealed it.",
-        "Walker wants to kill her, and Sylan volunteered to deal with her."
+        "A young fledgling Shadow Gale assassin beast, an adolescent showing signs of Shadow Gale training but not yet trained; the blades are not yet fitted to her pointed bits.",
+        "Mikkel found her lost, alone, and starving in a field near a tomato field about a week ago and brought her to the stronghold, calling it adoption.",
+        "Mikkel took her from a man he believes the party would approve of him taking her from.",
+        "Mikkel recognized her species immediately; Ord did not. Sylan guessed some kind of wolverine, and Mikkel said that was close.",
+        "Lives unlocked in the stronghold basement bunk room, gets along with her roommate Ponchi, and plays with Bo.",
+        "More of her kind exist, but the stronghold has only one.",
+        "Has no handler yet, or may have failed the Shadow Gale selection.",
+        "Kuroka likely does not know she has moved to the stronghold.",
+        "Seems to be on some kind of hunt, though Ord is not necessarily the target.",
+        "Walker wants to kill her after learning what she is."
       ],
       "titles": [
-        "Fledgling Shadowgale",
-        "Shadow Gale beastling"
+        "Fledgling Shadow Gale"
       ],
       "personality": [
-        "Very high energy ('genetics', per Mikkel).",
-        "Cute.",
         "Seems unaware of her situation."
       ],
       "quotesThemes": [],
       "openQuestions": [
-        "What is Moxie hunting?",
-        "Why was she alone without a handler?",
-        "What will the party do with her?"
+        "What is Moxie hunting in the basement?"
       ]
     },
-    "Ponchi": {
-      "existing": "Stronghold guard",
-      "entityType": "NPC",
+    "Ord": {
+      "existing": "Dragonborn paladin",
+      "entityType": "PLAYER",
       "notes": [
-        "Basement bunkmate of Moxie and Ord. He gets on well with Moxie.",
-        "Ord's bunkmate 'Padi', who Ord says 'has been good to me', is likely a mistranscription of Ponchi."
+        "Keeps his bunk in the basement bunk room with Ponchi, but is avoiding his energetic new roommate Moxie and did not recognize what she is.",
+        "Moved his valuables chest up to the unclaimed C2 tower so Moxie would not ruin them, and uses that tower as a daybed for naps.",
+        "Set up the stronghold war table while trying to locate Grixto, using items from the Emperor's throne room in Allenbu.",
+        "Told Mikkel that Mahali is a god."
+      ],
+      "titles": [],
+      "personality": [
+        "Wants some time without drama."
+      ],
+      "quotesThemes": [
+        "His 'drama-free space' is not working out."
+      ],
+      "openQuestions": []
+    },
+    "Torix's room": {
+      "existing": "Room in the keep",
+      "entityType": "Location",
+      "notes": [
+        "Was thought to be open, but a crab-like figure sits in the corner reading a book."
       ],
       "titles": [],
       "personality": [],
       "quotesThemes": [],
-      "openQuestions": [
-        "Are Padi and Ponchi the same person?"
-      ]
+      "openQuestions": []
+    },
+    "C2 tower": {
+      "existing": "",
+      "entityType": "Location",
+      "notes": [
+        "An unclaimed tower in the keep.",
+        "Ord uses it as a daybed with a blanket and pillow, and stores his valuables there."
+      ],
+      "titles": [],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": []
     },
     "Flavian": {
-      "existing": "",
+      "existing": "The party's tavern manager",
       "entityType": "NPC",
       "notes": [
-        "Tavern manager. She reviews the tavern records with Ciri.",
-        "Reported that Mikkel has been frequenting the bar. He is cordial with her but has discussed nothing in particular."
+        "Reviewed tavern records with Ciri and reported on business.",
+        "Reported Mikkel's frequent visits to the tavern."
       ],
       "titles": [
         "Tavern manager"
@@ -595,178 +589,71 @@
       "quotesThemes": [],
       "openQuestions": []
     },
-    "Ciri": {
-      "existing": "",
-      "entityType": "PLAYER",
-      "notes": [
-        "Manages the tavern with Flavian, reviewing records and sampling the beer for quality.",
-        "Has spent time at the war table."
-      ],
-      "titles": [],
-      "personality": [],
-      "quotesThemes": [],
-      "openQuestions": []
-    },
-    "Helm of Brilliance": {
-      "existing": "",
-      "entityType": "ITEM",
-      "notes": [
-        "A rare magical item that Sylan has seen once or twice.",
-        "Walker wants his current helmet made into one. A wizard or magical smith might do it, and it likely requires more gems.",
-        "Walker found no direct information on it in the stronghold library.",
-        "It could be found at a high-end magic shop or ordered through Shades and Trades at great expense."
-      ],
-      "titles": [],
-      "personality": [],
-      "quotesThemes": [],
-      "openQuestions": [
-        "Can an existing helm be changed into one?"
-      ]
-    },
-    "Walker's helm": {
-      "existing": "",
-      "entityType": "ITEM",
-      "notes": [
-        "A Grixto soul fragment emerged from it and has since moved on. It may have been Grixto's spent first phylactery.",
-        "Walker now finds it less impressive and hopes to make it a Helm of Brilliance."
-      ],
-      "titles": [],
-      "personality": [],
-      "quotesThemes": [],
-      "openQuestions": [
-        "Did the soul come from the helm or from Walker?"
-      ]
-    },
-    "Sylan's sword": {
-      "existing": "",
-      "entityType": "ITEM",
-      "notes": [
-        "Sylan believes entering his sword is his only way to reach the Raven Queen's realm.",
-        "Can be sheathed while inside the gray field."
-      ],
-      "titles": [],
-      "personality": [],
-      "quotesThemes": [],
-      "openQuestions": []
-    },
-    "Fused lantern-staff": {
-      "existing": "Fused lantern and staff that reveals the Ethereal Plane and draws nearby spirits.",
-      "entityType": "ITEM",
-      "notes": [
-        "Belongs to Ord. It is collapsible and normally stored in his backpack, but Sylan currently holds it.",
-        "Can be carried into the Raven Queen's gray field, where it jingles faintly. That jingle is the only sound there.",
-        "According to the emissary, it is not the Raven Queen's work. It makes seeing souls easier."
-      ],
-      "titles": [],
-      "personality": [],
-      "quotesThemes": [],
-      "openQuestions": [
-        "Does the staff have significance in the Raven Queen's purview?"
-      ]
-    },
-    "Gilbrick": {
-      "existing": "Scary Arch realm whose keystone Sylan holds.",
-      "entityType": "Location",
-      "notes": [
-        "The Raven Queen's gray field feels tonally very similar to Gilbrick."
-      ],
-      "titles": [],
-      "personality": [],
-      "quotesThemes": [],
-      "openQuestions": [
-        "How does the Raven Queen's gray field relate to Gilbrick?"
-      ]
-    },
     "Mahali": {
-      "existing": "",
+      "existing": "Elder god, stronghold chef",
       "entityType": "NPC",
       "notes": [
-        "The stronghold cook.",
-        "Imports mountain ice and stores it in the old root cellar. He finds the iced-drink fad pointless but accommodates it.",
-        "Chided Gerk for gnawing on the table instead of asking for food. After dinner he gave Gerk ice, a mop, and hot water.",
-        "Explained to Gerk that Mikkel was joking.",
-        "Claims to have quite a few secrets of his own.",
-        "Ord told Mikkel that Mahali is a god. Mikkel had suspected it but called it unconfirmed."
+        "Imports ice from the mountains and keeps it in the stronghold's root cellar.",
+        "Considers the Tallinn fad of iced drinks an unnecessary extra step.",
+        "Ord told Mikkel that Mahali is a god; Mikkel had suspected but not confirmed it."
       ],
       "titles": [],
       "personality": [
-        "Lives to cook.",
-        "Practical and kindly.",
-        "Playfully teases Gerk but chooses not to antagonize him."
+        "Dry and tactful."
       ],
-      "quotesThemes": [
-        "\"Do you want to hear another secret then, Gerk? I've got quite a few myself.\""
-      ],
+      "quotesThemes": [],
       "openQuestions": []
     },
     "Mikkel": {
-      "existing": "Spymaster crew member often left behind",
+      "existing": "Rat-like spymaster crew member often left behind",
       "entityType": "NPC",
       "notes": [
-        "Was left behind in Dullhurst and rode back for several days on a pig salesman's cart.",
-        "Returned with tiny parchment scrolls of secrets gathered while 'playing the secret game' and a fine brown liquor with a purple wax seal, which he shared with Ord, Gerk, and the party in the great hall.",
-        "Has frequented the party's tavern over the last two to three weeks, talking with seemingly random citizens, farmers, and tradesmen.",
-        "Brought Moxie to the stronghold and recognized her right away as a Shadow Gale creature.",
-        "Tracks Shadow Gale activity around Langdale, Ritter, and Dullhurst.",
-        "Knows Kuroka/Karoka leads and hired the Shadow Gale. He has a 'mutual understanding' with Kuroka and wants his name, and Moxie, kept out of any dealings with him.",
-        "Trades secrets one-for-one.",
-        "Pays off the local network in New Navel so his informants ('birds') can operate. Araden's presence and Glimmen's price gouging now block them.",
-        "Wants Walker to tell Glimmen to stop price gouging and let his informants through.",
-        "Has informants near Allenbu and Nyx, reports rebellions there being crushed by orcs, and wants to come along.",
-        "Found Vemir, the well-hidden 'other roommate' of Carlkin, who once had a keystone. He learned about the keystones and their distribution by overhearing the party.",
-        "Suspected Mahali was a god before Ord confirmed it.",
-        "Has occasional chats with 'the doctor'.",
-        "Asked for a raise. The players joked about giving him a bonus and a horse.",
-        "Joked that his bank password is 'my large bronze tail forever', ending in 6969.",
-        "Possibly a white dragonborn with tanned or painted scales, surnamed Bronze Tan.",
-        "Gerk suspects Mikkel has lied to him before to protect secrets."
+        "Was left behind in Dullhurst again and rode back for several days on a pig cart with a pig salesman he found poor company, claiming to have learned secrets on the way.",
+        "Returned to the stronghold jovial, carrying parchment rolls of secrets from 'playing the secret game' and a fine liquor sealed with purple wax, which he shared with the party and asked to have iced.",
+        "Drank with Ord and Gerk in the Great Hall and joked with Gerk, who missed the joke.",
+        "Frequented the party's tavern over the past two to three weeks, talking with citizens, farmers, and tradesmen.",
+        "Works out of the stronghold library near Sylan's room and has known about the war table tokens for two to three weeks.",
+        "Found Moxie lost in a field, brought her to the stronghold, and housed her in the basement; he knows what she is.",
+        "Knows as fact that Kuroka leads the Shadow Gale and hired them against the party.",
+        "Has a mutual understanding with Kuroka, wants his name kept out of any dealings with him, and asks that Moxie not be mentioned to him.",
+        "Reports that the Shadow Gale are prevalent in the area.",
+        "Knows about the keystones because the party talked about them loudly near him and he was present when some were found. He learned that each party member holds one.",
+        "Learned from Ord that Mahali is a god.",
+        "Pays off the local network in New Navel so his own informant network, his 'birds' or 'bird tree,' can prosper.",
+        "Complains that the copper dragon Araden's presence and Glimmen's price gouging are blocking his informants and outbidding his network.",
+        "Has informants in Nyx, knows of rebellions there, and wants to touch base with them.",
+        "Used his boat to locate the lake creature tied to Carlkin and has occasional chats with Vemir.",
+        "Asked Walker for a raise.",
+        "Traded secrets with Walker, learning that Walker has an item for fast travel."
       ],
       "titles": [
         "Spymaster",
-        "Master of Secrets",
-        "Lord of Secrets"
+        "Master of secrets",
+        "Lord of Secrets (self-promoted)"
       ],
       "personality": [
-        "Jovial, playful jokester who enjoys pulling Gerk's leg.",
-        "Enjoys betting and drinking with the party.",
-        "Sarcastic and long-suffering about being forgotten.",
-        "Well-informed, transactional, and possessive of his secrets.",
-        "Self-promoting.",
-        "Aggrieved at being outbid for informants.",
-        "Playful and evasive."
+        "Jovial and teasing; pulls Gerk's leg and offers him secrets despite Gerk's reluctance.",
+        "Sarcastic and passive-aggressive about being forgotten, but resigned to it.",
+        "Wry and knowing.",
+        "Playful; enjoys taking bets.",
+        "Transactional; trades only secret for secret.",
+        "Prefers honesty over false promises.",
+        "Complains, but is diligent about his job.",
+        "Curious and probing about how Walker travels so quickly.",
+        "Playfully vain about his titles; dislikes unfair play."
       ],
       "quotesThemes": [
+        "\"I've been playing the secret game.\"",
         "\"You wanna know a secret?\"",
-        "\"Secret for a secret.\"",
-        "\"Give old Mikkel a juicy secret, he gives you a juicy secret.\"",
+        "\"Do you want to hear another secret then, Gerk? I've got quite a few myself.\"",
+        "\"It's not really suspecting if you were told a fact and then forgot it.\"",
+        "\"At least you only forgot me in Dullhurst this time.\"",
+        "\"I wouldn't want y'all to lie to me.\"",
+        "\"A secret for a secret.\"",
+        "\"Adopted is another word for it.\"",
         "\"My job title is Lord of Secrets.\"",
-        "\"If you talk to Karoka, it wasn't me.\"",
-        "\"I'm just a one trick pony.\"",
-        "The Shadow Gale are 'not done in the area, not when the grand poopoo is sitting right outside your doorstep.'",
-        "'We just leave everywhere' (Walker on Mikkel)."
-      ],
-      "openQuestions": [
-        "What other secrets has Mikkel gathered?"
-      ]
-    },
-    "Gerk": {
-      "existing": "Half-orc barbarian",
-      "entityType": "PLAYER",
-      "notes": [
-        "Is considering taking up pig husbandry.",
-        "Has repeatedly told Mikkel he should not be trusted with secrets.",
-        "Took Mikkel's joke literally.",
-        "Drinks the strongest alcohol.",
-        "On hearing that Moxie lived by a tomato field, he walked off toward the pond with a drink."
-      ],
-      "titles": [],
-      "personality": [
-        "Literal-minded and misses jokes.",
-        "Wary of keeping secrets."
-      ],
-      "quotesThemes": [
-        "Loose lips liquored.",
-        "\"This is my concerned secret keeping voice.\""
+        "\"Give old Mikkel a juicy secret, he gives you a juicy secret.\"",
+        "Being left behind everywhere."
       ],
       "openQuestions": []
     },
@@ -774,132 +661,130 @@
       "existing": "",
       "entityType": "Location",
       "notes": [
-        "Iced drinks are currently the biggest fad there."
+        "Icing drinks, especially liquors, is the biggest current fad there."
       ],
       "titles": [],
       "personality": [],
       "quotesThemes": [],
       "openQuestions": []
     },
-    "New Navel": {
-      "existing": "",
-      "entityType": "Location",
+    "Gerk": {
+      "existing": "Half-orc barbarian",
+      "entityType": "PLAYER",
       "notes": [
-        "Its population is slowly growing, which drives business at the party's tavern.",
-        "The post-war environment has stabilized and trade routes are opening.",
-        "A dwarven trading guild is on the rise.",
-        "Araden nests outside the old lighthouse.",
-        "Mikkel's informant network there is blocked by Araden and Glimmen."
+        "Reluctant to hear secrets for fear of revealing them.",
+        "Is considering taking up animal husbandry and asked Mikkel about a discount on pigs.",
+        "Did not know Moxie lived in the basement.",
+        "Believes he knows whose creature Moxie is, connected to the tomato field he disrupted while trading. He ate the tomato he took on the walk back.",
+        "Fled toward the pond and the roof on hearing Moxie's origin."
       ],
       "titles": [],
-      "personality": [],
-      "quotesThemes": [],
+      "personality": [
+        "Literal-minded; misses jokes.",
+        "Lets Ord lead conversations while he focuses on drinking."
+      ],
+      "quotesThemes": [
+        "His 'concerned secret keeping voice.'",
+        "\"I don't know what it is, but I know whose it is.\""
+      ],
       "openQuestions": []
     },
     "Outlast mines": {
-      "existing": "",
+      "existing": "Mountain mines near New Navel",
       "entityType": "Location",
       "notes": [
-        "Mountain mines (name uncertain: Outlast or Outgrave) are reopening after the war, drawing miners and creating a boom town near New Navel."
+        "Reopening after the war, drawing miners and sparking a boom town."
+      ],
+      "titles": [],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": []
+    },
+    "Rita": {
+      "existing": "Langdale town",
+      "entityType": "Location",
+      "notes": [
+        "Home to a dwarven trading guild, name forgotten, that is on the rise.",
+        "Shadow Gale members have been seen there.",
+        "Barlin is there."
       ],
       "titles": [],
       "personality": [],
       "quotesThemes": [],
       "openQuestions": [
-        "Is the name Outlast or Outgrave?"
+        "What is the name of the dwarven trading guild based in Rita?"
       ]
     },
+    "New Navel": {
+      "existing": "Familiar trade stop",
+      "entityType": "Location",
+      "notes": [
+        "Its population is steadily increasing, driving the tavern's business.",
+        "Araden now nestles outside Carlkin's old lighthouse there.",
+        "Mikkel runs a bird informant network there, which Araden's presence and Glimmen are disrupting."
+      ],
+      "titles": [],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": []
+    },
     "Fenric Langdale": {
-      "existing": "",
+      "existing": "Wizard and former owner of the stronghold, namesake of the Langdale region, obsessed with teleportation.",
       "entityType": "NPC",
       "notes": [
-        "Wizard, former owner of the stronghold, and namesake of its first half and of the region.",
-        "Authored works on enchanting items, shelved among the alchemical tomes in the study, and an atlas of the Langdale region.",
-        "Studied teleportation obsessively and may have tried to create a teleportation circle, or succeeded."
+        "His only known contributions to the stronghold library are an early-stage spellbook and an atlas of the Langdale region.",
+        "His spellbook holds about twelve spells, including shield, misty step, counterspell, fireball, magic missile, dimension door, and teleport.",
+        "He studied teleport extensively, shown by several pages of notes and roughly 400 to 500 tally marks.",
+        "His notes suggest he was making a teleportation circle, or had succeeded in some way."
       ],
       "titles": [
         "Wizard"
       ],
       "personality": [
-        "Obsessive interest in teleportation."
+        "The spread of his spells is telling of his person."
       ],
-      "quotesThemes": [],
+      "quotesThemes": [
+        "Teleportation obsession"
+      ],
       "openQuestions": [
-        "Where was he teleporting to?",
-        "Did he create a teleportation circle?"
+        "Where was Fenric Langdale teleporting to so often?",
+        "Did Fenric Langdale succeed in making a teleportation circle?"
       ]
     },
     "Fenric Langdale's spellbook": {
-      "existing": "",
+      "existing": "Fenric Langdale's early-stage spellbook",
       "entityType": "ITEM",
       "notes": [
-        "An early-stage wizard spellbook of about twelve spells, including shield, misty step, counterspell, fireball, magic missile, dimension door, and teleport.",
-        "Found among the alchemical tomes in the study tower library. Walker left it in place.",
-        "The teleport pages hold the most casting notes and roughly 400 to 500 tally marks in groups of five."
+        "Found among the enchanting and alchemical tomes in the stronghold tower library; Walker left it there.",
+        "Contains about twelve spells of varying level, including shield, misty step, counterspell, fireball, magic missile, dimension door, and teleport.",
+        "The teleport pages hold the most casting notes, spanning several pages, and roughly 400 to 500 tally marks in groups of five, counting either attempts or successful casts.",
+        "Sylan suggests consulting a wizard about it."
       ],
       "titles": [],
       "personality": [],
       "quotesThemes": [],
       "openQuestions": [
-        "Do the tally marks count attempts or successful casts?"
+        "Do the tally marks on the Teleport pages count Fenric's attempts or his successful casts?"
       ]
     },
     "Fenric Langdale's atlas": {
+      "existing": "An atlas of the Langdale region that grants advantage on searches there.",
+      "entityType": "ITEM",
+      "notes": [
+        "Has several pages on Rita and its surroundings, paths north to Lake Vogar, and many small flagged areas in the Trigash Forest.",
+        "Has no treasure markings.",
+        "Walker took it and studied it."
+      ],
+      "titles": [],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": []
+    },
+    "Artificer guide": {
       "existing": "",
       "entityType": "ITEM",
       "notes": [
-        "An atlas of the Langdale region, taken by Walker.",
-        "Has several pages on Rita and its surroundings, paths north to Lake Vogar, and many small flagged areas in the Trigash Forest.",
-        "Gives advantage when searching within the Langdale region, aided by Walker's Outlander background."
-      ],
-      "titles": [],
-      "personality": [],
-      "quotesThemes": [],
-      "openQuestions": [
-        "What are the flagged areas in the Trigash Forest?"
-      ]
-    },
-    "Rita": {
-      "existing": "",
-      "entityType": "Location",
-      "notes": [
-        "A town in the Langdale region with several pages of notes in Langdale's atlas.",
-        "Home of Barlin."
-      ],
-      "titles": [],
-      "personality": [],
-      "quotesThemes": [],
-      "openQuestions": []
-    },
-    "Lake Vogar": {
-      "existing": "",
-      "entityType": "Location",
-      "notes": [
-        "A lake north of Langdale. Paths to it are marked in Langdale's atlas."
-      ],
-      "titles": [],
-      "personality": [],
-      "quotesThemes": [],
-      "openQuestions": []
-    },
-    "Trigash Forest": {
-      "existing": "Forest outskirts with a beacon and spirits",
-      "entityType": "Location",
-      "notes": [
-        "Many small areas in the forest are flagged in Langdale's atlas."
-      ],
-      "titles": [],
-      "personality": [],
-      "quotesThemes": [],
-      "openQuestions": [
-        "What are the flagged areas in the Trigash Forest?"
-      ]
-    },
-    "Barlin": {
-      "existing": "",
-      "entityType": "NPC",
-      "notes": [
-        "Lives in Rita and is possibly a smith. Walker plans to consult him about his helmet, and Sylan believes he could make a nice one."
+        "A beginner's alchemical guide to becoming an artificer, found in the stronghold library."
       ],
       "titles": [],
       "personality": [],
@@ -907,36 +792,91 @@
       "openQuestions": []
     },
     "The Weave": {
-      "existing": "The magical network around everything.",
+      "existing": "",
       "entityType": "CONCEPT",
       "notes": [
-        "Sorcerers and Dana tap into it. Ord's smites may also draw on it, or they may be celestial or godly in origin.",
-        "Walker and Grixto tap into it differently than others.",
-        "Elrus taught Walker about it and told him to meditate on it."
-      ],
-      "titles": [],
-      "personality": [],
-      "quotesThemes": [],
-      "openQuestions": [
-        "Is Ord's smite drawn from the Weave or from a celestial source?"
-      ]
-    },
-    "Raskina": {
-      "existing": "Vecna's red-skinned tome, made from his sister and held by Grixto.",
-      "entityType": "ITEM",
-      "notes": [
-        "Walker calls it the 'sister skin book' and believes it boosts Grixto's magic."
+        "Walker learned about it from Elrus.",
+        "Spellcasters such as Dana and sorcerers tap into it; paladin smites may draw on celestial power instead.",
+        "Walker taps into it differently from other casters, and believes Grixto does the same."
       ],
       "titles": [],
       "personality": [],
       "quotesThemes": [],
       "openQuestions": []
     },
-    "Elrus": {
-      "existing": "Walker's hidden ally.",
+    "Barlin": {
+      "existing": "",
       "entityType": "NPC",
       "notes": [
-        "Walker's teacher, who made him study. He taught Walker about the Weave and urged him to meditate on it.",
+        "Lives in Rita; Walker plans to visit tomorrow about his helm."
+      ],
+      "titles": [],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": []
+    },
+    "Ponchi": {
+      "existing": "Stronghold guard",
+      "entityType": "NPC",
+      "notes": [
+        "Shares the basement bunk room with Ord and Moxie, and gets along with Moxie."
+      ],
+      "titles": [],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": []
+    },
+    "Shadow Gale": {
+      "existing": "Elite assassin group led by Kuroka.",
+      "entityType": "GROUP",
+      "notes": [
+        "Reputed to be the best assassins on Glaive, and possibly in all of Midgard.",
+        "Hired by Kuroka against the party, but no longer seem to be targeting them.",
+        "Very prevalent locally: active around Langdale, seen in Rita, and all through Dullhurst, but avoid the stronghold.",
+        "Remain in the area because someone important to them, their 'grand poobah,' is near the party's doorstep.",
+        "Use trained assassin beasts with blades fitted to their pointed bits; young members apparently receive handlers.",
+        "Moxie is a fledgling member."
+      ],
+      "titles": [],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": []
+    },
+    "Kuroka": {
+      "existing": "Leader of the Shadow Gale.",
+      "entityType": "NPC",
+      "notes": [
+        "Mikkel confirms Kuroka leads the Shadow Gale and hired them against the party.",
+        "Has a mutual understanding with Mikkel.",
+        "Likely unaware that Moxie has moved to the stronghold; Mikkel asks that she not be mentioned to him."
+      ],
+      "titles": [],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": []
+    },
+    "Araden": {
+      "existing": "Magically capable companion brought to The Reach",
+      "entityType": "NPC",
+      "notes": [
+        "Revealed to be a male adult copper dragon (Mikkel also called him bronze), now nestled outside Carlkin's old lighthouse in New Navel.",
+        "His presence is disrupting Mikkel's informant network in New Navel.",
+        "How long he stays is up to him and Elrus."
+      ],
+      "titles": [
+        "Copper dragon"
+      ],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": [
+        "How long will Araden stay in New Navel?"
+      ]
+    },
+    "Elrus": {
+      "existing": "Walker's hidden ally",
+      "entityType": "NPC",
+      "notes": [
+        "Walker describes Elrus as his teacher, who made him study and taught him about the Weave.",
         "Has a say in how long Araden stays in New Navel."
       ],
       "titles": [
@@ -946,70 +886,27 @@
       "quotesThemes": [],
       "openQuestions": []
     },
-    "Shadow Gale": {
-      "existing": "",
-      "entityType": "GROUP",
-      "notes": [
-        "Assassins reputed to be the best on Glaive and possibly in all of Midgard. They are led by Kuroka/Karoka, who hired them against the party.",
-        "Their members include assassin beastfolk (Shadowgales) with blades and 'pointy bits'. Young ones are normally paired with handlers.",
-        "They previously targeted the party, who had several run-ins with them, including a 'rather final' one with Sylan. One burst from a tauntaun and nearly killed Walker.",
-        "Many are active around Langdale and the veil. They avoid the stronghold, have been seen in Ritter, and are currently all through Dullhurst.",
-        "They likely remain in the area because an important figure (the 'grand poopoo') is right outside the party's doorstep."
-      ],
-      "titles": [],
-      "personality": [],
-      "quotesThemes": [],
-      "openQuestions": [
-        "Who is the 'grand poopoo' outside the party's doorstep?"
-      ]
-    },
-    "Kuroka": {
-      "existing": "",
-      "entityType": "NPC",
-      "notes": [
-        "Also spelled Karoka.",
-        "Leader of the Shadow Gale and the one who hired them against the party, as Mikkel confirms.",
-        "Has a mutual understanding with Mikkel, who believes Kuroka is not currently after the party.",
-        "Likely Moxie's original owner, and likely unaware that she has moved.",
-        "Sarcastically called a friend of the party, especially Sylan. Sylan dislikes him and does not want to discuss Moxie with him ('he loves talking to us')."
-      ],
-      "titles": [
-        "Leader of the Shadow Gale"
-      ],
-      "personality": [],
-      "quotesThemes": [],
-      "openQuestions": []
-    },
-    "Dullhurst": {
-      "existing": "Trade waypoint near New Navel",
-      "entityType": "Location",
-      "notes": [
-        "Several days' journey from the stronghold by wagon.",
-        "Mikkel was left behind there.",
-        "Shadow Gale operatives are currently all through Dullhurst."
-      ],
-      "titles": [],
-      "personality": [],
-      "quotesThemes": [],
-      "openQuestions": []
-    },
     "Juten Prime": {
       "existing": "Original keeper of the keystones",
       "entityType": "NPC",
       "notes": [
-        "Was present at the lonely mountain gatehouse when the party was entrusted with the keystones. According to Mikkel, she had sought them for a long time."
+        "Was present when the party was entrusted with the keystones.",
+        "Mikkel confirms she had been seeking the keystones for a long time, and the party's acquisition expedited the old system."
       ],
       "titles": [],
       "personality": [],
       "quotesThemes": [],
       "openQuestions": []
     },
-    "Lonely mountain gatehouse": {
-      "existing": "",
-      "entityType": "Location",
+    "War table": {
+      "existing": "The stronghold library's war table, holding the maps and markers Ord took from the Emperor in Allenbu.",
+      "entityType": "ITEM",
       "notes": [
-        "A lonely mountain beyond the Twin Peaks range that is not on the party's map.",
-        "It turned out to be a gatehouse where keystones were used in the past, and it is where the party was entrusted with them."
+        "Located in the library adjacent to Sylan's room; the tokens have sat there for two to three weeks.",
+        "Ord set it up while trying to locate Grixto; the items came from the Emperor's throne room war table, not Gilbrick.",
+        "Holds maps and war plans of Allenbu and most of Nyx, plus goblin if-then notes that did not anticipate an attack from below.",
+        "The original orientation and troop movements are lost.",
+        "Its markers are gold and ebony hobgoblin chess-like pieces matching those in The Reach, silver flag-like pieces likely representing Elvish troops or worker groups, and higher-rank pieces such as centurions."
       ],
       "titles": [],
       "personality": [],
@@ -1017,76 +914,45 @@
       "openQuestions": []
     },
     "Glimmen": {
-      "existing": "Walker's mind-linked dragon",
+      "existing": "Walker's mind-linked dragon companion",
       "entityType": "NPC",
       "notes": [
-        "Female dragon raised by Walker.",
-        "Has her own informants in New Navel. When she is around, she makes them charge Mikkel double, citing her hoard, and she pays informants better than he does.",
-        "Mikkel calls her Walker's 'partner in flight' and blames her for blocking his network.",
-        "Probably knows about Vemir.",
-        "Sylan says she has been rebellious lately."
+        "Drives up prices among Mikkel's bird informants in New Navel, citing her hoard, so they charge double when she is around.",
+        "Described by Sylan as rebellious lately.",
+        "Likely knows about Vemir."
       ],
       "titles": [],
       "personality": [
-        "Hoard-focused.",
-        "Rebellious."
+        "Greedy, rebellious"
       ],
-      "quotesThemes": [],
-      "openQuestions": [
-        "Why is Glimmen price-gouging Mikkel?"
-      ]
-    },
-    "War table": {
-      "existing": "",
-      "entityType": "ITEM",
-      "notes": [
-        "Stands in the stronghold library, next to Sylan's room.",
-        "Holds the maps and markers Ord took from the Emperor's war table in Allenbu, including gold and non-gold pieces.",
-        "Has been set up for two to three weeks.",
-        "Ciri has spent time there, and Walker studied it."
-      ],
-      "titles": [],
-      "personality": [],
-      "quotesThemes": [],
-      "openQuestions": [
-        "Who set up the war table?"
-      ]
-    },
-    "Troop markers": {
-      "existing": "Cave-floor game pieces read as a landmark map",
-      "entityType": "ITEM",
-      "notes": [
-        "The Emperor's set consists of gold and ebony chess-like pieces marking hobgoblin troops (including a few centurions) and silver flags marking Elvish workers.",
-        "Similar to the pieces Walker found in The Reach.",
-        "The set now sits on the stronghold study desk with maps and recent studies."
-      ],
-      "titles": [],
-      "personality": [],
       "quotesThemes": [],
       "openQuestions": []
     },
     "Golden eagle markers": {
-      "existing": "High-ranking eagle marker Elrus calls a hobgoblin legion standard.",
+      "existing": "Hobgoblin legion standards that unlock hologram maps on special war tables",
       "entityType": "ITEM",
       "notes": [
-        "Walker's first eagle, from The Reach, is small, old, and tarnished but little used. When placed on a special map table there, it unlocked a hologram map of the surrounding area.",
-        "A second eagle came from the Emperor's war table. It is scratched and worn from heavy use.",
-        "Walker now holds both and plans to use the second one on the Emperor's war table in Allenbu."
+        "A second golden eagle was found among the Emperor's war table markers, and Walker took it.",
+        "The Emperor's eagle is small, old, and heavily worn from use, with scratches and worn corners. Walker's Reach eagle is tarnished but less used.",
+        "The Reach eagle produced a hologram of part of the bay when placed on a map table in The Reach.",
+        "The Emperor's eagle did not activate on an ordinary table; Walker plans to place it on the war table in Nyx."
       ],
       "titles": [],
       "personality": [],
       "quotesThemes": [],
       "openQuestions": [
-        "Will the eagle activate the Emperor's war table in Allenbu and reveal the lich's location?"
+        "What will the Emperor's golden eagle reveal on the war table in Nyx?",
+        "Is the golden eagle a key or a teleportation device?"
       ]
     },
-    "Allenbu": {
-      "existing": "",
-      "entityType": "Location",
+    "Hobgoblins": {
+      "existing": "Once-united legion-fighters now waging scattered guerrilla raids",
+      "entityType": "GROUP",
       "notes": [
-        "A region in Nyx and the seat of the Emperor's palace and throne room, where his war table stands.",
-        "The party blew out Grixto's keep from below.",
-        "It is the party's proposed next destination, so they can use the golden eagle on the table."
+        "Squads of eight or nine strike supply trains, postal services, and information lines.",
+        "There is no organized military outside the eastern strongholds, no centurions have been seen since the fall, and there are no rumors of the Emperor returning.",
+        "They traditionally massed into legions for campaigns; Sylan suspects the old pre-Emperor infighting has returned.",
+        "Elves treat them mostly as sympathizers under a lax truce while cracking down on them."
       ],
       "titles": [],
       "personality": [],
@@ -1094,54 +960,14 @@
       "openQuestions": []
     },
     "Nyx": {
-      "existing": "",
+      "existing": "Region with hobgoblins and Allenbu",
       "entityType": "Location",
       "notes": [
-        "Everyone alive in Nyx emerged when the party did.",
-        "Since the Emperor's fall, hobgoblins have waged localized guerrilla attacks in squads of eight or nine on supply trains, postal services, and information lines.",
-        "Hobgoblins have no organized military outside their eastern strongholds, and no centurions have been seen since the fall.",
-        "Elves run the administration and retaliate heavily. A lax truce holds, and hobgoblins are seen as sympathizers.",
-        "Rebellions are ongoing, and orcs are crushing them.",
-        "Sylan's brother lives there."
-      ],
-      "titles": [],
-      "personality": [],
-      "quotesThemes": [],
-      "openQuestions": []
-    },
-    "Hobgoblins": {
-      "existing": "",
-      "entityType": "GROUP",
-      "notes": [
-        "Since the Emperor's fall, they have waged localized guerrilla uprisings in squads of eight or nine against supply trains, postal services, and information lines.",
-        "They have no organized military outside their eastern strongholds, and no centurions have been seen since the fall.",
-        "They traditionally massed into legions for campaigns and fought among themselves before the Emperor united them."
-      ],
-      "titles": [],
-      "personality": [],
-      "quotesThemes": [],
-      "openQuestions": [
-        "Will anyone unite them again?"
-      ]
-    },
-    "Carlkin": {
-      "existing": "Turtle-like person in New Navel",
-      "entityType": "NPC",
-      "notes": [
-        "Lives at the lighthouse.",
-        "Has a roommate, believed to be Benji, whom the party spoke with recently.",
-        "His well-hidden 'other roommate' is Vemir, who once had a keystone."
-      ],
-      "titles": [],
-      "personality": [],
-      "quotesThemes": [],
-      "openQuestions": []
-    },
-    "Benji": {
-      "existing": "Familiar with The Reach",
-      "entityType": "NPC",
-      "notes": [
-        "Believed to be the roommate of Carlkin whom the party spoke with recently."
+        "Elves now handle administration while cracking down on hobgoblins.",
+        "Hobgoblin strongholds remain in the east.",
+        "Rebellions are ongoing and being crushed by orcs.",
+        "Sylan's brother lives there, and Mikkel has informants there.",
+        "The party plans to return to the war table there."
       ],
       "titles": [],
       "personality": [],
@@ -1149,37 +975,24 @@
       "openQuestions": []
     },
     "Vemir": {
-      "existing": "",
+      "existing": "Tentacled one-eyed creature from Nyx near Carlkin's lighthouse",
       "entityType": "NPC",
       "notes": [
-        "A one-eyed, Northic-like creature with many tentacles and two arms.",
         "Emerged alive from Nyx when the party did.",
-        "Lives in an underwater cave off the shore near Carlkin's lighthouse. Mikkel calls him Carlkin's 'other roommate'.",
-        "Comes out only at night and unintentionally scares children.",
-        "Once owned a keystone but 'tripped, fell'.",
-        "The party met him before. He had things to say about them and has information for them."
+        "One eye, many tentacles, two arms; possibly a tentacled Northic.",
+        "Lives in an underwater cave off the shoreline near Carlkin's lighthouse, hiding by day and coming out mostly at night.",
+        "Unintentionally frightens local children who come to see the cave monster.",
+        "Considered Carlkin's other 'roommate', though not truly one; Mikkel located him by boat and chats with him occasionally.",
+        "Hinted to have once owned a keystone and mishandled it, in connection with Plymouth Gawater."
       ],
       "titles": [],
       "personality": [
-        "Lonely."
+        "Lonely, reclusive"
       ],
       "quotesThemes": [],
       "openQuestions": [
-        "What information does Vemir have for the party?"
+        "What happened to the keystone Vemir once owned, and how is he connected to Plymouth Gawater?"
       ]
-    },
-    "Keystones": {
-      "existing": "Magical stones used to open and connect Atlas's Arch realms",
-      "entityType": "ITEM",
-      "notes": [
-        "Each party member holds one. They were entrusted at the lonely mountain gatehouse.",
-        "Vemir once had one.",
-        "Mikkel knows they were distributed."
-      ],
-      "titles": [],
-      "personality": [],
-      "quotesThemes": [],
-      "openQuestions": []
     }
   },
   "dedupedEntities": {},
@@ -1189,7 +1002,7 @@
       "heard": [
         "Roman Queen"
       ],
-      "notes": "Sylan's deity; Sylan wants to talk to his deity."
+      "notes": "Death goddess and Sylan's deity, whom he intends to commune with."
     },
     {
       "likely": "Grixto",
@@ -1198,9 +1011,10 @@
         "Gorixto",
         "Garixo",
         "Grickstar",
-        "Grick"
+        "Grick",
+        "Ericstow"
       ],
-      "notes": "Soul fragment name; the fragment Sylan wants held. Grickstar was possibly Galixtar, but the context concerns Grixto and the Weave, with Sylan asking about Walker's magic. Grick came up when Sylan referred to where the Emperor could have been."
+      "notes": "Lich and main antagonist whose soul fragment Sylan pulled on; Sylan asked whether he uses the Weave and where he could be. 'Ericstow' may instead be a place Sylan asks about."
     },
     {
       "likely": "Everfalls",
@@ -1208,7 +1022,7 @@
         "evenfall",
         "Evanfall"
       ],
-      "notes": "Afterlife reference and possible afterlife route; where Sylan brought souls."
+      "notes": "Where Sylan sends souls; Sylan fears Grixto might escape there. Possibly the afterlife in general."
     },
     {
       "likely": "phylactery",
@@ -1218,21 +1032,7 @@
         "phlactories",
         "flactories"
       ],
-      "notes": "Includes the plural phylacteries."
-    },
-    {
-      "likely": "Araden",
-      "heard": [
-        "Darren"
-      ],
-      "notes": "Walker credits this person with giving him the helmet idea; uncertain."
-    },
-    {
-      "likely": "Sylan's bedroom",
-      "heard": [
-        "silent bedroom"
-      ],
-      "notes": "Library location."
+      "notes": "A lich's soul vessel, discussed in relation to Grixto."
     },
     {
       "likely": "lich",
@@ -1240,38 +1040,44 @@
         "glitches",
         "slitch"
       ],
-      "notes": "Includes the plural liches. Came up in the context of who keeps phylactery knowledge secret."
+      "notes": "Undead spellcaster type. Sylan says liches keep knowledge of phylacteries secret; the party is tracking one down."
     },
     {
-      "likely": "",
+      "likely": "Araden",
       "heard": [
-        "Sick Helmet"
+        "Darren"
       ],
-      "notes": "Possibly 'six helmet' or 'his helmet'."
+      "notes": "Person Walker credits with the Helm of Brilliance idea. Possibly Araden or Sylan."
+    },
+    {
+      "likely": "Sylan",
+      "heard": [
+        "silent",
+        "Silene",
+        "Lane",
+        "Sirlin",
+        "Siren"
+      ],
+      "notes": "Player character and follower of the Raven Queen; his bedroom holds the stronghold library."
     },
     {
       "likely": "Ciri",
       "heard": [
         "Steery"
       ],
-      "notes": "Listed among the characters left at the table."
+      "notes": "Stayed at the table with Gerk and Ord."
     },
     {
       "likely": "Ord",
       "heard": [
         "Orden",
-        "Oura",
+        "Or",
+        "ordinary",
         "Odd",
+        "Oura",
         "Aud"
       ],
-      "notes": ""
-    },
-    {
-      "likely": "Langdale Stronghold",
-      "heard": [
-        "Little strowing holding"
-      ],
-      "notes": "Inputs conflict: one row suggested 'Little stronghold' and another suggested 'Langdale Stronghold'."
+      "notes": "Player character who lives in the basement bunk room, set things up, grabbed the items, and went into the library."
     },
     {
       "likely": "Ponchi",
@@ -1280,36 +1086,18 @@
         "Padi",
         "Ponchy",
         "Pawn she",
-        "Phil Auden",
-        "Panchy"
+        "Panchy",
+        "Phil Auden"
       ],
-      "notes": "Moxie's roommate. Ord's bunk room or book room companion, possibly a crab NPC reading a book. The DM names this person as someone Ord is leaving behind in the basement. Some rows left Ponti and Padi unresolved, with Padi possibly being a separate roommate name. Phil Auden possibly refers to Ponchi as Moxie's roommate. One row said Panchy may refer to the stronghold guard."
+      "notes": "Stronghold guard who shares the basement bunk room with Ord and gets along with Moxie. Walker guessed Ponchi might be the Shadow Gale. 'Phil Auden' is an uncertain match."
     },
     {
-      "likely": "",
+      "likely": "Langdale Stronghold",
       "heard": [
-        "Torix"
+        "Little strowing holding",
+        "strowing holding"
       ],
-      "notes": "Name of a room or occupant on the keep map; Ord investigates it."
-    },
-    {
-      "likely": "Sylan",
-      "heard": [
-        "silent",
-        "silence",
-        "Silene",
-        "Sirlin",
-        "Siren",
-        "Tyler"
-      ],
-      "notes": "Includes the DM starting a scene with Sylan."
-    },
-    {
-      "likely": "",
-      "heard": [
-        "Heidi per closet"
-      ],
-      "notes": "Sylan's Raven Queen shrine closet; possibly 'prayer closet' or 'hidey-hole'."
+      "notes": "The party's stronghold."
     },
     {
       "likely": "Allenbu",
@@ -1318,103 +1106,87 @@
         "Allen Boo",
         "Alibu"
       ],
-      "notes": "Town or capital in Nyx where a priest sacrificed himself; tied to the Emperor's story. Spelling unconfirmed."
+      "notes": "Town and region in Nyx shown on the war maps; the party's destination."
     },
     {
-      "likely": "",
+      "likely": "Gilbrick",
       "heard": [
-        "seasement"
+        "skillbreak"
       ],
-      "notes": "What the priest opened by sacrificing himself."
+      "notes": "Name Sylan gave when correcting 'Nyx'."
     },
     {
       "likely": "Mikkel",
       "heard": [
+        "McHell",
         "Mikael",
         "Mikhail",
         "Mikel",
         "Mikeld",
-        "Michael",
         "McKell",
         "Mikela",
-        "McHell"
+        "Kelly",
+        "Hollywood"
       ],
-      "notes": "Spymaster and master of secrets arriving at the stronghold. One row suggested Mahali for McHell and Mikael."
+      "notes": "The spymaster, who entered the Great Hall and was once left behind in Dullhurst. 'McHell' could possibly be Mahali instead."
+    },
+    {
+      "likely": "spymaster",
+      "heard": [
+        "Holmaster"
+      ],
+      "notes": "Mikkel's prior title."
     },
     {
       "likely": "Mahali",
       "heard": [
         "Maholly",
-        "Holly",
-        "Hollywood"
+        "Holly"
       ],
-      "notes": "Stronghold chef. Hollywood is disputed: one row said Mahali, one said Mikkel, and one said it was likely 'he would have'."
-    },
-    {
-      "likely": "",
-      "heard": [
-        "pawn tree"
-      ],
-      "notes": "Whoever introduced Ord to his roommate; possibly 'pantry' or a name."
+      "notes": "NPC who gave Gerk the mop and ice."
     },
     {
       "likely": "Tallinn",
       "heard": [
         "talling"
       ],
-      "notes": "Place with an iced-drink fad."
+      "notes": "Name mentioned in the stronghold."
     },
     {
-      "likely": "Is it possible",
+      "likely": "Outlast mines",
       "heard": [
-        "It's fossil"
+        "outgrave"
       ],
-      "notes": ""
+      "notes": "Mines; the DM was unsure of the name."
+    },
+    {
+      "likely": "Walker",
+      "heard": [
+        "Hawaka"
+      ],
+      "notes": "Player character who went on a trip and studied under Elrus."
     },
     {
       "likely": "Flavian",
       "heard": [
         "claving"
       ],
-      "notes": "Tavern manager."
-    },
-    {
-      "likely": "",
-      "heard": [
-        "Rita",
-        "Ritter"
-      ],
-      "notes": "Town or atlas location in the Langdale region where a dwarven trading guild lives and where the smith Barlin is; Shadow Gale operatives were seen at Ritter. Spelling unconfirmed."
-    },
-    {
-      "likely": "",
-      "heard": [
-        "outgrave",
-        "outlast"
-      ],
-      "notes": "Mine name; the DM was unsure between Outgrave and Outlast."
+      "notes": "Tavern manager Ciri chats with."
     },
     {
       "likely": "Misty Step",
       "heard": [
         "Misty Zap"
       ],
-      "notes": "Spell on a spell list."
+      "notes": "Spell in Fenric's spellbook."
     },
     {
-      "likely": "Bahamut",
-      "heard": [
-        "Bahamet"
-      ],
-      "notes": "Good-aligned dragon god."
-    },
-    {
-      "likely": "Fenric",
+      "likely": "Fenric Langdale",
       "heard": [
         "Frederick",
-        "Fenric"
+        "Ms. Langdale"
       ],
-      "notes": "The DM corrected himself to Fenric Langdale. Research subject; spelling unverified."
+      "notes": "Owner of the spellbook, usually called Mr. Langdale."
     },
     {
       "likely": "Token of blind eye speech",
@@ -1422,125 +1194,33 @@
         "blind knight speech",
         "token of line I speech"
       ],
-      "notes": "Party communication tokens."
+      "notes": "The party's communication tokens; Sylan uses one to talk across rooms."
+    },
+    {
+      "likely": "Bahamut",
+      "heard": [
+        "Bahamet"
+      ],
+      "notes": "God named in the tales of blessed items."
     },
     {
       "likely": "Trigash Forest",
       "heard": [
         "tri-gast forest"
       ],
-      "notes": "Forest in the Langdale region, flagged in the atlas."
-    },
-    {
-      "likely": "",
-      "heard": [
-        "B man",
-        "Bee Man"
-      ],
-      "notes": "Who Sylan was going to communicate with; seems to address Walker. Possibly a nickname for Walker, or Ben, or Brennan."
-    },
-    {
-      "likely": "",
-      "heard": [
-        "Lake Vogar"
-      ],
-      "notes": "Possibly related to Volga."
-    },
-    {
-      "likely": "Mr. Langdale",
-      "heard": [
-        "Ms. Langdale"
-      ],
-      "notes": "Refers to Fenric Langdale."
+      "notes": "Forest flagged in the atlas."
     },
     {
       "likely": "Gerk",
       "heard": [
         "Birk",
         "Gark",
-        "Girka"
+        "Garakyf",
+        "Garaky Ford",
+        "Girka",
+        "Garrett"
       ],
-      "notes": ""
-    },
-    {
-      "likely": "beaverine",
-      "heard": [
-        "beaver eed"
-      ],
-      "notes": "Refers to Moxie."
-    },
-    {
-      "likely": "I found her next to a tomato field",
-      "heard": [
-        "I've had a next to mate you'll feel"
-      ],
-      "notes": "Mikkel answering Gerk."
-    },
-    {
-      "likely": "",
-      "heard": [
-        "Barlin"
-      ],
-      "notes": "A smith in Rita and the helmet contact; spelling unconfirmed."
-    },
-    {
-      "likely": "Shadow Gale",
-      "heard": [
-        "Shadow Grail",
-        "shadowgale",
-        "shall gale",
-        "Shall gale",
-        "shadow girls",
-        "Shadow Gale"
-      ],
-      "notes": "Faction name; the DM confirmed 'Gale'. Includes the plural Shadowgales."
-    },
-    {
-      "likely": "young Shadowgale",
-      "heard": [
-        "young lane Shadowgale"
-      ],
-      "notes": ""
-    },
-    {
-      "likely": "beastling",
-      "heard": [
-        "beastline"
-      ],
-      "notes": "The DM's term for the type of creature Moxie is (a Shadow Gale creature type); spelling uncertain."
-    },
-    {
-      "likely": "",
-      "heard": [
-        "Glaive"
-      ],
-      "notes": "Possibly a continent or region name; spelling uncertain."
-    },
-    {
-      "likely": "Midgard",
-      "heard": [
-        "Mit-gard"
-      ],
-      "notes": ""
-    },
-    {
-      "likely": "",
-      "heard": [
-        "Mick Gar"
-      ],
-      "notes": "Walker naming the origin of the second eagle; possibly the Emperor's table, Midgar, or Nyx."
-    },
-    {
-      "likely": "Dullhurst",
-      "heard": [
-        "Dillhurst",
-        "Dalhurst",
-        "Dalha's",
-        "Dallas",
-        "Dollhurst",
-        "dollars"
-      ],
-      "notes": "Where Mikkel was left."
+      "notes": "Player character drinking in the Great Hall. 'Garrett', heard when someone screamed about Moxie, is an uncertain match."
     },
     {
       "likely": "Moxie",
@@ -1549,37 +1229,66 @@
         "Marksy",
         "Maxi"
       ],
-      "notes": ""
+      "notes": "Creature who plays with Bo and gets along with Ponchi; looked after by Ord."
     },
     {
-      "likely": "",
+      "likely": "beaverine",
       "heard": [
-        "the veil"
+        "beaver eed"
       ],
-      "notes": "Possibly 'the vale' near Langdale."
-    },
-    {
-      "likely": "Kuroka",
-      "heard": [
-        "Kuroka",
-        "Karoka",
-        "Garoka"
-      ],
-      "notes": "Leader of the Shadow Gale who hired them; same NPC. Spelling unconfirmed: one row suggested Karoka."
+      "notes": "Creature type."
     },
     {
       "likely": "Bo",
       "heard": [
         "Bow"
       ],
-      "notes": "Stronghold guard."
+      "notes": "Stronghold guard who plays with Moxie."
     },
     {
-      "likely": "Walker",
+      "likely": "Kuroka",
       "heard": [
-        "Hawaka"
+        "Karoka",
+        "Garoka"
       ],
-      "notes": "Came up during Sylan's update."
+      "notes": "Leader of the Shadow Gale."
+    },
+    {
+      "likely": "Shadow Gale",
+      "heard": [
+        "shadowgale",
+        "Shadow Grail",
+        "shall gale",
+        "shadow girls"
+      ],
+      "notes": "Group that attacked; the DM corrected 'Grail' to 'Gale'."
+    },
+    {
+      "likely": "Midgar",
+      "heard": [
+        "Mit-gard",
+        "Mick Gar"
+      ],
+      "notes": "Place the second eagle may have come from. Possibly Midgard, or possibly Nyx."
+    },
+    {
+      "likely": "Rita",
+      "heard": [
+        "Ritter"
+      ],
+      "notes": "Langdale town."
+    },
+    {
+      "likely": "Dullhurst",
+      "heard": [
+        "Dillhurst",
+        "Dalha's",
+        "Dallas",
+        "Dalhurst",
+        "Dollhurst",
+        "dollars"
+      ],
+      "notes": "Place where Mikkel was forgotten, followed by a pig-cart ride back."
     },
     {
       "likely": "Elrus",
@@ -1587,299 +1296,104 @@
         "Al Rus",
         "El rays"
       ],
-      "notes": ""
+      "notes": "Walker's teacher."
     },
     {
-      "likely": "",
+      "likely": "Twin Peaks",
       "heard": [
-        "bleeding necks"
+        "T Twin Peak"
       ],
-      "notes": "A place where Mikkel was previously forgotten."
+      "notes": "Mountain range on the war maps."
     },
     {
       "likely": "Nyx",
       "heard": [
-        "Nyx's",
         "next",
         "Knicks"
       ],
-      "notes": "Often said in the possessive form, e.g. \"easier to get to next than it is to reach\"."
+      "notes": "Land where Allenbu lies and elves are running amok; easier to reach than The Reach."
     },
     {
-      "likely": "elves",
+      "likely": "Glimmen",
       "heard": [
-        "walks"
+        "Gloom and Zag",
+        "glimming",
+        "Clemens"
       ],
-      "notes": "\"walks are running amuck\"."
-    },
-    {
-      "likely": "truce",
-      "heard": [
-        "true song"
-      ],
-      "notes": ""
-    },
-    {
-      "likely": "The Reach",
-      "heard": [
-        "the rage"
-      ],
-      "notes": ""
-    },
-    {
-      "likely": "",
-      "heard": [
-        "Gloom and Zag"
-      ],
-      "notes": "Something or someone Walker grabbed before the Shadowgale attack."
-    },
-    {
-      "likely": "",
-      "heard": [
-        "Bronze Tan"
-      ],
-      "notes": "Possible surname of the NPC, also heard as 'Warren'."
+      "notes": "What Walker grabbed right before the Shadow Gale attack."
     },
     {
       "likely": "Carlkin",
       "heard": [
         "Karlkin",
-        "Kalkin",
-        "Karhoken"
+        "Karhoken",
+        "Kalkin"
       ],
-      "notes": "Karhoken is uncertain."
-    },
-    {
-      "likely": "",
-      "heard": [
-        "Ericstow"
-      ],
-      "notes": "A place or topic Sylan asked about; unknown."
-    },
-    {
-      "likely": "",
-      "heard": [
-        "Sarin"
-      ],
-      "notes": "Possibly the person who handed out the keystones; may refer to Plymouth or Kit Anger."
-    },
-    {
-      "likely": "spymaster",
-      "heard": [
-        "Holmaster"
-      ],
-      "notes": ""
+      "notes": "Name mentioned alongside Mikkel and Dullhurst."
     },
     {
       "likely": "Vemir",
       "heard": [
-        "Vemir",
-        "Mamir",
-        "the mere"
+        "Eat the wear",
+        "Mamir"
       ],
-      "notes": "Name of the lake creature; 'the mere' is only a possible match."
-    },
-    {
-      "likely": "Glimmen",
-      "heard": [
-        "Clemens",
-        "glimming"
-      ],
-      "notes": ""
+      "notes": "Creature or NPC; 'Eat the wear' is an uncertain match."
     },
     {
       "likely": "New Navel",
       "heard": [
         "new novelle"
       ],
-      "notes": ""
-    },
-    {
-      "likely": "Nothic",
-      "heard": [
-        "Northic"
-      ],
-      "notes": "A D&D one-eyed aberration."
+      "notes": "Place name."
     }
   ],
   "openQuestions": [
-    "How do phylacteries work?",
-    "Was Grixto's helmet his phylactery?",
-    "What caused Dana's panic?",
-    "How do phylacteries work, and why wouldn't Grixto revive at the same location?",
-    "What was Grixto's phylactery the second time, given that he exploded?",
-    "What caused Dana's panic?",
-    "What is Moxie hunting?",
-    "Does the lantern-staff have significance within the Raven Queen's purview?",
-    "Is the raven emissary the priest who died in Nyx?",
-    "What was the name of the town in Nyx where the priest sacrificed himself?",
-    "Did Walker find the book Sylan told him about?",
-    "What is Moxie's true nature?",
-    "What secrets does Mikkel bring?",
-    "Did Walker find the book Sylan told him about?",
-    "What secrets has Mikkel gathered?",
-    "What is Ord's new roommate?",
-    "Are the mines named Outlast or Outgrave?",
-    "What is a Helm of Brilliance?",
-    "What do the tally marks on Fenric Langdale's teleport page mean?",
-    "What is a Helm of Brilliance?",
-    "Was Fenric Langdale counting teleport attempts or successes, and where was he teleporting?",
-    "Where was Langdale teleporting to, and did he build a teleportation circle?",
-    "Did the spirit come out of Walker or out of his helmet?",
-    "Can Walker's helmet be made into a Helm of Brilliance?",
-    "What is Moxie?",
-    "Did the soul come out of Walker or the helm?",
-    "Has Walker talked to Grixto more than once?",
-    "Can a magic item's appearance be changed?",
-    "Who is the important figure drawing the Shadow Gale to the area?",
-    "Who did Mikkel take Moxie from?",
-    "Who is the important figure ('grand poopoo') sitting outside the party's doorstep?",
+    "Why doesn't Grixto reform in the same place after a phylactery is spent, and how do phylacteries actually work?",
+    "Who or what pulled Grixto's soul fragment from the other side?",
+    "Whose work is the fused lantern-staff, if not the Raven Queen's?",
+    "What is the name of the dwarven trading guild based in Rita?",
+    "Do the tally marks on Fenric Langdale's Teleport page count his attempts or his successful casts?",
+    "Where was Fenric Langdale teleporting to so often?",
+    "Did Fenric Langdale succeed in making a teleportation circle?",
     "Who will become Moxie's handler?",
-    "Who set up the war table in the library?",
-    "How long will Araden stay in New Navel?",
-    "Can the golden eagle on the Nyx war table reveal where the lich is hiding?",
-    "Which NPC is traveling with the party and has informants in Nyx?",
-    "Will the golden eagle reveal something on the Emperor's table in Allenbu?",
-    "What exactly is Walker's travel item?",
-    "How did Walker reach the map table in The Reach so quickly?",
-    "What should be done with Moxie?",
-    "Is there more to the Emperor's story?",
-    "Who is the well-hidden person connected to Carlkin who had a keystone?",
-    "Why was the fledgling Shadowgale alone without a handler?",
-    "Did the party fight the Yeti after dropping Mikkel off in Dullhurst?",
-    "What information does Vemir have for the party?",
-    "Why is Glimmen price-gouging Mikkel's informants? Deferred to next session.",
-    "What is Ericstow, and is there news about it?",
-    "Did the party fight the Yeti after dropping Mikkel off in Dullhurst?"
+    "Will Glimmen stop interfering with and price-gouging Mikkel's informants in New Navel?",
+    "Is the golden eagle marker a key or a teleportation device?",
+    "What will the Emperor's golden eagle reveal on the war table in Nyx?",
+    "What more is there to the Emperor's story in Allenbu?",
+    "What information does Vemir have about the party?"
   ],
   "newTerms": [
     {
-      "name": "Helm of Brilliance",
-      "notes": [
-        "Rare magic helm mentioned by Sylan; Walker wants to turn his own helmet into one.",
-        "A how-to book on crafting it is in the stronghold library; crafting may require more gems."
-      ]
-    },
-    {
-      "name": "Dana's tower",
-      "notes": [
-        "Dana's study tower at the stronghold."
-      ]
-    },
-    {
-      "name": "Stronghold library",
-      "notes": [
-        "Library beneath Sylan's bedroom at the stronghold.",
-        "Now holds the contents of the Emperor's war table, laid out on the library war table."
-      ]
-    },
-    {
-      "name": "Room C2",
-      "notes": [
-        "Unclaimed tower room in the keep, used by Ord as a day bed."
-      ]
-    },
-    {
       "name": "Soul fragment",
       "notes": [
-        "A piece of a soul that is not part of a whole; souls can be broken on purpose or by accident.",
-        "Liches commonly take, fragment, and play with souls.",
-        "The spirit Sylan contacted seemed to be a soul fragment; Sylan may be able to question more fragments in the future."
+        "A broken piece of a soul rather than a whole one. Souls can be fractured on purpose or by accident, and liches commonly do this."
       ]
     },
     {
-      "name": "Tallinn",
+      "name": "Divine blessed items",
       "notes": [
-        "Place where icing drinks, especially liquor, is a current fad, now adopted at the stronghold."
+        "Items blessed by gods of light such as Bahamut, or by Feylords, described in tomes in the stronghold library."
       ]
     },
     {
-      "name": "Dwarven trading guild",
+      "name": "Feylords",
       "notes": [
-        "Rising dwarven trading guild, name forgotten by the DM (location possibly 'Rita'), growing with New Navel's boom."
-      ]
-    },
-    {
-      "name": "Simple magical enchanting",
-      "notes": [
-        "Books in the stronghold library on imbuing charms and minor effects into mundane items."
-      ]
-    },
-    {
-      "name": "Fenric Langdale",
-      "notes": [
-        "Wizard and namesake of the stronghold, whose spellbook is in the study."
-      ]
-    },
-    {
-      "name": "Outlast/Outgrave mines",
-      "notes": [
-        "Reopening mountain mines driving a boom; the exact name is uncertain."
-      ]
-    },
-    {
-      "name": "Alchemical guide to becoming an artificer",
-      "notes": [
-        "Beginner tome in the stronghold library; long study could grant artificer levels."
-      ]
-    },
-    {
-      "name": "Blessed items",
-      "notes": [
-        "Divine route to magic items; tales include items from gods of light like Bahamut and from Feylords."
+        "Fey rulers who, in the library's stories, have granted blessed items."
       ]
     },
     {
       "name": "Dragon rider gems",
       "notes": [
-        "Gems worn by dragon riders to store magical energy."
+        "Gems worn by dragon riders to store magical energy.",
+        "Walker wears them as earrings, a necklace, bracers, and a belt."
       ]
     },
     {
-      "name": "Shadow Gale",
+      "name": "Beastfolk",
       "notes": [
-        "Elite beastfolk assassin group, considered the top assassins on Glaive in Midgard; also seen in Ritter.",
-        "Led by Kuroka (also heard as Karoka), who hired them against the party.",
-        "Moxie is a fledgling beastling of the Shadow Gale and now lives in the stronghold basement."
-      ]
-    },
-    {
-      "name": "Beastling",
-      "notes": [
-        "Shadow Gale beast folk type Moxie belongs to (also heard as 'beastline').",
-        "Their strangeness is attributed to breeding or magic."
-      ]
-    },
-    {
-      "name": "Glaive",
-      "notes": [
-        "Region within Midgard where the Shadow Gale are considered the top assassins."
-      ]
-    },
-    {
-      "name": "Ritter",
-      "notes": [
-        "A location where Shadow Gale have been seen."
-      ]
-    },
-    {
-      "name": "Kuroka",
-      "notes": [
-        "Leader and employer of the Shadow Gale who sent them against the party (also heard as Karoka).",
-        "Has a mutual understanding with Mikkel."
-      ]
-    },
-    {
-      "name": "Emperor's war table",
-      "notes": [
-        "Grixto's throne-room war table in Allenbu, previously examined by Sylan and Ord.",
-        "Its maps and markers are now laid out on the stronghold library war table."
-      ]
-    },
-    {
-      "name": "Allenbu",
-      "notes": [
-        "Region of Nyx and the Emperor Grixto's palace city and keep, containing his war table; spelling uncertain."
+        "Also called beastlings. Moxie belongs to this race, as do other Shadow Gale members.",
+        "Their strangeness is attributed either to bad breeding or to magic.",
+        "'Beastline' may be the name for Moxie's kind: Shadow Gale beasts trained as assassins."
       ]
     },
     {
@@ -1889,27 +1403,15 @@
       ]
     },
     {
-      "name": "Secret for a secret",
-      "notes": [
-        "Exchange agreed between Walker and an NPC: information on Nyx in return for how Walker travels."
-      ]
-    },
-    {
       "name": "Centurion",
       "notes": [
-        "Hobgoblin commander of 100; none have been seen since the fall."
+        "A hobgoblin officer commanding about one hundred troops. None have been seen since the Emperor's fall."
       ]
     },
     {
       "name": "Lord of Secrets",
       "notes": [
-        "Mikkel's self-given title, replacing spymaster."
-      ]
-    },
-    {
-      "name": "Nothic",
-      "notes": [
-        "One-eyed creature; Vemir appears to be a tentacled variant."
+        "Mikkel's self-given title, upgraded from spymaster."
       ]
     }
   ]

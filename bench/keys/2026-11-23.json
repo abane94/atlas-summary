@@ -1,0 +1,424 @@
+{
+  "date": "2026-11-23",
+  "transcript": "transcripts/2026-11-23/transcript.md",
+  "provenance": "Hand-written 2026-11-29 from comparing three merged outputs and checking the disputed points against the transcript. Wrong versions come from real mistakes those runs made. Garrett, Kawaica and Hanzuni are real names from earlier sessions (checked in vault-data).",
+  "canonicalNames": [
+    "Sylan",
+    "Walker",
+    "Ord",
+    "Ciri",
+    "Gerk",
+    "Dana",
+    "Mikkel",
+    "Moxie",
+    "Ponchi",
+    "Bo",
+    "Mahali",
+    "Flavian",
+    "Kuroka",
+    "Carlkin",
+    "Benji",
+    "Vemir",
+    "Araden",
+    "Glimmen",
+    "Elrus",
+    "Barlin",
+    "Grixto",
+    "Fenric Langdale",
+    "Langdale",
+    "Plymouth Gawater",
+    "Juten Prime",
+    "Raven Queen",
+    "Bahamut",
+    "Feylords",
+    "Shadow Gale",
+    "Hobgoblins",
+    "Centurion",
+    "Council of Nyx",
+    "Langdale Stronghold",
+    "New Navel",
+    "Rita",
+    "Dullhurst",
+    "Allenbu",
+    "Nyx",
+    "Gilbrick",
+    "Everfalls",
+    "Tallinn",
+    "Trigash Forest",
+    "Lake Vogar",
+    "Twin Peaks",
+    "Lonely Mountain",
+    "The Reach",
+    "Midgard",
+    "Glaive",
+    "Outlast",
+    "Torix",
+    "Raskina",
+    "Weave",
+    "Helm of Brilliance",
+    "Shades and Trades",
+    "Gloom and Zag",
+    "beastling",
+    "beaverine",
+    "Nothic",
+    "Shield",
+    "Misty Step",
+    "Counterspell",
+    "Fireball",
+    "Magic Missile",
+    "Dimension Door",
+    "Teleport",
+    "Garrett",
+    "Kawaica",
+    "Hanzuni"
+  ],
+  "facts": [
+    {
+      "id": "grand-poobah",
+      "weight": 3,
+      "fact": "Mikkel says the Shadow Gale are probably done with the party but not with the area, because someone important to them (their 'grand poobah') is sitting right outside the party's doorstep.",
+      "judgeNote": "Correct if it says someone important to the Shadow Gale is right outside the party's doorstep. Naming that person as Kuroka is an assumption; do not mark it wrong for that alone."
+    },
+    {
+      "id": "golden-eagle-plan",
+      "weight": 3,
+      "fact": "Among the Emperor's war-table markers is a single heavily worn golden eagle. Walker proposes taking it to the Emperor's war table in Allenbu, hoping it reveals a map as his eagle did on the table in The Reach."
+    },
+    {
+      "id": "vemir-reveal",
+      "weight": 3,
+      "fact": "Mikkel's big secret is Vemir, Carlkin's hidden 'roommate': a one-eyed tentacled creature with two arms who came out of Nyx alive when the party did and lives in an underwater cave off the shore near Carlkin's lighthouse, coming out at night."
+    },
+    {
+      "id": "vemir-keystone",
+      "weight": 3,
+      "fact": "Mikkel hints that Vemir once held a keystone and handled it badly ('kinda tripped, fell')."
+    },
+    {
+      "id": "moxie-shadow-gale",
+      "weight": 3,
+      "fact": "Moxie, Ord's high-energy basement roommate, is a young, untrained Shadow Gale beastling. Mikkel found her lost and starving in the fields about a week ago and brought her to the stronghold basement."
+    },
+    {
+      "id": "keep-from-kuroka",
+      "weight": 3,
+      "fact": "Mikkel has a 'mutual understanding' with Kuroka and asks the party to keep his name and Moxie out of any talk with Kuroka, who likely does not know Moxie has moved."
+    },
+    {
+      "id": "fenric-teleport",
+      "weight": 3,
+      "fact": "Walker finds Fenric Langdale's early spellbook (about twelve spells). Its Teleport pages carry heavy notes and roughly 400 to 500 tally marks, suggesting Fenric was trying to make, or made, a teleportation circle."
+    },
+    {
+      "id": "fragment-gone",
+      "weight": 3,
+      "fact": "The raven emissary tells Sylan that Grixto's soul fragment is gone, pulled from the other side, and was only a fragment, not part of a whole. Souls can be broken on purpose or by accident, and liches commonly take and play with souls."
+    },
+    {
+      "id": "walker-travel-item",
+      "weight": 3,
+      "fact": "In a secret-for-a-secret trade about how he reached The Reach and returned so fast, Walker reveals only that he has an item that lets him travel to far-away lands."
+    },
+    {
+      "id": "set-sail",
+      "weight": 3,
+      "fact": "The party has a direction: talk to Vemir, then possibly set sail next week."
+    },
+    {
+      "id": "phylactery-theory",
+      "weight": 2,
+      "fact": "Sylan theorizes that Walker's helm was Grixto's first phylactery, spent when the party first killed him, and that each spent phylactery leaves a little of Grixto behind. Grixto exploded the second time, so that vessel is unknown."
+    },
+    {
+      "id": "emissary-priest",
+      "weight": 2,
+      "fact": "Sylan notices the raven emissary closely resembles the priest who sacrificed himself in Allenbu, only more hunched and birdlike.",
+      "judgeNote": "Partial if the place is not named Allenbu (for example 'a town in Nyx')."
+    },
+    {
+      "id": "lantern-staff",
+      "weight": 2,
+      "fact": "The emissary says the fused lantern-staff is not the Raven Queen's work and only makes souls easier to see. Sylan can send souls on without it as long as he can interact with them."
+    },
+    {
+      "id": "ask-permission",
+      "weight": 2,
+      "fact": "Sylan need not stop pulling souls; he should ask the Raven Queen's permission. Told to ask her himself to hold any further Grixto fragment ('She listens. She sees.'), Sylan addresses her directly."
+    },
+    {
+      "id": "find-and-kill",
+      "weight": 2,
+      "fact": "Asked whether he could send a lich's phylactery on its way, the emissary answers 'find and kill', and urges Sylan to kill the lich."
+    },
+    {
+      "id": "great-trade",
+      "weight": 2,
+      "fact": "Sylan could have kept the fragment but guided it onward. Getting it back would need a 'great trade' with the Raven Queen, which Sylan chose not to make lightly."
+    },
+    {
+      "id": "fragment-source",
+      "weight": 2,
+      "fact": "Sylan thought the fragment came out of Walker; Walker insists it came from his helm, says he feels fine, and is only sad the helm is less cool now."
+    },
+    {
+      "id": "walker-young-grixto",
+      "weight": 2,
+      "fact": "Walker says the Grixto he spoke with was younger, chivalrous and respectful, unlike the man they fought. Walker claims only the one conversation; Sylan suspects there were more."
+    },
+    {
+      "id": "helm-of-brilliance",
+      "weight": 2,
+      "fact": "The library has nothing on the Helm of Brilliance. Sylan calls it rare and suggests Shades and Trades (ordering one at great expense) or a skilled wizard or magical smith. Walker wants his current helm turned into one."
+    },
+    {
+      "id": "atlas",
+      "weight": 2,
+      "fact": "Walker takes Fenric Langdale's atlas of the Langdale region (notes on Rita, paths north toward Lake Vogar, many small flagged spots in the Trigash Forest), which helps searches in the region. The spellbook stays in the library."
+    },
+    {
+      "id": "shadow-gale-activity",
+      "weight": 2,
+      "fact": "Many Shadow Gale are active around Langdale. They avoid the stronghold but have been seen in Rita and are all through Dullhurst. Mikkel thinks they are no longer targeting the party."
+    },
+    {
+      "id": "kuroka-leader",
+      "weight": 2,
+      "fact": "Mikkel confirms as fact that Kuroka leads the Shadow Gale and hired them against the party."
+    },
+    {
+      "id": "walker-fury",
+      "weight": 2,
+      "fact": "Walker reacts with hostility to Moxie and wants her dead: a Shadow Gale nearly killed him when it burst out of a tauntaun, right after he grabbed Gloom and Zag.",
+      "wrong": [
+        "says Walker grabbed Glimmen (his dragon) before the attack"
+      ]
+    },
+    {
+      "id": "glimmen-gouging",
+      "weight": 2,
+      "fact": "Mikkel is upset with Glimmen, not the dragon: whenever she is in New Navel she has her informants charge his 'birds' double, citing her hoard. Sylan says she has been rebellious lately, and the matter is deferred to next session."
+    },
+    {
+      "id": "araden",
+      "weight": 2,
+      "fact": "An adult copper dragon, Araden, is nestled outside the old lighthouse in New Navel and disrupts Mikkel's network. Walker says how long Araden stays is up to Araden and Elrus, whom he calls his teacher."
+    },
+    {
+      "id": "nyx-unrest",
+      "weight": 2,
+      "fact": "Hobgoblins in Nyx stage guerrilla attacks in squads of about eight or nine on supply trains, postal services and information lines. There is no organized hobgoblin military outside the eastern strongholds, centurions have barely been seen since the fall, and there are no rumors of the Emperor returning."
+    },
+    {
+      "id": "council-return",
+      "weight": 2,
+      "fact": "Sylan backs the Allenbu plan as their first real lead, though it means returning to the Council of Nyx without success. Walker suggests sneaking in; Sylan offers to bear the brunt."
+    },
+    {
+      "id": "mahali-god",
+      "weight": 2,
+      "fact": "Ord trades the secret that Mahali is a god. Mikkel says it was suspected but unconfirmed, since the party 'whispers loudly'.",
+      "wrong": [
+        "says Ord let it slip by accident rather than offering it as a traded secret"
+      ]
+    },
+    {
+      "id": "moxie-handler",
+      "weight": 1,
+      "fact": "Mikkel thinks Moxie has no handler yet, or did not make the cut."
+    },
+    {
+      "id": "garrett-moxie",
+      "weight": 1,
+      "fact": "Garrett, one of the party's crew, was heard screaming through the basement about Moxie, so she is probably still down there.",
+      "wrong": [
+        "treats 'Garrett' as a mishearing of Gerk"
+      ]
+    },
+    {
+      "id": "orcs",
+      "weight": 1,
+      "fact": "The hobgoblin rebellions in Nyx are being smashed by orcs.",
+      "wrong": [
+        "says orcs are running amok or rampaging as a threat of their own"
+      ]
+    },
+    {
+      "id": "elves-admin",
+      "weight": 1,
+      "fact": "The elves run Nyx's administration and crack down hard on hobgoblins, who are treated as sympathizers; a truce exists but is lax at best."
+    },
+    {
+      "id": "infighting",
+      "weight": 1,
+      "fact": "Hobgoblins historically massed into formal legions; Sylan concludes their pre-Emperor infighting has likely returned, which makes uniting them hard."
+    },
+    {
+      "id": "emperor-story",
+      "weight": 1,
+      "fact": "Sylan suspects there is more to the Emperor's story in Allenbu than the party found."
+    },
+    {
+      "id": "mikkel-nyx-informants",
+      "weight": 1,
+      "fact": "Mikkel wants to touch base with his informants in Nyx."
+    },
+    {
+      "id": "sylan-brother",
+      "weight": 1,
+      "fact": "Mikkel thinks Sylan's brother is probably fine."
+    },
+    {
+      "id": "keystones-recap",
+      "weight": 1,
+      "fact": "Sylan recaps for Mikkel: the lonely mountain beyond the Twin Peaks was a gatehouse for the keystones, the party became their guardians, and each member holds one. Mikkel notes the Juten Prime sought them for a long time."
+    },
+    {
+      "id": "tavern-business",
+      "weight": 1,
+      "fact": "Tavern business is up: the new basement allows more cold storage, New Navel's population is growing, a dwarven trading guild in Rita is rising, and reopening mountain mines have created a boom town."
+    },
+    {
+      "id": "mikkel-tavern-visits",
+      "weight": 1,
+      "fact": "Flavian tells Ciri that Mikkel has visited the tavern often over the last two to three weeks, chatting with seemingly random citizens."
+    },
+    {
+      "id": "ord-c2",
+      "weight": 1,
+      "fact": "To keep Moxie from his things, Ord moves his valuables chest to the unclaimed tower room C2 and uses it as a day bed, but keeps his basement bunk with Ponchi."
+    },
+    {
+      "id": "mikkel-left-behind",
+      "weight": 1,
+      "fact": "The party left Mikkel behind in Dullhurst; he rode back for several days on a pig cart and complains about being forgotten again."
+    },
+    {
+      "id": "ice-fad",
+      "weight": 1,
+      "fact": "Mahali imports ice from the mountains and stores it in the root cellar; iced drinks are the current fad in Tallinn."
+    },
+    {
+      "id": "lord-of-secrets",
+      "weight": 1,
+      "fact": "Mikkel now styles himself 'Lord of Secrets', a self-given promotion."
+    },
+    {
+      "id": "walker-gems-weave",
+      "weight": 1,
+      "fact": "Walker wears many gems, which dragon riders use to store magical energy. He explains the Weave as Elrus taught him and believes Grixto taps it the same way, more so now that Grixto holds the Raskina."
+    },
+    {
+      "id": "barlin",
+      "weight": 1,
+      "fact": "Walker plans to visit Barlin in Rita tomorrow about his helm."
+    },
+    {
+      "id": "eagle-compare",
+      "weight": 1,
+      "fact": "Walker's eagle from The Reach is older and tarnished but little used; the Emperor's eagle is scratched and worn from heavy use."
+    },
+    {
+      "id": "war-plans",
+      "weight": 1,
+      "fact": "The war table's Goblin notes are if-then contingency plans for Allenbu and Nyx; none anticipated an attack from below that blew out the bottom of the keep."
+    },
+    {
+      "id": "benji",
+      "weight": 1,
+      "fact": "Sylan mentions having talked with Carlkin and his roommate, believed to be Benji."
+    },
+    {
+      "id": "gilbrick-field",
+      "weight": 1,
+      "fact": "The Raven Queen's gray field feels tonally like Gilbrick, though Sylan cannot tell how the two places relate."
+    },
+    {
+      "id": "araden-helmet-idea",
+      "weight": 1,
+      "fact": "Walker credits Araden with the idea of making a new helmet."
+    },
+    {
+      "id": "library-contents",
+      "weight": 1,
+      "fact": "There is no encyclopedia of magic items. The library has beginner books on minor enchanting, an alchemical guide to becoming an artificer, and tales of items blessed by gods of light such as Bahamut, plus a few Feylord boons."
+    },
+    {
+      "id": "walker-god",
+      "weight": 1,
+      "fact": "Walker declares that his goal is to become a god."
+    }
+  ],
+  "mishearings": [
+    {
+      "heard": "Gloom and Zag",
+      "correct": null,
+      "wrongGuesses": [
+        "Glimmen"
+      ]
+    },
+    {
+      "heard": "beastline",
+      "correct": "beastling",
+      "wrongGuesses": [
+        "beaverine"
+      ]
+    },
+    {
+      "heard": "Holmaster",
+      "correct": null,
+      "wrongGuesses": [
+        "Master"
+      ]
+    },
+    {
+      "heard": "Karoka",
+      "correct": "Kuroka"
+    },
+    {
+      "heard": "Garoka",
+      "correct": "Kuroka"
+    },
+    {
+      "heard": "Darren",
+      "correct": "Araden"
+    },
+    {
+      "heard": "Alan Boo",
+      "correct": "Allenbu"
+    },
+    {
+      "heard": "Alibu",
+      "correct": "Allenbu"
+    },
+    {
+      "heard": "Mamir",
+      "correct": "Vemir"
+    },
+    {
+      "heard": "Ritter",
+      "correct": "Rita"
+    },
+    {
+      "heard": "Jotin Prime",
+      "correct": "Juten Prime"
+    },
+    {
+      "heard": "Shadow Grail",
+      "correct": "Shadow Gale"
+    },
+    {
+      "heard": "Garrett",
+      "correct": "Garrett",
+      "wrongGuesses": [
+        "Gerk"
+      ]
+    }
+  ],
+  "forbidden": [
+    {
+      "id": "grabbed-glimmen",
+      "pattern": "grabbed Glimmen",
+      "why": "Walker grabbed Gloom and Zag, not his dragon."
+    }
+  ]
+}

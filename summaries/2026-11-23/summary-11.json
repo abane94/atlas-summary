@@ -1,107 +1,150 @@
 {
     "plotSections": [
         {
-            "title": "Moxie's True Nature",
+            "title": "Walker and Sylan Discuss Grixto and the Helm",
             "bullets": [
-                "Walker asks Sylan whether a magic item's appearance can be changed. Sylan believes magic items can adapt to their user but is unsure about changing appearance, and suggests asking someone.",
-                "Sylan joins Ord, Gerk, and Mikkel drinking in the great hall, where Mikkel has the party betting on what Moxie is.",
-                "Mikkel says he brought Moxie to the stronghold. He found her about a week ago wandering alone in the fields, lost and starving, and housed her in the basement. She gets on well with Ponchi.",
-                "Mikkel reveals that Moxie is a Shadow Gale beast, technically called a 'beastline'. She is an adolescent who shows the telltale signs of assassin training but is not yet trained.",
-                "Mikkel says he 'nicked' her from someone who would not approve, though he thinks the party would approve of him taking her from that person.",
-                "Gerk worries that Moxie came from the tomato field he disrupted and flees toward the pond and then the roof. Her week-long stay suggests this is a different creature or event."
+                "Sylan admits he could have bargained (apparently with the Raven Queen) but feels it is not something to do lightly.",
+                "Walker says the version of Grixto he spoke with was not the man the party fought: younger, more chivalrous and respectful, aware they were enemies. Walker claims he only had the one conversation he already told the party about; Sylan suspects there were more but keeps his suspicions to himself.",
+                "Sylan describes the Helm of Brilliance as a rare magical item he has seen once or twice in his long travels, likely needing a high-end magic shop, a skilled wizard, or a magical smith. He suggests Shades and Trades could order one at great expense.",
+                "Walker insists he wants his current helm transformed into a Helm of Brilliance. Sylan is unsure whether a magic item's appearance can be changed, though magic items can adapt to their user."
             ]
         },
         {
-            "title": "Shadow Gale Activity",
+            "title": "Moxie's Origins",
             "bullets": [
-                "Sylan recalls that the Shadow Gale are a group of assassins. Mikkel confirms they are reputed to be the best assassins on Glaive and possibly in all of Midgard, and that they were once after the party.",
-                "Sylan says the party had several run-ins with them, including one 'rather final' one, and had thought the Shadow Gale were done with them.",
-                "Mikkel reports many Shadow Gale around Langdale. They avoid the stronghold but are active in the surrounding area, have been seen in Ritter, and are 'all through' Dullhurst right now.",
-                "Mikkel says that even if they are done with the party, they are not done with the area, because the 'grand poopoo' is sitting right outside the party's doorstep. Sylan asks whether someone important to them is nearby."
+                "In the great hall, Ord and Gerk drink with Mikkel; the bottle is a third to half gone.",
+                "Mikkel reveals he brought Moxie to the stronghold about a week ago, finding her lost and alone in the fields near a tomato field. He says he 'nicked' her from a man the party would approve of him taking her from, and that he recognized what she is immediately.",
+                "Gerk, hearing about the tomato field, realizes he knows whose creature Moxie is (though not what she is). He flees toward the pond and then up toward the roof. He had not known Moxie lived in the basement, and he ate the tomato he took on the walk back.",
+                "Sylan notes Gerk disrupted a tomato patch while trading. Mikkel says the timing doesn't fit, since Moxie has been at the stronghold for about a week, and that there is only one Moxie at the stronghold though more of her kind exist.",
+                "Ord admits he does not know what Moxie is. Mikkel urges him to inform Ponchi, Moxie's roommate, of what she is. The party is taking bets on Moxie's species."
             ]
         }
     ],
     "chronologicalEvents": [
-        "Sylan tells Walker he is unsure whether a magic item's appearance can change and suggests asking someone, then leaves to check on the others.",
-        "Sylan finds Ord, Gerk, and Mikkel drinking in the great hall.",
-        "Ord asks Mikkel about Moxie, and Mikkel opens bets on what she is.",
-        "Mikkel explains he found Moxie lost and starving in the fields about a week ago and housed her in the basement.",
-        "Gerk asks whether Moxie lived in a tomato field and flees toward the pond and then the roof.",
-        "Mikkel reveals Moxie is a Shadow Gale beast ('beastline'), an adolescent assassin creature not yet trained.",
-        "Mikkel warns that Shadow Gale are active around Langdale, Ritter, and Dullhurst because someone important to them is just outside the party's doorstep."
+        "Sylan tells Walker he could have bargained but chose not to take it lightly.",
+        "Walker describes the Grixto he spoke to as younger and more respectful than the one they fought; Sylan suspects more conversations happened.",
+        "Sylan explains the Helm of Brilliance and suggests Shades and Trades; Walker wants his own helm transformed.",
+        "Sylan leaves Walker and joins Ord, Gerk, and Mikkel drinking in the great hall.",
+        "Mikkel explains he found a lost Moxie in the fields near a tomato field about a week ago and took her in.",
+        "Gerk realizes he knows whose creature Moxie is and flees toward the pond and roof.",
+        "Mikkel urges Ord to tell Ponchi what Moxie is; Ord admits he doesn't know."
     ],
     "entities": {
         "Moxie": {
             "existing": "Semi-sentient amphibious beaverine on the stronghold staff",
             "entityType": "NPC",
             "notes": [
-                "Mikkel found her lost and starving in the fields and brought her to the stronghold about a week ago.",
-                "She lives in the basement and gets on well with Ponchi.",
-                "Mikkel identifies her as a Shadow Gale beast, technically called a 'beastline'.",
-                "She is an adolescent with the telltale signs of assassin training but is not yet trained.",
-                "Mikkel 'nicked' her from someone he says would not approve, though the party would approve of him taking her."
+                "Brought to the stronghold by Mikkel about a week ago after he found her lost and alone in the fields near a tomato field.",
+                "Taken from a man Mikkel believes the party would approve of him taking her from.",
+                "Mikkel recognized her species immediately; Ord does not know it. Sylan guessed some kind of wolverine, and Mikkel said that was close.",
+                "Lives in the stronghold basement and rooms with Ponchi.",
+                "More of her kind exist, but the stronghold has only one."
             ],
-            "titles": [
-                "Shadow Gale beastline"
-            ],
+            "titles": [],
             "personality": [
-                "Seems unaware of her situation."
+                "Seems unaware of her situation"
             ],
             "quotesThemes": [],
             "openQuestions": [
-                "Who did Mikkel take her from?"
+                "What species is Moxie?",
+                "Who was her original owner, and is it the one Gerk is thinking of?"
             ]
         },
         "Mikkel": {
             "existing": "Spymaster crew member",
             "entityType": "NPC",
             "notes": [
-                "Brought Moxie to the stronghold.",
-                "Recognized her as a Shadow Gale creature right away.",
-                "Tracks Shadow Gale activity around Langdale, Ritter, and Dullhurst as part of his spymaster role."
+                "Brought Moxie to the stronghold and knows what she is.",
+                "Drinking with Ord and Gerk in the great hall."
             ],
             "titles": [],
             "personality": [
-                "Enjoys betting and drinking with the party."
+                "Playful; enjoys taking bets"
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Gerk": {
+            "existing": "Half-orc barbarian Doorman",
+            "entityType": "PLAYER",
+            "notes": [
+                "Did not know Moxie lived in the basement.",
+                "Believes he knows whose creature Moxie is, connected to the tomato field he disrupted while trading.",
+                "Ate the tomato he took on the walk back.",
+                "Fled toward the pond and roof on hearing Moxie's origin."
+            ],
+            "titles": [],
+            "personality": [
+                "Lets Ord lead conversations while he focuses on drinking"
             ],
             "quotesThemes": [
-                "The Shadow Gale are 'not done in the area, not when the grand poopoo is sitting right outside your doorstep.'"
+                "I don't know what it is, but I know whose it is."
             ],
             "openQuestions": []
         },
-        "Shadow Gale": {
-            "existing": "",
-            "entityType": "GROUP",
+        "Walker": {
+            "existing": "Half-elf dragon rider",
+            "entityType": "PLAYER",
             "notes": [
-                "A group of assassins reputed to be the best on Glaive and possibly in all of Midgard.",
-                "They were previously after the party, who had several run-ins with them, including one 'rather final' one.",
-                "Many are active around Langdale. They avoid the stronghold but operate nearby, have been seen in Ritter, and are throughout Dullhurst.",
-                "They are drawn to the area by an important figure (the 'grand poopoo') located near the party's doorstep.",
-                "Associated with beast creatures such as Moxie (a 'beastline')."
+                "Says the Grixto he spoke with was younger, chivalrous, and respectful, unlike the one fought.",
+                "Wants his current helm made into a Helm of Brilliance by a wizard or magical smith."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [
+                "That version of Grixto was not the man we fought."
+            ],
+            "openQuestions": []
+        },
+        "Sylan": {
+            "existing": "Half-elf rogue, Gilbrick Gatekeeper",
+            "entityType": "PLAYER",
+            "notes": [
+                "Says he could have bargained but chose not to take it lightly.",
+                "Has seen the Helm of Brilliance once or twice in his long travels.",
+                "Suspects Walker has had more conversations with Grixto than he admits."
+            ],
+            "titles": [],
+            "personality": [
+                "Cautious about bargains"
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Grixto": {
+            "existing": "Antagonist",
+            "entityType": "NPC",
+            "notes": [
+                "Walker's conversation was with a younger, more respectful and chivalrous version who understood they were enemies."
             ],
             "titles": [],
             "personality": [],
             "quotesThemes": [],
             "openQuestions": [
-                "Who is the important figure near the party's doorstep?"
+                "How many conversations has Walker had with Grixto?"
+            ]
+        },
+        "Helm of Brilliance": {
+            "existing": "Rare magical helm",
+            "entityType": "ITEM",
+            "notes": [
+                "Very rare and probably sold only in high-end magic shops.",
+                "Making one would need a skilled wizard or magical smith.",
+                "Shades and Trades might order one at great expense.",
+                "Unclear whether an existing helm's appearance can be changed into one."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Can Walker's helm be transformed into a Helm of Brilliance?"
             ]
         },
         "Ponchi": {
             "existing": "Stronghold guard",
             "entityType": "NPC",
             "notes": [
-                "Gets on well with Moxie and is described as her roommate."
-            ],
-            "titles": [],
-            "personality": [],
-            "quotesThemes": [],
-            "openQuestions": []
-        },
-        "Dullhurst": {
-            "existing": "Trade waypoint near New Navel",
-            "entityType": "Location",
-            "notes": [
-                "Shadow Gale are currently all through Dullhurst."
+                "Moxie's roommate; Mikkel wants Ord to tell him what Moxie is."
             ],
             "titles": [],
             "personality": [],
@@ -113,7 +156,7 @@
         {
             "heard": "Birk",
             "likely": "Gerk",
-            "notes": ""
+            "notes": "Drinking comment"
         },
         {
             "heard": "Mikhail",
@@ -126,62 +169,32 @@
             "notes": ""
         },
         {
-            "heard": "Ponchy",
-            "likely": "Ponchi",
+            "heard": "Mikel",
+            "likely": "Mikkel",
             "notes": ""
         },
         {
-            "heard": "Pawn she",
+            "heard": "Ponchy",
             "likely": "Ponchi",
-            "notes": ""
+            "notes": "Moxie's roommate"
         },
         {
             "heard": "Phil Auden",
             "likely": "Ponchi",
-            "notes": "Possibly a reference to Ponchi as Moxie's roommate."
-        },
-        {
-            "heard": "Shadow Grail",
-            "likely": "Shadow Gale",
-            "notes": "The DM confirmed 'Gale'."
-        },
-        {
-            "heard": "shadowgale",
-            "likely": "Shadow Gale",
-            "notes": ""
-        },
-        {
-            "heard": "beastline",
-            "likely": "",
-            "notes": "The DM's term for the Shadow Gale creature type; spelling uncertain."
-        },
-        {
-            "heard": "Silene",
-            "likely": "Sylan",
-            "notes": ""
-        },
-        {
-            "heard": "Glaive",
-            "likely": "",
-            "notes": "A continent or region name; spelling uncertain."
-        },
-        {
-            "heard": "Mit-gard",
-            "likely": "Midgard",
-            "notes": ""
-        },
-        {
-            "heard": "Dillhurst",
-            "likely": "Dullhurst",
-            "notes": ""
-        },
-        {
-            "heard": "Ritter",
-            "likely": "",
-            "notes": "A place name; spelling uncertain."
+            "notes": "DM's reference to Moxie's roommate; uncertain"
         },
         {
             "heard": "Gark",
+            "likely": "Gerk",
+            "notes": ""
+        },
+        {
+            "heard": "Garakyf",
+            "likely": "Gerk",
+            "notes": ""
+        },
+        {
+            "heard": "Garaky Ford",
             "likely": "Gerk",
             "notes": ""
         },
@@ -191,40 +204,19 @@
             "notes": ""
         },
         {
-            "heard": "the veil",
-            "likely": "",
-            "notes": "Possibly 'the vale' near Langdale."
+            "heard": "beaver eed",
+            "likely": "beaverine",
+            "notes": ""
+        },
+        {
+            "heard": "Or",
+            "likely": "Ord",
+            "notes": ""
         }
     ],
     "openQuestions": [
-        "Can a magic item's appearance be changed?",
-        "Who is the important figure drawing the Shadow Gale to the area?",
-        "Who did Mikkel take Moxie from?"
+        "What species is Moxie?",
+        "Whose creature is Moxie, as Gerk believes he knows?"
     ],
-    "newTerms": [
-        {
-            "name": "Shadow Gale",
-            "notes": [
-                "Elite assassin group on Glaive and in Midgard that once hunted the party."
-            ]
-        },
-        {
-            "name": "Beastline",
-            "notes": [
-                "The Shadow Gale creature type Moxie belongs to."
-            ]
-        },
-        {
-            "name": "Glaive",
-            "notes": [
-                "A region within Midgard where the Shadow Gale are considered the top assassins."
-            ]
-        },
-        {
-            "name": "Ritter",
-            "notes": [
-                "A location where Shadow Gale have been seen."
-            ]
-        }
-    ]
+    "newTerms": []
 }

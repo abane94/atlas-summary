@@ -1,165 +1,118 @@
 {
     "plotSections": [
         {
-            "title": "Trading Secrets with Mikkel",
+            "title": "Mikkel's Intelligence Briefing",
             "bullets": [
-                "Mikkel, now styling himself 'Lord of Secrets', trades information with the party secret-for-secret.",
-                "Mikkel shared local news: Shadow Gale is prevalent in the area and is led by the party's acquaintance Karoka (need-to-know information).",
-                "Mikkel asked the party not to mention Moxie.",
-                "Rebellions are underway in Nyx; orcs are crushing them, but the rebellions persist.",
-                "Ord offered the secret that Mahali is actually a god. Mikkel said this was not confirmed but noted the party 'whispers quite loudly'.",
-                "Mikkel asked about the keystones handed out at the mountain and confirmed that each party member holds one."
+                "Mikkel confirms Moxie is a Shadow Gale assassin beast, a young one whose pointed bits do not yet hold swords, of the same kind that nearly killed Walker right after he grabbed Glimmen. Mikkel claims he found her lost in a field and brought her in, and asks the party not to mention Moxie to Kuroka.",
+                "Mikkel speculates that Moxie either has no handler yet or failed to make the cut. Beastlings (beast folk) are strange, said to result from bad breeding or magic.",
+                "Moxie was last seen in the stronghold basement and is not locked up. Gerk refuses to check on her and calls her Ord's problem.",
+                "Local news from Mikkel: the Shadow Gale is prevalent in the area and Kuroka is its leader. A dragon is interfering with Mikkel's information network by outpaying him. Rebellions are underway in Nyx, and orcs are crushing them.",
+                "Mikkel now calls himself the Lord of Secrets, a self-granted promotion from spymaster. He trades secrets for secrets."
             ]
         },
         {
-            "title": "Vemir, the Lake Creature",
+            "title": "Secret Trade: The Creature in the Lake",
             "bullets": [
-                "Mikkel's big secret is a hidden being he calls Carlkin's other 'roommate'. The being is technically not a roommate and lives in an underwater cave just off the shoreline near Carlkin's lighthouse.",
-                "The being emerged alive from Nyx when the party did, alongside everyone else who was alive there. He has been in the lake a long time.",
-                "He is a tentacled Northic-like creature with one eye, many tentacles, and two arms. He stays in his cave by day and comes out at night.",
-                "He unintentionally scares local children, who go to see 'the monster in the cave'.",
-                "Mikkel hinted that this being once owned one of the keystones but 'tripped, fell' and did not handle it well.",
-                "Mikkel says Carlkin thinks the being is a big secret, but Mikkel, his birds, and probably Glimmen have known for a while.",
-                "Mikkel suggested Gerk talk to Vemir, who has been lonely. Sylan recalled that Vemir had information and had said things about the party when they met him before.",
-                "Sylan plans to deal with the scared-children situation, and the party aims to set sail next week after talking to Vemir."
-            ]
-        },
-        {
-            "title": "Glimmen's Price Gouging",
-            "bullets": [
-                "Mikkel is not mad at the copper dragon, but is annoyed that the dragon is interfering with his network and outbidding him for informants.",
-                "Mikkel is more upset with Glimmen, who has her own informants in New Navel and makes them charge Mikkel double whenever she is around, citing her hoard.",
-                "Walker claims ignorance. The dragon-parenting discussion is deferred to next session."
-            ]
-        },
-        {
-            "title": "Recap of Recent Activities",
-            "bullets": [
-                "The DM recapped the recent activities: a long talk with Mikkel and scholarly research on Fenric in Langdale.",
-                "The party also spoke with another follower of the Raven Queen.",
-                "The party revisited the Emperor's war table and found among the tokens a golden eagle, similar to Walker's but more worn.",
-                "Sylan wants to wrap up current business and mentions taking someone to Gilbrick. Walker declares his goal is to become a god."
+                "Ord offers the secret that Mahali is actually a god. Mikkel says this was not confirmed but notes the party whispers loudly through the sending stone.",
+                "Mikkel learns the party was entrusted with the keystones at the mountain gatehouse and that each member holds one.",
+                "In return, Mikkel reveals that Carlkin's other 'roommate', technically not a roommate, once owned a keystone but kept it poorly ('kinda tripped, fell').",
+                "This figure is a creature living in a lake who emerged alive when everyone in Nyx popped out alongside the party. He hides in his cave by day, comes out at night, and frightens local children who go to see the monster. This is likely Vemir.",
+                "Mikkel says Gerk could eventually find him. Sylan, as a hero of the realm, intends to deal with it."
             ]
         }
     ],
     "chronologicalEvents": [
-        "1. Mikkel offers local news: Shadow Gale is prevalent and led by Karoka, the party should not mention Moxie, and a dragon is interfering with his network.",
-        "2. Mikkel reports rebellions in Nyx being crushed by orcs.",
-        "3. Mikkel demands a juicy secret in exchange for a big one and declares himself Lord of Secrets.",
-        "4. Ord offers that Mahali is a god; Mikkel says it was unconfirmed but overheard.",
-        "5. Mikkel confirms each party member holds a keystone and hints that Carlkin's other 'roommate' once held one.",
-        "6. Mikkel reveals Vemir, a one-eyed tentacled creature from Nyx, lives in an underwater cave near the lighthouse and scares children.",
-        "7. Mikkel complains that Glimmen price-gouges his informants; the matter is deferred to next session.",
-        "8. The DM recaps recent activities: research on Fenric, talk with a Raven Queen follower, and the worn golden eagle token found on the Emperor's war table.",
-        "9. The party plans to talk to Vemir and set sail next week."
+        "Mikkel identifies Moxie as a young Shadow Gale assassin beast like the one that nearly killed Walker.",
+        "Mikkel says he found Moxie lost in a field and asks the party not to tell Kuroka.",
+        "The party confirms Moxie is roaming free in the basement; Gerk declares her Ord's problem.",
+        "Mikkel shares news: the Shadow Gale is prevalent, Kuroka leads it, a dragon is disrupting Mikkel's network, and rebellions in Nyx are being crushed by orcs.",
+        "Mikkel proclaims himself Lord of Secrets and demands a secret in exchange for a big one.",
+        "Ord reveals that Mahali is a god; Mikkel learns each party member holds a keystone.",
+        "Mikkel reveals that a lake-dwelling creature tied to Carlkin once held a keystone and emerged from Nyx alongside the party.",
+        "Sylan resolves to deal with the creature scaring children."
     ],
     "entities": {
         "Mikkel": {
-            "existing": "Spymaster crew member",
+            "existing": "Spymaster crew member often left behind",
             "entityType": "NPC",
             "notes": [
-                "Trades secrets one-for-one.",
-                "Has a bird informant network that the copper dragon is interfering with.",
-                "Has occasional chats with 'the doctor'.",
-                "Knew about Vemir and knew the keystones were distributed."
+                "Found Moxie lost in a field and brought her in; denies involvement to Kuroka.",
+                "His network is being outbid by a dragon.",
+                "Learned that Mahali is a god and that each party member holds a keystone.",
+                "Located the lake creature tied to Carlkin using his boat."
             ],
             "titles": [
-                "Lord of Secrets"
+                "Lord of Secrets (self-promoted)"
             ],
             "personality": [
-                "Possessive of his secrets",
-                "Self-promoting",
-                "Aggrieved at being outbid for informants"
+                "Trades only secret for secret",
+                "Playfully vain about his titles"
             ],
             "quotesThemes": [
                 "\"My job title is Lord of Secrets.\"",
-                "\"I'm just a one trick pony.\""
+                "\"Give old Mikkel a juicy secret, he gives you a juicy secret.\""
             ],
             "openQuestions": []
         },
-        "Vemir": {
-            "existing": "",
+        "Moxie": {
+            "existing": "Semi-sentient amphibious beaverine on stronghold staff",
             "entityType": "NPC",
             "notes": [
-                "A tentacled Northic-like creature with one eye, many tentacles, and two arms.",
-                "Emerged alive from Nyx when the party did.",
-                "Lives in an underwater cave off the shore near Carlkin's lighthouse; Mikkel calls him Carlkin's other roommate.",
-                "Comes out only at night and scares children unintentionally.",
-                "Reportedly lonely.",
-                "Once owned a keystone but 'tripped, fell'.",
-                "The party met him before; he had things to say about them and had information."
+                "A young Shadow Gale assassin beast; the blades are not yet fitted in her pointed bits.",
+                "Possibly had no handler yet or failed to make the cut.",
+                "Currently unlocked in the stronghold basement."
             ],
             "titles": [],
-            "personality": [
-                "Lonely"
-            ],
+            "personality": [],
             "quotesThemes": [],
             "openQuestions": [
-                "What information does Vemir have for the party?"
+                "Why was she alone in the field?"
             ]
         },
-        "Glimmen": {
-            "existing": "Walker's mind-linked dragon",
+        "Kuroka": {
+            "existing": "Leader of the Shadow Gale",
             "entityType": "NPC",
             "notes": [
-                "Has her own informants in New Navel.",
-                "Makes those informants charge Mikkel double when she is around, citing her hoard.",
-                "Probably knows about Vemir.",
-                "Sylan says she has been rebellious lately."
+                "Mikkel confirms Kuroka leads the Shadow Gale and asks the party not to mention Moxie to Kuroka."
             ],
             "titles": [],
-            "personality": [
-                "Hoard-focused",
-                "Rebellious"
-            ],
-            "quotesThemes": [],
-            "openQuestions": [
-                "Why is Glimmen price-gouging Mikkel?"
-            ]
-        },
-        "Karoka": {
-            "existing": "",
-            "entityType": "NPC",
-            "notes": [
-                "A friend or acquaintance of the party.",
-                "Revealed to be the leader of Shadow Gale."
-            ],
-            "titles": [
-                "Leader of Shadow Gale"
-            ],
             "personality": [],
             "quotesThemes": [],
             "openQuestions": []
         },
         "Shadow Gale": {
-            "existing": "",
+            "existing": "Elite assassin group",
             "entityType": "GROUP",
             "notes": [
                 "Prevalent in the local area.",
-                "Led by Karoka."
+                "Uses assassin beasts with blades fitted to their pointed bits."
             ],
             "titles": [],
             "personality": [],
             "quotesThemes": [],
             "openQuestions": []
         },
-        "Nyx": {
-            "existing": "May hold hobgoblins who know where the lich is hiding",
-            "entityType": "Location",
-            "notes": [
-                "Rebellions are ongoing there, with orcs crushing them.",
-                "Everyone alive in Nyx emerged when the party did."
-            ],
-            "titles": [],
-            "personality": [],
-            "quotesThemes": [],
-            "openQuestions": []
-        },
-        "Benji": {
-            "existing": "Familiar with The Reach",
+        "Vemir": {
+            "existing": "Tentacled one-eyed creature from Nyx near Carlkin's lighthouse",
             "entityType": "NPC",
             "notes": [
-                "Sylan believes Benji is the roommate of Carlkin that the party spoke to recently."
+                "Likely the lake-dwelling creature Mikkel describes, linked to Carlkin but not truly a roommate.",
+                "Once owned a keystone and handled it poorly.",
+                "Emerged alive from Nyx along with the party.",
+                "Hides in a cave by day, comes out at night, and frightens children."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "What happened to the keystone he owned?"
+            ]
+        },
+        "Nyx": {
+            "existing": "",
+            "entityType": "Location",
+            "notes": [
+                "Rebellions are underway and being crushed by orcs."
             ],
             "titles": [],
             "personality": [],
@@ -167,82 +120,51 @@
             "openQuestions": []
         },
         "Mahali": {
-            "existing": "Elder god and stronghold chef",
+            "existing": "Elder god serving as the party's chef",
             "entityType": "NPC",
             "notes": [
-                "Ord told Mikkel that Mahali is a god.",
-                "Mikkel had already overheard this, though he called it unconfirmed."
+                "Ord shares with Mikkel that Mahali is a god."
             ],
             "titles": [],
             "personality": [],
-            "quotesThemes": [],
-            "openQuestions": []
-        },
-        "Hunched eagle marker": {
-            "existing": "Hobgoblin legion standard",
-            "entityType": "ITEM",
-            "notes": [
-                "A golden eagle token found on the Emperor's war table.",
-                "Similar to the one Walker has, but more worn."
-            ],
-            "titles": [],
-            "personality": [],
-            "quotesThemes": [],
-            "openQuestions": []
-        },
-        "Fenric": {
-            "existing": "",
-            "entityType": "OTHER",
-            "otherEntityType": "Research subject",
-            "notes": [
-                "The party researched information on Fenric in Langdale."
-            ],
-            "titles": [],
-            "personality": [],
-            "quotesThemes": [],
-            "openQuestions": []
-        },
-        "Walker": {
-            "existing": "Half-elf dragon rider",
-            "entityType": "PLAYER",
-            "notes": [
-                "Claims to be unaware of Glimmen's activities in New Navel.",
-                "Raised Glimmen from young."
-            ],
-            "titles": [],
-            "personality": [],
-            "quotesThemes": [
-                "\"I'm gonna become a god. That's my goal.\""
-            ],
-            "openQuestions": []
-        },
-        "Sylan": {
-            "existing": "Half-elf rogue",
-            "entityType": "PLAYER",
-            "notes": [
-                "Wants to resolve all current matters.",
-                "Feels obligated as a 'hero of the realm' to address the scared children.",
-                "Mentions taking someone to Gilbrick."
-            ],
-            "titles": [
-                "Hero of the realm"
-            ],
-            "personality": [
-                "Weary of obligations"
-            ],
             "quotesThemes": [],
             "openQuestions": []
         }
     },
     "misTranscriptions": [
         {
-            "heard": "Vemir",
-            "likely": "",
-            "notes": "Name of the lake creature; also heard as Mamir."
+            "heard": "Karoka",
+            "likely": "Kuroka",
+            "notes": ""
         },
         {
-            "heard": "Mamir",
-            "likely": "Vemir",
+            "heard": "Garoka",
+            "likely": "Kuroka",
+            "notes": ""
+        },
+        {
+            "heard": "Gloom and Zag",
+            "likely": "Glimmen",
+            "notes": "The moment Walker grabbed Glimmen"
+        },
+        {
+            "heard": "Maxi",
+            "likely": "Moxie",
+            "notes": ""
+        },
+        {
+            "heard": "Garrett",
+            "likely": "Gerk",
+            "notes": "Context of someone screaming about Moxie; uncertain"
+        },
+        {
+            "heard": "Aud",
+            "likely": "Ord",
+            "notes": ""
+        },
+        {
+            "heard": "Mikel",
+            "likely": "Mikkel",
             "notes": ""
         },
         {
@@ -256,13 +178,8 @@
             "notes": ""
         },
         {
-            "heard": "Mikhail",
-            "likely": "Mikkel",
-            "notes": ""
-        },
-        {
-            "heard": "Girka",
-            "likely": "Gerk",
+            "heard": "Dollhurst",
+            "likely": "Dullhurst",
             "notes": ""
         },
         {
@@ -271,114 +188,51 @@
             "notes": ""
         },
         {
-            "heard": "Kalkin",
-            "likely": "Carlkin",
-            "notes": ""
-        },
-        {
             "heard": "Karhoken",
             "likely": "Carlkin",
-            "notes": "Uncertain."
-        },
-        {
-            "heard": "Clemens",
-            "likely": "Glimmen",
             "notes": ""
         },
         {
-            "heard": "glimming",
-            "likely": "Glimmen",
-            "notes": ""
-        },
-        {
-            "heard": "Dollhurst",
-            "likely": "Dullhurst",
-            "notes": ""
-        },
-        {
-            "heard": "new novelle",
-            "likely": "New Navel",
-            "notes": ""
-        },
-        {
-            "heard": "Northic",
-            "likely": "Nothic",
-            "notes": "A D&D one-eyed aberration."
-        },
-        {
-            "heard": "Knicks",
-            "likely": "Nyx",
+            "heard": "Girka",
+            "likely": "Gerk",
             "notes": ""
         },
         {
             "heard": "Ericstow",
             "likely": "",
-            "notes": "A place Sylan asked about; unknown."
-        },
-        {
-            "heard": "Karoka",
-            "likely": "",
-            "notes": "Leader of Shadow Gale; spelling unverified."
-        },
-        {
-            "heard": "Shadow Gale",
-            "likely": "",
-            "notes": "Faction name; spelling unverified."
-        },
-        {
-            "heard": "Fenric",
-            "likely": "",
-            "notes": "Research subject; spelling unverified."
+            "notes": "A place Sylan asks about"
         },
         {
             "heard": "Sarin",
             "likely": "",
-            "notes": "Possibly the person who handed out the keystones."
+            "notes": "Possibly someone who handed out the keystones"
         },
         {
             "heard": "Holmaster",
-            "likely": "Spymaster",
+            "likely": "spymaster",
             "notes": ""
         },
         {
-            "heard": "Aud",
-            "likely": "Ord",
-            "notes": ""
-        },
-        {
-            "heard": "the mere",
+            "heard": "Eat the wear",
             "likely": "Vemir",
-            "notes": "Possibly."
-        },
-        {
-            "heard": "Tyler",
-            "likely": "Sylan",
-            "notes": ""
+            "notes": "Possibly"
         }
     ],
     "openQuestions": [
-        "What information does Vemir have for the party?",
-        "Why is Glimmen price-gouging Mikkel's informants? Deferred to next session.",
-        "What is Ericstow, and is there news about it?",
-        "Did the party fight the Yeti after dropping Mikkel off in Dullhurst?"
+        "Why was Moxie alone without a handler?",
+        "What is the dragon doing to Mikkel's network?"
     ],
     "newTerms": [
         {
-            "name": "Shadow Gale",
+            "name": "Beastlings",
             "notes": [
-                "A local faction led by Karoka."
+                "Beast folk of strange origin, attributed to bad breeding or magic; Moxie is one."
             ]
         },
         {
             "name": "Lord of Secrets",
             "notes": [
                 "Mikkel's self-given title."
-            ]
-        },
-        {
-            "name": "Nothic",
-            "notes": [
-                "Vemir appears to be a tentacled variant of this one-eyed creature."
             ]
         }
     ]

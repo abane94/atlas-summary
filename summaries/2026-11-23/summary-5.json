@@ -1,49 +1,50 @@
 {
     "plotSections": [
         {
-            "title": "Sylan and the Raven Emissary",
+            "title": "Sylan and the Raven Queen's Emissary",
             "bullets": [
-                "The emissary clarifies Sylan's soul-related power is not necessarily the Raven Queen's work; Sylan can see souls and send them on their way without the staff, but must be able to interact with them (the staff helps him see them).",
-                "Sylan learns that if he finds a lich's phylactery, he can find and destroy it ('find and kill').",
-                "The emissary returns the staff and tells Sylan he need not refrain from pulling souls; he should ask the Raven Queen's permission, which she would grant if the soul is needed for his quest.",
-                "When Sylan asks the emissary to have the Raven Queen hold any further fragment of Grixto for questioning, he is told to ask her himself: 'She listens. She sees.' Sylan acknowledges her and leaves, heading down to check whether Walker found a book Sylan told him about."
+                "Sylan showed the Raven emissary the Fused lantern-staff, explained that he and his companions use it to see souls and send them to the Everfalls, and asked whether it falls under the Raven Queen's purview. The emissary examined it (it jingled faintly and ominously) and said it is not necessarily the Queen's work.",
+                "The emissary confirmed that Sylan can send souls on without the staff. The staff only helps him see and interact with them.",
+                "Sylan asked whether he could send a lich's phylactery on its way. The emissary answered yes: find it and kill it.",
+                "When Sylan offered to stop pulling on souls, the emissary told him he only needs to ask the Raven Queen's permission. She would grant it if asked, especially when a soul is needed for his quest.",
+                "Sylan asked that any further fragment of Grixto be held for him so he could question it. The emissary told him to ask the Raven Queen himself, because she listens and sees. Sylan gave a gesture of acknowledgement and left."
             ]
         },
         {
             "title": "Mikkel Returns to the Stronghold",
             "bullets": [
-                "As Ord carries his valuables chest across the mezzanine of the Great Hall toward the bunk room, Mikkel walks in carrying a bundle of tiny parchment scrolls and a fine bottle of brown liquor sealed with purple wax.",
-                "Mikkel teases Gerk for gnawing on the dining table and asks Ord about the chest; Ord deflects with 'interior designing'.",
-                "Mikkel references Ord's new roommate (Moxie), notes she has a lot of energy ('genetics'), and hints Ord doesn't recognize what she really is.",
-                "Mikkel, as master of secrets, offers to share secrets he gathered while traveling back with a pig salesman and invites the party to drink with him; Gerk worries he can't keep secrets.",
-                "Mahali provides a mop, hot water, and a small keg of ice, explaining iced drinks are the current fad in Tallinn and that he imports mountain ice into the stronghold's root cellar."
+                "While Ord carried his valuables chest across the Great Hall mezzanine toward the bunk room, Mikkel walked in. He held a bundle of tiny parchment scrolls and a fine bottle of brown liquor sealed with purple wax.",
+                "Mikkel teased Gerk for gnawing on the table instead of asking Mahali for food, then questioned Ord about the chest. Ord deflected by calling it interior design.",
+                "Mikkel mentioned that Ord has a new roommate in the bunk room (introduced by someone the transcript renders as 'the pawn tree') and described her as having a lot of energy, 'genetics.' He noted that Ord doesn't recognize what she is. Context suggests this is Moxie or a relation.",
+                "Mikkel asked Gerk to fetch ice from Mahali, explaining that icing liquor is a new trend in Tallinn, and offered to share the drink.",
+                "Mikkel announced that, as spymaster, he has been 'playing the secret game' and has secrets to share. Gerk worried he couldn't be trusted with them. Mikkel jabbed that Gerk can't even remember where he left him, hinting that the party forgot him."
             ]
         }
     ],
     "chronologicalEvents": [
-        "The Raven emissary explains Sylan can see and send souls without the staff if he can interact with them.",
-        "Sylan learns he could destroy a lich's phylactery.",
-        "The emissary returns the staff and advises Sylan to ask the Raven Queen's permission before pulling souls.",
-        "Sylan is told to speak to the Raven Queen directly about holding Grixto fragments; he acknowledges her and leaves to find Walker.",
-        "Ord moves his valuables chest across the Great Hall mezzanine toward the bunk room.",
-        "Mikkel arrives at the stronghold with parchment scrolls and fine liquor.",
-        "Mikkel banters with Gerk and Ord, hints at Moxie's true nature, and offers to share secrets.",
-        "Mahali supplies a mop and ice, explaining the Tallinn iced-drink fad and his root-cellar ice supply."
+        "Sylan presents the Fused lantern-staff to the Raven emissary, who says it is not necessarily the Raven Queen's work.",
+        "The emissary confirms Sylan can send souls on without the staff.",
+        "The emissary confirms Sylan could destroy a lich's phylactery: find and kill.",
+        "The emissary says Sylan need only ask the Raven Queen's permission to pull souls.",
+        "Sylan is told to ask the Raven Queen directly to hold Grixto fragments. He acknowledges her and leaves to find Walker.",
+        "Ord carries his valuables chest across the mezzanine toward the bunk room.",
+        "Mikkel enters with parchment scrolls and fine purple-wax-sealed liquor.",
+        "Mikkel teases Gerk and Ord and brings up Ord's energetic new roommate.",
+        "Mikkel asks for ice (a Tallinn trend) and offers to share the liquor.",
+        "Mikkel says he has secrets to share and jabs about being left behind."
     ],
     "entities": {
         "Sylan": {
-            "existing": "Half-elf rogue and Gilbrick Gatekeeper",
+            "existing": "",
             "entityType": "PLAYER",
             "notes": [
-                "Can see souls and send them on their way without the staff, provided he can interact with them; the staff aids in seeing them.",
-                "Could destroy a lich's phylactery if found.",
-                "Told to ask the Raven Queen's permission before pulling souls; she would allow it if needed for his quest.",
-                "Wants any further fragment of Grixto held so he can question it.",
-                "Told Walker about a book and went to check whether he found it."
+                "Can send souls on without the staff; the staff only helps him see and interact with them.",
+                "Was told he can destroy a lich's phylactery.",
+                "Was told to ask the Raven Queen's permission to pull souls, and to ask her directly to hold Grixto fragments for questioning."
             ],
             "titles": [],
             "personality": [
-                "Polite and grateful toward the emissary."
+                "Respectful and cautious toward the Raven Queen."
             ],
             "quotesThemes": [],
             "openQuestions": []
@@ -52,86 +53,71 @@
             "existing": "Raven turned feather-draped person",
             "entityType": "NPC",
             "notes": [
-                "Speaks with repeated 'yes, yes'.",
-                "Says Sylan's soul-sending ability is not necessarily the Queen's work.",
-                "Returned the staff to Sylan."
+                "Speaks with a verbal tic: 'yes, yes.'",
+                "Said the lantern-staff is not necessarily the Queen's work.",
+                "Says the Raven Queen listens and sees."
             ],
             "titles": [],
             "personality": [],
             "quotesThemes": [
-                "\"She listens. She sees.\""
+                "\"She listens. She sees.\"",
+                "\"Just ask permission. Yes, yes.\""
             ],
             "openQuestions": []
         },
         "Raven Queen": {
-            "existing": "Elder god of death",
+            "existing": "",
             "entityType": "NPC",
             "notes": [
-                "Watches and listens; Sylan may address her directly.",
-                "Would permit Sylan to pull souls if asked and if needed for his quest."
+                "Would permit Sylan to pull souls if asked, especially souls needed for his quest.",
+                "Can be addressed directly; she listens and sees."
             ],
             "titles": [],
             "personality": [],
             "quotesThemes": [],
             "openQuestions": []
+        },
+        "Fused lantern-staff": {
+            "existing": "",
+            "entityType": "ITEM",
+            "notes": [
+                "Collapsible; Ord carries it in his backpack.",
+                "Jingles faintly.",
+                "Not necessarily the Raven Queen's work."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Whose work is it, if not the Raven Queen's?"
+            ]
         },
         "Mikkel": {
             "existing": "Spymaster crew member often left behind",
             "entityType": "NPC",
             "notes": [
-                "Returned to the stronghold riding with a pig salesman.",
-                "Carries tiny parchment scrolls of secrets and a fine brown liquor with a purple wax seal.",
-                "Offers to share gathered secrets and drink with the party.",
-                "Hints Ord does not recognize what his new roommate truly is."
+                "Returned to the stronghold carrying parchment scrolls of secrets and fine liquor sealed with purple wax.",
+                "Knows about Ord's new roommate and her nature."
             ],
             "titles": [
                 "Master of secrets"
             ],
             "personality": [
-                "Jovial, teasing."
+                "Jovial and teasing; makes passive-aggressive jabs about being forgotten."
             ],
             "quotesThemes": [
-                "Jokes about being left behind by the party."
+                "\"I've been playing the secret game.\""
             ],
             "openQuestions": [
-                "What secrets has Mikkel learned?"
+                "What secrets does he bring?",
+                "What is Ord's roommate?"
             ]
-        },
-        "Moxie": {
-            "existing": "Semi-sentient amphibious beaverine adopted Ord",
-            "entityType": "NPC",
-            "notes": [
-                "Now Ord's roommate in the bunk room; very energetic ('genetics').",
-                "Mikkel implies her true nature is unrecognized by Ord."
-            ],
-            "titles": [],
-            "personality": [
-                "High energy."
-            ],
-            "quotesThemes": [],
-            "openQuestions": [
-                "What is Moxie really?"
-            ]
-        },
-        "Mahali": {
-            "existing": "Elder god serving as stronghold chef",
-            "entityType": "NPC",
-            "notes": [
-                "Imports mountain ice, stored in the stronghold root cellar.",
-                "Supplied a mop, hot water, and ice keg."
-            ],
-            "titles": [],
-            "personality": [
-                "Finds iced drinks an unnecessary extra step."
-            ],
-            "quotesThemes": [],
-            "openQuestions": []
         },
         "Ord": {
-            "existing": "Dragonborn paladin",
+            "existing": "",
             "entityType": "PLAYER",
             "notes": [
-                "Moving his valuables chest from the bunk room shared with Moxie to a new space."
+                "Moving his valuables chest from the bunk room because of a new, energetic roommate."
             ],
             "titles": [],
             "personality": [],
@@ -142,18 +128,7 @@
             "existing": "",
             "entityType": "Location",
             "notes": [
-                "Place where iced drinks are the current fad."
-            ],
-            "titles": [],
-            "personality": [],
-            "quotesThemes": [],
-            "openQuestions": []
-        },
-        "Langdale Stronghold": {
-            "existing": "Party home base",
-            "entityType": "Location",
-            "notes": [
-                "Has a Great Hall with mezzanine, bunk room, dining table, kitchen, and root cellar storing ice."
+                "Icing liquor is a new trend there."
             ],
             "titles": [],
             "personality": [],
@@ -163,14 +138,19 @@
     },
     "misTranscriptions": [
         {
+            "heard": "Evanfall",
+            "likely": "Everfalls",
+            "notes": "Where Sylan sends souls."
+        },
+        {
             "heard": "Garixo",
             "likely": "Grixto",
-            "notes": "Fragment Sylan wants held."
+            "notes": ""
         },
         {
             "heard": "McHell",
             "likely": "Mikkel",
-            "notes": "Spymaster arriving at stronghold."
+            "notes": "The spymaster entering the Great Hall."
         },
         {
             "heard": "Mikael",
@@ -180,7 +160,7 @@
         {
             "heard": "Hollywood",
             "likely": "Mikkel",
-            "notes": "Likely 'he would have'."
+            "notes": "Likely 'he would have walked in.'"
         },
         {
             "heard": "Maholly",
@@ -188,37 +168,25 @@
             "notes": ""
         },
         {
-            "heard": "Holly",
-            "likely": "Mahali",
+            "heard": "talling",
+            "likely": "Tallinn",
             "notes": ""
         },
         {
             "heard": "pawn tree",
             "likely": "",
-            "notes": "Who introduced Ord's roommate; possibly 'pantry' or a name."
+            "notes": "Whoever introduced Ord's roommate; possibly Moxie-related."
         },
         {
-            "heard": "talling",
-            "likely": "Tallinn",
-            "notes": "Iced-drink fad location."
-        },
-        {
-            "heard": "It's fossil",
-            "likely": "Is it possible",
+            "heard": "Janes",
+            "likely": "genes",
             "notes": ""
         }
     ],
     "openQuestions": [
-        "What is Moxie's true nature?",
-        "What secrets does Mikkel bring?",
-        "Did Walker find the book Sylan told him about?"
+        "What is Ord's new roommate?",
+        "What secrets is Mikkel bringing?",
+        "Whose work is the lantern-staff?"
     ],
-    "newTerms": [
-        {
-            "name": "Tallinn",
-            "notes": [
-                "Place where icing drinks is a current fad."
-            ]
-        }
-    ]
+    "newTerms": []
 }

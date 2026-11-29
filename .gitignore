@@ -7,3 +7,4 @@ vault/
 
 __*/
 .ai-log/
+.ai-log-bench/

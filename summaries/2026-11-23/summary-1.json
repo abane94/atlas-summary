@@ -1,152 +1,50 @@
 {
     "plotSections": [
         {
-            "title": "After Dinner at the Stronghold",
+            "title": "After Dinner at Langdale Stronghold",
             "bullets": [
-                "Following the dinner-time interactions, Dana (player absent) excuses herself in a panic, claiming she must study in her tower, and leaves the others to talk.",
-                "The party winds down for the night before the next day; the DM offers to fast-forward to morning."
-            ]
-        },
-        {
-            "title": "Grixto's Phylactery Theory",
-            "bullets": [
-                "Sylan theorizes that Grixto's helmet was his phylactery the first time the party killed him, and that each time a phylactery is spent it leaves a little of him behind.",
-                "This would fit Grixto always keeping his phylactery among his possessions; the second vessel is unknown because he exploded that time.",
-                "Gerk questions why Grixto would not simply revive in the same location; nobody knows how phylacteries work, and Sylan suggests liches deliberately keep that knowledge secret.",
-                "Sylan recalls that a phylactery is a vessel containing the soul, tethered to the mortal world."
-            ]
-        },
-        {
-            "title": "Evening Activities",
-            "bullets": [
-                "Sylan goes to his room and prayer area to commune with the Raven Queen right away, wanting to question her before Grixto escapes into the afterlife (Everfalls).",
-                "Walker, upset that his helmet is less cool now, decides to make a new helmet and researches the Helm of Brilliance in the stronghold library beneath Sylan's bedroom; Sylan says he saw a book there on how to make one.",
-                "Ord avoids the basement bunk room where Moxie is, believing she is hunting him; the DM hints Ord may not be her target. Gerk suggests Ord make his own room.",
-                "Ciri heads to the tavern to talk with Flavian, since there is a tavern to run.",
-                "Gerk stays at the table with Mahali, eating leftovers."
+                "Following the dinner-time interactions, Dana, still panicked by recent revelations, excused herself to study in her tower.",
+                "Sylan theorized that Walker's helm was Grixto's first phylactery, spent when the party first killed him, and that each spent phylactery leaves a little behind. This would fit Grixto always keeping his phylactery among his possessions. The second phylactery is hard to identify because Grixto exploded that time.",
+                "Gerk questioned why Grixto would not simply reappear in the same location. The party admitted they do not understand how phylacteries work, noting that liches keep this secret. Sylan described a phylactery as a vessel that contains the soul and tethers it to the mortal world.",
+                "Sylan resolved to commune with the Raven Queen that night, before Grixto can slip into the afterlife or Everfalls, and to question him. He went to his room and prayer area to do so.",
+                "Walker, saddened that his helmet is less impressive now, went to the stronghold library, located beneath Sylan's bedroom, to research how to make a Helm of Brilliance. Sylan said he had seen a book on making a Helm of Brilliance there. Walker noted he will need more gems.",
+                "Ord avoided the basement bunk room because Moxie is there. The DM hinted that Ord may not be the target of Moxie's 'hunt'. Gerk suggested Ord make his own room, and Ciri suggested a tavern room.",
+                "Ciri will likely go lurk in the tavern. Gerk is simply hanging out."
             ]
         }
     ],
     "chronologicalEvents": [
-        "Dana excuses herself after dinner, claiming she needs to study in her tower.",
-        "Sylan theorizes Grixto's helmet was his first phylactery and that spent phylacteries leave part of him behind.",
-        "The party admits it does not know how phylacteries work.",
-        "Sylan goes to his prayer area to commune with the Raven Queen.",
-        "Walker goes to the library beneath Sylan's bedroom to research making a Helm of Brilliance.",
-        "Ord avoids Moxie in the basement bunk room.",
-        "Ciri goes to the tavern to talk with Flavian.",
-        "Gerk stays at the table with Mahali."
+        "After dinner, Dana excuses herself to study in her tower, still panicked.",
+        "Sylan theorizes that Walker's helm was Grixto's spent first phylactery and that spent phylacteries leave residue behind.",
+        "The party discusses how phylacteries work and why Grixto doesn't respawn in the same place.",
+        "Sylan goes to his room and prayer area to commune with the Raven Queen about Grixto.",
+        "Walker goes to the library beneath Sylan's room to research making a Helm of Brilliance.",
+        "Ord avoids the basement bunk room where Moxie is, and the party suggests he get his own room or a tavern room.",
+        "Ciri heads off, likely to lurk in the tavern."
     ],
     "entities": {
-        "Dana": {
-            "existing": "",
-            "entityType": "PLAYER",
-            "notes": [
-                "Panicked after the dinner interactions and excused herself to study in her tower."
-            ],
-            "titles": [],
-            "personality": [],
-            "quotesThemes": [],
-            "openQuestions": [
-                "What caused Dana's panic?"
-            ]
-        },
-        "Sylan": {
-            "existing": "",
-            "entityType": "PLAYER",
-            "notes": [
-                "Proposes that Grixto's helmet was his first phylactery and that each spent phylactery leaves something behind.",
-                "Goes to his room and prayer area to commune with the Raven Queen that night.",
-                "Has a library beneath his bedroom containing a book on how to make a Helm of Brilliance."
-            ],
-            "titles": [],
-            "personality": [
-                "Feels it is not his place to ask about the Raven Queen's nature."
-            ],
-            "quotesThemes": [
-                "Wants to question the Raven Queen before Grixto slips into the afterlife."
-            ],
-            "openQuestions": []
-        },
-        "Walker": {
-            "existing": "",
-            "entityType": "PLAYER",
-            "notes": [
-                "Upset that his helmet is less cool now; plans to make a new helmet and researches the Helm of Brilliance."
-            ],
-            "titles": [],
-            "personality": [],
-            "quotesThemes": [],
-            "openQuestions": []
-        },
-        "Ord": {
-            "existing": "",
-            "entityType": "PLAYER",
-            "notes": [
-                "Avoids the basement bunk room because of Moxie; considering making his own room."
-            ],
-            "titles": [],
-            "personality": [],
-            "quotesThemes": [],
-            "openQuestions": []
-        },
         "Grixto": {
             "existing": "",
             "entityType": "NPC",
             "notes": [
-                "Theorized that his helmet was his phylactery when the party first killed him, and that spent phylacteries leave a remnant behind.",
-                "His second phylactery is unknown because he exploded.",
-                "Sylan fears he may escape into the afterlife."
+                "Sylan theorizes Grixto's helm (now Walker's) was his first phylactery, spent when he was first killed, and that each spent phylactery leaves something behind.",
+                "The second phylactery is unknown because Grixto exploded that time.",
+                "Sylan fears Grixto may slip into the afterlife or Everfalls before he can be questioned."
             ],
             "titles": [],
             "personality": [],
             "quotesThemes": [],
             "openQuestions": [
-                "Why would Grixto not revive in the same location after a phylactery is spent?"
+                "Why doesn't Grixto return in the same location after a phylactery is spent?",
+                "What was his second phylactery?"
             ]
         },
-        "Phylactery": {
+        "Walker's helm": {
             "existing": "",
-            "entityType": "CONCEPT",
+            "entityType": "ITEM",
             "notes": [
-                "Described as a vessel containing the soul, tethered to the mortal world; liches are thought to keep how phylacteries work secret."
-            ],
-            "titles": [],
-            "personality": [],
-            "quotesThemes": [],
-            "openQuestions": [
-                "How do phylacteries work, including where a lich revives?"
-            ]
-        },
-        "Moxie": {
-            "existing": "",
-            "entityType": "NPC",
-            "notes": [
-                "Lives in the basement bunk room; Ord believes she is hunting him, though the DM suggests he may not be the target."
-            ],
-            "titles": [],
-            "personality": [],
-            "quotesThemes": [],
-            "openQuestions": [
-                "What is Moxie hunting?"
-            ]
-        },
-        "Flavian": {
-            "existing": "",
-            "entityType": "NPC",
-            "notes": [
-                "Ciri goes to talk with Flavian at the tavern, which supports Flavian's role in running the tavern."
-            ],
-            "titles": [],
-            "personality": [],
-            "quotesThemes": [],
-            "openQuestions": []
-        },
-        "Stronghold library": {
-            "existing": "",
-            "entityType": "Location",
-            "notes": [
-                "Library located beneath Sylan's bedroom in Langdale Stronghold; contains a book on making a Helm of Brilliance."
+                "Theorized to be Grixto's spent first phylactery.",
+                "Walker is researching how to turn it into, or make, a Helm of Brilliance, and needs more gems."
             ],
             "titles": [],
             "personality": [],
@@ -157,7 +55,68 @@
             "existing": "",
             "entityType": "ITEM",
             "notes": [
-                "Mentioned by Sylan; Walker wants to craft one to replace his helmet and is researching it. Crafting likely requires more gems."
+                "Sylan saw a book on how to make a Helm of Brilliance in the stronghold library.",
+                "Making one requires gems."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Phylactery": {
+            "existing": "",
+            "entityType": "CONCEPT",
+            "notes": [
+                "Sylan describes it as a vessel that contains the soul and tethers it to the mortal world.",
+                "Liches keep how phylacteries work secret, so the party does not understand their mechanics."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Sylan": {
+            "existing": "",
+            "entityType": "PLAYER",
+            "notes": [
+                "Has a room with a prayer area at the stronghold, directly above the library.",
+                "Goes to commune with the Raven Queen at night to ask about Grixto."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Dana": {
+            "existing": "",
+            "entityType": "PLAYER",
+            "notes": [
+                "Panicked after the dinner interactions and retreated to study in her tower at the stronghold."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Moxie": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Living in the basement bunk room, which Ord is avoiding.",
+                "Is on some kind of hunt; the DM implies Ord is not necessarily the target."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "What or who is Moxie hunting?"
+            ]
+        },
+        "Langdale Stronghold": {
+            "existing": "",
+            "entityType": "Location",
+            "notes": [
+                "Has a library beneath Sylan's bedroom, a basement bunk room, Dana's tower, and an adjoining tavern with rooms."
             ],
             "titles": [],
             "personality": [],
@@ -169,7 +128,17 @@
         {
             "heard": "Roman Queen",
             "likely": "Raven Queen",
-            "notes": "Sylan wants to talk to his deity."
+            "notes": "Sylan intends to commune with his deity."
+        },
+        {
+            "heard": "Garyxto",
+            "likely": "Grixto",
+            "notes": ""
+        },
+        {
+            "heard": "evenfall",
+            "likely": "Everfalls",
+            "notes": "Where Sylan fears Grixto will escape to; this could also refer to the afterlife generally."
         },
         {
             "heard": "flactery",
@@ -187,34 +156,14 @@
             "notes": ""
         },
         {
-            "heard": "flactories",
-            "likely": "phylacteries",
-            "notes": ""
-        },
-        {
             "heard": "glitches",
             "likely": "liches",
-            "notes": "Context of who keeps phylactery knowledge secret."
-        },
-        {
-            "heard": "Garyxto",
-            "likely": "Grixto",
             "notes": ""
-        },
-        {
-            "heard": "evenfall",
-            "likely": "Everfalls",
-            "notes": "Afterlife reference."
-        },
-        {
-            "heard": "silent bedroom",
-            "likely": "Sylan's bedroom",
-            "notes": "Library location."
         },
         {
             "heard": "Steery",
             "likely": "Ciri",
-            "notes": ""
+            "notes": "Ciri is left at the table with Gerk and Ord."
         },
         {
             "heard": "Orden",
@@ -223,32 +172,23 @@
         },
         {
             "heard": "Darren",
-            "likely": "Araden",
-            "notes": "Walker credits someone with the helmet idea; uncertain."
+            "likely": "Sylan",
+            "notes": "Walker credits whoever gave him the Helm of Brilliance idea, which was Sylan; this may also be a mishearing of Araden."
         },
         {
-            "heard": "Little strowing holding",
-            "likely": "Little stronghold",
+            "heard": "silent bedroom",
+            "likely": "Sylan's bedroom",
+            "notes": ""
+        },
+        {
+            "heard": "strowing holding",
+            "likely": "stronghold",
             "notes": ""
         }
     ],
     "openQuestions": [
-        "How do phylacteries work, and why wouldn't Grixto revive at the same location?",
-        "What was Grixto's phylactery the second time, given that he exploded?",
-        "What caused Dana's panic?"
+        "What will the Raven Queen reveal about Grixto?",
+        "How do phylacteries work, and why doesn't Grixto return in the same location?"
     ],
-    "newTerms": [
-        {
-            "name": "Helm of Brilliance",
-            "notes": [
-                "A helm Walker intends to craft; a how-to book is in the stronghold library."
-            ]
-        },
-        {
-            "name": "Stronghold library",
-            "notes": [
-                "Library beneath Sylan's bedroom at the stronghold."
-            ]
-        }
-    ]
+    "newTerms": []
 }

@@ -1,52 +1,61 @@
 {
     "plotSections": [
         {
-            "title": "Mikkel's Complaint About Araden",
+            "title": "Mikkel Left Behind and Secret for a Secret",
             "bullets": [
-                "Sylan tells Mikkel the party has been tracking the lich and practicing their new powers, with Ord the most skilled.",
-                "Mikkel says a copper dragon, Araden, is nestled outside the old lighthouse in New Navel. Its presence has stopped his paid informants ('birds') from getting through, which disrupts his network.",
-                "Mikkel blames 'her network', apparently Glimmen, Walker's partner in flight, for price gouging and blocking his informants. He asks Walker to have a word with her and also asks for a raise.",
-                "Walker says how long Araden stays is up to Araden and Elrus, and calls Elrus his teacher. Walker is distracted by the war table and mostly brushes Mikkel off."
+                "Mikkel, the party's spymaster, was again left behind (this time in Dullhurst, several days' wagon journey away) and is clearly unhappy about it; he proposes a 'secret for a secret' exchange to get everyone on the same page.",
+                "Sylan gives Mikkel cliff notes: after leaving Dullhurst the party went to the Lonely mountain gatehouse beyond the Twin Peaks, regained the keystones, and through fate became their guardians, having been entrusted with them as very dangerous items.",
+                "Mikkel already knew of the keystones from overhearing the party; he confirms Juten Prime had been seeking them for a long time and notes the party has 'expedited the old system' exponentially, finding it strange that they now hold them.",
+                "Sylan says the party has mainly been tracking the lich (Grixto) and practicing their new keystone powers, with Ord being the best at it."
             ]
         },
         {
-            "title": "The Emperor's War Table",
+            "title": "The Copper Dragon in New Navel",
             "bullets": [
-                "The library table holds maps, war plans, and gold, ebony, and silver troop markers taken from the Emperor's (Grixto's) war table in his throne room after the party defeated him. The party had laid them out earlier to work out where Grixto might be.",
-                "The documents cover Allenbu and much of Nyx. They include Goblin-script if-then plans, none of which anticipated an attack from below that blew out the keep. Silver flags mark Elvish workers or groups. Hobgoblin troops are chess-like pieces similar to those Walker found in The Reach, and some represent centurions.",
-                "Among the markers is a single golden eagle. Walker compares it with the eagle he found in The Reach. The Reach eagle is tarnished but less used, while this one is scratched, hatched, and worn at the corners from heavy use.",
-                "The Reach eagle had projected a hologram of the surrounding area when placed on a battle table. Walker proposes taking this eagle back to the table in Nyx/Allenbu to gain insight into the lich's location.",
-                "Sylan supports the plan as their first real lead in a while, even though it means returning to the council without success. Walker suggests sneaking in. Mikkel wants to go to meet informants there."
+                "Mikkel confronts Walker about Araden, an adult copper (Mikkel also calls it bronze) dragon now nestled outside the old lighthouse in New Navel; Walker confirms Araden is male and that how long he stays is up to him and Elrus, whom Walker calls his teacher.",
+                "Mikkel complains he has been paying off the local information network in New Navel so his own can prosper, but since the dragon arrived nothing gets through; he asks Walker to have his flight partner (Glimmen, referred to as 'her') stop interfering with and price-gouging his informants, whom he calls 'birds'.",
+                "Walker is distracted by the war table and mostly nods along; Mikkel also angles for a raise, which Walker deflects as not his job."
+            ]
+        },
+        {
+            "title": "The Library War Table",
+            "bullets": [
+                "In the stronghold library (adjacent to Sylan's room), gold and finer-material marker tokens are strewn over the table for two to three weeks; Mikkel assumed Walker or Sylan was responsible.",
+                "The table holds maps and war plans of Allenbu and much of Nyx, with markers signifying Elvish worker groups and hobgoblin troops; the original placements and troop movements have been lost.",
+                "Sylan believes Ord set it up while trying to locate where Grixto could be; the DM confirms Ord pulled these items off the Emperor's war table in the throne room after defeating the Emperor, not from Gilbrick (which was destroyed)."
             ]
         }
     ],
     "chronologicalEvents": [
-        "Sylan updates Mikkel on the lich hunt and the party's power training.",
-        "Mikkel calls Walker out of the library to complain about Araden in New Navel blocking his informants.",
-        "Walker names Araden and Elrus (his teacher) and dodges Mikkel's demands, including a request for a raise.",
-        "The party examines the Emperor's war table materials taken from Grixto's throne room.",
-        "Walker finds a heavily used golden eagle marker and compares it to the Reach eagle.",
-        "Walker proposes going to Allenbu/Nyx to use the eagle on the war table, and Sylan agrees."
+        "Mikkel expresses displeasure at being left behind in Dullhurst and proposes a secret-for-a-secret exchange.",
+        "Sylan recaps the Lonely mountain gatehouse, regaining the keystones, and the party's guardianship; Mikkel notes Juten Prime's long search for them.",
+        "Sylan says the party is hunting the lich and practicing new powers, Ord being the best.",
+        "Mikkel calls Walker out of the library to explain Araden, the copper dragon outside the New Navel lighthouse.",
+        "Walker says Araden's stay depends on Araden and Elrus, his teacher.",
+        "Mikkel complains his informant network ('birds') is blocked and price-gouged since the dragon's arrival, asks Walker to intervene, and requests a raise.",
+        "Walker examines the war table; Sylan and the DM establish Ord took its maps and markers from the Emperor's war table in Allenbu."
     ],
     "entities": {
         "Mikkel": {
             "existing": "Spymaster crew member often left behind when the party departs",
             "entityType": "NPC",
             "notes": [
-                "Pays off the local network in New Navel so his own informant network can prosper.",
-                "His informants ('birds') are blocked while Araden is in town.",
-                "Wants Walker to tell 'her' (likely Glimmen) to stop price gouging and let his informants through.",
-                "Asks for a raise.",
-                "Has informants near Allenbu/Nyx and wants to come along."
+                "Was left behind in Dullhurst, several days' wagon journey from the party.",
+                "Knew about the keystones from overhearing the party and being present when some were found.",
+                "Pays off the local network in New Navel so his own informant network can prosper; calls his informants 'birds'.",
+                "Complains the copper dragon Araden's presence has blocked his informants and that the party's flight partner is price-gouging them.",
+                "Has been aware of the library war table tokens for two to three weeks."
             ],
             "titles": [
                 "Spymaster"
             ],
             "personality": [
-                "Sarcastic, drinks, complains about being left behind"
+                "Sarcastic, aggrieved at being forgotten, wants a raise",
+                "Prefers honesty over false promises"
             ],
             "quotesThemes": [
-                "'We just leave everywhere' (Walker on Mikkel)"
+                "Secret for a secret",
+                "I wouldn't want y'all to lie to me."
             ],
             "openQuestions": []
         },
@@ -54,11 +63,13 @@
             "existing": "A magically capable companion brought secretly to The Reach.",
             "entityType": "NPC",
             "notes": [
-                "Araden is a copper dragon, called bronze once by Mikkel. He is male.",
-                "He is nestled outside the old lighthouse in New Navel.",
-                "How long he stays depends on him and Elrus."
+                "Revealed to be an adult copper dragon (Mikkel also called him bronze), male, now nestled outside the old lighthouse in New Navel.",
+                "His presence is disrupting Mikkel's informant network in New Navel.",
+                "How long he stays is up to him and Elrus."
             ],
-            "titles": [],
+            "titles": [
+                "Copper dragon"
+            ],
             "personality": [],
             "quotesThemes": [],
             "openQuestions": [
@@ -66,10 +77,10 @@
             ]
         },
         "Elrus": {
-            "existing": "Walker's hidden ally",
+            "existing": "Walker's hidden ally in the coming confrontation.",
             "entityType": "NPC",
             "notes": [
-                "Walker calls Elrus his teacher and credits Elrus with making him study."
+                "Walker describes Elrus as his teacher, who made him study; has a say in how long Araden stays."
             ],
             "titles": [
                 "Walker's teacher"
@@ -79,68 +90,38 @@
             "openQuestions": []
         },
         "Walker": {
-            "existing": "Half-elf dragon rider and fighter",
+            "existing": "Half-elf dragon rider and fighter bonded to Glimmen",
             "entityType": "PLAYER",
             "notes": [
-                "Walker has been reading in the stronghold library.",
-                "He took the worn golden eagle marker from the Emperor's war table.",
-                "He proposes going to Allenbu/Nyx to use it on the war table there."
+                "Has been reading in the stronghold library at Elrus's direction, which Mikkel finds unusual.",
+                "Deflects Mikkel's complaints and requests for a raise."
             ],
             "titles": [],
             "personality": [],
             "quotesThemes": [],
             "openQuestions": []
         },
-        "Hunched eagle marker": {
-            "existing": "High-ranking eagle marker Elrus calls a hobgoblin legion standard.",
+        "War table": {
+            "existing": "The stronghold library's war table, holding the maps and markers Ord took from the Emperor in Allenbu.",
             "entityType": "ITEM",
             "notes": [
-                "The Reach eagle is tarnished but little used. It projected a hologram of the surrounding area when placed on a battle table.",
-                "A second golden eagle came from the Emperor's war table. It is scratched and worn from heavy use, and Walker now has it."
-            ],
-            "titles": [],
-            "personality": [],
-            "quotesThemes": [],
-            "openQuestions": [
-                "Will the eagle reveal the lich's location on Grixto's table?"
-            ]
-        },
-        "Troop markers": {
-            "existing": "Cave-floor game pieces",
-            "entityType": "ITEM",
-            "notes": [
-                "Markers taken from the Emperor's war table are made of gold, ebony, and silver.",
-                "The silver flags mark Elvish workers.",
-                "The chess-like pieces mark hobgoblin troops, including centurions."
+                "Located in the library adjacent to Sylan's room; tokens have sat there two to three weeks.",
+                "Contains maps and war plans of Allenbu and much of Nyx; gold and finer-material markers signify Elvish worker groups and hobgoblin troops.",
+                "Original orientation and troop movements are lost.",
+                "Ord set it up while trying to locate Grixto; items came from the Emperor's throne room war table, not Gilbrick."
             ],
             "titles": [],
             "personality": [],
             "quotesThemes": [],
             "openQuestions": []
         },
-        "Allenbu": {
-            "existing": "",
-            "entityType": "Location",
-            "notes": [
-                "Allenbu is a region in Nyx covered by the Emperor's maps and war plans.",
-                "Grixto's keep there was blown out from below by the party.",
-                "It is the party's proposed next destination."
-            ],
-            "titles": [],
-            "personality": [],
-            "quotesThemes": [],
-            "openQuestions": []
-        },
-        "Grixto": {
-            "existing": "Mobile antagonist proxy",
+        "Juten Prime": {
+            "existing": "Original keeper of the keystones",
             "entityType": "NPC",
             "notes": [
-                "Also referred to as the Emperor.",
-                "His war plans had Goblin-script if-then notes that did not anticipate an attack from below."
+                "Mikkel confirms she had been seeking the keystones for quite some time; the party's acquisition expedited the old system."
             ],
-            "titles": [
-                "Emperor"
-            ],
+            "titles": [],
             "personality": [],
             "quotesThemes": [],
             "openQuestions": []
@@ -148,95 +129,95 @@
     },
     "misTranscriptions": [
         {
+            "heard": "Dalhurst",
+            "likely": "Dullhurst",
+            "notes": "Place Mikkel was left behind."
+        },
+        {
             "heard": "Hawaka",
             "likely": "Walker",
-            "notes": "Sylan's update"
+            "notes": "Sylan saying Walker went on a trip; DM restates as Walker."
         },
         {
             "heard": "slitch",
             "likely": "lich",
-            "notes": ""
+            "notes": "Tracking down the lich."
         },
         {
             "heard": "Al Rus",
             "likely": "Elrus",
-            "notes": ""
+            "notes": "Walker's teacher."
         },
         {
             "heard": "El rays",
             "likely": "Elrus",
-            "notes": ""
-        },
-        {
-            "heard": "Mikeld",
-            "likely": "Mikkel",
-            "notes": ""
-        },
-        {
-            "heard": "Mikel",
-            "likely": "Mikkel",
-            "notes": ""
-        },
-        {
-            "heard": "Sirlin",
-            "likely": "Sylan",
-            "notes": ""
-        },
-        {
-            "heard": "Siren",
-            "likely": "Sylan",
-            "notes": ""
+            "notes": "DM repeating Walker's teacher's name."
         },
         {
             "heard": "silent",
             "likely": "Sylan",
-            "notes": ""
+            "notes": "Mikkel/Sylan references."
         },
         {
-            "heard": "Oura",
-            "likely": "Ord",
-            "notes": ""
+            "heard": "Sirlin",
+            "likely": "Sylan",
+            "notes": "Mikkel addressing Sylan."
         },
         {
-            "heard": "Odd",
-            "likely": "Ord",
-            "notes": ""
+            "heard": "Siren",
+            "likely": "Sylan",
+            "notes": "DM referencing Sylan."
         },
         {
-            "heard": "Grick",
-            "likely": "Grixto",
-            "notes": ""
-        },
-        {
-            "heard": "Allen Boo",
-            "likely": "Allenbu",
-            "notes": "Spelling unconfirmed"
-        },
-        {
-            "heard": "Mick Gar",
-            "likely": "",
-            "notes": "Origin of the second eagle, possibly the Emperor's table"
+            "heard": "Mikeld",
+            "likely": "Mikkel",
+            "notes": "Walker addressing Mikkel."
         },
         {
             "heard": "token of line I speech",
             "likely": "Token of blind eye speech",
-            "notes": ""
+            "notes": "Sylan uses it to talk across rooms."
+        },
+        {
+            "heard": "Grick",
+            "likely": "Grixto",
+            "notes": "Locations where Grixto could be."
+        },
+        {
+            "heard": "ordinary",
+            "likely": "Ord",
+            "notes": "'Ord had set this up'."
+        },
+        {
+            "heard": "Odd",
+            "likely": "Ord",
+            "notes": "Ord grabbed the items."
+        },
+        {
+            "heard": "Oura",
+            "likely": "Ord",
+            "notes": "Ord going into the library."
+        },
+        {
+            "heard": "Allen Boo",
+            "likely": "Allenbu",
+            "notes": "Region of Nyx on the war maps."
+        },
+        {
+            "heard": "T Twin Peak",
+            "likely": "Twin Peaks",
+            "notes": "Mountain range."
         }
     ],
     "openQuestions": [
-        "Can the golden eagle on the Nyx war table reveal where the lich is hiding?"
+        "Will Glimmen stop interfering with Mikkel's informants in New Navel?",
+        "Will Mikkel get a raise?"
     ],
     "newTerms": [
         {
-            "name": "Allenbu",
+            "name": "Birds",
             "notes": [
-                "Region of Nyx and site of Grixto's keep, mapped in the Emperor's war plans."
-            ]
-        },
-        {
-            "name": "Emperor's war table",
-            "notes": [
-                "Grixto's throne-room table. Its maps and markers are now in the stronghold library."
+                "Mikkel's informants, as they call themselves."
             ]
         }
     ]

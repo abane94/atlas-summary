@@ -59,3 +59,28 @@ describe("checkChunkSummary", () => {
     if (!result.ok) assert.match(result.problems[0], /invalid JSON/);
   });
 });
+
+describe("mergeSingleSummary", () => {
+  it("passes the summary through and groups mis-transcriptions in code", async () => {
+    const { mergeSingleSummary } = await import("./session-data-gen.ts");
+    const summary = {
+      plotSections: [{ title: "Overview", bullets: ["a"] }],
+      chronologicalEvents: ["e1"],
+      entities: { Gerk: { existing: "", entityType: "PLAYER", notes: ["n"], titles: [], personality: [], quotesThemes: [], openQuestions: [] } },
+      misTranscriptions: [
+        { heard: "Carlton", likely: "Carlkin", notes: "town" },
+        { heard: "Carl can", likely: "carlkin", notes: "town" },
+        { heard: "Zorp", likely: "", notes: "" },
+      ],
+      openQuestions: ["q"],
+      newTerms: [{ name: "t", notes: ["x"] }],
+    };
+    const merged = mergeSingleSummary(summary as any);
+    assert.deepEqual(merged.plotSections, summary.plotSections);
+    assert.deepEqual(merged.entities, summary.entities);
+    // Rows with no likely term are dropped by cleanMergedSessionData.
+    assert.deepEqual(merged.misTranscriptions, [
+      { likely: "Carlkin", heard: ["Carlton", "Carl can"], notes: "town" },
+    ]);
+  });
+});
