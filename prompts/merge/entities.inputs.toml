@@ -1,0 +1,16 @@
+[prompt]
+name = "entities"
+description = "Merges the entity updates every chunk reported, combining spelling variants of one entity."
+usedBy = "lib/session-data-gen.ts mergePrompts.entities"
+output = "json"
+
+[[input]]
+name = "glossaryBlock"
+description = "The rendered merge/glossary prompt, or \"\" when there is no glossary."
+
+[[input]]
+name = "entities"
+description = """
+Entity name → EntityUpdate, with the notes, titles, personality, quotes and \
+open questions of every chunk concatenated per key, as JSON (4-space indent).\
+"""

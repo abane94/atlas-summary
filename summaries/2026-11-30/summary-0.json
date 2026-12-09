@@ -1,0 +1,112 @@
+{
+    "plotSections": [
+        {
+            "title": "Session Opening",
+            "bullets": [
+                "The session opens with the party mid-conversation with Mikkel at the stronghold; Dana joins the group.",
+                "The party has shared roughly thirty percent of their recent adventures with Mikkel, who is very interested in what they have been up to and appears to be trading secrets with them.",
+                "Mikkel was once again left behind by the party, this time only in Dullhurst, requiring about a week's travel by pig cart to return.",
+                "Gerk is uneasy around Mikkel because of his fear of having secrets told to him, and questions whether Mikkel could be a bad guy."
+            ]
+        }
+    ],
+    "chronologicalEvents": [
+        "The party is mid-conversation with Mikkel; Dana joins.",
+        "Mikkel reveals he was left behind again, this time in Dullhurst, and returned by pig cart after about a week.",
+        "The party recounts part of their adventures to Mikkel, who trades secrets in return.",
+        "Gerk voices suspicion about whether Mikkel can be trusted."
+    ],
+    "entities": {
+        "Mikkel": {
+            "existing": "Spymaster crew member often left behind when the party departs",
+            "entityType": "NPC",
+            "notes": [
+                "Was left behind in Dullhurst this time and took about a week by pig cart to return to the party.",
+                "Is very interested in the party's recent adventures; the party told him roughly thirty percent of the story.",
+                "Appears to trade secrets with the party; the party is unsure whether he expects payment."
+            ],
+            "titles": [
+                "Secret keeper",
+                "Master of secrets"
+            ],
+            "personality": [
+                "Curious about the party's activities",
+                "Eager to share secrets"
+            ],
+            "quotesThemes": [
+                "Trading secrets"
+            ],
+            "openQuestions": [
+                "Is Mikkel trustworthy, or could he be a bad guy?",
+                "Is the party supposed to pay Mikkel for his information?"
+            ]
+        },
+        "Gerk": {
+            "existing": "Half-orc barbarian, party ambassador",
+            "entityType": "PLAYER",
+            "notes": [
+                "Is terrified of having secrets told to him, causing slight panic even when talking to Mikkel.",
+                "Now wears brute armor."
+            ],
+            "titles": [
+                "Party leader when traveling",
+                "Ambassador"
+            ],
+            "personality": [
+                "Fearful of secrets",
+                "Suspicious of Mikkel"
+            ],
+            "quotesThemes": [
+                "How do we know Mikkel's not a bad guy?"
+            ],
+            "openQuestions": []
+        }
+    },
+    "misTranscriptions": [
+        {
+            "heard": "Mikael",
+            "likely": "Mikkel",
+            "notes": "Spymaster crew member; same speaker context."
+        },
+        {
+            "heard": "Mikhail",
+            "likely": "Mikkel",
+            "notes": "Spymaster crew member being told the party's story."
+        },
+        {
+            "heard": "Mikel",
+            "likely": "Mikkel",
+            "notes": "Referenced as the secret keeper."
+        },
+        {
+            "heard": "silent",
+            "likely": "Sylan",
+            "notes": "DM's pronunciation of Sylan's name."
+        },
+        {
+            "heard": "silence",
+            "likely": "Sylan",
+            "notes": "Used for Sylan's sword and Sylan himself."
+        },
+        {
+            "heard": "Gorick",
+            "likely": "",
+            "notes": "Figure who looks like a lich in the art; possibly Grixto or Garrick."
+        },
+        {
+            "heard": "Generitari",
+            "likely": "",
+            "notes": "Unclear name near Gorick reference."
+        },
+        {
+            "heard": "Yonkhammer",
+            "likely": "",
+            "notes": "Name of Gerk's hammer; possibly a goose-related hammer name."
+        }
+    ],
+    "openQuestions": [
+        "Is Mikkel trustworthy?",
+        "Is the party supposed to pay Mikkel?"
+    ],
+    "newTerms": []
+}

@@ -1,0 +1,361 @@
+{
+    "plotSections": [
+        {
+            "title": "Preparing to Report to the Nyx Conclave",
+            "bullets": [
+                "The party returns to Allenbu without the missing council members or Sylan's sister and debates what to tell the conclave. Sylan wants to stress that they have learned much more and are still on the trail of the former Emperor.",
+                "The party now knows the Emperor was a lich and has slain him a second time. Mikkel, acting as spymaster, advises against announcing this openly because it could stir animosity between factions in post-war Nyx. Sylan thinks at least the elder elven families should be told.",
+                "Clarification on the missing council: Alcar Dorkin of the Dorkin family is the one missing. His son Kendall Dorkin now leads that family. Cerulean is the elderly Vaxina matron, standing in for Arton Vaxina. The original orc chieftains were all killed in the revolt, so none are missing.",
+                "Sylan hopes the war table taken from the Emperor will give them a lead. Otherwise he expects to fight many hobgoblins."
+            ],
+            "bullets_note": []
+        },
+        {
+            "title": "Arrival at the Conclave",
+            "bullets": [
+                "The party's boat moors at the Ivellio family's private dock beside the central conclave building in Allenbu. Guards in Ivellio colors salute as they disembark. Nearby are the Vaxina and Dorkin docks and a lavish silver-birch and red-wood brigantine skyship belonging to Carrick.",
+                "Glimmen chooses to stay with the boat to avoid the politics, but promises to stay close.",
+                "Mikkel arrives in a fine, well-pressed greenish tunic suited to the noble families. He offers to make introductions and asks who will translate for the goblin factions. Dana speaks Orc and Elvish but not Goblin.",
+                "Carrick, Sylan's younger brother, greets the party with an entourage of a bodyguard and aides. He has matured and gained presence from his time as council member, though he admits he would rather be in the vineyards and would gladly return the mantle to Sylan.",
+                "Sylan admits they have not found their sister or the missing members. Carrick warns the other families will be unhappy. He notes the Dorkin family has probably already spread word of the party's return, so delaying would look like hiding information.",
+                "Carrick suggests Gerk could buy a day by calling a Shah Dokmar feast, an orc festival honoring a returning great warrior. Sylan declines to delay and refuses to bathe first, so it won't look like he is not working hard. Carrick will gather the conclave in about an hour.",
+                "Carrick reports that the orcs have been clashing with hobgoblins inside the borders. Mesrig keeps hobgoblin sympathizers peaceful, but some legions openly oppose him. Sylan asks for a private debrief with Carrick after the meeting, and Carrick agrees, offering to share a bottle.",
+                "The party is led to the Ivellio villa-style quarters within the conclave to prepare."
+            ]
+        }
+    ],
+    "chronologicalEvents": [
+        "The party discusses how to report its failure to recover the missing council members and Sylan's sister.",
+        "Mikkel advises not revealing that the Emperor was a lich.",
+        "Gerk jokes about Sylan's tree-bound mother, and Mikkel warns him off the topic.",
+        "The DM clarifies the council: Alcar Dorkin is missing, Kendall Dorkin and Cerulean Vaxina lead their families, and the orc chieftains died in the revolt.",
+        "The boat moors at the Ivellio dock in Allenbu. Glimmen stays behind.",
+        "Mikkel appears in fine attire and offers help with introductions.",
+        "Carrick greets the party, learns of the failure, and warns the other families will be displeased.",
+        "Carrick suggests a Shah Dokmar feast to buy a day. Sylan chooses to hold the meeting immediately.",
+        "Carrick schedules the conclave in about an hour and agrees to a private debrief with Sylan afterward.",
+        "The party is led to the Ivellio quarters to prepare."
+    ],
+    "entities": {
+        "Carrick": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Sylan's younger brother, acting head of the Ivellio family and council member in Allenbu.",
+                "Owns a lavish silver-birch and red-wood brigantine skyship moored at the Ivellio dock.",
+                "Travels with a bodyguard and aides who carry ledgers, tablets, and scrolls.",
+                "Has matured and gained presence since last seen, but is not haggard.",
+                "Will convene the conclave within about an hour and debrief Sylan privately afterward."
+            ],
+            "titles": [
+                "Acting head of House Ivellio"
+            ],
+            "personality": [
+                "Free spirit who would rather be in the vineyards and finds running the family a burden.",
+                "Teasing and frank with Sylan."
+            ],
+            "quotesThemes": [
+                "Whenever you can come back and pick this mantle up again, I'd be more than willing to venture back out into the vineyards."
+            ],
+            "openQuestions": []
+        },
+        "Mikkel": {
+            "existing": "Spymaster crew member often left behind when the party departs",
+            "entityType": "NPC",
+            "notes": [
+                "Accompanies the party to Allenbu, wearing a fine greenish tunic saved for special occasions.",
+                "Advises keeping the Emperor's lich nature quiet.",
+                "Offers to handle introductions."
+            ],
+            "titles": [
+                "Spymaster"
+            ],
+            "personality": [
+                "Politically cautious."
+            ],
+            "quotesThemes": [
+                "When in Rome."
+            ],
+            "openQuestions": []
+        },
+        "Glimmen": {
+            "existing": "Walker's mind-linked dragon",
+            "entityType": "NPC",
+            "notes": [
+                "Stays with the boat to avoid the conclave politics."
+            ],
+            "titles": [],
+            "personality": [
+                "Dislikes political chatter."
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Sylan": {
+            "existing": "Half-elf rogue",
+            "entityType": "PLAYER",
+            "notes": [
+                "Still believes his mother, who became a tree, may be alive.",
+                "Refuses to bathe before the meeting so it won't seem like he is slacking.",
+                "Would be most disappointed if Walker courted his sister."
+            ],
+            "titles": [],
+            "personality": [
+                "Sees himself as the older mind of the group and tries to foster belief in the others."
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Gerk": {
+            "existing": "Half-orc barbarian, party ambassador",
+            "entityType": "PLAYER",
+            "notes": [
+                "Could call a Shah Dokmar feast as a returning great warrior."
+            ],
+            "titles": [
+                "Ambassador"
+            ],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Alcar Dorkin": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Missing Dorkin family head, replaced by his son Kendall."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Kendall Dorkin": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Son of Alcar Dorkin, now leading the Dorkin family. The Dorkins are wary of the Ivellios."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Cerulean": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Elderly Vaxina matron standing in for family head Arton Vaxina."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Mandrel": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "New orc chieftain of the Shadow Fist, replacing a chieftain who died in the liberation."
+            ],
+            "titles": [
+                "Chieftain of the Shadow Fist"
+            ],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Mesrig": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Keeps hobgoblin sympathizers peaceful, but some legions openly oppose him."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Nyx Conclave": {
+            "existing": "",
+            "entityType": "GROUP",
+            "notes": [
+                "Ruling council of Nyx, meeting in a central building in Allenbu that also houses the families.",
+                "Made up of the elven families (Ivellio, Vaxina, Dorkin), orc chieftains, and hobgoblin representatives."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Hobgoblins": {
+            "existing": "",
+            "entityType": "GROUP",
+            "notes": [
+                "Clashing with orcs within the Nyx borders. Some legions oppose Mesrig."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        }
+    },
+    "misTranscriptions": [
+        {
+            "heard": "Mikhail",
+            "likely": "Mikkel",
+            "notes": ""
+        },
+        {
+            "heard": "McKell",
+            "likely": "Mikkel",
+            "notes": ""
+        },
+        {
+            "heard": "Mikael",
+            "likely": "Mikkel",
+            "notes": ""
+        },
+        {
+            "heard": "Allen Boo",
+            "likely": "Allenbu",
+            "notes": ""
+        },
+        {
+            "heard": "Avelios",
+            "likely": "Ivellio",
+            "notes": ""
+        },
+        {
+            "heard": "AIvellio",
+            "likely": "Ivellio",
+            "notes": ""
+        },
+        {
+            "heard": "karak",
+            "likely": "Carrick",
+            "notes": ""
+        },
+        {
+            "heard": "Karrick",
+            "likely": "Carrick",
+            "notes": ""
+        },
+        {
+            "heard": "Derek",
+            "likely": "Carrick",
+            "notes": "Sylan addressing his brother"
+        },
+        {
+            "heard": "Kara",
+            "likely": "Carrick",
+            "notes": ""
+        },
+        {
+            "heard": "El Cardarkin",
+            "likely": "Alcar Dorkin",
+            "notes": ""
+        },
+        {
+            "heard": "Alkal",
+            "likely": "Alcar",
+            "notes": ""
+        },
+        {
+            "heard": "Cerelian",
+            "likely": "Cerulean",
+            "notes": ""
+        },
+        {
+            "heard": "Vaccina",
+            "likely": "Vaxina",
+            "notes": ""
+        },
+        {
+            "heard": "Dorkens",
+            "likely": "Dorkin",
+            "notes": ""
+        },
+        {
+            "heard": "Demandrel",
+            "likely": "Mandrel",
+            "notes": "Also heard as mandrill"
+        },
+        {
+            "heard": "Goric store",
+            "likely": "",
+            "notes": "Possibly the Emperor's name"
+        },
+        {
+            "heard": "Shah Dokmar",
+            "likely": "",
+            "notes": "Orc privilege or feast term; also heard as shot dog mall"
+        },
+        {
+            "heard": "Hadleha",
+            "likely": "",
+            "notes": "Place of an earlier revolution"
+        },
+        {
+            "heard": "Bad Bog",
+            "likely": "",
+            "notes": "Orc clan; also Yagak, Carbag/crowbag"
+        },
+        {
+            "heard": "Clagmore",
+            "likely": "",
+            "notes": "Bone Breakers chieftain"
+        },
+        {
+            "heard": "Bra Gag",
+            "likely": "",
+            "notes": "Long Fangs chieftain"
+        },
+        {
+            "heard": "Gork",
+            "likely": "",
+            "notes": "Orc chieftain name, uncertain"
+        },
+        {
+            "heard": "Fro Kroak",
+            "likely": "",
+            "notes": "Dead chieftain; also Groc"
+        },
+        {
+            "heard": "Mesrig",
+            "likely": "",
+            "notes": "Hobgoblin leader, uncertain spelling"
+        }
+    ],
+    "openQuestions": [
+        "What will the party tell the conclave about the Emperor being a lich?",
+        "Will the war table provide a lead to the missing council members and Sylan's sister?",
+        "What is Ord's god?"
+    ],
+    "newTerms": [
+        {
+            "name": "Shah Dokmar",
+            "notes": [
+                "Orc privilege of calling a feast day honoring the return of a great warrior; could be used to buy a day before the conclave."
+            ]
+        },
+        {
+            "name": "Shadow Fist",
+            "notes": [
+                "Orc clan led by Mandrel."
+            ]
+        },
+        {
+            "name": "Bone Breakers",
+            "notes": [
+                "Orc clan led by Clagmore."
+            ]
+        },
+        {
+            "name": "Long Fangs",
+            "notes": [
+                "Orc clan led by Bra Gag."
+            ]
+        }
+    ]
+}

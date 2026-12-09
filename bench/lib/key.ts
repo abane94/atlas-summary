@@ -7,6 +7,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import type { AiPool } from "../../lib/ai.js";
+import { renderPrompt } from "../../lib/prompts.ts";
 import type { BenchKey } from "./types.ts";
 
 const BENCH_DIR = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -49,19 +50,16 @@ export function keyProblems(key: BenchKey): string[] {
   return problems;
 }
 
-/** The player/character table from the summarizer's prompt, so the key uses the same names. */
-function characterTable(): string {
-  const prompt = fs.readFileSync("prompts/recap-prompt.md", "utf8");
-  const start = prompt.indexOf("## Characters");
-  const end = prompt.indexOf("## Existing");
-  return start >= 0 ? prompt.slice(start, end > start ? end : undefined).trim() : "";
+/**
+ * Text: prompts/bench/key.prompt.toml. It imports shared/player-characters,
+ * the same table the summarizer gets, so the key uses the same names.
+ */
+export function buildKeyPrompt(transcript: string): string {
+  return renderPrompt("bench/key", { transcript });
 }
 
 export async function draftKey(pool: AiPool, date: string, transcriptPath: string): Promise<BenchKey> {
-  const template = fs.readFileSync(path.join(BENCH_DIR, "prompts", "key.md"), "utf8");
-  const prompt = template
-    .replace("{{CHARACTERS}}", characterTable())
-    .replace("{{TRANSCRIPT}}", fs.readFileSync(transcriptPath, "utf8"));
+  const prompt = buildKeyPrompt(fs.readFileSync(transcriptPath, "utf8"));
   const raw = await pool.run((ai) => ai.runJsonPrompt(prompt, { effort: "high" }));
   const drafted = JSON.parse(raw) as Omit<BenchKey, "date" | "transcript">;
   return {

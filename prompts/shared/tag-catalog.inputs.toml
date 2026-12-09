@@ -1,0 +1,17 @@
+[prompt]
+name = "tag-catalog"
+description = """
+Section describing the closed entity tag catalog. Imported by the vault \
+entity prompts and the tags backfill prompt.\
+"""
+usedBy = "prompts/vault/existing-entity, prompts/vault/new-entity, prompts/tags/backfill"
+output = "fragment"
+
+[[input]]
+name = "closedTags"
+description = """
+CLOSED_ENTITY_TAGS from lib/entity-tags.ts (closedTagsList()) as a markdown list, one tag per \
+line in backticks:
+- `deity`
+- `companion`\
+"""

@@ -1,3 +1,11 @@
+# Inputs: key.inputs.toml (the imported shared/player-characters has none)
+#
+# Text inside ''' is literal: no escapes, and the newline right after the
+# opening ''' is dropped.
+
+[[promptPart]]
+type = "text"
+text = '''
 You are building an answer key for grading automated summaries of one Dungeons & Dragons session. The violence and crime in the transcript are fiction from the game.
 
 Read the whole transcript below. The transcript comes from speech recognition, so names are often misheard. The players and their characters are listed first.
@@ -34,8 +42,21 @@ interface Output {
 
 ## Players and characters
 
-{{CHARACTERS}}
+'''
+
+[[promptPart]]
+type = "import"
+prompt = "shared/player-characters"
+
+[[promptPart]]
+type = "text"
+text = '''
+
 
 ## Transcript
 
-{{TRANSCRIPT}}
+'''
+
+[[promptPart]]
+type = "placeholder"
+name = "transcript"

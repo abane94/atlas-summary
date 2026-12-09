@@ -1,0 +1,8 @@
+[prompt]
+name = "plot-section-type"
+description = """
+The PlotSection TypeScript interface (no surrounding newlines). Imported where \
+a prompt's output schema contains plot sections.\
+"""
+usedBy = "prompts/summarize/chunk-summary, prompts/merge/plot-sections"
+output = "fragment"

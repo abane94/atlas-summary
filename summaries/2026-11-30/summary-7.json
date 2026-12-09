@@ -1,0 +1,405 @@
+{
+    "plotSections": [
+        {
+            "title": "Orc Leadership Recap",
+            "bullets": [
+                "The party recalls that before entering Gilbrick, a final conclave meeting was expected at the palace in Allenbu.",
+                "Mandrel, a she-orc of the Shadow Tribe, took over for Korgrak after he died in the attack on the palace. She served as one of the party's lieutenants.",
+                "Gerk, as Shardokmar, holds the orcs' seat on the conclave. The orcs defer to him regardless of who is acting in his place. Mandrel has been running the orc side as his stand-in, with council from two other tribes (heard as Crawbag and Bad Bogs).",
+                "Other tribes recalled: the Wolf tribe; the Ganash tribe, the more shamanistic tribe of Mama Balore, who lived outside the city; and the Bone chief.",
+                "Gerk's uncle (Kurtz) was killed by Gerk in a fight, which is how Gerk gained his title. His uncle's mantle was Yarnak/Yagak, possibly Gerk's family name. Gerk does not use a last name."
+            ]
+        },
+        {
+            "title": "Arrival at Allenbu",
+            "bullets": [
+                "The party's black-painted, well-repaired ship flies no colors as it approaches Allenbu. It is met by longboats flying the family sigil, and a formal ambassador hails it through a brass megaphone.",
+                "Glimmen is napping in plain view on deck, worn out from recent travels, which makes the greeters uneasy.",
+                "After spotting Sylan Ivellio through a field glass, the greeters apologize for not recognizing the vessel without house colors. They offer to escort the ship to Sylan's family's reserved landing and on to the council chambers.",
+                "Gerk hides in a barrel, disguised behind his shield (stealth 18). He yells 'Little Ivellio's returning!' before ducking down.",
+                "Sylan worries that the council will expect results. The party told them they were going to Gilbrick and has been gone for months, and now must ask for more time and resources."
+            ]
+        },
+        {
+            "title": "Mikkel's Offer",
+            "bullets": [
+                "Mikkel offers to serve as Gerk's assistant or advisor in Allenbu and to handle politics in his place. He speaks fluent, literate Elvish, a good deal of Goblin, and some conversational Orcish.",
+                "Gerk is reluctant. He worries Mikkel does not know orc culture and might have to fight Gerk's relatives.",
+                "Mikkel reports that Sylan's brother has things relatively sorted, since Sylan left the mantle to him to go find his sister and the council members."
+            ]
+        }
+    ],
+    "chronologicalEvents": [
+        "The party recalls the orc tribes and Mandrel's role as Gerk's stand-in on the conclave.",
+        "The ship approaches Allenbu and is hailed by longboats flying the family sigil.",
+        "Gerk hides in a barrel below deck. Sylan and Walker remain visible, with Glimmen asleep on deck.",
+        "The greeters recognize Sylan Ivellio and offer an escort to the family landing and the council chambers.",
+        "Sylan tries to coax Gerk out of the barrel to act as ambassador.",
+        "Mikkel offers to be Gerk's political assistant and reports that Sylan's brother has been managing the family's affairs."
+    ],
+    "entities": {
+        "Mandrel": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "She-orc of the Shadow Tribe who took over after Korgrak died in the palace attack.",
+                "Former lieutenant of the party.",
+                "Runs the orc side of the conclave as Gerk's stand-in, advised by two other tribes."
+            ],
+            "titles": [
+                "Shadow Tribe leader"
+            ],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Korgrak": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Former Shadow Tribe orc leader, killed in the attack on the palace in Allenbu."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Mama Balore": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Associated with the shamanistic Ganash tribe, which lived outside the city."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Gerk": {
+            "existing": "Half-orc barbarian, party ambassador",
+            "entityType": "PLAYER",
+            "notes": [
+                "Is Shardokmar and holds the orcs' conclave seat; the orcs defer to him.",
+                "Gained his title by killing his uncle.",
+                "Has a family lineage (mantle Yarnak/Yagak) but goes only by Gerk.",
+                "Hid in a barrel to avoid political duties in Allenbu."
+            ],
+            "titles": [
+                "Shardokmar"
+            ],
+            "personality": [
+                "Hates council meetings and avoids politics."
+            ],
+            "quotesThemes": [
+                "\"Maybe they shouldn't be so killable.\""
+            ],
+            "openQuestions": []
+        },
+        "Gerk's uncle": {
+            "existing": "Gerk's uncle, the Grunkle",
+            "entityType": "NPC",
+            "notes": [
+                "Called Kurtz by the DM.",
+                "Killed by Gerk in a fight that earned Gerk his title."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Mikkel": {
+            "existing": "Spymaster crew member",
+            "entityType": "NPC",
+            "notes": [
+                "Speaks fluent, literate Elvish, a good deal of Goblin, and conversational Orcish.",
+                "Offered to be Gerk's assistant or advisor for politics in Allenbu.",
+                "Has informants reporting that Sylan's brother has things sorted."
+            ],
+            "titles": [],
+            "personality": [
+                "Dismissive of politics but helpful."
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Sylan": {
+            "existing": "Half-elf rogue, Gilbrick Gatekeeper",
+            "entityType": "PLAYER",
+            "notes": [
+                "His family has a reserved landing in Allenbu.",
+                "Left his family mantle to his brother to go find his sister and the council members."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Sylan's brother": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Took over Sylan's family mantle in Allenbu and reportedly has things sorted."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Allenbu": {
+            "existing": "Region of Nyx holding the Emperor's palace",
+            "entityType": "LOCATION",
+            "notes": [
+                "Capital, run post-war by elves and orcs through a conclave/council.",
+                "Busy post-war streets, likely with fighting rings."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Glimmen": {
+            "existing": "Walker's dragon",
+            "entityType": "NPC",
+            "notes": [
+                "Worn out from recent travels, napping on deck at the arrival."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        }
+    },
+    "misTranscriptions": [
+        {
+            "heard": "Allenboo",
+            "likely": "Allenbu",
+            "notes": ""
+        },
+        {
+            "heard": "Alan Boo",
+            "likely": "Allenbu",
+            "notes": ""
+        },
+        {
+            "heard": "Al and Boo",
+            "likely": "Allenbu",
+            "notes": ""
+        },
+        {
+            "heard": "Mikhail",
+            "likely": "Mikkel",
+            "notes": ""
+        },
+        {
+            "heard": "McKill",
+            "likely": "Mikkel",
+            "notes": ""
+        },
+        {
+            "heard": "Glemins",
+            "likely": "Glimmen",
+            "notes": ""
+        },
+        {
+            "heard": "Erk",
+            "likely": "Gerk",
+            "notes": ""
+        },
+        {
+            "heard": "curk",
+            "likely": "Gerk",
+            "notes": ""
+        },
+        {
+            "heard": "Crack",
+            "likely": "Gerk",
+            "notes": ""
+        },
+        {
+            "heard": "Ora",
+            "likely": "Ord",
+            "notes": ""
+        },
+        {
+            "heard": "Valio's",
+            "likely": "Ivellio",
+            "notes": ""
+        },
+        {
+            "heard": "silent of Ilios",
+            "likely": "Sylan Ivellio",
+            "notes": ""
+        },
+        {
+            "heard": "Simon Emilios",
+            "likely": "Sylan Ivellio",
+            "notes": ""
+        },
+        {
+            "heard": "Aurelius",
+            "likely": "Ivellio",
+            "notes": ""
+        },
+        {
+            "heard": "Videos",
+            "likely": "Ivellio",
+            "notes": ""
+        },
+        {
+            "heard": "Mandrill",
+            "likely": "Mandrel",
+            "notes": ""
+        },
+        {
+            "heard": "Mantrell",
+            "likely": "Mandrel",
+            "notes": ""
+        },
+        {
+            "heard": "Andrum",
+            "likely": "Mandrel",
+            "notes": ""
+        },
+        {
+            "heard": "Kurtz",
+            "likely": "",
+            "notes": "Gerk's uncle's name"
+        },
+        {
+            "heard": "Yarnak",
+            "likely": "",
+            "notes": "Possibly the same as Yagak; Gerk's uncle's mantle and possible family name"
+        },
+        {
+            "heard": "Yagak",
+            "likely": "",
+            "notes": "Possibly the same as Yarnak"
+        },
+        {
+            "heard": "Sharva",
+            "likely": "",
+            "notes": "DM's improvised guess at a name; abandoned"
+        },
+        {
+            "heard": "Shardokmar",
+            "likely": "",
+            "notes": "Gerk's orc title"
+        },
+        {
+            "heard": "Grenache",
+            "likely": "",
+            "notes": "Possibly Ganash tribe"
+        },
+        {
+            "heard": "ganache",
+            "likely": "",
+            "notes": "Possibly Ganash tribe"
+        },
+        {
+            "heard": "Mama Ba lore",
+            "likely": "",
+            "notes": "Ganash tribe shaman figure"
+        },
+        {
+            "heard": "crawbag",
+            "likely": "",
+            "notes": "Orc tribe advising Mandrel"
+        },
+        {
+            "heard": "bad bogs",
+            "likely": "",
+            "notes": "Orc tribe advising Mandrel"
+        },
+        {
+            "heard": "stratofist",
+            "likely": "",
+            "notes": "Possibly Shadow Tribe/Shadow Fist"
+        },
+        {
+            "heard": "Shadow Fest",
+            "likely": "",
+            "notes": "Possibly Shadow Tribe/Shadow Fist"
+        },
+        {
+            "heard": "shadow post",
+            "likely": "",
+            "notes": "Possibly Shadow Tribe/Shadow Fist"
+        },
+        {
+            "heard": "Dorkin",
+            "likely": "",
+            "notes": "Family sigil flown by the greeting longboats; possibly Sylan's house"
+        },
+        {
+            "heard": "Krogak",
+            "likely": "",
+            "notes": "Orc chief name; possibly Korgrak"
+        },
+        {
+            "heard": "Rogak",
+            "likely": "",
+            "notes": "One of three orc chiefs"
+        },
+        {
+            "heard": "al clayor",
+            "likely": "",
+            "notes": "One of three orc chiefs"
+        },
+        {
+            "heard": "Kodag",
+            "likely": "",
+            "notes": "Orc name"
+        },
+        {
+            "heard": "Klagor",
+            "likely": "",
+            "notes": "Orc name"
+        },
+        {
+            "heard": "Win Legion",
+            "likely": "",
+            "notes": "Legion banners"
+        },
+        {
+            "heard": "plain demons",
+            "likely": "",
+            "notes": "Gerk's family tribe"
+        }
+    ],
+    "openQuestions": [
+        "How will the council react to the party's months-long absence and its request for more time and resources?",
+        "Will Gerk accept Mikkel as his political assistant?"
+    ],
+    "newTerms": [
+        {
+            "name": "Shardokmar",
+            "notes": [
+                "Gerk's orc title; it grants him the orcs' conclave seat."
+            ]
+        },
+        {
+            "name": "Shadow Tribe",
+            "notes": [
+                "Orc tribe now led by Mandrel after Korgrak's death."
+            ]
+        },
+        {
+            "name": "Ganash tribe",
+            "notes": [
+                "Shamanistic orc tribe living outside the city, associated with Mama Balore."
+            ]
+        },
+        {
+            "name": "Plain demons",
+            "notes": [
+                "Gerk's family tribe."
+            ]
+        },
+        {
+            "name": "Conclave",
+            "notes": [
+                "The elf-and-orc governing council of Allenbu."
+            ]
+        }
+    ]
+}

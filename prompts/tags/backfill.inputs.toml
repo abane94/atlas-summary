@@ -1,0 +1,22 @@
+[prompt]
+name = "backfill"
+description = "Assigns closed-catalog tags to every vault entity in one call."
+usedBy = "lib/tag-entities.ts buildTagsBackfillPrompt"
+output = "json"
+
+# Also takes closedTags, from the imported shared/tag-catalog.
+
+[[input]]
+name = "entityCount"
+description = "Number of rows in entityTable, e.g. \"240\"."
+
+[[input]]
+name = "entityTable"
+description = """
+Markdown table of every vault entity, built by buildTagsEntityTable:
+
+| Path | Name | Type | Current Tags | Description |
+| --- | --- | --- | --- | --- |
+
+Current tags are joined with "; ", the description is clipped, "|" becomes "/".\
+"""

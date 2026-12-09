@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
-import { applyEntityQuestions, buildGlossary, cleanMergedSessionData, type EntityUpdate, type MergedSessionData } from "./session-data-gen.ts";
+import { applyEntityQuestions, buildGlossary, cleanMergedSessionData } from "./session-data-gen.ts";
+import type { EntityUpdate, MergedSessionData } from "./types/session.ts";
 
 function entity(notes: string[] = []): EntityUpdate {
   return { existing: "", entityType: "NPC", notes, titles: [], personality: [], quotesThemes: [], openQuestions: [] };

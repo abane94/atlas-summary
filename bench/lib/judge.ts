@@ -4,14 +4,11 @@
  * version. Every quote it gives is checked against the notes in code, and a
  * status whose quote is not found is downgraded (see scoredStatus).
  */
-import fs from "node:fs";
-import path from "node:path";
-import { fileURLToPath } from "node:url";
 import type { AiPool } from "../../lib/ai.js";
+import { renderPrompt } from "../../lib/prompts.ts";
 import { normalize, type MergedLike } from "./metrics.ts";
 import type { BenchKey, FactResult, FactStatus, JudgeError, QuestionResult, QuestionVerdict } from "./types.ts";
 
-const PROMPT_PATH = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "prompts", "judge.md");
 
 export interface QuestionItem { id: string; owner: string; text: string }
 
@@ -54,10 +51,11 @@ export function buildJudgePrompt(key: BenchKey, merged: MergedLike): string {
     return parts.join("\n");
   });
   const questions = listQuestions(merged).map((q) => `- [${q.id}] (${q.owner}) ${q.text}`);
-  return fs.readFileSync(PROMPT_PATH, "utf8")
-    .replace("{{FACTS}}", facts.join("\n"))
-    .replace("{{NOTES}}", notesForJudge(merged))
-    .replace("{{QUESTIONS}}", questions.length ? questions.join("\n") : "(none)");
+  return renderPrompt("bench/judge", {
+    facts: facts.join("\n"),
+    notes: notesForJudge(merged),
+    questions: questions.length ? questions.join("\n") : "(none)",
+  });
 }
 
 /**

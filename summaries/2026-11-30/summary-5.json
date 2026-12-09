@@ -1,0 +1,372 @@
+{
+    "plotSections": [
+        {
+            "title": "Shipboard Montage",
+            "bullets": [
+                "Ciri offers to poke around in Dana's head to help with something troubling her, and promises to jump in and get 'him' out if he returns; Dana thanks her, Ciri gives an awkward sideways half-hug and vanishes into the lone shadow behind the mast.",
+                "Sylan presses Gerk about returning to leadership: the orcs will ask for him, and Sylan asks whether Gerk will spend his life running from the mantle. Gerk says that when he is ready to die he will come back and let them kill him. Sylan muses that his own brother may have taken over his position, leaving only Gerk on the council."
+            ]
+        },
+        {
+            "title": "Return to Nyx",
+            "bullets": [
+                "The party has been gone a couple of months (last in Nyx in spring); the season is turning to winter.",
+                "The old regimented entry process is gone after the regime shift; patrols now inspect incoming vessels. An elvish patrol from a minor (second/third echelon) family observes the ship and lets it pass.",
+                "The new Nyx banner has the third rung of the wheel blackened out, leaving only the axe and arrow of the orcs and elves.",
+                "Near Allenbu, orcs train in the fields and semi-militarized wartime camps are set up. An air patrol of House Dorkin, one of the three council houses, meets the party."
+            ]
+        },
+        {
+            "title": "Council of Nyx Recap",
+            "bullets": [
+                "The Council of Nyx is made up of three factions: orcs, elves, and hobgoblins.",
+                "The hobgoblins are led by Mesric, an elderly hobgoblin the party freed from the stockades beside the Emperor's Palace. Kyros has not been seen since the fall.",
+                "Elves: House Dorkin, where Kendall is head and Akar, Kendall's fiery son, is heir-like while his relative Elkar is missing; and House Vaxina, headed by Cerillia, whose son Arton is still missing.",
+                "The orcs defer to the Shardok Mar, currently Gerk, who left a woman in charge of orc affairs on the council. Gerk cannot remember her name."
+            ]
+        }
+    ],
+    "chronologicalEvents": [
+        "Ciri offers Dana mental help, hugs her awkwardly, and disappears into the mast's shadow.",
+        "Sylan and Gerk discuss Gerk's avoided leadership of the orcs.",
+        "The ship crosses the cooling sea into Nyx and is observed by an elvish minor-house patrol.",
+        "The party sees the altered Nyx banner.",
+        "Approaching Allenbu, the party sees orc training fields and is met by a House Dorkin air patrol.",
+        "The Council of Nyx factions and members are recapped; Gerk fails to recall his orc regent's name."
+    ],
+    "entities": {
+        "Gerk": {
+            "existing": "Half-orc barbarian, Doorman",
+            "entityType": "PLAYER",
+            "notes": [
+                "Is the Shardok Mar of the orcs on the Council of Nyx and left a woman to manage orc political affairs.",
+                "Avoids the leadership mantle; plans to return to his people only when he is ready to die."
+            ],
+            "titles": [
+                "Shardok Mar"
+            ],
+            "personality": [
+                "Flippant about responsibility"
+            ],
+            "quotesThemes": [
+                "\"I don't even know what I'm doing Tuesday, buddy.\""
+            ],
+            "openQuestions": [
+                "Who did Gerk leave in political control of the orcs?"
+            ]
+        },
+        "Sylan": {
+            "existing": "Half-elf rogue",
+            "entityType": "PLAYER",
+            "notes": [
+                "Holds a position among the elves and suspects his brother may have taken it over.",
+                "Pushes Gerk to face his responsibility."
+            ],
+            "titles": [],
+            "personality": [
+                "Also reluctant to return to the elves"
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Ciri": {
+            "existing": "Half-elf rogue",
+            "entityType": "PLAYER",
+            "notes": [
+                "Offered to help Dana mentally and to pull 'him' out if he returns."
+            ],
+            "titles": [],
+            "personality": [
+                "Avoids feelings; gives awkward hugs"
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Dana": {
+            "existing": "Half-elf cleric",
+            "entityType": "PLAYER",
+            "notes": [
+                "Troubled by someone in her head; has bad feelings about Vemir and refused to talk to him."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Who is the 'him' that may come back into Dana's head?"
+            ]
+        },
+        "Council of Nyx": {
+            "existing": "",
+            "entityType": "GROUP",
+            "notes": [
+                "Three factions: orcs, elves, and hobgoblins.",
+                "Members: Mesric for the hobgoblins, Houses Dorkin and Vaxina for the elves, and the Shardok Mar (Gerk) for the orcs."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Nyx": {
+            "existing": "",
+            "entityType": "LOCATION",
+            "notes": [
+                "The old entry process is gone after the regime shift; patrols inspect vessels.",
+                "The new banner has the third rung of the wheel blackened, leaving the axe and arrow of the orcs and elves.",
+                "Orcs are training near Allenbu, with semi-militarized camps set up."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Mesric": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Elderly hobgoblin leader on the Council of Nyx, freed by the party from the stockades by the Emperor's Palace."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Kyros": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Hobgoblin who has not been seen since the fall."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Where is Kyros?"
+            ]
+        },
+        "Kendall": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Head of House Dorkin; father of Akar."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Akar": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Kendall's son of House Dorkin; fiery and hot-blooded."
+            ],
+            "titles": [],
+            "personality": [
+                "Fiery"
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Elkar": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Member of House Dorkin, still missing."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Where is Elkar?"
+            ]
+        },
+        "Cerillia": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Gray elder elf heading House Vaxina."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Arton": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Cerillia's son, still missing."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Where is Arton?"
+            ]
+        },
+        "House Dorkin": {
+            "existing": "",
+            "entityType": "GROUP",
+            "notes": [
+                "Elf council house; its air patrol meets the party near Allenbu."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "House Vaxina": {
+            "existing": "",
+            "entityType": "GROUP",
+            "notes": [
+                "Elf council house headed by Cerillia."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Calothrine": {
+            "existing": "",
+            "entityType": "OTHER",
+            "otherEntityType": "Elemental",
+            "notes": [
+                "Giant elemental the party gave life to, which carved an underground path. Name tentative."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        }
+    },
+    "misTranscriptions": [
+        {
+            "heard": "NYX",
+            "likely": "Nyx",
+            "notes": ""
+        },
+        {
+            "heard": "Knicks",
+            "likely": "Nyx",
+            "notes": "In 'Council of Knicks'."
+        },
+        {
+            "heard": "Alanbu",
+            "likely": "Allenbu",
+            "notes": ""
+        },
+        {
+            "heard": "Allen Boo",
+            "likely": "Allenbu",
+            "notes": ""
+        },
+        {
+            "heard": "Allenboo",
+            "likely": "Allenbu",
+            "notes": ""
+        },
+        {
+            "heard": "Candle Orkin",
+            "likely": "Kendall Dorkin",
+            "notes": ""
+        },
+        {
+            "heard": "Kindle",
+            "likely": "Kendall",
+            "notes": ""
+        },
+        {
+            "heard": "Akron",
+            "likely": "Akar",
+            "notes": ""
+        },
+        {
+            "heard": "Ekrar",
+            "likely": "Akar",
+            "notes": ""
+        },
+        {
+            "heard": "Acar",
+            "likely": "Akar",
+            "notes": ""
+        },
+        {
+            "heard": "Elkart",
+            "likely": "Elkar",
+            "notes": ""
+        },
+        {
+            "heard": "Alcar",
+            "likely": "Elkar",
+            "notes": ""
+        },
+        {
+            "heard": "Dorcan",
+            "likely": "Dorkin",
+            "notes": ""
+        },
+        {
+            "heard": "Vaccina",
+            "likely": "",
+            "notes": "Possibly Vaxina."
+        },
+        {
+            "heard": "Cerlian",
+            "likely": "Cerillia",
+            "notes": ""
+        },
+        {
+            "heard": "Cyrillia",
+            "likely": "Cerillia",
+            "notes": ""
+        },
+        {
+            "heard": "Meseric",
+            "likely": "Mesric",
+            "notes": ""
+        },
+        {
+            "heard": "Shardok Mar",
+            "likely": "",
+            "notes": "Orc leader title; spelling unconfirmed."
+        },
+        {
+            "heard": "Wadena",
+            "likely": "",
+            "notes": "Nyx landing point; spelling unconfirmed."
+        },
+        {
+            "heard": "Hallow Heart",
+            "likely": "Halo Heart",
+            "notes": ""
+        },
+        {
+            "heard": "Corpus tribes",
+            "likely": "",
+            "notes": "Possibly Orcas tribes (twelve tribes)."
+        },
+        {
+            "heard": "Katherine",
+            "likely": "",
+            "notes": "Possibly Calothrine, the elemental."
+        },
+        {
+            "heard": "Califorine",
+            "likely": "",
+            "notes": "Possibly Calothrine, the elemental."
+        }
+    ],
+    "openQuestions": [
+        "Who did Gerk leave in charge of the orcs on the council?",
+        "Has Sylan's brother taken over Sylan's position?"
+    ],
+    "newTerms": [
+        {
+            "name": "Shardok Mar",
+            "notes": [
+                "Title of the orc leader on the Council of Nyx, currently held by Gerk."
+            ]
+        }
+    ]
+}

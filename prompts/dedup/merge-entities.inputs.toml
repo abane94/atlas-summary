@@ -1,0 +1,21 @@
+[prompt]
+name = "merge-entities"
+description = "Merges an approved group of duplicate vault entities into one EntityData record."
+usedBy = "lib/dedup-entities.ts buildMergePrompt"
+output = "json"
+
+[[input]]
+name = "canonicalName"
+description = "Name to keep, JSON-encoded (in double quotes), e.g. \"Gerk\" with the quotes."
+
+[[input]]
+name = "canonicalType"
+description = "Type to keep, JSON-encoded (in double quotes), e.g. \"PLAYER\" with the quotes."
+
+[[input]]
+name = "aliases"
+description = "Aliases to keep (the unused names plus existing aliases), as a JSON array."
+
+[[input]]
+name = "sourceEntities"
+description = "The member EntityData records, pretty-printed JSON (2-space indent)."

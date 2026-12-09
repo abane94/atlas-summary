@@ -211,6 +211,22 @@
         "Drinks the strongest alcohol.",
         "On hearing that Moxie lived by a tomato field, he walked off toward the pond with a drink."
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "summary": "Gerk is terrified of having secrets told to him and hid in the far corner, in slight panic, during the talk with Mikkel. He now wears brute armor. Among the orcs he holds the title Shardok Mar, earned by killing his uncle Kurtz, along with the orcs' seat on the Council of Nyx, so his people defer to him. He avoids the leadership mantle, saying he will return only when he is ready to die, and left Mandrel in political charge of the orcs as his stand-in while away. Though he has a family lineage (mantle Yarnak/Yagak, of the Plain Demons tribe), he goes only by Gerk. When the party arrived at Allenbu, he hid below deck in a barrel to avoid political duties and the council, and he worries about having to fight other relatives there. As a returning great warrior, he could call a Shardok Mar feast.",
+      "notes": [
+        "Is terrified of having secrets told to him and hid in the far corner, in slight panic, during the talk with Mikkel.",
+        "Now wears brute armor.",
+        "Avoids the leadership mantle among his people; says he will return only when he is ready to die.",
+        "Holds the title Shardok Mar and the orcs' seat on the Council of Nyx, so the orcs defer to him.",
+        "Gained his title by killing his uncle, Kurtz.",
+        "Left Mandrel in political charge of the orcs as his stand-in while he was away.",
+        "Has a family lineage (mantle Yarnak/Yagak, of the Plain Demons tribe) but goes only by Gerk.",
+        "Hid below deck, in a barrel, when the party arrived at Allenbu to avoid political duties and the council.",
+        "Worries about having to fight other relatives in Allenbu.",
+        "As a returning great warrior, could call a Shardok Mar feast."
+      ]
     }
   ],
   "openQuestions": [
@@ -223,7 +239,7 @@
   ],
   "linkTargets": [],
   "createdAt": "2026-08-11T14:01:01.004Z",
-  "updatedAt": "2026-11-28T18:09:43.374Z",
+  "updatedAt": "2026-12-09T14:53:56.931Z",
   "normalizedAliases": [
     "gerk"
   ]

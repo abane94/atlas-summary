@@ -12,10 +12,12 @@
     "tags": "node src/cli.ts tags",
     "bench": "node bench/bench.ts",
     "markdown": "node lib/generate-markdown.ts",
+    "typecheck": "tsc -p .",
     "test": "node --test 'lib/**/*.test.ts' 'bench/**/*.test.ts'"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.7.0",
+    "smol-toml": "^1.9.1",
     "yaml": "^2.9.1"
   },
   "devDependencies": {

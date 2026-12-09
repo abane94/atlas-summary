@@ -149,6 +149,18 @@
         "Panicked after the dinner interactions and withdrew to study in her tower.",
         "Taps into the Weave."
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "summary": "During the Great Hall meeting, Dana fell into a trance in which the Emperor contacted her mentally and alone, offering her the chance to give up herself to save \"everyone or everything\" and to find her purpose; she refused. She also rejected any involvement with the Raskina and suspects some mechanism links the party to the Emperor. Wary of further contact, she asked Walker and Ciri to watch her for glassy-eyed trances and to use detect magic if she goes vacant again. She fidgets with her throwing bones when anxious. Dana deeply fears Vemir, has bad feelings about him, and warns the others against speaking to him.",
+      "notes": [
+        "During the Great Hall meeting, fell into a trance in which the Emperor contacted her mentally and alone, offering her the chance to give up herself to save 'everyone or everything' and to find her purpose. She refused.",
+        "Rejected any involvement with the Raskina.",
+        "Suspects some mechanism links the party to the Emperor.",
+        "Asked Walker and Ciri to watch her for glassy-eyed trances and to use detect magic if she goes vacant again.",
+        "Fidgets with her throwing bones when anxious.",
+        "Deeply fears Vemir, has bad feelings about him, and warns against speaking to him."
+      ]
     }
   ],
   "openQuestions": [
@@ -156,7 +168,7 @@
   ],
   "linkTargets": [],
   "createdAt": "2026-08-11T14:54:14.175Z",
-  "updatedAt": "2026-11-28T18:09:26.779Z",
+  "updatedAt": "2026-12-09T14:53:58.478Z",
   "normalizedAliases": [
     "dana"
   ]

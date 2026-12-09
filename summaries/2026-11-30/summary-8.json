@@ -1,0 +1,391 @@
+{
+    "plotSections": [
+        {
+            "title": "Arrival at Allenbu",
+            "bullets": [
+                "The party's skyship is hailed by an Allenbu patrol vessel using a megaphone and a field glass; the crew is wary because Glimmen, exhausted from recent travels, is napping curled on the deck.",
+                "Sylan announces himself as Sylan Ivellio with business in the city. The patrol apologizes for not recognizing the vessel, since it was not flying Ivellio house colours, and escorts the party to the Ivellio family's private landing near the conclave building, with instructions to proceed to the council chambers.",
+                "The boat is moored at a small private dock off the main conclave building in central Allenbu. The conclave building houses the families while they are in Allenbu on business and also serves as the seat of national politics.",
+                "Guards in Ivellio colours and armament are stationed at the dock. Vaxina and Dorkin docks nearby hold small vehicles. Moored at the Ivellio dock is a second brigantine-style skyship, built for speed and similar to the party's, but far more lavish."
+            ]
+        },
+        {
+            "title": "Gerk and the Ambassadorship",
+            "bullets": [
+                "Gerk, dreading council work, hides in a barrel below deck, using his shield to disguise it as part of the ship. Sylan coaxes him out.",
+                "Gerk recalls that the last council meeting felt like it lasted thousands of years, and he threatens to kill anyone who forces him into council work.",
+                "Mikkel offers to act as Gerk's assistant or advisor in Allenbu. He reads and writes Elvish and speaks some Goblin, but his Orcish is only conversational. He suggests Gerk handle the orcs ('the mashing') while he handles the elves.",
+                "Mikkel mentions that post-war Allenbu has fighting rings and other street entertainment.",
+                "Mikkel reports that Sylan's brother has things relatively sorted in the Ivellio family while Sylan has been away."
+            ]
+        },
+        {
+            "title": "Planning the Council Conversation",
+            "bullets": [
+                "The party told the council they were going to Gilbrick and has not reported back in a couple of months. The elves gave up their empire for the captive council members and will be unhappy that the party has returned without them.",
+                "The party plans to say they are still searching, that they have learned more, and that the trail leads back here. They hope the war table is a lead; otherwise they expect to fight many hobgoblins.",
+                "The party now knows that the Emperor was a lich. Mikkel, as spymaster, advises against revealing this publicly because it could inflame factional tensions. Sylan wants at least the elder elven families to know.",
+                "Gerk and Sylan disagree over whether orc council members were also captured or were all killed in the revolt."
+            ]
+        },
+        {
+            "title": "Allenbu Politics (Nyx Conclave)",
+            "bullets": [
+                "Elven families: the Vaxina family is led by Cerulean, an elderly matron standing in for Arton Vaxina, the head of the family. The Dorkin family is led by Kendall Dorkin, a son standing in for the missing Alcar Dorkin.",
+                "All of the orc chieftains were killed in the revolt. The Yagak, Bad Bog, and Carbag led the uprising.",
+                "New orc chieftains: Mandrel of the Shadow Fist, who replaced Groc after Groc died during the liberation; Clagmore of the Bone Breakers; Bragag of the Long Fangs; and Gork."
+            ]
+        },
+        {
+            "title": "Sylan's Family",
+            "bullets": [
+                "Mikkel recounts Sylan's family history: his father was assassinated, his mother died or turned into a tree, and his sister was kidnapped. Sylan still believes his mother lives on as the tree and is waiting for her family.",
+                "Gerk tactlessly suggests making the mother-tree into furniture, and Mikkel signals him to stop.",
+                "Sylan says he would be least pleased if Walker courted his sister.",
+                "Sylan tries to bolster Ord's self-belief, calling him a leader."
+            ]
+        }
+    ],
+    "chronologicalEvents": [
+        "1. An Allenbu patrol skyship hails the party, wary of the sleeping Glimmen.",
+        "2. Sylan identifies himself, and the party is escorted to the Ivellio private landing.",
+        "3. Gerk hides in a barrel; Sylan coaxes him out.",
+        "4. Mikkel offers to serve as Gerk's assistant in Allenbu.",
+        "5. The party discusses what to tell the council, and Mikkel advises keeping the Emperor's lichdom quiet.",
+        "6. The current family heads and orc chieftains of the conclave are reviewed.",
+        "7. The party docks at the conclave building and sees Ivellio guards and a lavish Ivellio brigantine."
+    ],
+    "entities": {
+        "Gerk": {
+            "existing": "Half-orc barbarian, party ambassador",
+            "entityType": "PLAYER",
+            "notes": [
+                "Hid in a barrel to avoid the council.",
+                "Worries about having to fight other relatives in Allenbu."
+            ],
+            "titles": [
+                "Ambassador"
+            ],
+            "personality": [
+                "Hates politics and prefers fighting."
+            ],
+            "quotesThemes": [
+                "Maybe they shouldn't be so killable."
+            ],
+            "openQuestions": []
+        },
+        "Sylan": {
+            "existing": "Half-elf rogue, Ivellio",
+            "entityType": "PLAYER",
+            "notes": [
+                "Left leadership of the Ivellio family to his brother while he searched for his sister and the captive council members.",
+                "Believes his mother still lives as a tree."
+            ],
+            "titles": [],
+            "personality": [
+                "Feels obligated to return to the politics he tried to leave."
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Mikkel": {
+            "existing": "Spymaster crew member",
+            "entityType": "NPC",
+            "notes": [
+                "Offered to be Gerk's assistant in Allenbu.",
+                "Literate in Elvish, knows some Goblin, and speaks conversational Orcish.",
+                "Advised keeping the Emperor's lichdom quiet."
+            ],
+            "titles": [
+                "Spymaster",
+                "Gerk's assistant"
+            ],
+            "personality": [
+                "Pragmatic and dryly humorous."
+            ],
+            "quotesThemes": [
+                "Politics is a bunch of people sitting up there saying nonsense to get people to believe them."
+            ],
+            "openQuestions": []
+        },
+        "Glimmen": {
+            "existing": "Walker's dragon",
+            "entityType": "NPC",
+            "notes": [
+                "Exhausted from recent travels, she slept curled on the deck during arrival."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Allenbu": {
+            "existing": "Region of Nyx holding the Emperor's palace",
+            "entityType": "LOCATION",
+            "notes": [
+                "Contains the conclave building, which serves as family housing and the seat of government, with private family docks.",
+                "Post-war, with fighting rings and street entertainment."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Cerulean": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Elderly Vaxina matron standing in for Arton Vaxina."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Kendall Dorkin": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Son leading the Dorkin family in place of the missing Alcar Dorkin."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Alcar Dorkin": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Missing head of the Dorkin family."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Arton Vaxina": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Head of the Vaxina family, replaced in the interim by Cerulean."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Mandrel": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "New Shadow Fist orc chieftain, replacing Groc."
+            ],
+            "titles": [
+                "Chieftain"
+            ],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Nyx Conclave": {
+            "existing": "",
+            "entityType": "GROUP",
+            "notes": [
+                "Ruling body of Allenbu made up of elven families and orc clan chieftains.",
+                "Orc clans: Shadow Fist (Mandrel), Bone Breakers (Clagmore), Long Fangs (Bragag), and Gork.",
+                "All of the previous chieftains were killed in the revolt."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Sylan's brother": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Took over Ivellio family affairs in Sylan's absence and reportedly has things sorted."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        }
+    },
+    "misTranscriptions": [
+        {
+            "heard": "Al and Boo",
+            "likely": "Allenbu",
+            "notes": ""
+        },
+        {
+            "heard": "Allen Boo",
+            "likely": "Allenbu",
+            "notes": ""
+        },
+        {
+            "heard": "Allenboo",
+            "likely": "Allenbu",
+            "notes": ""
+        },
+        {
+            "heard": "Nananbu",
+            "likely": "Allenbu",
+            "notes": ""
+        },
+        {
+            "heard": "Glemins",
+            "likely": "Glimmen",
+            "notes": ""
+        },
+        {
+            "heard": "Mikhail",
+            "likely": "Mikkel",
+            "notes": ""
+        },
+        {
+            "heard": "McKill",
+            "likely": "Mikkel",
+            "notes": ""
+        },
+        {
+            "heard": "Mikel",
+            "likely": "Mikkel",
+            "notes": ""
+        },
+        {
+            "heard": "Ilios",
+            "likely": "Ivellio",
+            "notes": ""
+        },
+        {
+            "heard": "Avelios",
+            "likely": "Ivellio",
+            "notes": ""
+        },
+        {
+            "heard": "Emilios",
+            "likely": "Ivellio",
+            "notes": ""
+        },
+        {
+            "heard": "Aurelius",
+            "likely": "Ivellio",
+            "notes": ""
+        },
+        {
+            "heard": "silent",
+            "likely": "Sylan",
+            "notes": ""
+        },
+        {
+            "heard": "curk",
+            "likely": "Gerk",
+            "notes": ""
+        },
+        {
+            "heard": "Thana",
+            "likely": "Dana",
+            "notes": ""
+        },
+        {
+            "heard": "Ora",
+            "likely": "Ord",
+            "notes": ""
+        },
+        {
+            "heard": "Vaccina",
+            "likely": "Vaxina",
+            "notes": "Family name spelling uncertain."
+        },
+        {
+            "heard": "Cerelian",
+            "likely": "Cerulean",
+            "notes": ""
+        },
+        {
+            "heard": "El Cardarkin",
+            "likely": "Alcar Dorkin",
+            "notes": ""
+        },
+        {
+            "heard": "Demandrel",
+            "likely": "Mandrel",
+            "notes": ""
+        },
+        {
+            "heard": "mandrill",
+            "likely": "Mandrel",
+            "notes": ""
+        },
+        {
+            "heard": "crowbag",
+            "likely": "Carbag",
+            "notes": "Orc clan that led the uprising; spelling uncertain."
+        },
+        {
+            "heard": "Fro Kroak",
+            "likely": "Groc",
+            "notes": "Possibly the dead chieftain Groc."
+        },
+        {
+            "heard": "Goric store",
+            "likely": "",
+            "notes": "Possibly the Emperor's name."
+        },
+        {
+            "heard": "Hadleha",
+            "likely": "",
+            "notes": "Place where the party toppled a family."
+        },
+        {
+            "heard": "Bra Gag",
+            "likely": "Bragag",
+            "notes": "Long Fangs chieftain; spelling uncertain."
+        }
+    ],
+    "openQuestions": [
+        "Were any orc council members captured, or were all of them killed in the revolt?",
+        "Will the war table provide a lead to the missing council members?",
+        "Who owns the lavish brigantine at the Ivellio dock?"
+    ],
+    "newTerms": [
+        {
+            "name": "Nyx Conclave",
+            "notes": [
+                "Allenbu ruling council of elven families and orc chieftains, housed in the conclave building."
+            ]
+        },
+        {
+            "name": "Shadow Fist",
+            "notes": [
+                "Orc clan led by Mandrel."
+            ]
+        },
+        {
+            "name": "Bone Breakers",
+            "notes": [
+                "Orc clan led by Clagmore."
+            ]
+        },
+        {
+            "name": "Long Fangs",
+            "notes": [
+                "Orc clan led by Bragag."
+            ]
+        },
+        {
+            "name": "Vaxina family",
+            "notes": [
+                "Elven family of Allenbu, led in the interim by Cerulean."
+            ]
+        },
+        {
+            "name": "Dorkin family",
+            "notes": [
+                "Elven family of Allenbu, led by Kendall Dorkin in place of the missing Alcar Dorkin."
+            ]
+        }
+    ]
+}

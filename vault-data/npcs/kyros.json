@@ -1,0 +1,27 @@
+{
+  "name": "Kyros",
+  "tags": [],
+  "slug": "A hobgoblin leader missing since the Emperor's fall.",
+  "aliases": [],
+  "normalizedAliases": [
+    "kyros"
+  ],
+  "filename": "npcs/kyros.md",
+  "description": "Kyros is a hobgoblin leader who has not been seen since the Emperor's fall.",
+  "type": "NPC",
+  "log": [
+    {
+      "date": "2026-11-30",
+      "summary": "Kyros was noted as a hobgoblin leader whose whereabouts are unknown; he has not been seen since the Emperor's fall.",
+      "notes": [
+        "Hobgoblin leader who has not been seen since the Emperor's fall."
+      ]
+    }
+  ],
+  "openQuestions": [
+    "Where has Kyros been since the Emperor's fall?"
+  ],
+  "linkTargets": [],
+  "createdAt": "2026-12-09T14:54:13.275Z",
+  "updatedAt": "2026-12-09T14:54:13.275Z"
+}

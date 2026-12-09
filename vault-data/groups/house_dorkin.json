@@ -1,0 +1,28 @@
+{
+  "name": "House Dorkin",
+  "tags": [],
+  "slug": "An elf council house of Nyx whose missing head leaves Kendall Dorkin in charge.",
+  "aliases": [],
+  "normalizedAliases": [
+    "house dorkin"
+  ],
+  "filename": "groups/house_dorkin.md",
+  "description": "House Dorkin is an elf council house of Nyx that maintains air patrol ships. Its head, Elkar Dorkin, is missing, and Kendall Dorkin leads the house in his place. Akar is the house's fiery heir. The house is wary of the Ivellios.",
+  "type": "GROUP",
+  "log": [
+    {
+      "date": "2026-11-30",
+      "summary": "House Dorkin's air patrol ships hailed the party near Allenbu. The party learned that the house's head, Elkar Dorkin, is missing and that Kendall Dorkin currently leads in his stead, with the fiery Akar as heir. The house was shown to be wary of the Ivellios.",
+      "notes": [
+        "Elf council house of Nyx; its air patrol ships hail the party near Allenbu.",
+        "Its head, Elkar Dorkin, is missing; Kendall Dorkin leads in his place.",
+        "Akar is its fiery heir.",
+        "Wary of the Ivellios."
+      ]
+    }
+  ],
+  "openQuestions": [],
+  "linkTargets": [],
+  "createdAt": "2026-12-09T14:54:08.365Z",
+  "updatedAt": "2026-12-09T14:54:08.365Z"
+}

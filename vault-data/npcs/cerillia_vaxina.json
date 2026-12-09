@@ -1,0 +1,25 @@
+{
+  "name": "Cerillia Vaxina",
+  "tags": [],
+  "slug": "Elderly elf matron of the Vaxina family who sits on the council in place of her missing son Arton.",
+  "aliases": [],
+  "normalizedAliases": [
+    "cerillia vaxina"
+  ],
+  "filename": "npcs/cerillia_vaxina.md",
+  "description": "Cerillia Vaxina is a gray, elderly elf matron who leads the Vaxina family. She holds the family's place on the council, standing in for her missing son, Arton.",
+  "type": "NPC",
+  "log": [
+    {
+      "date": "2026-11-30",
+      "summary": "Cerillia Vaxina appeared as the gray, elderly elf matron at the head of the Vaxina family. She represented the family on the council in place of her son Arton, who is missing.",
+      "notes": [
+        "Gray, elderly elf matron leading the Vaxina family on the council, standing in for her missing son Arton."
+      ]
+    }
+  ],
+  "openQuestions": [],
+  "linkTargets": [],
+  "createdAt": "2026-12-09T14:54:11.008Z",
+  "updatedAt": "2026-12-09T14:54:11.008Z"
+}

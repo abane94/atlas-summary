@@ -203,12 +203,21 @@
         "Wants to kill Moxie after learning she is a Shadowgale.",
         "Raised Glimmen from a young age but claims to be unaware of her activities in New Navel."
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "summary": "Dana confided in Walker about the Emperor's contact with her and asked him to watch over her. Walker remarked that he himself had been the one suspected of being compromised, mainly by Sylan. Those suspicions had some basis: his helm held a fragment of the Emperor's essence, which Sylan removed.",
+      "notes": [
+        "Dana confided in him about the Emperor's contact and asked him to watch over her.",
+        "Remarks that he had been the one suspected of being compromised, mainly by Sylan.",
+        "His helm held a fragment of the Emperor's essence, which Sylan removed."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-08-11T15:15:38.663Z",
-  "updatedAt": "2026-11-28T18:09:29.408Z",
+  "updatedAt": "2026-12-09T14:53:59.904Z",
   "normalizedAliases": [
     "walker"
   ]

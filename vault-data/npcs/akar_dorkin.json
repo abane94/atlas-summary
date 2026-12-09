@@ -1,0 +1,26 @@
+{
+  "name": "Akar Dorkin",
+  "tags": [],
+  "slug": "Fiery young elf heir of House Dorkin, upset over Elkar Dorkin's disappearance.",
+  "aliases": [],
+  "normalizedAliases": [
+    "akar dorkin"
+  ],
+  "filename": "npcs/akar_dorkin.md",
+  "description": "Akar Dorkin is a young elf, the son of Kendall and the oldest heir of House Dorkin, though he is not the head of the family. He is hot-blooded and fiery in temperament.",
+  "type": "NPC",
+  "log": [
+    {
+      "date": "2026-11-30",
+      "summary": "Akar was introduced as Kendall's son and the **oldest heir of House Dorkin**, notably not the family's head. He showed himself to be a hot-blooded, fiery young elf, openly unhappy over the **disappearance of Elkar Dorkin**.",
+      "notes": [
+        "Kendall's son and oldest heir of House Dorkin, but not the head of the family.",
+        "A hot-blooded young elf, fiery and unhappy over Elkar Dorkin's disappearance."
+      ]
+    }
+  ],
+  "openQuestions": [],
+  "linkTargets": [],
+  "createdAt": "2026-12-09T14:54:10.917Z",
+  "updatedAt": "2026-12-09T14:54:10.917Z"
+}

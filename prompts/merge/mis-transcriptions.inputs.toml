@@ -1,0 +1,9 @@
+[prompt]
+name = "mis-transcriptions"
+description = "Groups every chunk's mis-transcription rows into one row per intended term."
+usedBy = "lib/session-data-gen.ts mergePrompts.misTranscriptions"
+output = "json"
+
+[[input]]
+name = "misTranscriptions"
+description = "Every chunk's misTranscriptions rows, concatenated, as JSON (4-space indent)."

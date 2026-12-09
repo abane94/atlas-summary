@@ -1,0 +1,244 @@
+{
+    "plotSections": [
+        {
+            "title": "Dana and the Emperor",
+            "bullets": [
+                "Dana returns shaken from her tower after a trance and admits she has been better; Mikkel offers her a swig of well-aged whiskey.",
+                "Dana privately tells Walker that the Emperor reached out to her again, speaking to her alone rather than to the whole party, offering 'a chance to give up myself, to save everyone, and find my purpose.'",
+                "Dana does not think the offer is directly tied to the Raskina, which she told him she wants nothing to do with.",
+                "The Emperor told her 'A king is a tyrant to those who don't see the path,' which Dana reads as paternalistic, as if he knows better for everyone than they do for themselves.",
+                "Dana fears she is being targeted and asks the party to watch her and use detect magic if she goes glassy-eyed again; Walker agrees to keep a (comically) suspicious eye on her."
+            ]
+        },
+        {
+            "title": "Vemir and the Lake",
+            "bullets": [
+                "Sylan reports a rumored monster in the lake near the stronghold, likely Vemir having moved in; Ciri heard no such rumors from the tavern.",
+                "Sylan recalls Vemir once told Ciri she was 'trying to fill a hole.'",
+                "Dana warns strongly against consulting Vemir: he was cursed with sight as punishment for taking a keystone beyond where it could be safely held, he is how 'the dark one' saw the party in Nyx, and whoever watches through him may see what he sees.",
+                "The party decides not to visit Vemir, with Sylan suggesting dealing with him after the lich is handled."
+            ]
+        },
+        {
+            "title": "Preparations for Nyx",
+            "bullets": [
+                "Sylan asks Mikkel to come to Nyx; Mikkel agrees, noting he already has informants there and should strengthen his network, and will send runners out tonight before boarding the ship.",
+                "Mikkel advises against bringing Moxie, calling her untrained and a hindrance to stealth; Ponchi has been looking after her, and Mikkel plans to ask Koji, who trained his own little one well, to take her as an apprentice.",
+                "Ciri reports the tavern is doing well and making coin under Flavian's management, with steady regulars.",
+                "Sylan briefs Ciri on Walker's helm having held a fragment of the Emperor's essence, which Sylan removed.",
+                "The party chooses Allenbu as their first destination, hoping to find the Emperor's war table and the lich's belongings; the flight is eight days across the Mergen Tides, over the mountains near Lake Vogar to the northwest.",
+                "Gerk is reminded no more doors on the boat ('only windows'); Sylan plans a council meeting during the journey."
+            ]
+        }
+    ],
+    "chronologicalEvents": [
+        "Ciri returns from the tavern; Dana emerges shaken from her tower.",
+        "Mikkel agrees to accompany the party to Nyx and discusses leaving Moxie with Koji or Ponchi.",
+        "Mikkel gives Dana whiskey and leaves to arrange Moxie's care and send runners.",
+        "Dana tells Walker the Emperor contacted her again with an offer to give herself up to save everyone.",
+        "Sylan tells Ciri about the lake monster (likely Vemir) and Walker's helm containing the Emperor's essence.",
+        "Dana warns the party against talking to Vemir; the party agrees to leave him be.",
+        "Time skips to morning; Mikkel is already on the ship in his under-stair quarters.",
+        "The party sets off on an eight-day flight to Allenbu, with a council meeting planned en route."
+    ],
+    "entities": {
+        "Dana": {
+            "existing": "",
+            "entityType": "PLAYER",
+            "notes": [
+                "The Emperor contacted her again, alone, offering a chance to give up herself to save everyone and find her purpose.",
+                "Asked the party to watch her and use detect magic if she goes vacant again.",
+                "Fidgets with her throwing bones when anxious."
+            ],
+            "titles": [],
+            "personality": [
+                "Deeply unsettled and fearful of being targeted."
+            ],
+            "quotesThemes": [
+                "\"A king is a tyrant to those who don't see the path.\" (relayed from the Emperor)"
+            ],
+            "openQuestions": [
+                "Why is the Emperor targeting Dana specifically?"
+            ]
+        },
+        "Vemir": {
+            "existing": "A tentacled one-eyed creature from Nyx near Carlkin's lighthouse.",
+            "entityType": "NPC",
+            "notes": [
+                "Possibly moved into the lake near the stronghold and is rumored to be scaring children.",
+                "Cursed with sight as punishment for taking a keystone beyond where it could be held safely.",
+                "Per Dana, he is how 'the dark one' saw the party in Nyx; others may see through him.",
+                "Previously told Ciri she was trying to fill a hole."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Who is watching through Vemir's sight?"
+            ]
+        },
+        "Mikkel": {
+            "existing": "Spymaster crew member",
+            "entityType": "NPC",
+            "notes": [
+                "Agreed to go to Nyx; has informants there and plans to expand his network.",
+                "Lives in a half-converted under-stair storage closet on the ship."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Moxie": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Staying behind; Ponchi has been watching her and Mikkel plans to ask Koji to apprentice her."
+            ],
+            "titles": [],
+            "personality": [
+                "Wild and untrained."
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Emperor": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Reached out to Dana privately with an offer of self-sacrifice to save everyone.",
+                "A fragment of his essence was in Walker's helm and was removed by Sylan."
+            ],
+            "titles": [],
+            "personality": [
+                "Paternalistic."
+            ],
+            "quotesThemes": [
+                "\"A king is a tyrant to those who don't see the path.\""
+            ],
+            "openQuestions": [
+                "What exactly is he offering Dana?"
+            ]
+        },
+        "Allenbu": {
+            "existing": "",
+            "entityType": "LOCATION",
+            "notes": [
+                "Party's destination; eight-day flight across the Mergen Tides; hoped to still hold the war table and lich's belongings."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        }
+    },
+    "misTranscriptions": [
+        {
+            "heard": "Vermeer",
+            "likely": "Vemir",
+            "notes": "Lake creature"
+        },
+        {
+            "heard": "Vimeo",
+            "likely": "Vemir",
+            "notes": ""
+        },
+        {
+            "heard": "Vermea",
+            "likely": "Vemir",
+            "notes": ""
+        },
+        {
+            "heard": "Mikhail",
+            "likely": "Mikkel",
+            "notes": ""
+        },
+        {
+            "heard": "McHale",
+            "likely": "Mikkel",
+            "notes": ""
+        },
+        {
+            "heard": "McKellan",
+            "likely": "Mikkel",
+            "notes": ""
+        },
+        {
+            "heard": "Mark C",
+            "likely": "Moxie",
+            "notes": ""
+        },
+        {
+            "heard": "Ponchy",
+            "likely": "Ponchi",
+            "notes": ""
+        },
+        {
+            "heard": "Flavium",
+            "likely": "Flavian",
+            "notes": "Tavern manager"
+        },
+        {
+            "heard": "Sarah",
+            "likely": "Ciri",
+            "notes": ""
+        },
+        {
+            "heard": "Ceres",
+            "likely": "Ciri",
+            "notes": ""
+        },
+        {
+            "heard": "raxina",
+            "likely": "Raskina",
+            "notes": ""
+        },
+        {
+            "heard": "vaccine",
+            "likely": "Raskina",
+            "notes": ""
+        },
+        {
+            "heard": "Alan Boo",
+            "likely": "Allenbu",
+            "notes": ""
+        },
+        {
+            "heard": "Alanboo",
+            "likely": "Allenbu",
+            "notes": ""
+        },
+        {
+            "heard": "heart goblins",
+            "likely": "Hobgoblins",
+            "notes": ""
+        },
+        {
+            "heard": "Mergen tides",
+            "likely": "",
+            "notes": "Region crossed en route to Nyx; spelling unconfirmed"
+        },
+        {
+            "heard": "silent",
+            "likely": "Sylan",
+            "notes": ""
+        },
+        {
+            "heard": "Twalker",
+            "likely": "Walker",
+            "notes": ""
+        }
+    ],
+    "openQuestions": [
+        "Why is the Emperor speaking to Dana alone, and what is she meant to save everyone from?",
+        "Who sees through Vemir's cursed sight?"
+    ],
+    "newTerms": [
+        {
+            "name": "Mergen Tides",
+            "notes": [
+                "Region crossed on the eight-day flight from Langdale to Nyx; spelling uncertain."
+            ]
+        }
+    ]
+}

@@ -1,0 +1,13 @@
+# Inputs: glossary.inputs.toml
+
+[[promptPart]]
+type = "text"
+text = "Known mishearings in this transcript (heard → intended). Use the intended spelling wherever a misheard one appears:\n"
+
+[[promptPart]]
+type = "placeholder"
+name = "glossary"
+
+[[promptPart]]
+type = "text"
+text = "\n"

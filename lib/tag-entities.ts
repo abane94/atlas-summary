@@ -1,8 +1,9 @@
 import type { AiClient } from "./ai.js";
 import { withAiPool } from "./ai.js";
 import { isDirectRun } from "./is-main.ts";
+import { renderPrompt } from "./prompts.ts";
 import {
-    buildTagCatalogPromptSection,
+    closedTagsList,
     mergeSuggestedTags,
     parseSuggestedTags,
     validateEntityTags,
@@ -65,40 +66,13 @@ export function buildTagsEntityTable(loaded: LoadedEntity[]): string {
     return rows.join("\n");
 }
 
-function buildTagsBackfillPrompt(table: string, entityCount: number): string {
-    return `
-The markdown table below lists ${entityCount} campaign vault entities.
-Each row is one entity JSON file. Columns are Path, Name, Type, Current Tags, and a short Description.
-
-${buildTagCatalogPromptSection()}
-
-Assign tags to entities that clearly need them. Prefer 0–3 tags. Skip when nothing fits.
-Prefer the closed list. Extra tags only when a real facet is missing.
-Do not invent tags for the sake of tagging. Do not use entity types as tags.
-If Current Tags already look correct, you may keep them (still return the path).
-
-Return JSON only, matching this interface:
-\`\`\`typescript
-export interface EntityTagAssignment {
-    path: string;   // must be copied exactly from the Path column
-    name: string;
-    tags: string[]; // 0–3, closed-list preferred
-}
-export interface SuggestedTag {
-    tag: string;
-    reason: string;
-    exampleEntities: string[];
-}
-export interface Output {
-    assignments: EntityTagAssignment[];
-    suggestedTags: SuggestedTag[];
-}
-\`\`\`
-Do not invent paths. Copy Path values exactly from the table.
-If no tags apply to any entity, return {"assignments":[],"suggestedTags":[]}.
-
-${table}
-`.trim();
+/** Text: prompts/tags/backfill.prompt.toml (imports shared/tag-catalog). */
+export function buildTagsBackfillPrompt(table: string, entityCount: number): string {
+    return renderPrompt("tags/backfill", {
+        entityCount: String(entityCount),
+        entityTable: table,
+        closedTags: closedTagsList(),
+    });
 }
 
 export function parseTagsBackfillResult(

@@ -4,6 +4,7 @@ import type { AiPool } from "./ai.js";
 import { noteUsagePhase, phaseUsageRecord, type UsageRecord } from "./ai/usage.js";
 import { checkChunkSummary } from "./chunk-summary.ts";
 import { setting } from "./config.ts";
+import { renderPrompt } from "./prompts.ts";
 import { generateSessionData, mergeSessionData, mergeSingleSummary } from "./session-data-gen.ts";
 import {
   generateTranscriptChunks,
@@ -206,22 +207,24 @@ function buildExistingEntitiesTable(): string {
   return ["| Name | Type | Slug |", "|------|------|------|", ...rows].join("\n");
 }
 
-export function buildRecapPrompt(): string {
-  const template = fs.readFileSync("prompts/recap-prompt.md", "utf8");
-  const section = `## Existing entites, concepts, NPCs, locations, items
-
-${buildExistingEntitiesTable()}`;
-  if (template.includes("## Existing entites, concepts, NPCs, locations, items")) {
-    return template.replace(
-      "## Existing entites, concepts, NPCs, locations, items",
-      section,
-    );
-  }
-  return `${template}\n\n${section}`;
+/** How the chunk prompt describes chunk `index` of `count`. */
+export function chunkPosition(index: number, count: number): string {
+  if (count === 1) return "the full transcript";
+  return index === 0 ? "the first sub- section" : "a sub- section";
 }
 
-function toPromptHtml(text: string): string {
-  return text.replaceAll("\n", "<br/>");
+/** Prompt for one chunk summary (prompts/summarize/chunk-summary.prompt.toml). */
+export function chunkSummaryPrompt(
+  index: number,
+  count: number,
+  existingEntitiesTable: string,
+  transcriptChunk: string,
+): string {
+  return renderPrompt("summarize/chunk-summary", {
+    chunkPosition: chunkPosition(index, count),
+    existingEntitiesTable,
+    transcriptChunk,
+  });
 }
 
 export function chunksNeedWork(date: string, force: boolean): boolean {
@@ -281,13 +284,10 @@ function recordShapeRetries(date: string, retried: ChunkShapeRetry[]): void {
   );
 }
 
-const SHAPE_RETRY_PROMPT = (problems: string[]) =>
-  [
-    "The previous JSON is not a SessionChunkSummary.",
-    `Problems: ${problems.join("; ")}.`,
-    "Return one JSON object with these keys: plotSections, chronologicalEvents, entities, misTranscriptions, openQuestions, newTerms.",
-    "Put character and item updates under entities. Do not return the entities object by itself.",
-  ].join(" ");
+/** Follow-up when a chunk summary fails the shape check (prompts/summarize/shape-retry.prompt.toml). */
+export function shapeRetryPrompt(problems: string[]): string {
+  return renderPrompt("summarize/shape-retry", { problems: problems.join("; ") });
+}
 
 export async function generateChunks(
   pool: AiPool,
@@ -310,7 +310,7 @@ export async function generateChunks(
     return "skipped";
   }
 
-  const recapPrompt = buildRecapPrompt();
+  const existingEntitiesTable = buildExistingEntitiesTable();
   const { transcript } = await loadTranscript(date);
   const chunkSize = setting("chunkSize");
   const messageCount = transcriptMessages(transcript).length;
@@ -368,21 +368,7 @@ export async function generateChunks(
       console.log(
         `[chunks] Generating ${job.fileName} (started ${startedAt}, finished ${finished} of ${pending.length})`,
       );
-      const part =
-        expected === 1
-          ? "the full transcript"
-          : `${job.index ? "a" : "the first"} sub- section`;
-      const aiPrompt = `
-  # Input
-  This is ${part} of the DND session.
-  <br/>
-  <br/>
-  ${toPromptHtml(recapPrompt)}
-  <br/>
-  <br/>
-
-  ${job.chunk.replaceAll("\n", "<br/>")}
-  `;
+      const aiPrompt = chunkSummaryPrompt(job.index, expected, existingEntitiesTable, job.chunk);
       let summary = await ai.runJsonPrompt(aiPrompt, { effort: "low" });
       let check = checkChunkSummary(summary);
       let attempts = 1;
@@ -391,7 +377,7 @@ export async function generateChunks(
         console.warn(
           `[chunks] ${job.fileName} failed shape check (attempt ${attempts}/${SHAPE_ATTEMPTS}): ${check.problems.join("; ")}`,
         );
-        summary = await ai.runJsonPrompt(SHAPE_RETRY_PROMPT(check.problems), {
+        summary = await ai.runJsonPrompt(shapeRetryPrompt(check.problems), {
           effort: "low",
           timeout: 0,
         });

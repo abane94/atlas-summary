@@ -182,21 +182,10 @@ function uniqueStrings(values: string[]): string[] {
     return out;
 }
 
-/** Markdown snippet for AI prompts (vault entity tagging, tags backfill). */
-export function buildTagCatalogPromptSection(): string {
-    const lines = [
-        "## Entity tags (closed catalog)",
-        "",
-        "Assign 0–3 tags per entity from this closed list when they clearly apply.",
-        "Skip tags when nothing fits. Do not invent tags for the sake of tagging.",
-        "Prefer the closed list. Extra tags are allowed only when a real facet is missing.",
-        "Do **not** use entity types as tags (npc, location, item, group, player, concept, other) — type is stored separately.",
-        "",
-        "Closed tags:",
-        ...CLOSED_ENTITY_TAGS.map((t) => `- \`${t}\``),
-        "",
-        "Also return session-level `suggestedTags` for terms that should be **considered for promotion** into this closed list (not automatic adds).",
-        "Each suggestion: `{ tag, reason, exampleEntities }`. Use `[]` when none.",
-    ];
-    return lines.join("\n");
+/**
+ * The closedTags input of prompts/shared/tag-catalog, which the vault entity
+ * prompts and the tags backfill prompt import.
+ */
+export function closedTagsList(): string {
+    return CLOSED_ENTITY_TAGS.map((t) => `- \`${t}\``).join("\n");
 }

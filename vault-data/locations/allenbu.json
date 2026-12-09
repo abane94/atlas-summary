@@ -1,7 +1,8 @@
 {
   "name": "Allenbu",
   "tags": [
-    "region"
+    "region",
+    "settlement"
   ],
   "slug": "A region of Nyx that holds the Emperor's palace, throne room, and war table.",
   "aliases": [],
@@ -20,10 +21,22 @@
         "The party blew out Grixto's keep from below.",
         "It is the party's proposed next destination, so they can use the golden eagle on the table."
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "summary": "Allenbu, the capital of Nyx, is the party's destination, an eight-day flight from the stronghold across the Mergen Tides and over the Vogar mountains to the northwest. The party hopes it still holds the war table and the lich's belongings. Its waters are patrolled by longboats flying the Dorkin family sigil, and a formal ambassador hails arriving ships. Since the war, the city has been run by elves, orcs, and hobgoblins through the conclave, a building that houses the ruling families, serves as the seat of government, and has private family docks. The post-war streets are busy, with fighting rings and street entertainment.",
+      "notes": [
+        "Capital of Nyx and the party's destination, an eight-day flight from the stronghold across the Mergen Tides, over the Vogar mountains to the northwest.",
+        "The party hopes it still holds the war table and the lich's belongings.",
+        "Its waters are patrolled by longboats flying the Dorkin family sigil, and a formal ambassador hails arriving ships.",
+        "Run after the war by elves, orcs, and hobgoblins through the conclave.",
+        "Busy post-war streets with fighting rings and street entertainment.",
+        "Contains the conclave building, which houses the ruling families and serves as the seat of government, with private family docks."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-11-28T18:10:11.109Z",
-  "updatedAt": "2026-11-28T18:10:11.109Z"
+  "updatedAt": "2026-12-09T14:54:02.603Z"
 }

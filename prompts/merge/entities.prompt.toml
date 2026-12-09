@@ -1,0 +1,78 @@
+# Inputs: entities.inputs.toml
+#
+# Text inside ''' is literal: no escapes, and the newline right after the
+# opening ''' is dropped. A part that starts with a blank line therefore has
+# two empty lines after its opening '''.
+
+[[promptPart]]
+type = "import"
+prompt = "merge/preamble"
+
+[[promptPart]]
+type = "text"
+text = '''
+
+
+The json blob below maps entity names to the updates every chunk summary reported for them.
+Keys may be different spellings of the same entity; combine those under the best spelling.
+
+Rules:
+- Combine entities that are the same person, place, item, or group. Keep the best-known spelling as the key.
+- Keep every distinct fact. Drop repeated facts, keeping the most specific wording.
+- Correct misheard names inside notes to their intended spelling. If a note only makes sense because of a mishearing and you cannot tell what was meant, drop it.
+- Drop an entity's open questions that its own notes, or another entity's notes, already answer.
+- Drop entities that have no useful information.
+'''
+
+[[promptPart]]
+type = "placeholder"
+name = "glossaryBlock"
+
+[[promptPart]]
+type = "text"
+text = '''
+
+The output should be json and only json following this interface
+```typescript
+export interface EntityUpdate {
+    /**
+     * One-line prior context if the model restates known identity
+     * (e.g. "Half-orc barbarian, party ambassador"). Empty string if none.
+     */
+    existing: string;
+
+    /** Entity type that is being described **/
+    entityType: 'LOCATION' | 'NPC' | 'ITEM' | 'GROUP' | 'PLAYER' | 'CONCEPT' | 'OTHER';
+
+    /** A description of the entity if it does not match an existing entityType option **/
+    otherEntityType?: string;
+
+    /**
+     * Facts established or reinforced in this session.
+     * Covers "New Information", "Updates", and "Confirmed Information".
+     */
+    notes: string[];
+
+    /** Titles, roles, epithets gained or confirmed (e.g. "Child of the Tree"). */
+    titles: string[];
+
+    /** Personality, philosophy, motives stated this session. */
+    personality: string[];
+
+    /** Notable quotes or recurring themes attributed to this entity. */
+    quotesThemes: string[];
+
+    /** Unresolved questions specifically about this entity, still open at the end of the session. */
+    openQuestions: string[];
+}
+
+export interface Output{
+    entities: Record<string, EntityUpdate>;
+}
+```
+
+'''
+
+[[promptPart]]
+type = "placeholder"
+name = "entities"

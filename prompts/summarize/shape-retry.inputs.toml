@@ -1,0 +1,15 @@
+[prompt]
+name = "shape-retry"
+description = """
+Follow-up sent in the same AI session when a chunk summary fails the \
+SessionChunkSummary shape check. Asks the model to resend the whole object.\
+"""
+usedBy = "lib/summarize.ts shapeRetryPrompt"
+output = "json"
+
+[[input]]
+name = "problems"
+description = """
+Problems checkChunkSummary (lib/chunk-summary.ts) found in the previous reply, \
+joined with "; ", e.g. "missing key plotSections; entities is not an object".\
+"""

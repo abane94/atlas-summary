@@ -4,9 +4,12 @@
     "antagonist"
   ],
   "slug": "Gerk's uncle, the Grunkle, who died after taking Ord's strength.",
-  "aliases": [],
+  "aliases": [
+    "Kurtz"
+  ],
   "normalizedAliases": [
-    "gerks uncle"
+    "gerks uncle",
+    "kurtz"
   ],
   "filename": "npcs/gerk__s_uncle.md",
   "description": "Gerk's uncle, called the Grunkle. He died at the end of a battle with the party after taking some of Ord's strength.",
@@ -19,10 +22,17 @@
         "Called the Grunkle. His battle with the party ended in his death.",
         "During that fight he took some of Ord's strength. A floating Ord appeared and solidified into a runic bead or rune-marked sphere, with Dana involved in that moment. Sylan first remembered it as the uncle punching the strength out of Gerk. The strength is hidden in Gerk."
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "summary": "The Grunkle, Gerk's uncle, was a chief whom Gerk fought and killed. By defeating him, Gerk earned his title of Shardok Mar.",
+      "notes": [
+        "A chief whom Gerk fought and killed, earning Gerk his title of Shardok Mar."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-10-19T20:30:42.986Z",
-  "updatedAt": "2026-10-19T20:30:42.986Z"
+  "updatedAt": "2026-12-09T14:54:04.503Z"
 }

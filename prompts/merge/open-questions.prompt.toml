@@ -1,0 +1,65 @@
+# Inputs: open-questions.inputs.toml
+#
+# Text inside ''' is literal: no escapes, and the newline right after the
+# opening ''' is dropped. A part that starts with a blank line therefore has
+# two empty lines after its opening '''.
+
+[[promptPart]]
+type = "import"
+prompt = "merge/preamble"
+
+[[promptPart]]
+type = "text"
+text = '''
+
+
+Below are the session-level open questions every chunk summary reported, then each entity's open questions, then the plot of the whole session.
+Each chunk only saw part of the session, so many questions were answered later in the session.
+
+Rules (apply to both lists):
+- Drop questions the session plot answers, even partly. For example, "What is Moxie?" is answered if the plot says what Moxie is, and "Did Moxie come from the tomato field?" is answered if the plot says the timing rules it out.
+- Combine questions that ask the same thing in different words into one question.
+- Drop questions about table talk, rules, or the transcript itself (for example "How is this name spelled?").
+- Drop vague questions that would be true of any character, such as "What other secrets does Mikkel have?"
+- Keep the questions that still matter for the story going forward, phrased as one clear sentence each.
+- In entityOpenQuestions, return every entity name given below, exactly as given, with [] when none of its questions survive.
+'''
+
+[[promptPart]]
+type = "placeholder"
+name = "glossaryBlock"
+
+[[promptPart]]
+type = "text"
+text = '''
+
+The output should be json and only json following this interface
+```typescript
+export interface Output {
+    openQuestions: string[];
+    entityOpenQuestions: Record<string, string[]>;
+}
+```
+
+Session open questions:
+'''
+
+[[promptPart]]
+type = "placeholder"
+name = "sessionQuestions"
+
+[[promptPart]]
+type = "text"
+text = "\n\nEntity open questions:\n"
+
+[[promptPart]]
+type = "placeholder"
+name = "entityQuestions"
+
+[[promptPart]]
+type = "text"
+text = "\n\nSession plot:\n"
+
+[[promptPart]]
+type = "placeholder"
+name = "plotSections"

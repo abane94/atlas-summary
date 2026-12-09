@@ -1,0 +1,25 @@
+{
+  "name": "Korgrak",
+  "tags": [],
+  "slug": "Former Shadow Fist orc chieftain killed in the palace attack during Allenbu's liberation.",
+  "aliases": [],
+  "normalizedAliases": [
+    "korgrak"
+  ],
+  "filename": "npcs/korgrak.md",
+  "description": "Korgrak was the former chieftain of the Shadow Fist (Shadow Tribe) orcs. He was killed in the attack on the palace in Allenbu during the liberation and was succeeded as chieftain by Mandrel.",
+  "type": "NPC",
+  "log": [
+    {
+      "date": "2026-11-30",
+      "summary": "Korgrak, former chieftain of the **Shadow Fist (Shadow Tribe)** orcs, was killed in the attack on the palace in **Allenbu** during the liberation. Leadership of the tribe passed to **Mandrel**.",
+      "notes": [
+        "Former Shadow Fist (Shadow Tribe) orc chieftain, killed in the attack on the palace in Allenbu during the liberation; succeeded by Mandrel."
+      ]
+    }
+  ],
+  "openQuestions": [],
+  "linkTargets": [],
+  "createdAt": "2026-12-09T14:54:15.913Z",
+  "updatedAt": "2026-12-09T14:54:15.913Z"
+}

@@ -67,8 +67,8 @@ This recomputes the code checks and points with the current code and key, keepin
 |---|---|
 | `bench.ts` | CLI: `key`, `score`, `rescore`, `compare` |
 | `rubric.md` | What each point means |
-| `prompts/judge.md` | Judge prompt. Edit freely; re-score to see the effect. |
-| `prompts/key.md` | Prompt that drafts an answer key from a transcript |
+| `../prompts/bench/judge.prompt.toml` | Judge prompt. Edit freely; re-score to see the effect. |
+| `../prompts/bench/key.prompt.toml` | Prompt that drafts an answer key from a transcript (imports `shared/player-characters`) |
 | `lib/metrics.ts` | Code checks: counts, names, duplicates, forbidden patterns, mishearings |
 | `lib/judge.ts` | Builds the judge prompt and checks its quotes |
 | `lib/score.ts` | Points (`RUBRIC`) |

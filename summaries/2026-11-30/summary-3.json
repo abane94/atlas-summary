@@ -1,0 +1,250 @@
+{
+    "plotSections": [
+        {
+            "title": "Vemir and the Lake",
+            "bullets": [
+                "Sylan reports that Vemir has moved into the lake near the stronghold and is scaring children out of the water, though he does not appear to have taken any.",
+                "Sylan recalls Vemir previously gave visions/prophecies, including telling Ciri she was trying to fill a hole.",
+                "Dana strongly warns against speaking with Vemir: he was cursed with sight as punishment for taking a keystone beyond where it could be held safely, and he is how 'the dark one' saw the party in Nyx; whoever is watching may see through him what he sees when he looks at the party.",
+                "The party decides to leave Vemir be for now, possibly dealing with him after the lich, since he may draw dark forces close to town."
+            ]
+        },
+        {
+            "title": "Walker's Helm and the Emperor",
+            "bullets": [
+                "Sylan tells Ciri the helm Walker took from the Emperor may once have been a phylactery and held a fragment of the Emperor's essence, which Sylan extracted and sent away; the event shook Dana."
+            ]
+        },
+        {
+            "title": "Dana Targeted by the Emperor",
+            "bullets": [
+                "Dana reveals the Emperor reached into her mind alone while the party was in the Great Hall, the first time he has targeted her individually rather than all of them at once.",
+                "He again tried to sway her toward power, framing it as an offer to 'save everyone or everything'; when asked from what, he would not answer. Dana refused.",
+                "Dana told him the party would find the mechanism he uses to watch them; he said that was essentially impossible.",
+                "Dana fears he is changing tactics, either to keep pursuing her or to splinter the party by targeting members individually; she believes there must be some connecting mechanism.",
+                "Dana asked Walker and Ciri to watch her in case he returns; Walker comically keeps a suspicious eye on her.",
+                "Ciri notes she can link minds through her crown with contact or line of sight and may experiment with linking without it; she asks Dana to tell her of any 'knocking on her mental door'."
+            ]
+        },
+        {
+            "title": "Departure for Allenbu",
+            "bullets": [
+                "The party sets out the next morning by flying ship for Allenbu in Nyx, aiming to find the Emperor's old war table and learn more of the trouble brewing there and the lich's belongings.",
+                "Mikkel is already back aboard in his converted under-stair storage closet; Glimmen joins; all four crew members are alive and helping man the ship.",
+                "The flight is eight days, over the Vogar mountain ranges toward the northwest and across the lower range.",
+                "Gerk is reminded: no more doors on the boat (only windows). Sylan wants a council meeting en route."
+            ]
+        }
+    ],
+    "chronologicalEvents": [
+        "Sylan tells Ciri about Vemir in the lake and the Emperor's essence removed from Walker's helm, asking her to check on Dana.",
+        "Party retires for the night; Dana and Walker finish their private talk.",
+        "Next morning, Dana warns against speaking to Vemir due to his cursed sight; party leaves him be.",
+        "Party departs by flying ship for Allenbu with Mikkel, Glimmen, and the four crew; eight-day flight.",
+        "On the ship, Dana tells Ciri the Emperor targeted her alone with an offer to 'save everything'; she asks Ciri to watch her.",
+        "Ciri offers to help via her crown's mind-link ability."
+    ],
+    "entities": {
+        "Vemir": {
+            "existing": "Tentacled one-eyed creature from Nyx near Carlkin's lighthouse.",
+            "entityType": "NPC",
+            "notes": [
+                "Has moved into the lake near the stronghold, scaring children out of the water.",
+                "Previously gave visions/prophecies, telling Ciri she was trying to fill a hole.",
+                "Cursed with sight as punishment for taking a keystone beyond where it could be held safely.",
+                "Dana believes he is how the dark one saw the party in Nyx; whatever he sees may be seen by others."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Who can see what Vemir sees when he looks at the party?"
+            ]
+        },
+        "Dana": {
+            "existing": "Half-elf cleric, Gatekeeper of Pitel.",
+            "entityType": "PLAYER",
+            "notes": [
+                "Targeted alone by the Emperor's mental contact in the Great Hall; refused his offer of power to 'save everyone or everything'.",
+                "Asked Walker and Ciri to watch her for further intrusions.",
+                "Deeply fears Vemir and warns against speaking to him."
+            ],
+            "titles": [],
+            "personality": [
+                "Unsettled, fidgety, determined to find the mechanism of the Emperor's contact."
+            ],
+            "quotesThemes": [
+                "\"Everything has a mechanism.\""
+            ],
+            "openQuestions": []
+        },
+        "Ciri": {
+            "existing": "Half-elf rogue, keeper of Lith's keystone.",
+            "entityType": "PLAYER",
+            "notes": [
+                "Can connect to minds through her crown with contact or sight; may experiment with linking at range.",
+                "Agreed to watch over Dana."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [
+                "\"If you hear a knocking on your mental door, let me know.\""
+            ],
+            "openQuestions": []
+        },
+        "Vecna": {
+            "existing": "Elder god of liches, referred to as the Emperor.",
+            "entityType": "NPC",
+            "notes": [
+                "Contacted Dana alone for the first time, offering to 'save everyone or everything' without saying from what.",
+                "Claimed finding his means of watching the party is essentially impossible.",
+                "A fragment of his essence was in Walker's helm, removed by Sylan."
+            ],
+            "titles": [
+                "The Emperor",
+                "The dark one"
+            ],
+            "personality": [
+                "Shifting tactics, possibly to splinter the party."
+            ],
+            "quotesThemes": [],
+            "openQuestions": [
+                "What does he claim to save everything from?",
+                "What mechanism lets him reach the party's minds?"
+            ]
+        },
+        "Walker's helm": {
+            "existing": "Helm possibly Grixto's spent phylactery.",
+            "entityType": "ITEM",
+            "notes": [
+                "Held a fragment of the Emperor's essence, which Sylan extracted and released."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Mikkel": {
+            "existing": "Spymaster crew member.",
+            "entityType": "NPC",
+            "notes": [
+                "Already back aboard; lives in a half-converted under-stair storage closet with rodent-like vibes."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Allenbu": {
+            "existing": "Region of Nyx with the Emperor's palace and war table.",
+            "entityType": "LOCATION",
+            "notes": [
+                "Eight-day flight from the stronghold, over the Vogar mountains northwest.",
+                "Party's next destination; lich's belongings presumed still there."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        }
+    },
+    "misTranscriptions": [
+        {
+            "heard": "Vermea",
+            "likely": "Vemir",
+            "notes": "Creature in the lake"
+        },
+        {
+            "heard": "Vermeer",
+            "likely": "Vemir",
+            "notes": "Creature in the lake"
+        },
+        {
+            "heard": "Ceres",
+            "likely": "Ciri",
+            "notes": ""
+        },
+        {
+            "heard": "Serial",
+            "likely": "Ciri",
+            "notes": "Dana addressing Ciri"
+        },
+        {
+            "heard": "Mikhail",
+            "likely": "Mikkel",
+            "notes": ""
+        },
+        {
+            "heard": "McHale",
+            "likely": "Mikkel",
+            "notes": ""
+        },
+        {
+            "heard": "McKellan",
+            "likely": "Mikkel",
+            "notes": ""
+        },
+        {
+            "heard": "Alanboo",
+            "likely": "Allenbu",
+            "notes": ""
+        },
+        {
+            "heard": "Alan Boo",
+            "likely": "Allenbu",
+            "notes": ""
+        },
+        {
+            "heard": "Alan Bu",
+            "likely": "Allenbu",
+            "notes": ""
+        },
+        {
+            "heard": "Nixian",
+            "likely": "Nyxian",
+            "notes": "Region of Nyx"
+        },
+        {
+            "heard": "Six",
+            "likely": "Nyx",
+            "notes": "Destination"
+        },
+        {
+            "heard": "Glenn",
+            "likely": "Glimmen",
+            "notes": ""
+        },
+        {
+            "heard": "Twalker",
+            "likely": "Walker",
+            "notes": ""
+        },
+        {
+            "heard": "Mergen tides",
+            "likely": "",
+            "notes": "Region crossed in flight; unknown"
+        },
+        {
+            "heard": "silent",
+            "likely": "Sylan",
+            "notes": "Dana addressing Sylan"
+        },
+        {
+            "heard": "witch",
+            "likely": "lich",
+            "notes": "Dana describing the Emperor"
+        }
+    ],
+    "openQuestions": [
+        "What is the Emperor offering to save everyone from?",
+        "How is the Emperor reaching into the party's minds?"
+    ],
+    "newTerms": [
+        {
+            "name": "Mergen tides",
+            "notes": [
+                "Region crossed on the eight-day flight to Allenbu; name uncertain."
+            ]
+        }
+    ]
+}

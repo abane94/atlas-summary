@@ -1,6 +1,8 @@
 {
   "name": "Vemir",
-  "tags": [],
+  "tags": [
+    "prophecy"
+  ],
   "slug": "A tentacled one-eyed creature from Nyx who lives near Carlkin's lighthouse and has information for the party.",
   "aliases": [],
   "normalizedAliases": [
@@ -21,6 +23,17 @@
         "Once owned a keystone but 'tripped, fell'.",
         "The party met him before. He had things to say about them and has information for them."
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "summary": "Vemir has moved into the lake near the stronghold, where he is scaring children out of the water, and Sylan considers talking to him. He is cursed with sight as punishment for taking a keystone beyond where it could be held safely. He has previously given visions and prophecies, including telling Ciri she was trying to fill a hole. Dana believes Vemir is how the dark one saw the party in Nyx, and that whatever he sees may be seen by others.",
+      "notes": [
+        "Has moved into the lake near the stronghold and is scaring children out of the water.",
+        "Sylan considers talking to him.",
+        "Cursed with sight as punishment for taking a keystone beyond where it could be held safely.",
+        "Previously gave visions and prophecies, telling Ciri she was trying to fill a hole.",
+        "Dana believes he is how the dark one saw the party in Nyx, and that whatever he sees may be seen by others."
+      ]
     }
   ],
   "openQuestions": [
@@ -28,5 +41,5 @@
   ],
   "linkTargets": [],
   "createdAt": "2026-11-28T18:10:14.379Z",
-  "updatedAt": "2026-11-28T18:10:14.379Z"
+  "updatedAt": "2026-12-09T14:54:01.942Z"
 }

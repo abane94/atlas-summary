@@ -1,0 +1,28 @@
+{
+  "name": "Orc tribes",
+  "tags": [
+    "people"
+  ],
+  "slug": "The twelve orc tribes, including Gerk's family the Plain Demons and the shamanistic Ganash.",
+  "aliases": [],
+  "normalizedAliases": [
+    "orc tribes"
+  ],
+  "filename": "groups/orc_tribes.md",
+  "description": "The orc tribes are a collection of twelve distinct orc groups. Known tribes include the Shadow Fist (also called the Shadow Tribe), the Bone Breakers, the Long Fangs, the Ganash, the Crawbag, the Bad Bogs, the Bone (led by the Wolf chief), and the Plain Demons (Gerk's family). The Ganash are a shamanistic tribe living outside the city, associated with the lore figure Mama Balore.",
+  "type": "GROUP",
+  "log": [
+    {
+      "date": "2026-11-30",
+      "summary": "The party learned that there are **twelve orc tribes**, eight of which were named: the Shadow Fist (Shadow Tribe), Bone Breakers, Long Fangs, Ganash, Crawbag, Bad Bogs, Bone (led by the Wolf chief), and the Plain Demons, who are Gerk's family. The **Ganash** were singled out as a shamanistic tribe living outside the city, with **Mama Balore** as a figure of their lore.",
+      "notes": [
+        "There are twelve orc tribes, including the Shadow Fist (Shadow Tribe), Bone Breakers, Long Fangs, Ganash, Crawbag, Bad Bogs, Bone (led by the Wolf chief), and the Plain Demons (Gerk's family).",
+        "The Ganash are a shamanistic tribe living outside the city, with Mama Balore as a lore figure."
+      ]
+    }
+  ],
+  "openQuestions": [],
+  "linkTargets": [],
+  "createdAt": "2026-12-09T14:54:17.229Z",
+  "updatedAt": "2026-12-09T14:54:17.229Z"
+}

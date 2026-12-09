@@ -1,0 +1,23 @@
+[prompt]
+name = "judge"
+description = "Grades a session's merged notes against its answer key."
+usedBy = "bench/lib/judge.ts buildJudgePrompt"
+output = "json"
+
+[[input]]
+name = "facts"
+description = """
+The key's facts, one "- [id] fact" line each, followed by indented \
+"Known wrong versions:" and "Judge note:" lines when the fact has them.\
+"""
+
+[[input]]
+name = "notes"
+description = "The merged notes as markdown, from notesForJudge in bench/lib/judge.ts."
+
+[[input]]
+name = "questions"
+description = """
+The notes' open questions, one "- [id] (owner) question" line each, or \
+"(none)" when there are none.\
+"""

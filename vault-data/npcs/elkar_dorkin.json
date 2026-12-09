@@ -1,0 +1,28 @@
+{
+  "name": "Elkar Dorkin",
+  "tags": [],
+  "slug": "The missing head of House Dorkin, replaced by Kendall Dorkin.",
+  "aliases": [],
+  "normalizedAliases": [
+    "elkar dorkin"
+  ],
+  "filename": "npcs/elkar_dorkin.md",
+  "description": "Elkar Dorkin is the missing head of House Dorkin, whose position has been taken over by Kendall Dorkin.",
+  "type": "NPC",
+  "log": [
+    {
+      "date": "2026-11-30",
+      "summary": "Elkar Dorkin is recorded as missing in Sylan's notes. As head of House Dorkin, his absence has led to him being replaced by **Kendall Dorkin**.",
+      "notes": [
+        "Missing head of House Dorkin, replaced by Kendall Dorkin.",
+        "Sylan's notes record him as missing."
+      ]
+    }
+  ],
+  "openQuestions": [
+    "Where is Elkar Dorkin?"
+  ],
+  "linkTargets": [],
+  "createdAt": "2026-12-09T14:54:07.366Z",
+  "updatedAt": "2026-12-09T14:54:07.366Z"
+}

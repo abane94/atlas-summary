@@ -1,0 +1,336 @@
+{
+    "plotSections": [
+        {
+            "title": "Recap: Council of Nyx and Its Factions",
+            "bullets": [
+                "The Council of Nyx is made up of three factions: orcs, elves, and hobgoblins.",
+                "The hobgoblins are led by Mesric, an elderly hobgoblin the party freed from the stockades (a pen) right next to the Emperor's palace in Allenbu. Kyros, another hobgoblin leader, has not been seen since the Emperor's fall.",
+                "The elves are represented by two families. Cerillia Vaxina is the gray elder elf who heads the Vaxina family, and her son Arton is still missing. The other elven family is the Akar line (Urkin Akar, son of Dorkan, son of Kendall). Kendall is the eldest and is female. Alcar/Elkar, a fiery and unhappy figure, has also been missing.",
+                "The orcs defer to the Shardok Mar, a title Gerk holds. While Gerk was away, he gave political control of the orcs to Mandrel, a she-orc of the Shadow Tribe. Mandrel replaced Korgrak, who died in the attack on the palace, and served as one of the party's lieutenants.",
+                "Mandrel runs the council as Gerk's stand-in, advised by two other tribes, the Crawbag and the Bad Bogs. The Ganash tribe, a more shamanistic tribe that lives outside the city, has Mama Ba as its lore figure.",
+                "Gerk's uncle Kurtz was among the chiefs Gerk had to fight. Gerk does have a lineage or last name (the DM suggested 'Sharva' and then dropped it), but Gerk just goes by Gerk."
+            ]
+        },
+        {
+            "title": "Arrival at Allenbu",
+            "bullets": [
+                "The party skipped talking to Vemir and headed straight for Allenbu, because Dana had bad feelings about it.",
+                "Their ship is a black-painted, well-loved vessel that has been repaired a few times and flies no colors. Sylan has a blackened Twin Peaks banner, and the party also holds pieces of a Legion banner, but they do not fly either.",
+                "Several longboats flying the Dorkan family sigil approached the ship. A formal ambassador hailed the party through a brass megaphone: 'Hail and well met. Welcome to Allenbu. Please state your business.'",
+                "Gerk, hiding below deck, shouted that he was returning. Sylan said their quest had brought them back to Allenbu. The ambassador pressed them to state their business in the capital."
+            ]
+        },
+        {
+            "title": "Foreshadowing",
+            "bullets": [
+                "The DM said the party will be going very aquatic in the next couple of sessions."
+            ]
+        }
+    ],
+    "chronologicalEvents": [
+        "The party recalls past events: the gold rush people (including Rupert), the giant elemental that carved a tunnel path, a Centurion that Ciri launched over an edge, and a forgotten Yeti.",
+        "The party recaps the makeup of the Council of Nyx, including its hobgoblin, elf, and orc leaders.",
+        "The party remembers that Gerk left Mandrel in charge of the orcs.",
+        "The ship approaches Allenbu and is met by longboats flying the Dorkan sigil.",
+        "An ambassador hails the ship and demands the party state their business. Gerk shouts from below deck, and Sylan gives a vague answer about their quest."
+    ],
+    "entities": {
+        "Council of Nyx": {
+            "existing": "A group Grixto held captive when the party first killed him.",
+            "entityType": "GROUP",
+            "notes": [
+                "Made up of orc, elf, and hobgoblin factions.",
+                "Also called the conclave. The party was due to hold a final conclave meeting before going to the palace and into Gilbrick."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Mesric": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "An elderly hobgoblin who currently leads the hobgoblins on the Council of Nyx.",
+                "The party freed him from the stockades next to the Emperor's palace."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Kyros": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "A hobgoblin leader who has not been seen since the Emperor's fall."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Where is Kyros?"
+            ]
+        },
+        "Cerillia Vaxina": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "A gray elder elf who heads the Vaxina family on the council.",
+                "Her son Arton is missing."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Arton": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Cerillia's son, who is still missing. Sylan intends to find him."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Where is Arton?"
+            ]
+        },
+        "Kendall": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "A female elf, eldest of the Akar family.",
+                "Ancestor of Urkin Akar."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Urkin Akar": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Son of Dorkan, son of Kendall.",
+                "Described as a hot-blooded young elf, not the head of the family."
+            ],
+            "titles": [],
+            "personality": [
+                "Hot-blooded"
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Elkar": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "A fiery, generally unhappy figure tied to the elven families. Sylan's notes record him as missing."
+            ],
+            "titles": [],
+            "personality": [
+                "Fiery",
+                "Unhappy"
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Mandrel": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "A she-orc of the Shadow Tribe who took Korgrak's place after Korgrak died in the palace attack.",
+                "Gerk gave her political control of the orcs, and she runs the council as his stand-in.",
+                "She served as one of the party's lieutenants."
+            ],
+            "titles": [
+                "Orc stand-in on the Council of Nyx"
+            ],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Korgrak": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "A Shadow Tribe orc leader who died in the attack on the palace."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Gerk": {
+            "existing": "Half-orc barbarian, party ambassador.",
+            "entityType": "PLAYER",
+            "notes": [
+                "Holds the title Shardok Mar, so the orcs defer to him.",
+                "Left Mandrel in charge of the orcs while he was away.",
+                "Has a lineage or last name, but goes only by Gerk.",
+                "Hid below deck when the party arrived at Allenbu."
+            ],
+            "titles": [
+                "Shardok Mar"
+            ],
+            "personality": [
+                "Doesn't care about his lineage"
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Gerk's uncle": {
+            "existing": "Gerk's uncle, the Grunkle.",
+            "entityType": "NPC",
+            "notes": [
+                "Named Kurtz. He was a chief whom Gerk ended up fighting."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Allenbu": {
+            "existing": "Region of Nyx holding the Emperor's palace.",
+            "entityType": "LOCATION",
+            "notes": [
+                "Described as the capital.",
+                "Its waters are patrolled by longboats flying the Dorkan family sigil, and a formal ambassador hails arriving ships."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [
+                "Hail and well met. Welcome to Allenbu. Please state your business."
+            ],
+            "openQuestions": []
+        },
+        "Orc tribes": {
+            "existing": "",
+            "entityType": "GROUP",
+            "notes": [
+                "There are twelve orc tribes, including the Shadow Tribe, Ganash, Crawbag, Bad Bogs, Bone (the Wolf chief), and the Plain Demons (Gerk's family).",
+                "The Ganash are a shamanistic tribe that lives outside the city and has Mama Ba as a lore figure."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        }
+    },
+    "misTranscriptions": [
+        {
+            "heard": "Vaccina",
+            "likely": "Vaxina",
+            "notes": "The elf family name."
+        },
+        {
+            "heard": "Cerlian",
+            "likely": "Cerillia",
+            "notes": "The head of the Vaxina family."
+        },
+        {
+            "heard": "Sir Cerillion",
+            "likely": "Cerillia",
+            "notes": ""
+        },
+        {
+            "heard": "Council of Knicks",
+            "likely": "Council of Nyx",
+            "notes": ""
+        },
+        {
+            "heard": "Allenboo",
+            "likely": "Allenbu",
+            "notes": ""
+        },
+        {
+            "heard": "Alan Boo",
+            "likely": "Allenbu",
+            "notes": ""
+        },
+        {
+            "heard": "Meseric",
+            "likely": "Mesric",
+            "notes": ""
+        },
+        {
+            "heard": "Shardokmar",
+            "likely": "Shardok Mar",
+            "notes": "Gerk's orc title."
+        },
+        {
+            "heard": "Mandrill",
+            "likely": "Mandrel",
+            "notes": ""
+        },
+        {
+            "heard": "Mantrell",
+            "likely": "Mandrel",
+            "notes": ""
+        },
+        {
+            "heard": "Andrum",
+            "likely": "Mandrel",
+            "notes": ""
+        },
+        {
+            "heard": "Hallow Heart",
+            "likely": "Halo Heart",
+            "notes": ""
+        },
+        {
+            "heard": "Orcas tribes",
+            "likely": "Orc tribes",
+            "notes": ""
+        },
+        {
+            "heard": "Corpus tribes",
+            "likely": "Orc tribes",
+            "notes": ""
+        },
+        {
+            "heard": "Al car",
+            "likely": "",
+            "notes": "Possibly Elkar or Akar."
+        },
+        {
+            "heard": "Grenache",
+            "likely": "Ganash",
+            "notes": "An orc tribe name."
+        },
+        {
+            "heard": "stratofist",
+            "likely": "",
+            "notes": "Possibly Shadow Fist or Shadow Tribe."
+        },
+        {
+            "heard": "Little Valio's",
+            "likely": "",
+            "notes": "Gerk's shout; possibly an Ivellio reference."
+        },
+        {
+            "heard": "Dorkin",
+            "likely": "Dorkan",
+            "notes": "The family sigil."
+        }
+    ],
+    "openQuestions": [
+        "What business will the party give the Allenbu ambassador?"
+    ],
+    "newTerms": [
+        {
+            "name": "Shardok Mar",
+            "notes": [
+                "Orc leadership title held by Gerk. The orcs on the council defer to whoever holds it."
+            ]
+        },
+        {
+            "name": "Dorkan family sigil",
+            "notes": [
+                "Flown on the Allenbu longboats that greet arriving ships."
+            ]
+        }
+    ]
+}

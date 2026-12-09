@@ -1,22 +1,25 @@
 ---
-description: Use nix develop for node and npm commands
+description: Run node directly; use nix develop for tools from the flake (TypeScript)
 alwaysApply: true
 ---
 
-# Nix develop for Node tooling
+# Node directly, the dev shell for everything else
 
-`node` and `npm` are not on the default PATH. Run them through the project flake:
-
-```bash
-nix develop -c node ...
-nix develop -c npm ...
-```
-
-Examples:
+The system `node` (v26) runs `.ts` files directly, because it strips types natively.
+Run `node`, `npm` and `npx` without a wrapper:
 
 ```bash
-nix develop -c node src/example.ts
-nix develop -c npm install
+node src/cli.ts ...
+npm test
+npm install
 ```
 
-Do not call bare `node` / `npm` in shells outside `nix develop`.
+The project's other tools come from the flake dev shell (`flake.nix`, `devShells.default`).
+Run those through `nix develop -c`:
+
+```bash
+nix develop -c npm run typecheck   # tsc -p . (tsconfig.json sets noEmit)
+```
+
+When a command needs a tool that is not on the PATH, add it to `packages` in
+`flake.nix` instead of installing it globally or through npm.

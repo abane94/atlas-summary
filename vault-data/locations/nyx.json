@@ -69,12 +69,22 @@
         "Rebellions are ongoing, and orcs are crushing them.",
         "Sylan's brother lives there."
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "summary": "Since the regime shift, Nyx has abandoned its old strict entry process, though patrols still inspect vessels. Its new banner shows the wheel with its third rung blackened out, leaving only the axe and arrow of the orcs and elves. Near Allenbu, orcs train in the fields amid semi-militarized wartime camps, and hobgoblins and orcs are clashing within Nyx's borders.",
+      "notes": [
+        "The old strict entry process is gone since the regime shift, but patrols still inspect vessels.",
+        "Its new banner has the third rung of the wheel blackened out, leaving the axe and arrow of the orcs and elves.",
+        "Orcs train in the fields near Allenbu amid semi-militarized wartime camps.",
+        "Hobgoblins and orcs are clashing within its borders."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-08-21T17:59:08.827Z",
-  "updatedAt": "2026-11-28T18:09:52.398Z",
+  "updatedAt": "2026-12-09T14:54:02.922Z",
   "marker": [
     {
       "mapName": "mit-gar-map",

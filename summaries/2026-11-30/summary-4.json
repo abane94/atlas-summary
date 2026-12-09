@@ -1,0 +1,268 @@
+{
+    "plotSections": [
+        {
+            "title": "Montage Conversations at Sea",
+            "bullets": [
+                "Glimmen travels with the party; the four surviving crew members help man the ship.",
+                "Dana tells Ciri that the Emperor reached into her mind alone during the Great Hall meeting. This is the first time he has targeted her individually; before, he only spoke to the whole party at once.",
+                "The Emperor offered Dana power and claimed he could 'save everyone or everything'. When she asked from what, he would not answer. She refused again.",
+                "Dana told the Emperor the party would find out how he watches them. He said that was essentially impossible. Dana believes some mechanism must connect them to him.",
+                "Dana has asked Walker and Ciri to watch her in case he returns. Ciri offers to search Dana's mind with her crown, and Dana is open to it. Ciri promises to step in if he comes back.",
+                "Ciri had been more worried about Walker's helm, but now sees the Emperor's reach as the bigger threat.",
+                "Sylan presses Gerk about the leadership mantle waiting for him with the elves and orcs. Gerk deflects and says he will return only when he is ready to die. Sylan muses that his own brother may have taken over his position, leaving Gerk alone on the council."
+            ]
+        },
+        {
+            "title": "Arrival in Nyx",
+            "bullets": [
+                "The seasons are turning toward winter, and the party has been away for months (since spring).",
+                "An elvish patrol ship of a minor, second- or third-tier family watches the party through a spyglass but does not stop them. The strict entry process from before is gone since the regime shift, though active patrols remain.",
+                "Nyx's banner has changed: the third rung and wheel are blackened out, leaving only the axe and arrow of the orcs and elves.",
+                "Near Allenbu, orcs drill in the fields and wartime camps stand, but the area is not fully militarized.",
+                "Ships of House Dorkin, one of the three council houses, hail the party as it approaches the capital."
+            ]
+        }
+    ],
+    "chronologicalEvents": [
+        "Glimmen joins the voyage; all four crew members are alive and crewing the ship.",
+        "Dana confides in Ciri about the Emperor's solo mental contact and his offer of power to 'save everything'.",
+        "Ciri offers to search Dana's mind with her crown and promises to intervene if he returns, then gives Dana an awkward half hug and vanishes into the mast's shadow.",
+        "Sylan and Gerk discuss Gerk's avoided leadership mantle and Sylan's possible replacement by his brother.",
+        "An elvish patrol of a minor house observes the ship near the Nyx border without stopping it.",
+        "The party sees the changed Nyx banner.",
+        "Near Allenbu, the party sees orcs training and wartime camps, and House Dorkin ships hail them."
+    ],
+    "entities": {
+        "Dana": {
+            "existing": "",
+            "entityType": "PLAYER",
+            "notes": [
+                "The Emperor contacted her mentally and alone during the Great Hall meeting, offering power to 'save everyone or everything'. She refused.",
+                "She suspects some mechanism links the party to the Emperor and has asked Walker and Ciri to watch over her."
+            ],
+            "titles": [],
+            "personality": [
+                "Unsettled and fidgety; analytical about how the contact keeps happening."
+            ],
+            "quotesThemes": [
+                "\"Everything has a mechanism.\""
+            ],
+            "openQuestions": [
+                "What mechanism lets the Emperor reach the party's minds?"
+            ]
+        },
+        "Ciri": {
+            "existing": "",
+            "entityType": "PLAYER",
+            "notes": [
+                "Can connect to minds through her crown with contact or line of sight; has never tried at a distance.",
+                "Offered to search Dana's mind and to help push the Emperor out if he returns."
+            ],
+            "titles": [],
+            "personality": [
+                "Avoids feelings; gives awkward half hugs."
+            ],
+            "quotesThemes": [
+                "\"If you hear a knocking on your mental door, let me know.\""
+            ],
+            "openQuestions": []
+        },
+        "Gerk": {
+            "existing": "",
+            "entityType": "PLAYER",
+            "notes": [
+                "Avoiding a leadership mantle among his people; says he will return when he is ready to die."
+            ],
+            "titles": [],
+            "personality": [
+                "Deflects responsibility."
+            ],
+            "quotesThemes": [
+                "\"I don't even know what I'm doing Tuesday, buddy.\""
+            ],
+            "openQuestions": []
+        },
+        "Sylan": {
+            "existing": "",
+            "entityType": "PLAYER",
+            "notes": [
+                "Holds a position on the council; thinks his brother may have taken it over in his absence."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Has Sylan's brother taken over his position?"
+            ]
+        },
+        "Emperor": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Contacted Dana alone for the first time, offering power to 'save everyone or everything' without explaining the threat.",
+                "Claims it is essentially impossible to discover how he watches the party.",
+                "Previously spoke to the whole party at once and was once inside Ciri's mind."
+            ],
+            "titles": [],
+            "personality": [
+                "Manipulative; possibly trying to split the party."
+            ],
+            "quotesThemes": [],
+            "openQuestions": [
+                "What does he claim to save everyone from?"
+            ]
+        },
+        "Nyx": {
+            "existing": "",
+            "entityType": "LOCATION",
+            "notes": [
+                "The strict entry process is gone since the regime shift, but patrols remain.",
+                "Its banner now has the third rung and wheel blackened out, leaving the orc and elf axe and arrow.",
+                "Orcs train in the fields near Allenbu amid wartime camps."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "House Dorkin": {
+            "existing": "",
+            "entityType": "GROUP",
+            "notes": [
+                "One of the three council houses of Nyx; its ships hail the party near Allenbu.",
+                "Elkar Dorkin is the missing father.",
+                "Kendall Dorkin, a woman, is the current head.",
+                "Akar is the fiery heir."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Where is Elkar Dorkin?"
+            ]
+        },
+        "Akar Dorkin": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Oldest heir of House Dorkin; fiery because his father is missing."
+            ],
+            "titles": [],
+            "personality": [
+                "Fiery, unhappy."
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        }
+    },
+    "misTranscriptions": [
+        {
+            "heard": "Glenn",
+            "likely": "Glimmen",
+            "notes": "Walker refers to his dragon."
+        },
+        {
+            "heard": "Daniel",
+            "likely": "Dana",
+            "notes": ""
+        },
+        {
+            "heard": "Danny",
+            "likely": "Dana",
+            "notes": ""
+        },
+        {
+            "heard": "Serial",
+            "likely": "Ciri",
+            "notes": ""
+        },
+        {
+            "heard": "CO",
+            "likely": "Ciri",
+            "notes": ""
+        },
+        {
+            "heard": "Alanbu",
+            "likely": "Allenbu",
+            "notes": ""
+        },
+        {
+            "heard": "Allen Boo",
+            "likely": "Allenbu",
+            "notes": ""
+        },
+        {
+            "heard": "Allenboo",
+            "likely": "Allenbu",
+            "notes": ""
+        },
+        {
+            "heard": "Dorcan",
+            "likely": "Dorkin",
+            "notes": ""
+        },
+        {
+            "heard": "Orkin",
+            "likely": "Dorkin",
+            "notes": ""
+        },
+        {
+            "heard": "Kindle",
+            "likely": "Kendall",
+            "notes": ""
+        },
+        {
+            "heard": "Candle",
+            "likely": "Kendall",
+            "notes": ""
+        },
+        {
+            "heard": "Akron",
+            "likely": "",
+            "notes": "Possibly Akar, the Dorkin heir."
+        },
+        {
+            "heard": "Ekrar",
+            "likely": "",
+            "notes": "Possibly Akar."
+        },
+        {
+            "heard": "Elkar",
+            "likely": "",
+            "notes": "The missing Dorkin father; spelling uncertain."
+        },
+        {
+            "heard": "Wadena",
+            "likely": "",
+            "notes": "A Nyx landing location."
+        },
+        {
+            "heard": "Circus",
+            "likely": "",
+            "notes": "A Nyx location; uncertain."
+        },
+        {
+            "heard": "sinus",
+            "likely": "",
+            "notes": "A Nyx location; uncertain."
+        }
+    ],
+    "openQuestions": [
+        "How does the Emperor keep reaching the party's minds?",
+        "What does the Emperor claim he will save everyone from?"
+    ],
+    "newTerms": [
+        {
+            "name": "Ciri's crown",
+            "notes": [
+                "Lets Ciri connect to minds with contact or line of sight."
+            ]
+        },
+        {
+            "name": "Nyx banner",
+            "notes": [
+                "The third rung and wheel are now blackened out, leaving the orc and elf axe and arrow."
+            ]
+        }
+    ]
+}

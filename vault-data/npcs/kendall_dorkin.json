@@ -1,0 +1,27 @@
+{
+  "name": "Kendall Dorkin",
+  "tags": [],
+  "slug": "Acting head of House Dorkin in the absence of the missing Elkar Dorkin.",
+  "aliases": [],
+  "normalizedAliases": [
+    "kendall dorkin"
+  ],
+  "filename": "npcs/kendall_dorkin.md",
+  "description": "Kendall Dorkin is the current head of House Dorkin, leading in place of the missing Elkar Dorkin. Kendall is the parent of Akar. Accounts conflict on Kendall's identity: Kendall is described both as a female elf and the eldest of the family, and as Elkar's son.",
+  "type": "NPC",
+  "log": [
+    {
+      "date": "2026-11-30",
+      "summary": "Introduced as the acting head of **House Dorkin**, holding leadership while **Elkar Dorkin** is missing. Revealed to be the parent of **Akar**. The session's details about Kendall are inconsistent: Kendall is called a female elf and the family's eldest, but also Elkar's son. This discrepancy remains unresolved.",
+      "notes": [
+        "Current head of House Dorkin, leading in place of the missing Elkar Dorkin.",
+        "Described both as a female elf, eldest of the family, and as Elkar's son.",
+        "Parent of Akar."
+      ]
+    }
+  ],
+  "openQuestions": [],
+  "linkTargets": [],
+  "createdAt": "2026-12-09T14:54:11.524Z",
+  "updatedAt": "2026-12-09T14:54:11.524Z"
+}

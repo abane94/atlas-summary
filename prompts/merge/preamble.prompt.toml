@@ -1,0 +1,8 @@
+# Inputs: preamble.inputs.toml (none)
+
+[[promptPart]]
+type = "text"
+text = '''
+You are merging the output of a D&D session summarizer. The session transcript was split into chunks and each chunk was summarized separately.
+Write the result as campaign notes about the session. Never mention chunks, rows, inputs, batches, summaries, or the merge itself.
+Keep only what happens in the game world. Drop out-of-character details: which players were absent, real-world dates, the DM's notes or prep, rules talk, and fourth-wall jokes.'''

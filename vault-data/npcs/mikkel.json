@@ -51,6 +51,25 @@
         "Possibly a white dragonborn with tanned or painted scales, surnamed Bronze Tan.",
         "Gerk suspects Mikkel has lied to him before to protect secrets."
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "summary": "Mikkel was most recently left behind in Dullhurst and spent about a week riding a pig cart to rejoin the party. Eager to hear about their recent adventures, he was told roughly thirty percent of the story, and he appears to trade secrets with the party, though they are unsure whether he expects payment. He has informants in Nyx and plans to expand his network there; he agreed to join the couple-month trip to Nyx, sending runners ahead and waiting on the ship. He has been watching Moxie and plans to ask Koji to apprentice her. He lives in a half-converted under-stair storage closet on the ship with rodent-like vibes. He is fluent and literate in Elvish, knows a good deal of Goblin, and speaks conversational Orcish. In Allenbu he offered to serve as Gerk's assistant or political advisor and to handle introductions; his informants report that Sylan's brother Carrick has things sorted, and he advises keeping the Emperor's lich nature quiet. He accompanied the party to Allenbu wearing a fine greenish tunic saved for special occasions.",
+      "notes": [
+        "Was left behind in Dullhurst most recently and took about a week by pig cart to return to the party.",
+        "Is very interested in the party's recent adventures; the party told him roughly thirty percent of the story.",
+        "Appears to trade secrets with the party; the party is unsure whether he expects payment.",
+        "Has informants in Nyx feeding him information and plans to expand his network there.",
+        "Agreed to join the party on the trip to Nyx, which takes a couple of months; he will send runners out first and wait on the ship.",
+        "Has been keeping an eye on Moxie and plans to ask Koji to apprentice her.",
+        "Lives in a half-converted under-stair storage closet on the ship, with rodent-like vibes.",
+        "Is fluent and literate in Elvish, knows a good deal of Goblin, and speaks conversational Orcish.",
+        "Offered to be Gerk's assistant or political advisor in Allenbu.",
+        "Offers to handle introductions in Allenbu.",
+        "His informants report that Sylan's brother Carrick has things sorted.",
+        "Advises keeping the Emperor's lich nature quiet.",
+        "Accompanies the party to Allenbu, wearing a fine greenish tunic he saves for special occasions."
+      ]
     }
   ],
   "openQuestions": [
@@ -58,5 +77,5 @@
   ],
   "linkTargets": [],
   "createdAt": "2026-09-01T18:33:55.962Z",
-  "updatedAt": "2026-11-28T18:09:46.004Z"
+  "updatedAt": "2026-12-09T14:53:57.524Z"
 }

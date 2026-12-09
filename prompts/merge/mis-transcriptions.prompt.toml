@@ -1,0 +1,53 @@
+# Inputs: mis-transcriptions.inputs.toml
+#
+# Text inside ''' is literal: no escapes, and the newline right after the
+# opening ''' is dropped. A part that starts with a blank line therefore has
+# two empty lines after its opening '''.
+
+[[promptPart]]
+type = "import"
+prompt = "merge/preamble"
+
+[[promptPart]]
+type = "text"
+text = '''
+
+
+This json blob is every mis-transcription reported from the chunk summaries of one session.
+Each row is one hearing: what the transcript said (heard), the best guess (likely, or "" if unknown), and why (notes).
+The same term was often reported more than once, with a different heard spelling and a repeated or conflicting note.
+
+Group rows that are the same intended term. Return one object per term, not one object per hearing.
+
+Rules:
+- Group by the intended term, not by the heard string. "Carlton", "Carl can", and "Carla Kid" with likely "Carlkin" are one group.
+- Treat likely values as the same term when they differ only by case, spacing, or punctuation.
+- If one row stuffed several terms into heard and likely with slashes (heard "horde room / Haven Horde", likely "hoard room / Haven Hold"), split them into separate groups. Pair each heard fragment with the likely fragment in the same position.
+- Move an unknown row into another group only when its heard string sounds like that group's likely term ("Karoka" sounds like "Kuroka"). A guess in a row's notes is not enough: "beastline" with notes "possibly beaverine" does not sound like "beaverine", so it stays unknown.
+- heard is the list of distinct transcript strings for that one term. Drop exact duplicates and drop the correct spelling itself. Keep meaningfully different spellings.
+- likely is the best spelling already present in the inputs. Use "" when the inputs never named one. Do not invent a correction.
+- notes is a single short string about the term (who or what it is). Drop repeated sentences. When guesses disagree, state the alternatives ("possibly X or Y").
+- Only keep names, places, game terms, and campaign jargon. Leave out misheard ordinary words and phrases, and rows that are not transcription issues.
+- likely must be the whole intended term, not a fragment or a plain English word. Heard "Holmaster" with likely "Master" is not useful: drop it unless the full term ("spymaster") is known.
+
+The output should be json and only json following this interface
+```typescript
+export interface DedupedMisTranscription {
+    /** Best guess for the intended term. Empty string if still unknown. */
+    likely: string;
+    /** Distinct transcript spellings of this one term. */
+    heard: string[];
+    /** Combined context for the term and its hearings. */
+    notes: string;
+}
+
+export interface Output {
+    misTranscriptions: DedupedMisTranscription[];
+}
+```
+
+'''
+
+[[promptPart]]
+type = "placeholder"
+name = "misTranscriptions"

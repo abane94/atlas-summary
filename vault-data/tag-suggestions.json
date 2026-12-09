@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T18:10:14.380Z",
+  "updatedAt": "2026-12-09T14:54:17.677Z",
   "suggestions": [
     {
       "tag": "ability",
@@ -40,6 +40,13 @@
       "reason": "The closed list has deity, but this session distinguishes a demon prince who holds a domain claim without being called a god.; Orcus is a demon prince with a domain claim and is not described as a god, so deity does not fit.; Used on an entity but not in the closed catalog; consider promoting if it recurs.",
       "exampleEntities": [
         "Orcus"
+      ]
+    },
+    {
+      "tag": "elemental",
+      "reason": "Elemental beings may recur as a distinct creature category not covered by the current catalog.",
+      "exampleEntities": [
+        "Calothrine"
       ]
     },
     {
@@ -111,6 +118,24 @@
         "Haven Hold",
         "Sunder Chase",
         "Hanzuni"
+      ]
+    },
+    {
+      "tag": "noble",
+      "reason": "Members and heirs of noble houses appear as a recurring facet not covered by the catalog.",
+      "exampleEntities": [
+        "Akar Dorkin"
+      ]
+    },
+    {
+      "tag": "noble-house",
+      "reason": "Council or noble houses are a recurring faction facet not covered by the closed list.; Council or noble houses are a recurring political facet not covered by the existing catalog.; Noble families and their members recur, and no catalog tag captures house or lineage affiliation.",
+      "exampleEntities": [
+        "House Dorkin",
+        "House Vaxina",
+        "Kendall Dorkin",
+        "Elkar Dorkin",
+        "Akar"
       ]
     },
     {

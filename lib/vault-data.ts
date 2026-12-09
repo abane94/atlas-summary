@@ -28,8 +28,9 @@ import type { AiPool } from './ai.js';
 import { withAiPool } from './ai.js';
 import { stripProcessPreamble } from './ai/response-text.js';
 import { isDirectRun } from './is-main.ts';
+import { renderPrompt } from './prompts.ts';
 import {
-    buildTagCatalogPromptSection,
+    closedTagsList,
     mergeSuggestedTags,
     parseSuggestedTags,
     unionTags,
@@ -710,7 +711,7 @@ function clipDescription(description: string): string {
     return `${cleaned.slice(0, DESCRIPTION_CLIP_CHARS - 1).trimEnd()}…`;
 }
 
-function buildMatchCatalogTables(
+export function buildMatchCatalogTables(
     unmatched: { name: string; entity: EntityUpdate }[],
     vaultEntities: EntityData[],
 ): { incomingTable: string; vaultTable: string } {
@@ -739,44 +740,18 @@ function buildMatchCatalogTables(
     };
 }
 
-function buildEntityMatchPrompt(
+/** Text: prompts/vault/entity-match.prompt.toml. */
+export function buildEntityMatchPrompt(
     unmatched: { name: string; entity: EntityUpdate }[],
     vaultEntities: EntityData[],
 ): string {
     const { incomingTable, vaultTable } = buildMatchCatalogTables(unmatched, vaultEntities);
-    return `
-You are matching session entity names to an existing campaign vault catalog.
-
-For each incoming name, either reuse an existing vault entity (copy its Name exactly) or mark it as new (existingName: null).
-
-Rules:
-- Prefer matching when the incoming name is a shorter/longer form, spelling variant, or alias of a vault entity.
-- Prefer the same type when possible; different types can still match if descriptions clearly refer to the same thing.
-- Do NOT match entities that merely share a word or theme if they are distinct (e.g. "Gate" vs "Gatehouse", "Doorman" vs "Doorkeeper" vs "Doorway").
-- Prefer NEW (existingName: null) when unsure.
-- Return one row per incoming name. Copy incoming names exactly. Copy existing vault Names exactly when matching.
-
-Return JSON only:
-\`\`\`typescript
-export interface Match {
-  incomingName: string;
-  existingName: string | null;
-  confidence: number; // 0-100
-  reason: string;
-}
-export interface Output {
-  matches: Match[];
-}
-\`\`\`
-
-## Incoming session entities (${unmatched.length})
-
-${incomingTable}
-
-## Existing vault entities (${vaultEntities.length})
-
-${vaultTable}
-`.trim();
+    return renderPrompt("vault/entity-match", {
+        incomingCount: String(unmatched.length),
+        incomingTable,
+        vaultCount: String(vaultEntities.length),
+        vaultTable,
+    });
 }
 
 function parseEntityMatchResult(raw: string): EntityMatchAiRow[] {
@@ -915,82 +890,52 @@ function groupResolvedWrites(
     return groups;
 }
 
-function buildExistingEntityPrompt(
+/** Text: prompts/vault/existing-entity.prompt.toml. */
+export function buildExistingEntityPrompt(
     name: string,
     date: string,
     existing: EntityData,
     sessionEntity: SessionChunkSummary["entities"][string],
 ): string {
-    return `
-This is the entity data for ${name} from the session on ${date}.
-The entity already exists in the vault. Generate a session log summary and update tags.
-
-Rules:
-- summary: a single markdown paragraph (≤200 words) capturing the main points of the entity's new notes for this session. Same language as the entity data. Start with those notes.
-- tags: 0–3 from the closed catalog when they clearly apply; prefer []. Do not invent tags.
-- suggestedTags: catalog promotion suggestions, or [].
-- Do not rewrite description or slug. Do not invent facts.
-
-${buildTagCatalogPromptSection()}
-
-Return JSON only matching:
-\`\`\`typescript
-export interface Output {
-  summary: string;
-  tags: string[];
-  suggestedTags: { tag: string; reason: string; exampleEntities: string[] }[];
-}
-\`\`\`
-
-Existing description:
-${existing.description}
-
-Current tags: ${JSON.stringify(existing.tags ?? [])}
-
-Prior context:
-${sessionEntity.existing}
-
-New notes:
-${sessionEntity.notes.join("\n")}
-`.trim();
+    return renderPrompt("vault/existing-entity", {
+        name,
+        date,
+        closedTags: closedTagsList(),
+        existingDescription: existing.description,
+        currentTags: JSON.stringify(existing.tags ?? []),
+        priorContext: sessionEntity.existing,
+        newNotes: sessionEntity.notes.join("\n"),
+    });
 }
 
-function buildNewEntityPrompt(
+/** Text: prompts/vault/new-entity.prompt.toml. */
+export function buildNewEntityPrompt(
     name: string,
     date: string,
     sessionEntity: SessionChunkSummary["entities"][string],
 ): string {
-    return `
-This is the entity data for ${name} from the session on ${date}.
-Create vault fields for a new entity.
-
-Rules:
-- description: standing identity (always-relevant facts), plain text, ≤200 words, one paragraph. Do not invent; short is fine.
-- summary: what happened to this entity in this session, markdown, ≤200 words, one paragraph. Focus on new notes, not a full rehash. Start with those notes.
-- slug: a single short phrase (one sentence) capturing the main essence. Plain text, no markdown.
-- tags: 0–3 from the closed catalog when they clearly apply; prefer [].
-- suggestedTags: catalog promotion suggestions, or [].
-- Same language as the entity data. Do not invent facts you are not confident about.
-
-${buildTagCatalogPromptSection()}
-
-Return JSON only matching:
-\`\`\`typescript
-export interface Output {
-  description: string;
-  summary: string;
-  slug: string;
-  tags: string[];
-  suggestedTags: { tag: string; reason: string; exampleEntities: string[] }[];
+    return renderPrompt("vault/new-entity", {
+        name,
+        date,
+        closedTags: closedTagsList(),
+        priorContext: sessionEntity.existing,
+        newNotes: sessionEntity.notes.join("\n"),
+    });
 }
-\`\`\`
 
-Prior context:
-${sessionEntity.existing}
-
-New notes:
-${sessionEntity.notes.join("\n")}
-`.trim();
+/** Text: prompts/vault/session-summary.prompt.toml. */
+export function buildSessionSummaryPrompt(date: string, sessionData: SessionChunkSummary): string {
+    // Plot + chronology is enough for a short session blurb. Entity notes are
+    // already written by the entity jobs and are not needed here.
+    const sessionDataForPrompt = {
+        plotSections: sessionData.plotSections,
+        chronologicalEvents: sessionData.chronologicalEvents,
+        entityNames: Object.keys(sessionData.entities ?? {}),
+    };
+    return renderPrompt("vault/session-summary", {
+        date,
+        sessionData: JSON.stringify(sessionDataForPrompt, null, 2),
+    });
 }
 
 async function parseSessionEntities(
@@ -1129,32 +1074,11 @@ async function parseSessionEntities(
 async function parseSessionData(pool: AiPool, date: string, sessionFolder: string, existingEntitiesList: EntityData[], vaultDataFolder: string): Promise<SessionData> {
     const sessionData = await parseSessionEntities(pool, date, sessionFolder, existingEntitiesList, vaultDataFolder);
 
-    // Plot + chronology is enough for a short session blurb. Entity notes are
-    // already written by the entity jobs and are not needed here.
-    const sessionDataForPrompt = {
-        plotSections: sessionData.plotSections,
-        chronologicalEvents: sessionData.chronologicalEvents,
-        entityNames: Object.keys(sessionData.entities ?? {}),
-    };
     console.log(`[vault] Generating session summary for ${date}...`);
-    const summaryRaw = await pool.run((ai) => ai.runJsonPrompt(`
-            This is the session data for ${date}.
-            Write the campaign-log summary of this session.
-
-            Rules:
-            - summary: one paragraph, at most 300 words, markdown allowed, same language as the session data.
-            - Capture the main events. Do not invent facts.
-            - Start with the events. The paragraph is notes about the session, not a message about how you will write it.
-
-            Return JSON only:
-            \`\`\`typescript
-            export interface Output {
-              summary: string;
-            }
-            \`\`\`
-
-            ${JSON.stringify(sessionDataForPrompt, null, 2)}
-        `, { effort: "low" }));
+    const summaryRaw = await pool.run((ai) => ai.runJsonPrompt(
+        buildSessionSummaryPrompt(date, sessionData),
+        { effort: "low" },
+    ));
     let summaryParsed: unknown;
     try {
         summaryParsed = JSON.parse(summaryRaw);

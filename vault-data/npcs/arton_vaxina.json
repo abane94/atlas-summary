@@ -1,0 +1,28 @@
+{
+  "name": "Arton Vaxina",
+  "tags": [],
+  "slug": "The missing head of the Vaxina family, son of Cerillia, whom Sylan intends to find.",
+  "aliases": [],
+  "normalizedAliases": [
+    "arton vaxina"
+  ],
+  "filename": "npcs/arton_vaxina.md",
+  "description": "Arton Vaxina is the head of the Vaxina family and the son of Cerillia. He is currently missing.",
+  "type": "NPC",
+  "log": [
+    {
+      "date": "2026-11-30",
+      "summary": "Arton remains missing. Sylan has resolved to find him.",
+      "notes": [
+        "Head of the Vaxina family and Cerillia's son; still missing.",
+        "Sylan intends to find him."
+      ]
+    }
+  ],
+  "openQuestions": [
+    "Where is Arton Vaxina?"
+  ],
+  "linkTargets": [],
+  "createdAt": "2026-12-09T14:54:13.081Z",
+  "updatedAt": "2026-12-09T14:54:13.081Z"
+}

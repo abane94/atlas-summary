@@ -1,0 +1,8 @@
+[prompt]
+name = "player-characters"
+description = """
+The players, their screen names, and their characters. Imported by the chunk \
+summary prompt and the bench answer-key prompt.\
+"""
+usedBy = "prompts/summarize/chunk-summary, prompts/bench/key"
+output = "fragment"

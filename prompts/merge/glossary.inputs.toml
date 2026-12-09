@@ -1,0 +1,16 @@
+[prompt]
+name = "glossary"
+description = """
+Block listing known mishearings. The code renders it only when the glossary \
+is not empty and passes the result (or "") as the glossaryBlock input of the \
+merge prompts.\
+"""
+usedBy = "lib/session-data-gen.ts glossaryBlock"
+output = "fragment"
+
+[[input]]
+name = "glossary"
+description = """
+"heard → likely" lines from buildGlossary in lib/session-data-gen.ts, one per \
+hearing that every chunk agreed on.\
+"""

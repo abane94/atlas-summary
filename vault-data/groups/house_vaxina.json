@@ -1,0 +1,25 @@
+{
+  "name": "House Vaxina",
+  "tags": [],
+  "slug": "An elf council house of Nyx whose missing head Arton is being stood in for by his mother Cerillia.",
+  "aliases": [],
+  "normalizedAliases": [
+    "house vaxina"
+  ],
+  "filename": "groups/house_vaxina.md",
+  "description": "House Vaxina is an elf council house of Nyx. Its head is Arton, and his mother Cerillia is a member of the house.",
+  "type": "GROUP",
+  "log": [
+    {
+      "date": "2026-11-30",
+      "summary": "Arton, the head of House Vaxina, is missing. His mother Cerillia is standing in for him and represents the house on the council of Nyx in his absence.",
+      "notes": [
+        "Elf council house of Nyx; its head Arton is missing, and his mother Cerillia stands in for him."
+      ]
+    }
+  ],
+  "openQuestions": [],
+  "linkTargets": [],
+  "createdAt": "2026-12-09T14:54:11.092Z",
+  "updatedAt": "2026-12-09T14:54:11.092Z"
+}

@@ -48,10 +48,17 @@
         "Basement bunkmate of Moxie and Ord. He gets on well with Moxie.",
         "Ord's bunkmate 'Padi', who Ord says 'has been good to me', is likely a mistranscription of Ponchi."
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "summary": "Ponchi has been looking after Moxie. Ponchi remains one of the guards associated with the stronghold.",
+      "notes": [
+        "Has been looking after Moxie."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-08-21T18:40:11.895Z",
-  "updatedAt": "2026-11-28T18:09:36.987Z"
+  "updatedAt": "2026-12-09T14:53:57.590Z"
 }

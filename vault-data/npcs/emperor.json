@@ -1,0 +1,36 @@
+{
+  "name": "Emperor",
+  "tags": [
+    "deity",
+    "antagonist"
+  ],
+  "slug": "Vecna, the elder god of liches, who secretly watches the party and tempts Dana with power.",
+  "aliases": [],
+  "normalizedAliases": [
+    "emperor"
+  ],
+  "filename": "npcs/emperor.md",
+  "description": "The Emperor is Vecna, the elder god of liches. He watches the party by means he claims are essentially impossible to discover. He has spoken to the whole party at once and was once inside Ciri's mind. A fragment of his essence once resided in Walker's helm.",
+  "type": "NPC",
+  "log": [
+    {
+      "date": "2026-11-30",
+      "summary": "During the Great Hall meeting, the Emperor contacted Dana mentally and alone for the first time. He offered her the chance to give up herself in exchange for power to 'save everyone or everything' and find her purpose, without explaining what the threat was. He claimed it is essentially impossible to discover how he watches the party. Dana believes he holds the Raskina and that he saw the party in Nyx through Vemir. It was also noted that a fragment of his essence had been in Walker's helm and was removed by Sylan.",
+      "notes": [
+        "Contacted Dana mentally and alone for the first time, during the Great Hall meeting; he previously spoke to the whole party at once and was once inside Ciri's mind.",
+        "Offered Dana the chance to give up herself and gain power to 'save everyone or everything' and find her purpose, without explaining the threat.",
+        "Claims it is essentially impossible to discover how he watches the party.",
+        "Dana believes he has the Raskina.",
+        "A fragment of his essence was in Walker's helm and was removed by Sylan.",
+        "Dana believes he saw the party in Nyx through Vemir."
+      ]
+    }
+  ],
+  "openQuestions": [
+    "What does the Emperor claim he would save everyone from?",
+    "How does the Emperor reach into the party's minds?"
+  ],
+  "linkTargets": [],
+  "createdAt": "2026-12-09T14:54:07.567Z",
+  "updatedAt": "2026-12-09T14:54:07.567Z"
+}

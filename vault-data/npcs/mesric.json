@@ -1,0 +1,27 @@
+{
+  "name": "Mesric",
+  "tags": [],
+  "slug": "Elderly hobgoblin leader on the Council of Nyx, freed by the party from the Emperor's stockades.",
+  "aliases": [],
+  "normalizedAliases": [
+    "mesric"
+  ],
+  "filename": "npcs/mesric.md",
+  "description": "Mesric is an elderly hobgoblin who leads the hobgoblins on the Council of Nyx. He works to keep hobgoblin sympathizers peaceful, though some hobgoblin legions openly oppose him.",
+  "type": "NPC",
+  "log": [
+    {
+      "date": "2026-11-30",
+      "summary": "The party freed Mesric from the stockades next to the Emperor's palace. He leads the hobgoblins on the Council of Nyx and keeps hobgoblin sympathizers peaceful, but some legions openly oppose his leadership.",
+      "notes": [
+        "Elderly hobgoblin who leads the hobgoblins on the Council of Nyx.",
+        "The party freed him from the stockades next to the Emperor's palace.",
+        "Keeps hobgoblin sympathizers peaceful, but some legions openly oppose him."
+      ]
+    }
+  ],
+  "openQuestions": [],
+  "linkTargets": [],
+  "createdAt": "2026-12-09T14:54:13.619Z",
+  "updatedAt": "2026-12-09T14:54:13.619Z"
+}

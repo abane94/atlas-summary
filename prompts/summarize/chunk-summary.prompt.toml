@@ -1,30 +1,57 @@
+# Inputs: chunk-summary.inputs.toml
+#
+# Text inside ''' is literal: no escapes, and the newline right after the
+# opening ''' is dropped.
+
+[[promptPart]]
+type = "text"
+text = "# Input\nThis is "
+
+[[promptPart]]
+type = "placeholder"
+name = "chunkPosition"
+
+[[promptPart]]
+type = "text"
+text = " of the DND session.\n\n"
+
+# ---- Recap section ----
+
+[[promptPart]]
+type = "text"
+text = '''
 # DND Recap Transcription summarization
 
 The following is chunk from a trascription of a discrod session for a DND session.
 I want to note up top that the transcription can be faulty, escpeccially since we are using un common or made up. The names of characters might especcially be misheard.
 We have a tendency to get off topic, so please do not include anything that is not dnd related or related to the story.
 
-## Characters
+'''
 
-In this transcript we have a set of users who play characters, and our Dongeon Master (tongatank) who narrerates and voices several non-player characters
+[[promptPart]]
+type = "import"
+prompt = "shared/player-characters"
 
-### Player charactrers
+# Starts with two blank lines: one newline after ''' is dropped, the next three are kept.
+[[promptPart]]
+type = "text"
+text = '''
 
-The transcription uses discord screen names, but here is a table mapping users screen name to real in person name, and DND charactrer name. The players some times switch between first person and third person when voicing what there character says or does. Sometimes a player will spcify what the player nows vs what their character knows. Ie the player knows the mechanics of the game or some out of wolrd knowledge, that it does not make sense for the inworld player to know.
-
-
-| Screen name          | real name | character name  | Notes                                                             |
-| -------------------- | --------- | --------------- | ----------------------------------------------------------------- |
-| tongatank            | k         | *variouse* *dm* | DM                                                                |
-| Skeletorrrrrrrrrr    | Ian       | Gerk            | Half Orc barbarian, party ambassedor                              |
-| "Triple Champ"-E-Tan | Theron    | Sylan           | Las name: Ivellio. Half elf rouge                                                    |
-| bbobrien             | Brennan   | Walker          | Half elf dragon rider & fighter. Glimmen is his mind lined dragon |
-| Kyle                 | Kyle      | Ciri            | Half elf rouge (Ciri is a girl, kyle is not)                      |
-| abane94              | Aris      | Ord             | Dragon born paladin                                               |
-| Beccaaaaa            | Becca     | Dana            | Half elf cleric, most knowledgeable of the group                  |
 
 
 ## Existing entites, concepts, NPCs, locations, items
+
+'''
+
+[[promptPart]]
+type = "placeholder"
+name = "existingEntitiesTable"
+
+# Starts with a blank line: one newline after ''' is dropped, the next two are kept.
+[[promptPart]]
+type = "text"
+text = '''
+
 
 ### Non-Player Characters
 
@@ -87,12 +114,17 @@ export interface SessionChunkSummary {
   newTerms: NewTerm[];
 }
 
-export interface PlotSection {
-  /** Section heading; use "Overview" if the source had no thematic headers. */
-  title: string;
-  /** Flatten nested bullets into one string each (include sub-detail in the same string if needed). */
-  bullets: string[];
-}
+'''
+
+[[promptPart]]
+type = "import"
+prompt = "shared/plot-section-type"
+
+# Starts with a blank line: one newline after ''' is dropped, the next two are kept.
+[[promptPart]]
+type = "text"
+text = '''
+
 
 export interface EntityUpdate {
   /**
@@ -102,7 +134,7 @@ export interface EntityUpdate {
   existing: string;
 
   /** Entity type that is being described **/
-  entityType: 'Location' | 'NPC' | 'ITEM' | 'GROUP' | 'PLAYER' | 'CONCEPT' | 'OTHER';
+  entityType: 'LOCATION' | 'NPC' | 'ITEM' | 'GROUP' | 'PLAYER' | 'CONCEPT' | 'OTHER';
 
   /** A description of the entity if it does not match an existing entityType option **/
   otherEntityType?: string;
@@ -147,3 +179,10 @@ export interface NewTerm {
 
 # Transcript
 
+'''
+
+# ---- End of recap section ----
+
+[[promptPart]]
+type = "placeholder"
+name = "transcriptChunk"

@@ -1,0 +1,29 @@
+{
+  "name": "Carrick",
+  "tags": [],
+  "slug": "Sylan's younger brother who has capably held the Ivellio family seat in Allenbu during her absence.",
+  "aliases": [],
+  "normalizedAliases": [
+    "carrick"
+  ],
+  "filename": "npcs/carrick.md",
+  "description": "Carrick is Sylan's younger brother, who took up the Ivellio family mantle and its council seat in Allenbu during Sylan's absence. He owns a lavish brigantine skyship of silver birch and red wood, moored at the Ivellio dock, and travels with a bodyguard and aides carrying ledgers, tablets, and scrolls.",
+  "type": "NPC",
+  "log": [
+    {
+      "date": "2026-11-30",
+      "summary": "Carrick reappeared having matured and gained presence since he was last seen, though he is not haggard from the burden. He has reportedly kept the Ivellio family's affairs and council seat in Allenbu in order while Sylan was away. Arriving with his bodyguard and ledger-laden aides, he announced he would convene the conclave within about an hour and debrief Sylan privately afterward.",
+      "notes": [
+        "Sylan's younger brother; took over the Ivellio family mantle and council seat in Allenbu in Sylan's absence and reportedly has things sorted.",
+        "Owns a lavish silver-birch and red-wood brigantine skyship moored at the Ivellio dock.",
+        "Travels with a bodyguard and aides who carry ledgers, tablets, and scrolls.",
+        "Has matured and gained presence since last seen, but is not haggard.",
+        "Will convene the conclave within about an hour and debrief Sylan privately afterward."
+      ]
+    }
+  ],
+  "openQuestions": [],
+  "linkTargets": [],
+  "createdAt": "2026-12-09T14:54:08.153Z",
+  "updatedAt": "2026-12-09T14:54:08.153Z"
+}

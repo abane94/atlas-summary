@@ -1,0 +1,13 @@
+[prompt]
+name = "chronological-events"
+description = "Merges every chunk's chronological event list into one, dropping the overlap between chunks."
+usedBy = "lib/session-data-gen.ts mergePrompts.chronologicalEvents"
+output = "json"
+
+[[input]]
+name = "glossaryBlock"
+description = "The rendered merge/glossary prompt, or \"\" when there is no glossary."
+
+[[input]]
+name = "events"
+description = "Every chunk's chronologicalEvents, concatenated in session order, as JSON (4-space indent)."

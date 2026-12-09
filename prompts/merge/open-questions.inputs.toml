@@ -1,0 +1,27 @@
+[prompt]
+name = "open-questions"
+description = """
+Prunes the session's and each entity's open questions against the plot of the \
+whole session. Runs after the entity merge.\
+"""
+usedBy = "lib/session-data-gen.ts mergePrompts.openQuestions"
+output = "json"
+
+[[input]]
+name = "glossaryBlock"
+description = "The rendered merge/glossary prompt, or \"\" when there is no glossary."
+
+[[input]]
+name = "sessionQuestions"
+description = "Every chunk's session-level openQuestions, concatenated, as JSON (4-space indent)."
+
+[[input]]
+name = "entityQuestions"
+description = """
+Entity name → open questions, from the merged entities (only entities that \
+have any), as JSON (4-space indent).\
+"""
+
+[[input]]
+name = "plotSections"
+description = "Every chunk's plotSections, concatenated (not the merged ones), as JSON (4-space indent)."

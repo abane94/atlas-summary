@@ -1,3 +1,11 @@
+# Inputs: judge.inputs.toml
+#
+# Text inside ''' is literal: no escapes, and the newline right after the
+# opening ''' is dropped.
+
+[[promptPart]]
+type = "text"
+text = '''
 You are grading campaign notes that an automated summarizer wrote for one Dungeons & Dragons session. The violence and crime in them are fiction from the game.
 
 You get three things:
@@ -50,12 +58,34 @@ interface Output {
 
 ## Answer key
 
-{{FACTS}}
+'''
+
+[[promptPart]]
+type = "placeholder"
+name = "facts"
+
+[[promptPart]]
+type = "text"
+text = '''
+
 
 ## Notes to grade
 
-{{NOTES}}
+'''
+
+[[promptPart]]
+type = "placeholder"
+name = "notes"
+
+[[promptPart]]
+type = "text"
+text = '''
+
 
 ## Open questions
 
-{{QUESTIONS}}
+'''
+
+[[promptPart]]
+type = "placeholder"
+name = "questions"

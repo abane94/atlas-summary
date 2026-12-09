@@ -41,6 +41,14 @@
         "The party bet on what species she was before Mikkel revealed it.",
         "Walker wants to kill her, and Sylan volunteered to deal with her."
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "summary": "Mikkel judges Moxie untrained, wild, and a hindrance to stealth, so she is staying behind rather than accompanying the group to Nyx. Ponchi has been looking after her in the meantime, and Mikkel intends to ask Koji to take her on as an apprentice.",
+      "notes": [
+        "Mikkel judges her untrained, wild, and a hindrance to stealth, so she is staying behind rather than going to Nyx.",
+        "Ponchi has been looking after her; Mikkel intends to ask Koji to take her as an apprentice."
+      ]
     }
   ],
   "openQuestions": [
@@ -49,5 +57,5 @@
   ],
   "linkTargets": [],
   "createdAt": "2026-11-10T15:43:57.203Z",
-  "updatedAt": "2026-11-28T18:09:37.475Z"
+  "updatedAt": "2026-12-09T14:53:55.638Z"
 }

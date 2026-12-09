@@ -21,6 +21,14 @@
         "They have no organized military outside their eastern strongholds, and no centurions have been seen since the fall.",
         "They traditionally massed into legions for campaigns and fought among themselves before the Emperor united them."
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "summary": "The Hobgoblins are one of the three factions of the Council of Nyx. They are currently clashing with orcs within the Nyx borders, and some hobgoblin legions openly oppose Mesric.",
+      "notes": [
+        "One of the three factions of the Council of Nyx.",
+        "Clashing with orcs within the Nyx borders; some legions openly oppose Mesric."
+      ]
     }
   ],
   "openQuestions": [
@@ -28,5 +36,5 @@
   ],
   "linkTargets": [],
   "createdAt": "2026-11-28T18:10:12.329Z",
-  "updatedAt": "2026-11-28T18:10:12.329Z"
+  "updatedAt": "2026-12-09T14:54:03.951Z"
 }

@@ -1,0 +1,291 @@
+{
+    "plotSections": [
+        {
+            "title": "Mikkel and Preparations for Nyx",
+            "bullets": [
+                "The session opens mid-conversation with Mikkel at Langdale Stronghold; the party has told him roughly thirty percent of their recent exploits, and he is eager to trade secrets with them.",
+                "Mikkel was again left behind, this time only in Dullhurst, and returned by a week-long pig-cart ride.",
+                "The party plans to travel to Nyx next. Sylan invites Mikkel along, citing the value of secrets amid hobgoblin guerrilla warfare; Mikkel agrees, saying he already has informants in Nyx and could strengthen that network. He will send runners out tonight and meet them on the ship.",
+                "Mikkel advises against bringing Moxie, calling her untrained and a hindrance to stealth. Ponchi has been looking after her, and Mikkel plans to ask Koji, who trained his own little one well, to take Moxie on as an apprentice. Sylan agrees with that choice.",
+                "Gerk sits in the far corner of the main hall, trying not to hear Mikkel's secrets."
+            ]
+        },
+        {
+            "title": "Dana and the Emperor",
+            "bullets": [
+                "Dana returns shakily from her tower after a trance, says she has been better, and takes a swig of Mikkel's well-aged whiskey.",
+                "Dana privately tells Walker that the Emperor reached out to her again. He offered her a chance to give up herself to save everyone and to find her purpose.",
+                "She does not believe the offer was directly about the Raskina; she told the Emperor she wanted nothing to do with it.",
+                "The Emperor told her: 'A king is a tyrant to those who don't see the path.' Dana reads this as paternalistic, implying he knows better for everyone than they do for themselves.",
+                "Dana is disturbed that he spoke only to her rather than the whole group. She asks Walker to watch her and, if she goes glassy-eyed again, to use detect magic or similar to find out what is happening. Walker notes wryly that everyone had suspected him of being the compromised one, mainly Sylan."
+            ]
+        },
+        {
+            "title": "Ciri Returns",
+            "bullets": [
+                "Ciri returns from the tavern and reports that it is doing well and making coin, that Flavian has it under control, and that regulars keep coming in.",
+                "Sylan asks whether there were rumors of a monster in the lake; Ciri heard none. Sylan says there apparently is one and mentions Vemir.",
+                "Ciri admits she does not know how to swim and dislikes water with monsters in it."
+            ]
+        }
+    ],
+    "chronologicalEvents": [
+        "1. The party is mid-conversation with Mikkel at the stronghold; he was left behind in Dullhurst and returned by pig cart.",
+        "2. Sylan invites Mikkel to Nyx; Mikkel agrees, will send runners tonight, and will be on the ship.",
+        "3. Mikkel advises leaving Moxie behind and plans to ask Koji to take her as an apprentice, with Ponchi currently minding her.",
+        "4. Dana comes down from her tower shaken and drinks Mikkel's whiskey; Mikkel leaves for the guardhouse.",
+        "5. Dana tells Walker that the Emperor contacted her again with an offer to give up herself to save everyone, and asks him to watch her for trances.",
+        "6. Ciri returns from the tavern with good news, and Sylan raises the rumor of a lake monster and Vemir."
+    ],
+    "entities": {
+        "Mikkel": {
+            "existing": "Spymaster crew member often left behind when the party departs",
+            "entityType": "NPC",
+            "notes": [
+                "Was left behind in Dullhurst most recently and returned by a week-long pig-cart ride.",
+                "Has informants in Nyx feeding him information.",
+                "Agreed to join the party on the trip to Nyx, which takes a couple of months; he will send runners out first and wait on the ship.",
+                "Has been keeping an eye on Moxie and plans to ask Koji to apprentice her."
+            ],
+            "titles": [
+                "Spymaster",
+                "Master of secrets"
+            ],
+            "personality": [
+                "Eager to trade secrets with the party",
+                "Practical and protective of Moxie"
+            ],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Is Mikkel trustworthy? Gerk asks how they know he is not a bad guy."
+            ]
+        },
+        "Moxie": {
+            "existing": "Semi-sentient amphibious beaverine adopted into stronghold staff",
+            "entityType": "NPC",
+            "notes": [
+                "Mikkel judges her untrained, wild, and a hindrance to stealth, so she will not go to Nyx.",
+                "Ponchi has been looking after her; Mikkel intends to ask Koji to take her as an apprentice."
+            ],
+            "titles": [],
+            "personality": [
+                "Wild and precocious"
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Koji": {
+            "existing": "Stronghold guard, a monkey-folk (simian)",
+            "entityType": "NPC",
+            "notes": [
+                "Trained his own little one well; Mikkel considers him for Moxie's apprenticeship.",
+                "Usually found at the guardhouse."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Ponchi": {
+            "existing": "Stronghold guard",
+            "entityType": "NPC",
+            "notes": [
+                "Has been looking after Moxie."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Dana": {
+            "existing": "Half-elf cleric, Gatekeeper of Pitel",
+            "entityType": "PLAYER",
+            "notes": [
+                "Fell into a trance in which the Emperor contacted her again, offering her a chance to give up herself to save everyone and to find her purpose.",
+                "Rejected any involvement with the Raskina.",
+                "Asked Walker to watch for glassy-eyed trances and to use detect magic if one happens.",
+                "Fidgets with her throwing bones when anxious."
+            ],
+            "titles": [],
+            "personality": [
+                "Shaken and anxious, and fears she is being targeted"
+            ],
+            "quotesThemes": [
+                "The Emperor's words to her: 'A king is a tyrant to those who don't see the path.'"
+            ],
+            "openQuestions": [
+                "Why is the Emperor targeting Dana specifically, and what does he want her to give up?"
+            ]
+        },
+        "Emperor": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Reached out to Dana again, speaking to her alone rather than to the whole group, which Dana finds unusual.",
+                "Offered her the chance to give up herself to save everyone and to find her purpose.",
+                "Dana believes he has the Raskina."
+            ],
+            "titles": [],
+            "personality": [
+                "Paternalistic; believes he knows better than others what is good for them"
+            ],
+            "quotesThemes": [
+                "'A king is a tyrant to those who don't see the path.'"
+            ],
+            "openQuestions": [
+                "What is the Emperor's offer to Dana?"
+            ]
+        },
+        "Ciri": {
+            "existing": "Half-elf rogue",
+            "entityType": "PLAYER",
+            "notes": [
+                "Reported that the party's tavern is profitable and that Flavian has it under control.",
+                "Cannot swim and avoids water with monsters in it."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Flavian": {
+            "existing": "Woman recalled as the party's tavern manager",
+            "entityType": "NPC",
+            "notes": [
+                "Ciri reports that Flavian has the tavern under control and that business is good."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Walker": {
+            "existing": "Half-elf dragon rider and fighter",
+            "entityType": "PLAYER",
+            "notes": [
+                "Dana confided in him about the Emperor's contact.",
+                "Remarks that he had been the one suspected of being compromised, mainly by Sylan."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Gerk": {
+            "existing": "Half-orc barbarian and party ambassador",
+            "entityType": "PLAYER",
+            "notes": [
+                "Is terrified of hearing secrets and hid in the far corner during the talk with Mikkel."
+            ],
+            "titles": [],
+            "personality": [
+                "Fearful of secrets"
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Vemir": {
+            "existing": "Tentacled one-eyed creature near Carlkin's lighthouse",
+            "entityType": "NPC",
+            "notes": [
+                "Sylan considers talking to Vemir and links him to a rumored monster in the lake."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Is there a monster in the lake, and is it connected to Vemir?"
+            ]
+        }
+    },
+    "misTranscriptions": [
+        {
+            "heard": "Mikael",
+            "likely": "Mikkel",
+            "notes": "Spymaster"
+        },
+        {
+            "heard": "Mikhail",
+            "likely": "Mikkel",
+            "notes": "Spymaster"
+        },
+        {
+            "heard": "Mikel",
+            "likely": "Mikkel",
+            "notes": ""
+        },
+        {
+            "heard": "Ponchy",
+            "likely": "Ponchi",
+            "notes": "Guard looking after Moxie"
+        },
+        {
+            "heard": "Mark C",
+            "likely": "Moxie",
+            "notes": "Mikkel asking about arrangements for her"
+        },
+        {
+            "heard": "raxina",
+            "likely": "Raskina",
+            "notes": "Vecna's tome"
+        },
+        {
+            "heard": "vaccine",
+            "likely": "Raskina",
+            "notes": "Dana referring to the tome"
+        },
+        {
+            "heard": "Vermeer",
+            "likely": "Vemir",
+            "notes": ""
+        },
+        {
+            "heard": "Vimeo",
+            "likely": "Vemir",
+            "notes": ""
+        },
+        {
+            "heard": "Flavium",
+            "likely": "Flavian",
+            "notes": "Tavern manager"
+        },
+        {
+            "heard": "Tavard",
+            "likely": "",
+            "notes": "possibly 'tavern'"
+        },
+        {
+            "heard": "Sarah",
+            "likely": "Ciri",
+            "notes": "Player referring to his character"
+        },
+        {
+            "heard": "heart goblins",
+            "likely": "hobgoblins",
+            "notes": ""
+        },
+        {
+            "heard": "silent",
+            "likely": "Sylan",
+            "notes": ""
+        },
+        {
+            "heard": "Gark",
+            "likely": "Gerk",
+            "notes": ""
+        }
+    ],
+    "openQuestions": [
+        "What does the Emperor want from Dana, and why is he contacting only her?",
+        "Is there a monster in the lake?"
+    ],
+    "newTerms": [
+        {
+            "name": "Emperor's offer to Dana",
+            "notes": [
+                "The Emperor offered Dana the chance to give up herself to save everyone and find her purpose.",
+                "He told her: 'A king is a tyrant to those who don't see the path.'"
+            ]
+        }
+    ]
+}

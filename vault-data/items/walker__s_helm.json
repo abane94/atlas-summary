@@ -19,6 +19,13 @@
         "A Grixto soul fragment emerged from it and has since moved on. It may have been Grixto's spent first phylactery.",
         "Walker now finds it less impressive and hopes to make it a Helm of Brilliance."
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "summary": "Walker's helm was found to hold a fragment of the Emperor's essence, which Sylan extracted and released. This adds to the earlier suspicion that the helm may once have been Grixto's spent first phylactery.",
+      "notes": [
+        "Held a fragment of the Emperor's essence, which Sylan extracted and released."
+      ]
     }
   ],
   "openQuestions": [
@@ -26,5 +33,5 @@
   ],
   "linkTargets": [],
   "createdAt": "2026-11-28T18:09:57.746Z",
-  "updatedAt": "2026-11-28T18:09:57.747Z"
+  "updatedAt": "2026-12-09T14:54:00.331Z"
 }

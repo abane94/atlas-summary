@@ -1,119 +1,18 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
-// import { MergedSessionData, SessionChunkSummary } from './types/session.ts';
+import type { DedupedMisTranscription, EntityUpdate, MergedSessionData, MisTranscription, NewTerm, PlotSection, SessionChunkSummary } from './types/session.ts';
 import type { AiPool } from './ai.js';
 import { chunkSummaryProblems } from './chunk-summary.ts';
+import { renderPrompt } from './prompts.ts';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 
-//#region types
-export interface SessionChunkSummary {
-    /**
-     * a conprehensive summary with important plot points of the events of the DND session. Formatted in a way that could be pasted into my notes
-     * Thematic plot summary (the ### sections at the top).
-     * Prefer sections over a flat list so themes survive merging.
-     */
-    plotSections: PlotSection[];
-  
-    /** Numbered chronological beat list — plain strings, already flattened. */
-    chronologicalEvents: string[];
-  
-    /**
-     * Character / concept / place / faction updates keyed by canonical name.
-     * Use the best spelling you know (e.g. "Gerk", "Plymouth Gawater", "Mother's Prayer").
-     * Do not include any entities that do not have any useful ifonrmation to go along with them. Or entites that the party already knows of and know all relevant information on.
-     */
-    entities: Record<string, EntityUpdate>;
-  
-    /** Likely ASR / spelling issues. Do not include any known misspellings/transcription issues */
-    misTranscriptions: MisTranscription[];
-  
-    /** Session-level questions still open after this chunk. */
-    openQuestions: string[];
-  
-    /** Newly introduced terms/concepts worth adding to campaign notes. */
-    newTerms: NewTerm[];
-  }
-  
-  export interface PlotSection {
-    /** Section heading; use "Overview" if the source had no thematic headers. */
-    title: string;
-    /** Flatten nested bullets into one string each (include sub-detail in the same string if needed). */
-    bullets: string[];
-  }
-  
-  export interface EntityUpdate {
-    /**
-     * One-line prior context if the model restates known identity
-     * (e.g. "Half-orc barbarian, party ambassador"). Empty string if none.
-     */
-    existing: string;
-  
-    /** Entity type that is being described **/
-    entityType: 'Location' | 'NPC' | 'ITEM' | 'GROUP' | 'PLAYER' | 'CONCEPT' | 'OTHER';
-  
-    /** A description of the entity if it does not match an existing entityType option **/
-    otherEntityType?: string;
-  
-    /**
-     * Facts established or reinforced in this chunk.
-     * Covers "New Information", "Updates", and "Confirmed Information".
-     */
-    notes: string[];
-  
-    /** Titles, roles, epithets gained or confirmed (e.g. "Child of the Tree"). */
-    titles: string[];
-  
-    /** Personality, philosophy, motives stated this chunk. */
-    personality: string[];
-  
-    /** Notable quotes or recurring themes attributed to this entity. */
-    quotesThemes: string[];
-  
-    /** Unresolved questions specifically about this entity. */
-    openQuestions: string[];
-  }
-  
-  /** One hearing from a single chunk. Grouping happens when the session is merged. */
-  export interface MisTranscription {
-    /** What the transcript said. One spelling, not a slash-joined list. */
-    heard: string;
-    /** Best guess for the intended term; empty string if unknown. */
-    likely: string;
-    /** Why / context. Empty string if none. */
-    notes: string;
-  }
-
-  /** Same intended term across chunks, with every distinct hearing collected. */
-  export interface DedupedMisTranscription {
-    /** Best guess for the intended term. Empty string if still unknown. */
-    likely: string;
-    /** Distinct transcript spellings of this one term. */
-    heard: string[];
-    /** Combined context for the term and its hearings. */
-    notes: string;
-  }
-  
-  export interface NewTerm {
-    name: string;
-    /** Short definition / why it matters. */
-    notes: string[];
-  }
-
-
-
-    export type MergedSessionData = Omit<SessionChunkSummary, "misTranscriptions"> & {
-        dedupedEntities: Record<string, EntityUpdate>;
-        misTranscriptions: DedupedMisTranscription[];
-    }
-//#endregion
-
 // Parse all summary-*.json files in summaries/<date> in order.
 function loadAllSummaries(date: string): SessionChunkSummary[] {
     let hasNext = true;
-    let summaries = [];
+    const summaries: SessionChunkSummary[] = [];
     let i = 0;
     while (hasNext) {
         const summaryPath = path.join(__dirname, '..', 'summaries', `${date}`, `summary-${i}.json`);
@@ -132,7 +31,7 @@ function loadAllSummaries(date: string): SessionChunkSummary[] {
                     `${summaryPath} is not a SessionChunkSummary:\n- ${problems.join("\n- ")}\nRegenerate this chunk.`,
                 );
             }
-            summaries.push(data);
+            summaries.push(data as SessionChunkSummary); // shape checked by chunkSummaryProblems above
             i++;
 
         } else {
@@ -226,178 +125,32 @@ export async function mergeSessionData(pool: AiPool, sessionData: { summaries: S
         merged.newTerms = dedupedNewTerms;
     }
 
-    const glossary = buildGlossary(flatMisTranscriptions);
-    const glossaryBlock = glossary
-        ? `Known mishearings in this transcript (heard → intended). Use the intended spelling wherever a misheard one appears:\n${glossary}\n`
-        : "";
+    const glossary = glossaryBlock(buildGlossary(flatMisTranscriptions));
 
-    const plotSectionsP = pool.run((ai) => ai.runJsonPrompt(`
-        ${MERGE_PREAMBLE}
-        The json blob below is every plot section from the chunk summaries, in session order.
-        Merge them into one set of thematic plot sections for the whole session.
+    const plotSectionsP = pool.run((ai) => ai.runJsonPrompt(
+        mergePrompts.plotSections(merged.plotSections, glossary),
+        { timeout: 60_000, effort: "medium" },
+    ));
 
-        Rules:
-        - Combine sections that cover the same scene or thread, even when their titles differ. A scene that spans a chunk boundary appears twice: keep one copy.
-        - Keep every distinct fact, decision, reveal, plan, and plot hook. Do not compress away detail to make the output shorter; only remove repetition.
-        - When one section leaves a detail vague or unknown and another names it (for example "a town in Nyx" versus "Allenbu"), keep the specific version.
-        - When later sections correct or resolve something earlier, keep the resolved version and drop the stale one.
-        - Drop sections that only restate the session, such as an end-of-session DM recap, unless they add a fact found nowhere else.
-        - When a character retells news to someone who missed it, state the facts once, where they were first revealed. At the retelling, only say who learned it and how they reacted.
-        - Combining sections must never lose a detail. Before you drop a bullet as repeated, check that every fact in it, however small (a name mentioned in passing, a plan, a wish to go somewhere or meet someone), is already stated elsewhere. If not, move that fact into the bullet you keep.
-        - Order sections in the order their events happened.
-        ${glossaryBlock}
-        The output should be json and only json following this interface
-        \`\`\`typescript
-        export interface PlotSection {
-            /** Section heading; use "Overview" if the source had no thematic headers. */
-            title: string;
-            /** Flatten nested bullets into one string each (include sub-detail in the same string if needed). */
-            bullets: string[];
-        }
-        export interface Output{
-            plotSections: PlotSection[];
-        }
-        \`\`\`
-        ${JSON.stringify(merged.plotSections, null, 4)}
-    `, { timeout: 60_000, effort: "medium" }));
+    const chronologicalEventsP = pool.run((ai) => ai.runJsonPrompt(
+        mergePrompts.chronologicalEvents(merged.chronologicalEvents, glossary),
+        { timeout: 60_000, effort: "medium" },
+    ));
 
-    const chronologicalEventsP = pool.run((ai) => ai.runJsonPrompt(`
-        ${MERGE_PREAMBLE}
-        The json blob below is the chronological event list from every chunk summary, concatenated in session order.
+    const entitiesP = pool.run((ai) => ai.runJsonPrompt(
+        mergePrompts.entities(merged.entities, glossary),
+        { timeout: 60_000, effort: "medium" },
+    ));
 
-        Rules:
-        - Keep the order. Do not reorder events.
-        - Neighbouring chunks overlap, so the same event can appear at the end of one chunk and the start of the next. Keep one copy.
-        - An event that genuinely happened twice (for example a secret told to one character and later retold to another) stays twice.
-        - Keep each event to one sentence. Drop events that only describe table talk or a DM recap.
-        ${glossaryBlock}
-        The output should be json and only json following this interface
-        \`\`\`typescript
-        export interface Output {
-            events: string[];
-        }
-        \`\`\`
-        ${JSON.stringify(merged.chronologicalEvents, null, 4)}
-    `, { timeout: 60_000, effort: "medium" }));
+    const termsP = pool.run((ai) => ai.runJsonPrompt(
+        mergePrompts.newTerms(merged.newTerms, Object.keys(merged.entities), glossary),
+        { timeout: 60_000, effort: "medium" },
+    ));
 
-    const entitiesP = pool.run((ai) => ai.runJsonPrompt(`
-        ${MERGE_PREAMBLE}
-        The json blob below maps entity names to the updates every chunk summary reported for them.
-        Keys may be different spellings of the same entity; combine those under the best spelling.
-
-        Rules:
-        - Combine entities that are the same person, place, item, or group. Keep the best-known spelling as the key.
-        - Keep every distinct fact. Drop repeated facts, keeping the most specific wording.
-        - Correct misheard names inside notes to their intended spelling. If a note only makes sense because of a mishearing and you cannot tell what was meant, drop it.
-        - Drop an entity's open questions that its own notes, or another entity's notes, already answer.
-        - Drop entities that have no useful information.
-        ${glossaryBlock}
-        The output should be json and only json following this interface
-        \`\`\`typescript
-        export interface EntityUpdate {
-            /**
-             * One-line prior context if the model restates known identity
-             * (e.g. "Half-orc barbarian, party ambassador"). Empty string if none.
-             */
-            existing: string;
-
-            /** Entity type that is being described **/
-            entityType: 'Location' | 'NPC' | 'ITEM' | 'GROUP' | 'PLAYER' | 'CONCEPT' | 'OTHER';
-
-            /** A description of the entity if it does not match an existing entityType option **/
-            otherEntityType?: string;
-
-            /**
-             * Facts established or reinforced in this session.
-             * Covers "New Information", "Updates", and "Confirmed Information".
-             */
-            notes: string[];
-
-            /** Titles, roles, epithets gained or confirmed (e.g. "Child of the Tree"). */
-            titles: string[];
-
-            /** Personality, philosophy, motives stated this session. */
-            personality: string[];
-
-            /** Notable quotes or recurring themes attributed to this entity. */
-            quotesThemes: string[];
-
-            /** Unresolved questions specifically about this entity, still open at the end of the session. */
-            openQuestions: string[];
-        }
-
-        export interface Output{
-            entities: Record<string, EntityUpdate>;
-        }
-        \`\`\`
-
-        ${JSON.stringify(merged.entities, null, 4)}
-    `, { timeout: 60_000, effort: "medium" }));
-
-    const termsP = pool.run((ai) => ai.runJsonPrompt(`
-        ${MERGE_PREAMBLE}
-        The json blob below is every new term reported by the chunk summaries.
-        A new term is a concept, custom, piece of jargon, or setting detail worth adding to campaign notes.
-
-        Rules:
-        - Combine terms that are the same concept, including spelling variants and mishearings of one name (for example "Rita" and "Ritter").
-        - Drop terms that are named people, places, items, or groups. Those are entities and are tracked separately. Entity names this session: ${JSON.stringify(Object.keys(merged.entities))}
-        - Drop repeated notes, keeping the most important information.
-        ${glossaryBlock}
-        The output should be json and only json following this interface
-        \`\`\`typescript
-        export interface Term {
-            /** The name of the term or concept, normalized if possible **/
-            name: string;
-            /** Short definition / why it matters. */
-            notes: string[];
-        }
-
-        export interface Output{
-            terms: Term[];
-        }
-        \`\`\`
-
-        ${JSON.stringify(merged.newTerms, null, 4)}
-    `, { timeout: 60_000, effort: "medium" }));
-
-    const misTranscriptionsP = pool.run((ai) => ai.runJsonPrompt(`
-        ${MERGE_PREAMBLE}
-        This json blob is every mis-transcription reported from the chunk summaries of one session.
-        Each row is one hearing: what the transcript said (heard), the best guess (likely, or "" if unknown), and why (notes).
-        The same term was often reported more than once, with a different heard spelling and a repeated or conflicting note.
-
-        Group rows that are the same intended term. Return one object per term, not one object per hearing.
-
-        Rules:
-        - Group by the intended term, not by the heard string. "Carlton", "Carl can", and "Carla Kid" with likely "Carlkin" are one group.
-        - Treat likely values as the same term when they differ only by case, spacing, or punctuation.
-        - If one row stuffed several terms into heard and likely with slashes (heard "horde room / Haven Horde", likely "hoard room / Haven Hold"), split them into separate groups. Pair each heard fragment with the likely fragment in the same position.
-        - Move an unknown row into another group only when its heard string sounds like that group's likely term ("Karoka" sounds like "Kuroka"). A guess in a row's notes is not enough: "beastline" with notes "possibly beaverine" does not sound like "beaverine", so it stays unknown.
-        - heard is the list of distinct transcript strings for that one term. Drop exact duplicates and drop the correct spelling itself. Keep meaningfully different spellings.
-        - likely is the best spelling already present in the inputs. Use "" when the inputs never named one. Do not invent a correction.
-        - notes is a single short string about the term (who or what it is). Drop repeated sentences. When guesses disagree, state the alternatives ("possibly X or Y").
-        - Only keep names, places, game terms, and campaign jargon. Leave out misheard ordinary words and phrases, and rows that are not transcription issues.
-        - likely must be the whole intended term, not a fragment or a plain English word. Heard "Holmaster" with likely "Master" is not useful: drop it unless the full term ("spymaster") is known.
-
-        The output should be json and only json following this interface
-        \`\`\`typescript
-        export interface DedupedMisTranscription {
-            /** Best guess for the intended term. Empty string if still unknown. */
-            likely: string;
-            /** Distinct transcript spellings of this one term. */
-            heard: string[];
-            /** Combined context for the term and its hearings. */
-            notes: string;
-        }
-
-        export interface Output {
-            misTranscriptions: DedupedMisTranscription[];
-        }
-        \`\`\`
-
-        ${JSON.stringify(flatMisTranscriptions, null, 4)}
-    `, { timeout: 90_000, effort: "medium" }));
+    const misTranscriptionsP = pool.run((ai) => ai.runJsonPrompt(
+        mergePrompts.misTranscriptions(flatMisTranscriptions),
+        { timeout: 90_000, effort: "medium" },
+    ));
 
     // Runs after the entity merge so it can also prune each entity's open
     // questions against the whole-session plot (the entity prompt never sees it).
@@ -406,36 +159,10 @@ export async function mergeSessionData(pool: AiPool, sessionData: { summaries: S
         for (const [name, entity] of Object.entries(parseEntities(entitiesRaw))) {
             if (entity.openQuestions?.length) entityQuestions[name] = entity.openQuestions;
         }
-        return pool.run((ai) => ai.runJsonPrompt(`
-        ${MERGE_PREAMBLE}
-        Below are the session-level open questions every chunk summary reported, then each entity's open questions, then the plot of the whole session.
-        Each chunk only saw part of the session, so many questions were answered later in the session.
-
-        Rules (apply to both lists):
-        - Drop questions the session plot answers, even partly. For example, "What is Moxie?" is answered if the plot says what Moxie is, and "Did Moxie come from the tomato field?" is answered if the plot says the timing rules it out.
-        - Combine questions that ask the same thing in different words into one question.
-        - Drop questions about table talk, rules, or the transcript itself (for example "How is this name spelled?").
-        - Drop vague questions that would be true of any character, such as "What other secrets does Mikkel have?"
-        - Keep the questions that still matter for the story going forward, phrased as one clear sentence each.
-        - In entityOpenQuestions, return every entity name given below, exactly as given, with [] when none of its questions survive.
-        ${glossaryBlock}
-        The output should be json and only json following this interface
-        \`\`\`typescript
-        export interface Output {
-            openQuestions: string[];
-            entityOpenQuestions: Record<string, string[]>;
-        }
-        \`\`\`
-
-        Session open questions:
-        ${JSON.stringify(merged.openQuestions, null, 4)}
-
-        Entity open questions:
-        ${JSON.stringify(entityQuestions, null, 4)}
-
-        Session plot:
-        ${JSON.stringify(merged.plotSections, null, 4)}
-    `, { timeout: 60_000, effort: "medium" }));
+        return pool.run((ai) => ai.runJsonPrompt(
+            mergePrompts.openQuestions(merged.openQuestions, entityQuestions, merged.plotSections, glossary),
+            { timeout: 60_000, effort: "medium" },
+        ));
     });
 
     const [plotSections, chronologicalEvents, entities, terms, misTranscriptions, openQuestions] = await pool.settle([
@@ -477,12 +204,45 @@ export function applyEntityQuestions(
     return out;
 }
 
-/** Shared opening for every merge prompt. */
-const MERGE_PREAMBLE = `
-        You are merging the output of a D&D session summarizer. The session transcript was split into chunks and each chunk was summarized separately.
-        Write the result as campaign notes about the session. Never mention chunks, rows, inputs, batches, summaries, or the merge itself.
-        Keep only what happens in the game world. Drop out-of-character details: which players were absent, real-world dates, the DM's notes or prep, rules talk, and fourth-wall jokes.
-`;
+const json4 = (value: unknown) => JSON.stringify(value, null, 4);
+
+/** The glossaryBlock input of the merge prompts: prompts/merge/glossary, or "" with no glossary. */
+export function glossaryBlock(glossary: string): string {
+    return glossary ? renderPrompt("merge/glossary", { glossary }) : "";
+}
+
+/**
+ * Merge prompts. Text: prompts/merge/*.prompt.toml, each opening with the
+ * imported merge/preamble. `glossary` is the output of glossaryBlock.
+ */
+export const mergePrompts = {
+    plotSections: (plotSections: PlotSection[], glossary: string) =>
+        renderPrompt("merge/plot-sections", { glossaryBlock: glossary, plotSections: json4(plotSections) }),
+    chronologicalEvents: (events: string[], glossary: string) =>
+        renderPrompt("merge/chronological-events", { glossaryBlock: glossary, events: json4(events) }),
+    entities: (entities: Record<string, EntityUpdate>, glossary: string) =>
+        renderPrompt("merge/entities", { glossaryBlock: glossary, entities: json4(entities) }),
+    newTerms: (newTerms: NewTerm[], entityNames: string[], glossary: string) =>
+        renderPrompt("merge/new-terms", {
+            entityNames: JSON.stringify(entityNames),
+            glossaryBlock: glossary,
+            newTerms: json4(newTerms),
+        }),
+    misTranscriptions: (rows: MisTranscription[]) =>
+        renderPrompt("merge/mis-transcriptions", { misTranscriptions: json4(rows) }),
+    openQuestions: (
+        sessionQuestions: string[],
+        entityQuestions: Record<string, string[]>,
+        plotSections: PlotSection[],
+        glossary: string,
+    ) =>
+        renderPrompt("merge/open-questions", {
+            glossaryBlock: glossary,
+            sessionQuestions: json4(sessionQuestions),
+            entityQuestions: json4(entityQuestions),
+            plotSections: json4(plotSections),
+        }),
+};
 
 /**
  * "heard → likely" lines the merge prompts use to rewrite misheard names.

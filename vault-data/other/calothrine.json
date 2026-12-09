@@ -1,0 +1,25 @@
+{
+  "name": "Calothrine",
+  "tags": [],
+  "slug": "A giant elemental the party brought to life, which carved an underground path.",
+  "aliases": [],
+  "normalizedAliases": [
+    "calothrine"
+  ],
+  "filename": "other/calothrine.md",
+  "description": "Calothrine is a giant elemental that the party brought to life. The name is tentative.",
+  "type": "OTHER",
+  "log": [
+    {
+      "date": "2026-11-30",
+      "summary": "The party gave life to Calothrine, a giant elemental, which then carved an underground path. The name Calothrine is still tentative.",
+      "notes": [
+        "Giant elemental the party gave life to, which carved an underground path. Name tentative."
+      ]
+    }
+  ],
+  "openQuestions": [],
+  "linkTargets": [],
+  "createdAt": "2026-12-09T14:54:17.676Z",
+  "updatedAt": "2026-12-09T14:54:17.676Z"
+}

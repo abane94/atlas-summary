@@ -1,0 +1,29 @@
+{
+  "name": "Mandrel",
+  "tags": [
+    "title"
+  ],
+  "slug": "She-orc lieutenant who became chieftain of the Shadow Fist and Gerk's stand-in leading the orcs at the conclave.",
+  "aliases": [],
+  "normalizedAliases": [
+    "mandrel"
+  ],
+  "filename": "npcs/mandrel.md",
+  "description": "Mandrel is a she-orc who served as one of the party's lieutenants. She is chieftain of the Shadow Fist (also called the Shadow Tribe) and holds political control of the orcs on Gerk's behalf, running the orc side of the conclave as his stand-in with advice from two other tribes.",
+  "type": "NPC",
+  "log": [
+    {
+      "date": "2026-11-30",
+      "summary": "Mandrel became chieftain of the Shadow Fist (Shadow Tribe) after its previous chieftain, Korgrak, died in the attack on the palace. Gerk granted her political control of the orcs, and she now runs the orc side of the conclave as his stand-in, advised by two other tribes. Before this she served as one of the party's lieutenants.",
+      "notes": [
+        "She-orc who served as one of the party's lieutenants.",
+        "Became chieftain of the Shadow Fist (Shadow Tribe) after Korgrak died in the attack on the palace.",
+        "Gerk gave her political control of the orcs; she runs the orc side of the conclave as his stand-in, advised by two other tribes."
+      ]
+    }
+  ],
+  "openQuestions": [],
+  "linkTargets": [],
+  "createdAt": "2026-12-09T14:54:15.052Z",
+  "updatedAt": "2026-12-09T14:54:15.052Z"
+}

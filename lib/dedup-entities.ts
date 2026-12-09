@@ -6,6 +6,7 @@ import type { AiClient, AiPool } from "./ai.js";
 import { withAiPool } from "./ai.js";
 import { stripProcessPreamble } from "./ai/response-text.js";
 import { isDirectRun } from "./is-main.ts";
+import { renderPrompt } from "./prompts.ts";
 import { unionTags, validateEntityTags } from "./entity-tags.ts";
 import {
     entityJsonFilename,
@@ -155,44 +156,9 @@ export function parseDedupResult(raw: string, knownPaths: Set<string>): DedupRes
     return { duplicates };
 }
 
-function buildDedupPrompt(table: string, entityCount: number): string {
-    return `
-The markdown table below lists ${entityCount} campaign vault entities.
-Each row is one entity JSON file. Columns are Path (the file to keep or merge), Name, Aliases, Type, and a short Description.
-
-These records were extracted from session transcripts, so the same person/place/item/concept often appears more than once under a shorter name, a longer name, a nickname, or a slight spelling variant.
-
-Please find groups of rows that are likely the SAME entity. Typical cases:
-- a short name vs a longer name ("Training Grounds" vs "Dragon Rider Training Grounds")
-- a generic name vs a more specific one ("Gate" vs "Gate spell")
-- spelling or spacing variants
-- an alias on one row matching the name of another
-
-Do NOT group entities that merely share a word or theme if they are distinct (e.g. "Gate" vs "Gatehouse", or two NPCs who happen to have similar first names). Prefer same type, but different types can still be duplicates if the descriptions clearly match.
-
-Return JSON only, matching this interface:
-\`\`\`typescript
-export interface DuplicateEntityRef {
-    path: string;   // must be copied exactly from the Path column
-    name: string;
-    type: string;
-}
-export interface DuplicateGroup {
-    entities: DuplicateEntityRef[]; // at least 2
-    confidence: number;             // 0-100, how sure you are they are the same entity
-    reason: string;                 // brief explanation
-    suggestedCanonicalName?: string;
-    suggestedCanonicalPath?: string;
-}
-export interface Output {
-    duplicates: DuplicateGroup[];
-}
-\`\`\`
-If nothing looks like a duplicate, return {"duplicates":[]}.
-Do not invent paths. Copy Path values exactly from the table.
-
-${table}
-`.trim();
+/** Text: prompts/dedup/find-duplicates.prompt.toml. */
+export function buildDedupPrompt(table: string, entityCount: number): string {
+    return renderPrompt("dedup/find-duplicates", { entityCount: String(entityCount), entityTable: table });
 }
 
 export function formatDuplicateGroup(group: DuplicateGroup, index: number): string {
@@ -390,46 +356,18 @@ function earliestIso(...values: string[]): string {
     return valid[0] ?? new Date().toISOString();
 }
 
-function buildMergePrompt(
+/** Text: prompts/dedup/merge-entities.prompt.toml. */
+export function buildMergePrompt(
     members: EntityData[],
     merge: ApprovedMerge,
     aliases: string[],
 ): string {
-    return `
-You are merging duplicate campaign vault entity JSON records into one.
-
-Canonical name: ${JSON.stringify(merge.canonicalName)}
-Canonical type: ${JSON.stringify(merge.canonicalType)}
-Aliases to keep (unused names + existing aliases; do not invent new ones): ${JSON.stringify(aliases)}
-
-Merge rules:
-- Combine description into one accurate paragraph. Do not invent facts. Start with the facts.
-- Combine slug into one short plain-text phrase. Start with the phrase itself.
-- Merge log entries by date: one entry per date with a single summary and deduplicated notes.
-- Union openQuestions (unique strings). Union tags (0–3 preferred).
-- Preserve original spellings in aliases.
-
-Return JSON only matching EntityData (fields below). name/type/aliases/filename/createdAt/updatedAt will be overwritten by code — still fill them reasonably.
-\`\`\`typescript
-export interface EntityData {
-    slug: string;
-    name: string;
-    tags: string[];
-    aliases: string[];
-    filename: string;
-    description: string;
-    type: string;
-    log: { date: string; summary: string; notes: string[] }[];
-    openQuestions: string[];
-    linkTargets: string[];
-    createdAt: string;
-    updatedAt: string;
-}
-\`\`\`
-
-Source entities:
-${JSON.stringify(members, null, 2)}
-`.trim();
+    return renderPrompt("dedup/merge-entities", {
+        canonicalName: JSON.stringify(merge.canonicalName),
+        canonicalType: JSON.stringify(merge.canonicalType),
+        aliases: JSON.stringify(aliases),
+        sourceEntities: JSON.stringify(members, null, 2),
+    });
 }
 
 function parseMergedEntity(raw: string): Partial<EntityData> {
