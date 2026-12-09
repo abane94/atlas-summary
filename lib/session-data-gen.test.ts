@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
-import { applyEntityQuestions, buildGlossary, cleanMergedSessionData } from "./session-data-gen.ts";
-import type { EntityUpdate, MergedSessionData } from "./types/session.ts";
+import { applyEntityQuestions, buildGlossary, cleanMergedSessionData, collectEntityReports, mergePrompts } from "./session-data-gen.ts";
+import type { EntityUpdate, MergedSessionData, SessionChunkSummary } from "./types/session.ts";
 
 function entity(notes: string[] = []): EntityUpdate {
   return { existing: "", entityType: "NPC", notes, titles: [], personality: [], quotesThemes: [], openQuestions: [] };
@@ -128,5 +128,35 @@ describe("buildGlossary", () => {
 
   it("treats guesses differing only by case as agreement and skips correct spellings", () => {
     assert.equal(buildGlossary([row("Ritter", "Rita"), row("Ritter", "rita"), row("Vemir", "Vemir")]), "- Ritter → Rita");
+  });
+});
+
+describe("collectEntityReports", () => {
+  const chunk = (entities: Record<string, EntityUpdate>): SessionChunkSummary => ({
+    plotSections: [], chronologicalEvents: [], entities, misTranscriptions: [], openQuestions: [], newTerms: [],
+  });
+
+  it("keeps each chunk's report apart, numbered in session order, without empty fields", () => {
+    const summaries = [
+      chunk({ Kendall: { ...entity(["Female; acting head of House Dorkin."]), existing: "Acting head" } }),
+      chunk({ Moxie: entity(["Stays behind."]) }),
+      chunk({ Kendall: entity(["Elkar's son, not his mother."]) }),
+    ];
+    assert.deepEqual(collectEntityReports(summaries), {
+      Kendall: [
+        { chunk: 1, entityType: "NPC", existing: "Acting head", notes: ["Female; acting head of House Dorkin."] },
+        { chunk: 3, entityType: "NPC", notes: ["Elkar's son, not his mother."] },
+      ],
+      Moxie: [{ chunk: 2, entityType: "NPC", notes: ["Stays behind."] }],
+    });
+    // The reports copy the lists, so later edits can't reach the chunk summaries.
+    assert.equal(summaries[0].entities.Kendall.notes.length, 1);
+  });
+
+  it("is what the entity merge prompt receives", () => {
+    const prompt = mergePrompts.entities(collectEntityReports([chunk({ Kendall: entity(["x"]) })]), "");
+    assert.match(prompt, /"chunk": 1/);
+    assert.match(prompt, /the higher `chunk` number wins/);
+    assert.match(prompt, /the later one is the correction/);
   });
 });

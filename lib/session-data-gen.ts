@@ -1,27 +1,23 @@
 import fs from 'fs';
 import path from 'path';
-import { fileURLToPath } from 'url';
 import type { DedupedMisTranscription, EntityUpdate, MergedSessionData, MisTranscription, NewTerm, PlotSection, SessionChunkSummary } from './types/session.ts';
 import type { AiPool } from './ai.js';
 import { chunkSummaryProblems } from './chunk-summary.ts';
 import { renderPrompt } from './prompts.ts';
 
-const __dirname = path.dirname(fileURLToPath(import.meta.url));
-
-
-// Parse all summary-*.json files in summaries/<date> in order.
-function loadAllSummaries(date: string): SessionChunkSummary[] {
+// Parse all summary-*.json files in `dir` (summaries/<date>, or a run subdir) in order.
+function loadAllSummaries(dir: string): SessionChunkSummary[] {
     let hasNext = true;
     const summaries: SessionChunkSummary[] = [];
     let i = 0;
     while (hasNext) {
-        const summaryPath = path.join(__dirname, '..', 'summaries', `${date}`, `summary-${i}.json`);
+        const summaryPath = path.join(dir, `summary-${i}.json`);
         if (fs.existsSync(summaryPath)) {
             let data: unknown;
             try {
                 data = JSON.parse(fs.readFileSync(summaryPath, 'utf8'));
             } catch (error) {
-                console.error(`Error parsing summary-${i}.json: ${error}`);
+                console.error(`Error parsing ${summaryPath}: ${error}`);
                 hasNext = false;
                 process.exit(1);
             }
@@ -36,19 +32,20 @@ function loadAllSummaries(date: string): SessionChunkSummary[] {
 
         } else {
             let next = i + 1;
-            if (fs.existsSync(path.join(__dirname, '..', 'summaries', `${date}`, `summary-${next}.json`))) {
+            if (fs.existsSync(path.join(dir, `summary-${next}.json`))) {
                 i = next;
             } else {
                 hasNext = false;
             }
         }
     }
-    console.log(`Loaded ${summaries.length} summaries for ${date}`);
+    console.log(`Loaded ${summaries.length} summaries from ${dir}`);
     return summaries;
 }
 
-export function generateSessionData(date: string): { summaries: SessionChunkSummary[] } {
-    const summaries = loadAllSummaries(date);
+/** Chunk summaries in `dir` (summaries/<date>, or a `--subdir` run folder inside it). */
+export function generateSessionData(dir: string): { summaries: SessionChunkSummary[] } {
+    const summaries = loadAllSummaries(dir);
     return { summaries };
 }
 
@@ -110,7 +107,14 @@ export async function mergeSessionData(pool: AiPool, sessionData: { summaries: S
                 merged.entities[key].quotesThemes.push(...value.quotesThemes);
                 merged.entities[key].openQuestions.push(...value.openQuestions);
             } else {
-                merged.entities[key] = value;
+                merged.entities[key] = {
+                    ...value,
+                    notes: [...value.notes],
+                    titles: [...value.titles],
+                    personality: [...value.personality],
+                    quotesThemes: [...value.quotesThemes],
+                    openQuestions: [...value.openQuestions],
+                };
             }
         }
         const dedupedNewTerms: NewTerm[] = [];
@@ -138,7 +142,7 @@ export async function mergeSessionData(pool: AiPool, sessionData: { summaries: S
     ));
 
     const entitiesP = pool.run((ai) => ai.runJsonPrompt(
-        mergePrompts.entities(merged.entities, glossary),
+        mergePrompts.entities(collectEntityReports(sessionData.summaries), glossary),
         { timeout: 60_000, effort: "medium" },
     ));
 
@@ -183,6 +187,44 @@ export async function mergeSessionData(pool: AiPool, sessionData: { summaries: S
     return cleanMergedSessionData(merged);
 }
 
+/** One chunk's report on an entity, as the entity merge sees it. Empty fields are left out. */
+export interface EntityReport {
+    /** 1-based position of the chunk in the session: a higher number is later. */
+    chunk: number;
+    entityType: EntityUpdate["entityType"];
+    otherEntityType?: string;
+    existing?: string;
+    notes?: string[];
+    titles?: string[];
+    personality?: string[];
+    quotesThemes?: string[];
+    openQuestions?: string[];
+}
+
+const REPORT_LISTS = ["notes", "titles", "personality", "quotesThemes", "openQuestions"] as const;
+
+/**
+ * Entity name → each chunk's report on it, in session order. Keeping the
+ * reports apart (instead of one concatenated list per entity) lets the merge
+ * see which claim came later, so a correction made at the table ("Kendall is
+ * Elkar's son, not his mother") can replace the earlier claim.
+ */
+export function collectEntityReports(summaries: SessionChunkSummary[]): Record<string, EntityReport[]> {
+    const out: Record<string, EntityReport[]> = {};
+    summaries.forEach((summary, i) => {
+        for (const [name, entity] of Object.entries(summary.entities)) {
+            const report: EntityReport = { chunk: i + 1, entityType: entity.entityType };
+            if (entity.otherEntityType) report.otherEntityType = entity.otherEntityType;
+            if (entity.existing?.trim()) report.existing = entity.existing;
+            for (const field of REPORT_LISTS) {
+                if (entity[field]?.length) report[field] = [...entity[field]];
+            }
+            (out[name] ??= []).push(report);
+        }
+    });
+    return out;
+}
+
 function parseEntities(raw: string): Record<string, EntityUpdate> {
     return JSON.parse(raw).entities ?? {};
 }
@@ -220,8 +262,8 @@ export const mergePrompts = {
         renderPrompt("merge/plot-sections", { glossaryBlock: glossary, plotSections: json4(plotSections) }),
     chronologicalEvents: (events: string[], glossary: string) =>
         renderPrompt("merge/chronological-events", { glossaryBlock: glossary, events: json4(events) }),
-    entities: (entities: Record<string, EntityUpdate>, glossary: string) =>
-        renderPrompt("merge/entities", { glossaryBlock: glossary, entities: json4(entities) }),
+    entities: (reports: Record<string, EntityReport[]>, glossary: string) =>
+        renderPrompt("merge/entities", { glossaryBlock: glossary, entities: json4(reports) }),
     newTerms: (newTerms: NewTerm[], entityNames: string[], glossary: string) =>
         renderPrompt("merge/new-terms", {
             entityNames: JSON.stringify(entityNames),

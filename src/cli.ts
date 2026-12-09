@@ -1,4 +1,5 @@
 import fs from "node:fs";
+import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { withAiPool as withAiPoolUnlogged, type AiPool } from "../lib/ai.js";
 import { startPromptLog } from "../lib/ai/prompt-log.js";
@@ -8,10 +9,13 @@ import { applySettingOverride, formatSettings, settingsSummaryLine } from "../li
 
 /**
  * Every command that runs AI goes through here: the first call empties the
- * prompt log (.ai-log/) so it holds only this run's calls.
+ * prompt log (.ai-log/) so it holds only this run's calls. With --subdir the
+ * log goes to the run folder's ai-log/ instead (unless AI_LOG_DIR is set), so
+ * `bench score` finds the run's pipeline cost next to its merged.json.
  */
+let promptLogDirOverride: string | undefined;
 function withAiPool<T>(fn: (pool: AiPool) => Promise<T>): Promise<T> {
-  startPromptLog();
+  startPromptLog(process.env.AI_LOG_DIR || promptLogDirOverride);
   return withAiPoolUnlogged(fn);
 }
 import {
@@ -29,6 +33,8 @@ import {
   listDatedFolders,
   mergeNeedsWork,
   readChunkMeta,
+  setSummariesSubdir,
+  summariesDir,
   type PipelineStep,
 } from "../lib/summarize.ts";
 import { findDuplicateEntities, formatDedupReport, previewEntityTable, runInteractiveDedup } from "../lib/dedup-entities.ts";
@@ -77,6 +83,9 @@ Options:
   --with-vault       Include vault after merge (off by default)
   --dry-run          Print what would run, without calling the AI
   --interactive      For dedup: review each group and merge approved ones
+  --subdir <name>    Write chunks + merge to summaries/<date>/<name>/ instead of
+                     summaries/<date>/ (benchmark runs; logs to <name>/ai-log/).
+                     Not allowed with vault.
   --set NAME=value   Override a setting for this run (repeatable), e.g. --set CHUNK_SIZE=300.
                      Settings also come from env vars / .env; see "npm start -- config"
   --usage            Print per-phase token usage at the end (same as AI_USAGE=1).
@@ -86,6 +95,7 @@ Options:
 Examples:
   npm start -- 2026-08-17 --dry-run
   npm start -- 2026-11-23 --force --set CHUNK_SIZE=2000 --usage
+  npm start -- 2026-11-23 --subdir c200-r1 --set CHUNK_SIZE=200
   npm start -- 2026-08-17 --only merge
   npm start -- 2026-08-17 --with-vault
   npm start -- vault 2026-08-17
@@ -106,6 +116,7 @@ interface ParsedArgs {
   withVault: boolean;
   interactive: boolean;
   usage: boolean;
+  subdir?: string;
   command: string;
   date?: string;
   from?: PipelineStep;
@@ -153,6 +164,14 @@ function parseArgs(argv: string[]): ParsedArgs {
       applySettingOverride(value);
     } else if (arg.startsWith("--set=")) {
       applySettingOverride(arg.slice("--set=".length));
+    } else if (arg === "--subdir") {
+      const value = argv[++i];
+      if (!value || value.startsWith("-")) {
+        throw new Error("--subdir requires a folder name");
+      }
+      options.subdir = value;
+    } else if (arg.startsWith("--subdir=")) {
+      options.subdir = arg.slice("--subdir=".length);
     } else if (arg === "--from" || arg === "--only") {
       const value = argv[++i];
       if (!value || value.startsWith("-")) {
@@ -206,6 +225,18 @@ function parseArgs(argv: string[]): ParsedArgs {
   if ((from || only) && command !== "process" && command !== "help") {
     throw new Error("--from / --only only apply to process");
   }
+  const subdir = options.subdir;
+  if (subdir !== undefined) {
+    const usesVault =
+      command === "vault" || flags.has("with-vault") || from === "vault" || (only?.includes("vault") ?? false);
+    if (usesVault) {
+      throw new Error("--subdir runs are for benchmarking and cannot feed the vault (drop vault / --with-vault)");
+    }
+    if (!["process", "chunks", "merge", "status"].includes(command)) {
+      throw new Error(`--subdir does not apply to ${command}`);
+    }
+    setSummariesSubdir(subdir);
+  }
 
   return {
     help: flags.has("help") || command === "help",
@@ -214,6 +245,7 @@ function parseArgs(argv: string[]): ParsedArgs {
     withVault: flags.has("with-vault"),
     interactive: flags.has("interactive"),
     usage: flags.has("usage"),
+    subdir,
     command,
     date,
     from,
@@ -474,6 +506,10 @@ async function main(): Promise<void> {
 
   if (args.date !== date) {
     console.log(`Using session ${date}`);
+  }
+  if (args.subdir) {
+    promptLogDirOverride = path.join(summariesDir(date), "ai-log");
+    console.log(`Writing to ${summariesDir(date)}/`);
   }
 
   const steps: PipelineStep[] =

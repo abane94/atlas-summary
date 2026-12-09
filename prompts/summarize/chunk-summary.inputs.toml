@@ -22,9 +22,9 @@ description = """
 Markdown table of every entity already in vault-data, one row each, built by \
 buildExistingEntitiesTable in lib/summarize.ts:
 
-| Name | Type | Slug |
-|------|------|------|
-| Gerk | PLAYER | gerk |\
+| Name | Aliases | Type | Slug |
+|------|---------|------|------|
+| Gerk | | PLAYER | gerk |\
 """
 
 [[input]]

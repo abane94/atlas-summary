@@ -5,13 +5,16 @@
     "title",
     "dragon-rider"
   ],
-  "slug": "Grixto is a mobile antagonist proxy seeking Al Kurin and hiding his phylactery among mundane possessions.",
-  "aliases": [],
+  "slug": "Grixto, the Emperor: hobgoblin lich and fallen Emperor of Nyx, killed twice and still reaching into the party's minds.",
+  "aliases": [
+    "The Emperor"
+  ],
   "normalizedAliases": [
-    "grixto"
+    "grixto",
+    "emperor"
   ],
   "filename": "npcs/grixto.md",
-  "description": "Grixto is a proxy associated with the campaign's main antagonist. He may use caves near the dragon training grounds as a hideout and can apparently move between arches, making his location uncertain. He is associated with Galixtar and has been seen near the Dragon Rider training grounds in The Reach.",
+  "description": "Grixto, known as the Emperor, is a hobgoblin lich: the fallen Emperor of Nyx and former Emperor of the Hobgoblins, who took Sylan's homeland and Nyx by underhanded means. Originally Garixto the Betrayer, a dragon rider of The Reach paired with Galixtar as the Twin Bloody Comet, he killed fellow riders at the training grounds for their Al Kurin and became a lich with the Book of Vecna. A military planner who wrote his war plans as if-then contingencies, he sought the keystones, a ley-line convergence and the Raskina. The party has killed him twice: once before they knew he was a lich, and again in his throne room in Allenbu. A soul fragment of his lingered in the helm Walker carried until Sylan removed it; his current phylactery is unknown. He still reaches into the party's minds, most recently Dana's alone, offering power and a better path, and seems most interested in Walker, a fellow dragon rider.",
   "type": "NPC",
   "log": [
     {
@@ -102,6 +105,18 @@
         "Taps into the Weave the way Walker does, and more so with the Raskina.",
         "No rumors of the Emperor's return have surfaced in Nyx."
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "summary": "During the Great Hall meeting, the Emperor contacted Dana mentally and alone for the first time. He offered her the chance to give up herself in exchange for power to 'save everyone or everything' and find her purpose, without explaining what the threat was. He claimed it is essentially impossible to discover how he watches the party. Dana believes he holds the Raskina and that he saw the party in Nyx through Vemir. It was also noted that a fragment of his essence had been in Walker's helm and was removed by Sylan.",
+      "notes": [
+        "Contacted Dana mentally and alone for the first time, during the Great Hall meeting; he previously spoke to the whole party at once and was once inside Ciri's mind.",
+        "Offered Dana the chance to give up herself and gain power to 'save everyone or everything' and find her purpose, without explaining the threat.",
+        "Claims it is essentially impossible to discover how he watches the party.",
+        "Dana believes he has the Raskina.",
+        "A fragment of his essence was in Walker's helm and was removed by Sylan.",
+        "Dana believes he saw the party in Nyx through Vemir."
+      ]
     }
   ],
   "openQuestions": [
@@ -111,9 +126,11 @@
     "Why was Grixto collecting Al Kurin from the trainees?",
     "What clues about Grixto's whereabouts will be found at the Dragon Rider training grounds?",
     "Did Grixto actually learn how to use the keystones from the archives at this site?",
-    "Did Grixto actually learn how to use the keystones from the archives?"
+    "Did Grixto actually learn how to use the keystones from the archives?",
+    "What does the Emperor claim he would save everyone from?",
+    "How does the Emperor reach into the party's minds?"
   ],
   "linkTargets": [],
   "createdAt": "2026-08-21T18:10:14.833Z",
-  "updatedAt": "2026-11-28T18:09:28.320Z"
+  "updatedAt": "2026-12-09T20:43:56.804Z"
 }

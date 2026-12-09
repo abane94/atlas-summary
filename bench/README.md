@@ -42,7 +42,14 @@ npm run bench -- score summaries/2026-11-23 --label v4 --no-ai   # code checks o
 
 The date comes from the path, or pass `--date` / `--key`. The result goes to `bench/results/<date>/<label>.json`. Use labels that sort in order (`v1-…`, `v2-…`); `compare` orders by label.
 
-Each run overwrites `summaries/<date>`, so score a version before re-running the pipeline, or copy the folder aside first. To record pipeline cost too, run the pipeline with `--usage` and copy `.ai-log/` into the version's folder as `ai-log/` before scoring; it shows up as "Pipeline cost".
+A normal run overwrites `summaries/<date>`. To keep a version, run the pipeline into its own folder with `--subdir`:
+
+```bash
+npm start -- 2026-11-23 --subdir v4 --set CHUNK_SIZE=200   # → summaries/2026-11-23/v4/ (gitignored)
+npm run bench -- score summaries/2026-11-23/v4 --label v4
+```
+
+A `--subdir` run also writes its prompt log to `<subdir>/ai-log/`, which `score` reads as "Pipeline cost". It can't be used with `vault`. Without `--subdir`, copy `.ai-log/` into the version's folder as `ai-log/` before scoring to record cost.
 
 ### 3. Compare
 
@@ -52,6 +59,41 @@ npm run bench -- compare bench/results/2026-11-23 --all-facts
 ```
 
 This prints the score table, counts, costs, the facts whose grade differs between versions, and each version's problems.
+
+### Suites: several variants, several runs each
+
+One run is one noisy sample. A suite runs each variant several times and averages them. Describe it in `bench/suites/<name>.json`:
+
+```json
+{
+  "dates": ["2026-11-30"],
+  "repeat": 2,
+  "runs": [
+    { "name": "c100", "set": { "CHUNK_SIZE": 100 } },
+    { "name": "c200", "set": { "CHUNK_SIZE": 200 } }
+  ]
+}
+```
+
+`set` takes the same settings as `--set` (see `npm start -- config`); a run can override `repeat`, and `judgeModel` picks the judge's model. Then:
+
+```bash
+npm run bench -- suite bench/suites/chunk-size.json --dry-run   # what would run, chunk counts; free
+npm run bench -- suite bench/suites/chunk-size.json
+```
+
+It goes through four phases and can be re-run to resume:
+
+1. **Key.** If `keys/<date>.json` is missing, it drafts `keys/<date>.draft.json` and stops so you can review it (step 1 above). `--use-draft` scores against the unreviewed draft instead.
+2. **Pipeline runs**, one at a time, into `summaries/<date>/<run>-r<i>/`. Finished runs (with a `merged.json`) are skipped, and a crashed run resumes its finished chunks. Each folder records its settings in `suite-run.json`. If you change a variant's `set`, the suite refuses to reuse the folder until you pass `--force`.
+3. **Scoring.** Each run is scored to `results/<date>/<suite>/<run>-r<i>.json`, with one judge call per run. Runs already scored are skipped. `--rescore` redoes them; `--no-ai` gives metrics only.
+4. **Report.** Writes `results/<date>/<suite>/summary.md` and prints it. The file is gitignored; `--report-only` rebuilds it from the saved result files alone, with no runs and no AI. It has two parts:
+   - per-variant mean (min–max) of every score part, plus cost;
+   - per-fact credit per variant (e.g. `1/2` vs `2/2`), followed by the usual every-run comparison.
+
+`--force` deletes and redoes every run folder and re-scores it.
+
+**Cost.** For a session of about 1,900 messages, a pipeline run costs about $3 and a judge call about $0.35. So 2 variants × 2 repeats costs about $14.
 
 ### 4. Change the rubric without re-judging
 
@@ -65,7 +107,9 @@ This recomputes the code checks and points with the current code and key, keepin
 
 | Path | What |
 |---|---|
-| `bench.ts` | CLI: `key`, `score`, `rescore`, `compare` |
+| `bench.ts` | CLI: `key`, `score`, `rescore`, `compare`, `suite` |
+| `lib/suite.ts` | Suite config, run planning, per-variant report |
+| `suites/<name>.json` | Suite configs |
 | `rubric.md` | What each point means |
 | `../prompts/bench/judge.prompt.toml` | Judge prompt. Edit freely; re-score to see the effect. |
 | `../prompts/bench/key.prompt.toml` | Prompt that drafts an answer key from a transcript (imports `shared/player-characters`) |
@@ -74,6 +118,6 @@ This recomputes the code checks and points with the current code and key, keepin
 | `lib/score.ts` | Points (`RUBRIC`) |
 | `lib/compare.ts` | Comparison report |
 | `keys/<date>.json` | Answer keys (reviewed) |
-| `results/<date>/<label>.json` | Saved results |
+| `results/<date>/<label>.json` | Saved results (`results/<date>/<suite>/` for suites) |
 
 The judge's calls are logged to `.ai-log-bench/` (gitignored), separate from the pipeline's `.ai-log/`.

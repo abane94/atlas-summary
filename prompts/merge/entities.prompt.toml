@@ -13,12 +13,13 @@ type = "text"
 text = '''
 
 
-The json blob below maps entity names to the updates every chunk summary reported for them.
-Keys may be different spellings of the same entity; combine those under the best spelling.
+The json blob below maps entity names to the reports each chunk summary made about them. Each report carries its `chunk` number: a higher number is later in the session. Empty fields are left out.
+Keys may be different spellings of the same entity; combine those under the best spelling, and order their reports by `chunk` number.
 
 Rules:
 - Combine entities that are the same person, place, item, or group. Keep the best-known spelling as the key.
 - Keep every distinct fact. Drop repeated facts, keeping the most specific wording.
+- When reports disagree about the same fact, the higher `chunk` number wins. Write `existing` from the latest report that has one, corrected by the notes.
 - Correct misheard names inside notes to their intended spelling. If a note only makes sense because of a mishearing and you cannot tell what was meant, drop it.
 - Drop an entity's open questions that its own notes, or another entity's notes, already answer.
 - Drop entities that have no useful information.

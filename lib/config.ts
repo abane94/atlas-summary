@@ -33,7 +33,7 @@ const define = <T>(def: SettingDef<T>) => def;
 export const SETTINGS = {
   chunkSize: define({
     env: "CHUNK_SIZE",
-    default: 100,
+    default: 200,
     description:
       "Max transcript messages per summarize chunk. Chunks are evened out, so none is tiny. " +
       "At or above the session's message count the transcript is one chunk, and merge runs without AI.",

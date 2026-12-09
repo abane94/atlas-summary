@@ -5,9 +5,11 @@
  *   npm run bench -- score summaries/2026-11-23 --label v3   score one version (1 AI call; --no-ai for metrics only)
  *   npm run bench -- rescore bench/results/2026-11-23    redo metrics + points, reuse the judge's grades (no AI)
  *   npm run bench -- compare bench/results/2026-11-23    compare saved results (no AI)
+ *   npm run bench -- suite bench/suites/chunk-size.json  key → pipeline runs → scores → per-variant report
  *
  * See bench/README.md.
  */
+import { spawnSync } from "node:child_process";
 import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
@@ -16,14 +18,16 @@ import { aiBackend, withAiPool } from "../lib/ai.js";
 import { startPromptLog } from "../lib/ai/prompt-log.js";
 import { contextTokens, usageSummary, withUsagePhase } from "../lib/ai/usage.js";
 import { transcriptMarkdownPath } from "../lib/summarize.ts";
-import { formatComparison, loadResults } from "./lib/compare.ts";
+import { formatComparison, loadResultFiles, loadResults } from "./lib/compare.ts";
 import { runJudge } from "./lib/judge.ts";
 import { draftKey, keyPath, KEYS_DIR, loadKey } from "./lib/key.ts";
 import { computeMetrics, type MergedLike } from "./lib/metrics.ts";
 import { computeScore } from "./lib/score.ts";
+import { expandRuns, formatSuiteSummary, loadSuite, suiteResultsDir, type PlannedRun, type Suite } from "./lib/suite.ts";
 import type { BenchResult, UsageSlice } from "./lib/types.ts";
 
 const BENCH_DIR = path.dirname(fileURLToPath(import.meta.url));
+const REPO_ROOT = path.join(BENCH_DIR, "..");
 const RESULTS_DIR = path.join(BENCH_DIR, "results");
 const LOG_DIR = ".ai-log-bench";
 const DATE_RE = /\d{4}-\d{2}-\d{2}/;
@@ -31,12 +35,17 @@ const DATE_RE = /\d{4}-\d{2}-\d{2}/;
 const USAGE = `Usage:
   npm run bench -- key <date> [--transcript <path>] [--force]
       Draft bench/keys/<date>.draft.json from the transcript (1 AI call). Review it, then rename to <date>.json.
-  npm run bench -- score <merged.json | folder> --label <name> [--key <file> | --date <date>] [--no-ai] [--model <id>] [--ai-log <dir>]
-      Score one version. Writes bench/results/<date>/<label>.json.
+  npm run bench -- score <merged.json | folder> --label <name> [--key <file> | --date <date>] [--no-ai] [--model <id>] [--ai-log <dir>] [--out-dir <dir>]
+      Score one version. Writes bench/results/<date>/<label>.json (or <out-dir>/<label>.json).
   npm run bench -- rescore <result.json | folder>...
       Recompute metrics and points with the current code and key, keeping the judge's grades (no AI).
   npm run bench -- compare <result.json | folder>... [--all-facts]
-      Compare saved results (no AI).`;
+      Compare saved results (no AI).
+  npm run bench -- suite <suite.json> [--dry-run] [--use-draft] [--force] [--rescore] [--no-ai] [--report-only]
+      Draft missing keys (then stop for review), run every variant × repeat into
+      summaries/<date>/<run>-r<i>/, score each run to bench/results/<date>/<suite>/, and
+      write a per-variant report there (summary.md, gitignored). Re-run to resume.
+      --report-only rebuilds summary.md from the saved results only (no runs, no AI).`;
 
 function parseArgs(argv: string[]) {
   const positional: string[] = [];
@@ -45,7 +54,7 @@ function parseArgs(argv: string[]) {
     const arg = argv[i];
     if (arg.startsWith("--")) {
       const name = arg.slice(2);
-      if (["no-ai", "force", "all-facts"].includes(name)) opts[name] = true;
+      if (["no-ai", "force", "all-facts", "dry-run", "use-draft", "rescore", "report-only"].includes(name)) opts[name] = true;
       else opts[name] = argv[++i] ?? "";
     } else {
       positional.push(arg);
@@ -140,18 +149,26 @@ function printScore(result: BenchResult, outFile?: string): void {
   if (outFile) console.log(`\nWrote ${outFile}\nCompare with: npm run bench -- compare ${path.dirname(outFile)}`);
 }
 
-async function cmdKey(positional: string[], opts: Record<string, string | boolean>) {
-  const date = positional[0];
-  if (!date || !DATE_RE.test(date)) throw new Error("key needs a session date, e.g. 2026-11-23");
-  const transcript = typeof opts.transcript === "string" ? opts.transcript : transcriptMarkdownPath(date);
+const draftKeyPath = (date: string) => path.join(KEYS_DIR, `${date}.draft.json`);
+
+/** Draft bench/keys/<date>.draft.json from the transcript (1 AI call). Returns its path. */
+async function draftKeyFile(date: string, options: { transcript?: string; force?: boolean } = {}): Promise<string> {
+  const transcript = options.transcript ?? transcriptMarkdownPath(date);
   if (!fs.existsSync(transcript)) throw new Error(`No transcript at ${transcript}`);
-  const out = path.join(KEYS_DIR, `${date}.draft.json`);
-  if (fs.existsSync(out) && !opts.force) throw new Error(`${out} exists. Pass --force to redraft it.`);
+  const out = draftKeyPath(date);
+  if (fs.existsSync(out) && !options.force) throw new Error(`${out} exists. Pass --force to redraft it.`);
   startPromptLog(LOG_DIR);
   const key = await withAiPool((pool) => withUsagePhase("bench-key", () => draftKey(pool, date, transcript)));
   fs.mkdirSync(KEYS_DIR, { recursive: true });
   fs.writeFileSync(out, JSON.stringify(key, null, 2) + "\n");
   console.log(`Wrote ${out} (${key.facts.length} facts). Review it, then rename it to ${date}.json.`);
+  return out;
+}
+
+async function cmdKey(positional: string[], opts: Record<string, string | boolean>) {
+  const date = positional[0];
+  if (!date || !DATE_RE.test(date)) throw new Error("key needs a session date, e.g. 2026-11-23");
+  await draftKeyFile(date, { transcript: typeof opts.transcript === "string" ? opts.transcript : undefined, force: Boolean(opts.force) });
 }
 
 async function cmdScore(positional: string[], opts: Record<string, string | boolean>) {
@@ -189,7 +206,7 @@ async function cmdScore(positional: string[], opts: Record<string, string | bool
     benchUsage,
     score: computeScore(metrics, judge.facts, judge.questions, judge.errors, judged),
   };
-  const outDir = path.join(RESULTS_DIR, date);
+  const outDir = typeof opts["out-dir"] === "string" && opts["out-dir"] ? opts["out-dir"] : path.join(RESULTS_DIR, date);
   fs.mkdirSync(outDir, { recursive: true });
   const outFile = path.join(outDir, `${label}.json`);
   fs.writeFileSync(outFile, JSON.stringify(result, null, 2) + "\n");
@@ -198,8 +215,8 @@ async function cmdScore(positional: string[], opts: Record<string, string | bool
 
 function cmdRescore(positional: string[]) {
   if (positional.length === 0) throw new Error("rescore needs result files or a results folder");
-  for (const old of loadResults(positional)) {
-    const file = path.join(RESULTS_DIR, old.key.path.match(DATE_RE)?.[0] ?? "", `${old.label}.json`);
+  // Write each result back to the file it came from (suite results live in subfolders).
+  for (const { file, result: old } of loadResultFiles(positional)) {
     if (!fs.existsSync(old.merged.path)) {
       console.warn(`${old.label}: ${old.merged.path} is gone, skipping`);
       continue;
@@ -227,6 +244,165 @@ function cmdRescore(positional: string[]) {
   }
 }
 
+/** Run a repo script with node and inherited output; throw if it fails. */
+function runNode(args: string[], what: string, env: NodeJS.ProcessEnv = process.env): void {
+  const res = spawnSync(process.execPath, args, { cwd: REPO_ROOT, stdio: "inherit", env });
+  if (res.error) throw res.error;
+  if (res.status !== 0) throw new Error(`${what} failed (exit ${res.status}). Re-run the suite to resume.`);
+}
+
+/**
+ * The settings a run folder was made with, saved as suite-run.json. A rerun
+ * resumes the folder only if the settings still match, so editing a variant
+ * in the config can't silently mix chunks made with different settings.
+ */
+function checkRunSettings(run: PlannedRun, force: boolean, dryRun: boolean): void {
+  const file = path.join(REPO_ROOT, run.runDir, "suite-run.json");
+  if (fs.existsSync(file)) {
+    const saved = JSON.parse(fs.readFileSync(file, "utf8")) as { set: string[] };
+    if (JSON.stringify(saved.set) !== JSON.stringify(run.set) && !force) {
+      throw new Error(
+        `${run.runDir} was made with --set ${saved.set.join(" ") || "(none)"}, the suite now says ${run.set.join(" ") || "(none)"}. Pass --force to redo it.`,
+      );
+    }
+  }
+  if (dryRun) return;
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  fs.writeFileSync(file, JSON.stringify({ label: run.label, set: run.set }, null, 2) + "\n");
+}
+
+async function cmdSuite(positional: string[], opts: Record<string, string | boolean>) {
+  if (!positional[0]) throw new Error("suite needs a suite file, e.g. bench/suites/chunk-size.json");
+  const suite = loadSuite(positional[0]);
+  const planned = expandRuns(suite);
+  const dryRun = Boolean(opts["dry-run"]);
+  const force = Boolean(opts.force);
+  const noAi = Boolean(opts["no-ai"]);
+  const model = typeof opts.model === "string" ? opts.model : suite.judgeModel;
+  const at = (p: string) => path.join(REPO_ROOT, p);
+  console.log(`Suite ${suite.name}: ${suite.dates.join(", ")} × ${suite.runs.map((r) => `${r.name}×${r.repeat}`).join(", ")} = ${planned.length} pipeline runs`);
+  if (opts["report-only"]) {
+    writeSuiteReports(suite, planned);
+    return;
+  }
+
+  // 1. Answer keys. A fresh draft needs a person's review before it is trusted.
+  console.log("\n# 1/4 Answer keys");
+  const keyFiles = new Map<string, string>();
+  const waiting: string[] = [];
+  for (const date of suite.dates) {
+    const reviewed = keyPath(date);
+    const draft = draftKeyPath(date);
+    if (fs.existsSync(reviewed)) {
+      console.log(`${date}: ${path.relative(REPO_ROOT, reviewed)}`);
+      keyFiles.set(date, reviewed);
+      continue;
+    }
+    if (!fs.existsSync(draft)) {
+      if (dryRun) {
+        console.log(`${date}: no key; would draft ${path.relative(REPO_ROOT, draft)} (1 AI call)`);
+        continue;
+      }
+      console.log(`${date}: no key; drafting one from the transcript...`);
+      await draftKeyFile(date);
+    }
+    if (opts["use-draft"]) {
+      console.log(`${date}: using the unreviewed draft ${path.relative(REPO_ROOT, draft)} (--use-draft)`);
+      keyFiles.set(date, draft);
+    } else {
+      waiting.push(`${date}: review ${path.relative(REPO_ROOT, draft)}, then rename it to ${date}.json (or pass --use-draft)`);
+    }
+  }
+  if (waiting.length > 0) {
+    console.log(`\nStopping before the pipeline runs: the answer key needs review.\n- ${waiting.join("\n- ")}\nThen run the same command again.`);
+    if (!dryRun) return;
+  }
+
+  // 2. Pipeline runs, one at a time (each run already uses AI_CONCURRENCY workers).
+  console.log("\n# 2/4 Pipeline runs");
+  // Each run logs to its own <runDir>/ai-log/, so a shell AI_LOG_DIR must not leak in.
+  const childEnv = { ...process.env };
+  delete childEnv.AI_LOG_DIR;
+  for (const run of planned) {
+    const sets = run.set.flatMap((s) => ["--set", s]);
+    const cliArgs = ["src/cli.ts", run.date, "--subdir", run.label, ...sets];
+    const done = fs.existsSync(at(run.mergedFile));
+    if (dryRun) {
+      console.log(`\n${run.runDir}: ${done && !force ? "done" : force ? "would delete and redo" : "would run"}`);
+      if (!done || force) runNode([...cliArgs, "--dry-run", ...(force ? ["--force"] : [])], `${run.label} dry run`, childEnv);
+      continue;
+    }
+    if (force && fs.existsSync(at(run.runDir))) {
+      fs.rmSync(at(run.runDir), { recursive: true, force: true });
+      console.log(`Deleted ${run.runDir} (--force)`);
+    }
+    checkRunSettings(run, force, dryRun);
+    if (fs.existsSync(at(run.mergedFile))) {
+      console.log(`${run.runDir}: done, skipping`);
+      continue;
+    }
+    console.log(`\n=== ${run.runDir} (${run.set.join(" ") || "default settings"}) ===`);
+    runNode(cliArgs, `Pipeline run ${run.date} ${run.label}`, childEnv);
+  }
+
+  // 3. Score each run, one process per run so each result gets its own judge cost.
+  console.log("\n# 3/4 Scoring");
+  for (const run of planned) {
+    const keyFile = keyFiles.get(run.date);
+    const outDir = suiteResultsDir(RESULTS_DIR, run.date, suite.name);
+    const resultFile = path.join(outDir, `${run.label}.json`);
+    if (fs.existsSync(resultFile) && !opts.rescore && !force) {
+      console.log(`${path.relative(REPO_ROOT, resultFile)}: scored, skipping (--rescore to redo)`);
+      continue;
+    }
+    if (dryRun) {
+      console.log(`${run.runDir}: would score → ${path.relative(REPO_ROOT, resultFile)}${noAi ? " (metrics only)" : " (1 judge call)"}`);
+      continue;
+    }
+    if (!keyFile) throw new Error(`No answer key for ${run.date}`);
+    runNode(
+      [
+        "bench/bench.ts", "score", run.runDir, "--label", run.label, "--key", keyFile, "--out-dir", outDir,
+        ...(model ? ["--model", model] : []),
+        ...(noAi ? ["--no-ai"] : []),
+      ],
+      `Scoring ${run.date} ${run.label}`,
+    );
+  }
+  if (dryRun) return;
+
+  console.log("\n# 4/4 Report");
+  writeSuiteReports(suite, planned);
+}
+
+/**
+ * Phase 4: per date, every run side by side, then averages per variant, written
+ * to summary.md (gitignored). Reads only the result files, so `--report-only`
+ * rebuilds it without the run folders or any AI call.
+ */
+function writeSuiteReports(suite: Suite, planned: PlannedRun[]) {
+  for (const date of suite.dates) {
+    const outDir = suiteResultsDir(RESULTS_DIR, date, suite.name);
+    const labels = new Set(planned.filter((r) => r.date === date).map((r) => r.label));
+    const results = fs.existsSync(outDir) ? loadResults([outDir]).filter((r) => labels.has(r.label)) : [];
+    if (results.length === 0) {
+      console.log(`${date}: no scored runs in ${path.relative(REPO_ROOT, outDir)}, no report`);
+      continue;
+    }
+    const report = [
+      `# Suite ${suite.name}: ${date}`,
+      "",
+      formatSuiteSummary(results),
+      "",
+      "# Every run",
+      "",
+      formatComparison(results),
+    ].join("\n");
+    fs.writeFileSync(path.join(outDir, "summary.md"), report + "\n");
+    console.log(`\n${report}\n\nWrote ${path.relative(REPO_ROOT, path.join(outDir, "summary.md"))}`);
+  }
+}
+
 async function main() {
   const [command, ...rest] = process.argv.slice(2);
   const { positional, opts } = parseArgs(rest);
@@ -234,6 +410,7 @@ async function main() {
     case "key": return cmdKey(positional, opts);
     case "score": return cmdScore(positional, opts);
     case "rescore": return cmdRescore(positional);
+    case "suite": return cmdSuite(positional, opts);
     case "compare":
       if (positional.length === 0) throw new Error("compare needs result files or a results folder");
       console.log(formatComparison(loadResults(positional), { allFacts: Boolean(opts["all-facts"]) }));

@@ -6,18 +6,26 @@ import fs from "node:fs";
 import path from "node:path";
 import type { BenchResult, FactStatus } from "./types.ts";
 
-export function loadResults(inputs: string[]): BenchResult[] {
+/** Saved results with the file each came from (folders: their *.json files, not subfolders). */
+export function loadResultFiles(inputs: string[]): { file: string; result: BenchResult }[] {
   const files: string[] = [];
   for (const input of inputs) {
     if (fs.statSync(input).isDirectory()) {
-      for (const f of fs.readdirSync(input).sort()) if (f.endsWith(".json")) files.push(path.join(input, f));
+      for (const f of fs.readdirSync(input).sort()) {
+        const full = path.join(input, f);
+        if (f.endsWith(".json") && fs.statSync(full).isFile()) files.push(full);
+      }
     } else {
       files.push(input);
     }
   }
-  const results = files.map((f) => JSON.parse(fs.readFileSync(f, "utf8")) as BenchResult);
+  const loaded = files.map((file) => ({ file, result: JSON.parse(fs.readFileSync(file, "utf8")) as BenchResult }));
   // Natural label order, so v2 comes before v10. Name versions to sort the way you want.
-  return results.sort((a, b) => a.label.localeCompare(b.label, undefined, { numeric: true }));
+  return loaded.sort((a, b) => a.result.label.localeCompare(b.result.label, undefined, { numeric: true }));
+}
+
+export function loadResults(inputs: string[]): BenchResult[] {
+  return loadResultFiles(inputs).map((r) => r.result);
 }
 
 function table(header: string[], rows: (string | number)[][]): string {

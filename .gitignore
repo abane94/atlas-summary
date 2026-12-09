@@ -8,3 +8,12 @@ vault/
 __*/
 .ai-log/
 .ai-log-bench/
+
+# Benchmark runs (npm start -- <date> --subdir <name>); scored results live in bench/results/
+summaries/*/*/
+
+# Unreviewed AI answer keys (bench key / bench suite); review, then rename to <date>.json
+bench/keys/*.draft.json
+
+# Suite reports; rebuild with: npm run bench -- suite <suite.json> --report-only
+bench/results/**/summary.md

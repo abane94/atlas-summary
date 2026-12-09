@@ -19,8 +19,35 @@ export const PROCESS_STEPS = ["chunks", "merge"] as const;
 export const PIPELINE_STEPS = [...PROCESS_STEPS, "vault"] as const;
 export type PipelineStep = (typeof PIPELINE_STEPS)[number];
 
+const SUBDIR_RE = /^[A-Za-z0-9._-]+$/;
+
+/** Throw unless `name` is a safe single folder name (letters, digits, `.`, `_`, `-`). */
+export function checkSubdirName(name: string, what = "subdir"): void {
+  if (!SUBDIR_RE.test(name) || name === "." || name === "..") {
+    throw new Error(`${what} must be a folder name of letters, digits, ".", "_" or "-" (got "${name}")`);
+  }
+}
+
+/**
+ * Optional run folder inside summaries/<date>/ (set by `--subdir`). Chunk
+ * summaries, chunks.json and merged.json then go to summaries/<date>/<subdir>/,
+ * so benchmark runs never overwrite the session's real summaries.
+ */
+let summariesSubdirName: string | undefined;
+
+export function setSummariesSubdir(name: string | undefined): void {
+  if (name !== undefined) checkSubdirName(name);
+  summariesSubdirName = name;
+}
+
+export function summariesSubdir(): string | undefined {
+  return summariesSubdirName;
+}
+
 export function summariesDir(date: string): string {
-  return path.join("summaries", date);
+  return summariesSubdirName
+    ? path.join("summaries", date, summariesSubdirName)
+    : path.join("summaries", date);
 }
 
 export function mergedJsonPath(date: string): string {
@@ -198,13 +225,15 @@ function buildExistingEntitiesTable(): string {
       if (!filename.endsWith(".json")) continue;
       const entity = JSON.parse(
         fs.readFileSync(path.join(typeDir, filename), "utf8"),
-      ) as { name?: string; type?: string; slug?: string };
+      ) as { name?: string; type?: string; slug?: string; aliases?: string[] };
+      // Aliases let the model match a title or nickname to the entity it belongs to.
+      const aliases = (entity.aliases ?? []).join("; ");
       rows.push(
-        `| ${entity.name ?? filename} | ${entity.type ?? ""} | ${entity.slug ?? ""} |`,
+        `| ${entity.name ?? filename} | ${aliases} | ${entity.type ?? ""} | ${entity.slug ?? ""} |`,
       );
     }
   }
-  return ["| Name | Type | Slug |", "|------|------|------|", ...rows].join("\n");
+  return ["| Name | Aliases | Type | Slug |", "|------|---------|------|------|", ...rows].join("\n");
 }
 
 /** How the chunk prompt describes chunk `index` of `count`. */
@@ -445,7 +474,7 @@ export async function generateMerged(
   }
 
   ensureSummariesFolder(date);
-  const allData = await generateSessionData(date);
+  const allData = generateSessionData(summariesDir(date));
   let mergedData;
   if (allData.summaries.length === 1) {
     // Nothing to deduplicate across chunks: the one summary already covers the session.

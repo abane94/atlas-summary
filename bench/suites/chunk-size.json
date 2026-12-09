@@ -1,0 +1,9 @@
+{
+  "description": "Does CHUNK_SIZE 200 make better notes than 100? Two runs of each.",
+  "dates": ["2026-11-30"],
+  "repeat": 2,
+  "runs": [
+    { "name": "c100", "set": { "CHUNK_SIZE": 100 } },
+    { "name": "c200", "set": { "CHUNK_SIZE": 200 } }
+  ]
+}

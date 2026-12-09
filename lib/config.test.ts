@@ -19,7 +19,7 @@ describe("settings", () => {
 
   it("uses the default, then env, then --set", () => {
     delete process.env.CHUNK_SIZE;
-    assert.equal(setting("chunkSize"), 100);
+    assert.equal(setting("chunkSize"), 200);
     process.env.CHUNK_SIZE = "250";
     assert.equal(setting("chunkSize"), 250);
     assert.equal(listSettings()[0].source, "env");

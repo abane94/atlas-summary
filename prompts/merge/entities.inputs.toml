@@ -11,6 +11,8 @@ description = "The rendered merge/glossary prompt, or \"\" when there is no glos
 [[input]]
 name = "entities"
 description = """
-Entity name → EntityUpdate, with the notes, titles, personality, quotes and \
-open questions of every chunk concatenated per key, as JSON (4-space indent).\
+Entity name → EntityReport[], one report per chunk that mentioned the \
+entity, in session order. Each report is that chunk's EntityUpdate plus a \
+1-based `chunk` number, with empty fields left out. Built by \
+collectEntityReports in lib/session-data-gen.ts; JSON (4-space indent).\
 """
