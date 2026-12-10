@@ -1,0 +1,71 @@
+# Inputs: new-entity.inputs.toml
+#
+# Text inside ''' is literal: no escapes, and the newline right after the
+# opening ''' is dropped. A part that starts with a blank line therefore has
+# two empty lines after its opening '''.
+
+[[promptPart]]
+type = "text"
+text = "This is the entity data for "
+
+[[promptPart]]
+type = "placeholder"
+name = "name"
+
+[[promptPart]]
+type = "text"
+text = " from the session on "
+
+[[promptPart]]
+type = "placeholder"
+name = "date"
+
+[[promptPart]]
+type = "text"
+text = '''.
+Create vault fields for a new entity.
+
+Rules:
+- description: standing identity (always-relevant facts), plain text, ≤200 words, one paragraph. Do not invent; short is fine.
+- summary: what happened to this entity in this session, markdown, ≤200 words, one paragraph. Focus on new notes, not a full rehash. Start with those notes.
+- slug: a single short phrase (one sentence) capturing the main essence. Plain text, no markdown.
+- tags: 0–3 from the closed catalog when they clearly apply; prefer [].
+- suggestedTags: catalog promotion suggestions, or [].
+- Same language as the entity data. Do not invent facts you are not confident about.
+
+'''
+
+[[promptPart]]
+type = "import"
+prompt = "shared/tag-catalog"
+
+[[promptPart]]
+type = "text"
+text = '''
+
+
+Return JSON only matching:
+```typescript
+export interface Output {
+  description: string;
+  summary: string;
+  slug: string;
+  tags: string[];
+  suggestedTags: { tag: string; reason: string; exampleEntities: string[] }[];
+}
+```
+
+Prior context:
+'''
+
+[[promptPart]]
+type = "placeholder"
+name = "priorContext"
+
+[[promptPart]]
+type = "text"
+text = "\n\nNew notes:\n"
+
+[[promptPart]]
+type = "placeholder"
+name = "newNotes"

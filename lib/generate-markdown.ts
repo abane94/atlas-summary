@@ -3,6 +3,7 @@ import { loadEntities } from "./vault-data.ts";
 import fs from 'fs/promises';
 import path from 'path';
 import { isDirectRun } from "./is-main.ts";
+import { vaultDataDir, vaultOutDir } from "./paths.ts";
 import {
     copyLeftoverExistingFiles,
     existingNoteRelativePath,
@@ -194,7 +195,7 @@ function escapeRegExp(text: string): string {
 
 
 async function main() {
-    await generateMarkdown('vault-data', 'vault');
+    await generateMarkdown(vaultDataDir(), vaultOutDir());
 }
 
 if (isDirectRun(import.meta.url)) {

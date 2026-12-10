@@ -1,11 +1,9 @@
 import fs from 'fs';
 import path from 'path';
+import { campaignPath, vaultDataDir } from '../lib/paths.ts';
 
-// define __dirname for the script
-const __dirname = path.dirname(new URL(import.meta.url).pathname);
-
-const vaultDataFolder = path.join(__dirname, '..', 'vault-data');
-const vaultDataOutputFolder = path.join(__dirname, '..', 'vault-data-output');
+const vaultDataFolder = vaultDataDir();
+const vaultDataOutputFolder = campaignPath('vault-data-output');
 
 
 const enetitiesOutputFolder = path.join(vaultDataOutputFolder, 'entities');

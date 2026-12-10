@@ -21,6 +21,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { applySettingOverride, clearSettingOverrides } from "../../lib/config.ts";
+import { summariesRoot } from "../../lib/paths.ts";
 import { checkSubdirName } from "../../lib/summarize.ts";
 import type { BenchResult, FactStatus } from "./types.ts";
 
@@ -155,7 +156,7 @@ export function expandRuns(suite: Suite): PlannedRun[] {
     for (const run of suite.runs) {
       for (let i = 1; i <= run.repeat; i++) {
         const label = `${run.name}-r${i}`;
-        const runDir = path.join("summaries", date, label);
+        const runDir = path.join(summariesRoot(), date, label);
         planned.push({
           date,
           run: run.name,

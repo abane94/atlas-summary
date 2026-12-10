@@ -1,6 +1,7 @@
 import type { AiClient } from "./ai.js";
 import { withAiPool } from "./ai.js";
 import { isDirectRun } from "./is-main.ts";
+import { campaignPath, campaignRelative, vaultDataDir } from "./paths.ts";
 import { renderPrompt } from "./prompts.ts";
 import {
     closedTagsList,
@@ -60,7 +61,7 @@ export function buildTagsEntityTable(loaded: LoadedEntity[]): string {
     for (const { filepath, entity } of sorted) {
         const tags = entity.tags?.length ? entity.tags.join("; ") : "";
         rows.push(
-            `| ${cell(filepath)} | ${cell(entity.name)} | ${cell(typeLabel(entity.type))} | ${cell(tags)} | ${clipDescription(entity.description ?? "")} |`,
+            `| ${cell(campaignRelative(filepath))} | ${cell(entity.name)} | ${cell(typeLabel(entity.type))} | ${cell(tags)} | ${clipDescription(entity.description ?? "")} |`,
         );
     }
     return rows.join("\n");
@@ -186,12 +187,13 @@ export async function applyTagsBackfill(
     loaded: LoadedEntity[],
     vaultDataFolder: string,
 ): Promise<{ updated: number; skipped: number }> {
-    const byPath = new Map(loaded.map((item) => [item.filepath, item]));
+    // Assignment paths are campaign-relative (as shown in the table) or absolute.
+    const byPath = new Map(loaded.map((item) => [path.resolve(item.filepath), item]));
     let updated = 0;
     let skipped = 0;
 
     for (const assignment of result.assignments) {
-        const loadedEntity = byPath.get(assignment.path);
+        const loadedEntity = byPath.get(campaignPath(assignment.path));
         if (!loadedEntity) {
             skipped++;
             continue;
@@ -223,7 +225,7 @@ export async function applyTagsBackfill(
 
 export async function backfillEntityTags(
     ai: AiClient,
-    vaultDataFolder = "vault-data",
+    vaultDataFolder = vaultDataDir(),
 ): Promise<TagsBackfillResult> {
     const loaded = await loadEntityFiles(vaultDataFolder);
     if (loaded.length === 0) {
@@ -232,7 +234,8 @@ export async function backfillEntityTags(
     }
 
     const table = buildTagsEntityTable(loaded);
-    const knownPaths = new Set(loaded.map((item) => item.filepath));
+    // The table shows campaign-relative paths, so the AI answers with those.
+    const knownPaths = new Set(loaded.map((item) => campaignRelative(item.filepath)));
     console.log(`[tags] Asking Cursor to tag ${loaded.length} entities...`);
 
     await ai.resetConversation();
@@ -246,7 +249,7 @@ export async function backfillEntityTags(
     return result;
 }
 
-export async function previewTagsEntityTable(vaultDataFolder = "vault-data"): Promise<string> {
+export async function previewTagsEntityTable(vaultDataFolder = vaultDataDir()): Promise<string> {
     const loaded = await loadEntityFiles(vaultDataFolder);
     const table = buildTagsEntityTable(loaded);
     return `Would send ${loaded.length} entit${loaded.length === 1 ? "y" : "ies"} to Cursor for tagging:\n\n${table}`;

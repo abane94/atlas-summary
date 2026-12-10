@@ -1,0 +1,31 @@
+[prompt]
+name = "existing-entity"
+description = """
+Writes this session's log summary and tags for an entity already in the vault.\
+"""
+usedBy = "lib/vault-data.ts buildExistingEntityPrompt"
+output = "json"
+
+[[input]]
+name = "name"
+description = "Vault name of the entity, e.g. \"Gerk\"."
+
+[[input]]
+name = "date"
+description = "Session date, YYYY-MM-DD."
+
+[[input]]
+name = "existingDescription"
+description = "The entity's description field from vault-data."
+
+[[input]]
+name = "currentTags"
+description = "The entity's current tags as a JSON array, e.g. [\"companion\",\"dragon\"]."
+
+[[input]]
+name = "priorContext"
+description = "The session entity's existing field: one line of known identity, or empty."
+
+[[input]]
+name = "newNotes"
+description = "The session entity's notes for this session, one per line."

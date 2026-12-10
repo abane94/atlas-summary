@@ -4,6 +4,7 @@ import os from "node:os";
 import path from "node:path";
 import { describe, it } from "node:test";
 import { setting } from "../lib/config.ts";
+import { summariesRoot } from "../lib/paths.ts";
 import { loadResultFiles } from "./lib/compare.ts";
 import { computeMetrics } from "./lib/metrics.ts";
 import { computeScore } from "./lib/score.ts";
@@ -86,8 +87,8 @@ describe("expandRuns", () => {
   it("plans date × variant × repeat with subdir paths and --set values", () => {
     const runs = expandRuns(parseSuite(valid, "s.json"));
     assert.deepEqual(runs.map((r) => r.label), ["c100-r1", "c100-r2", "c200-r1", "c200-r2", "c200-r3"]);
-    assert.equal(runs[0].runDir, path.join("summaries", "2026-11-30", "c100-r1"));
-    assert.equal(runs[0].mergedFile, path.join("summaries", "2026-11-30", "c100-r1", "merged.json"));
+    assert.equal(runs[0].runDir, path.join(summariesRoot(), "2026-11-30", "c100-r1"));
+    assert.equal(runs[0].mergedFile, path.join(summariesRoot(), "2026-11-30", "c100-r1", "merged.json"));
     assert.deepEqual(runs[4].set, ["CHUNK_SIZE=200"]);
   });
 });

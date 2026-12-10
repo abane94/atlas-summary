@@ -11,6 +11,16 @@ npm install
 
 Copy `.env.example` to `.env` if you want a different `AI_CONCURRENCY`.
 
+### Campaign folder
+
+Campaign data (`transcripts/`, `summaries/`, `vault-data/`, `vault/`, `bench/keys/`, `bench/results/`, `.ai-log/`) lives in a campaign folder. The untracked `project.config.json` names it:
+
+```bash
+cp project.config.example.json project.config.json   # { "campaignDir": "." }
+```
+
+A relative `campaignDir` resolves against this repo's root. Without the file, the campaign folder is the repo root. Paths in this README are relative to the campaign folder. `npm start -- config` shows which folder is in use. See [docs/campaign-folder-plan.md](docs/campaign-folder-plan.md).
+
 ## AI
 
 Summaries run through `cursor-agent` by default. Set `AI_BACKEND=claude` to call the Claude API directly (needs `ANTHROPIC_API_KEY`), or `AI_BACKEND=claude-cli` to spawn `claude -p` processes (uses your Claude Code login). A pool of clients (default 4, set `AI_CONCURRENCY`) pulls jobs off a queue. Each client keeps its conversation for the whole job, including a chunk's shape-check retry, then clears it before taking the next job.

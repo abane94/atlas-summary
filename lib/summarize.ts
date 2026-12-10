@@ -4,6 +4,7 @@ import type { AiPool } from "./ai.js";
 import { noteUsagePhase, phaseUsageRecord, type UsageRecord } from "./ai/usage.js";
 import { checkChunkSummary } from "./chunk-summary.ts";
 import { setting } from "./config.ts";
+import { summariesRoot, transcriptsDir, vaultDataDir } from "./paths.ts";
 import { renderPrompt } from "./prompts.ts";
 import { generateSessionData, mergeSessionData, mergeSingleSummary } from "./session-data-gen.ts";
 import {
@@ -46,8 +47,8 @@ export function summariesSubdir(): string | undefined {
 
 export function summariesDir(date: string): string {
   return summariesSubdirName
-    ? path.join("summaries", date, summariesSubdirName)
-    : path.join("summaries", date);
+    ? path.join(summariesRoot(), date, summariesSubdirName)
+    : path.join(summariesRoot(), date);
 }
 
 export function mergedJsonPath(date: string): string {
@@ -59,7 +60,7 @@ export function summaryChunkPath(date: string, index: number): string {
 }
 
 export function transcriptDir(date: string): string {
-  return path.join("transcripts", date);
+  return path.join(transcriptsDir(), date);
 }
 
 export function recapMarkdownPath(date: string): string {
@@ -84,7 +85,7 @@ export function listDatedFolders(root: string): string[] {
 }
 
 export function latestTranscriptDate(): string | undefined {
-  const dates = listDatedFolders("transcripts");
+  const dates = listDatedFolders(transcriptsDir());
   return dates.at(-1);
 }
 
@@ -181,7 +182,7 @@ export function getSessionStatus(date: string): SessionStatus {
       : (chunkPlan(date)?.chunkCount ?? null),
     chunksMadeWith: mismatch?.was,
     mergedJson: fs.existsSync(mergedJsonPath(date)),
-    vaultLog: fs.existsSync(path.join("vault-data", "log", `${date}.json`)),
+    vaultLog: fs.existsSync(path.join(vaultDataDir(), "log", `${date}.json`)),
   };
 }
 
@@ -219,7 +220,7 @@ export function formatSessionStatus(status: SessionStatus): string {
 function buildExistingEntitiesTable(): string {
   const rows: string[] = [];
   for (const folder of ENTITY_TYPE_FOLDER_NAMES) {
-    const typeDir = path.join("vault-data", folder);
+    const typeDir = path.join(vaultDataDir(), folder);
     if (!fs.existsSync(typeDir)) continue;
     for (const filename of fs.readdirSync(typeDir)) {
       if (!filename.endsWith(".json")) continue;

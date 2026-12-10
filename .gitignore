@@ -3,7 +3,7 @@ node_modules/
 result
 .env
 
-vault/
+/vault/
 
 __*/
 .ai-log/
@@ -17,3 +17,6 @@ bench/keys/*.draft.json
 
 # Suite reports; rebuild with: npm run bench -- suite <suite.json> --report-only
 bench/results/**/summary.md
+
+# Local campaign folder setting; copy project.config.example.json
+project.config.json

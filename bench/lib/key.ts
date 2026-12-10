@@ -5,16 +5,13 @@
  */
 import fs from "node:fs";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
 import type { AiPool } from "../../lib/ai.js";
+import { benchKeysDir, campaignRelative } from "../../lib/paths.ts";
 import { renderPrompt } from "../../lib/prompts.ts";
 import type { BenchKey } from "./types.ts";
 
-const BENCH_DIR = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
-export const KEYS_DIR = path.join(BENCH_DIR, "keys");
-
 export function keyPath(date: string): string {
-  return path.join(KEYS_DIR, `${date}.json`);
+  return path.join(benchKeysDir(), `${date}.json`);
 }
 
 export function loadKey(file: string): BenchKey {
@@ -62,10 +59,12 @@ export async function draftKey(pool: AiPool, date: string, transcriptPath: strin
   const prompt = buildKeyPrompt(fs.readFileSync(transcriptPath, "utf8"));
   const raw = await pool.run((ai) => ai.runJsonPrompt(prompt, { effort: "high" }));
   const drafted = JSON.parse(raw) as Omit<BenchKey, "date" | "transcript">;
+  // Stored relative to the campaign folder; bench resolves it with campaignPath.
+  const transcript = campaignRelative(transcriptPath);
   return {
     date,
-    transcript: transcriptPath,
-    provenance: `AI draft from ${transcriptPath} on ${new Date().toISOString().slice(0, 10)}. Not yet reviewed.`,
+    transcript,
+    provenance: `AI draft from ${transcript} on ${new Date().toISOString().slice(0, 10)}. Not yet reviewed.`,
     canonicalNames: drafted.canonicalNames ?? [],
     facts: drafted.facts ?? [],
     mishearings: drafted.mishearings ?? [],

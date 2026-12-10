@@ -28,6 +28,7 @@ import type { AiPool } from './ai.js';
 import { withAiPool } from './ai.js';
 import { stripProcessPreamble } from './ai/response-text.js';
 import { isDirectRun } from './is-main.ts';
+import { summariesRoot, vaultDataDir } from './paths.ts';
 import { renderPrompt } from './prompts.ts';
 import {
     closedTagsList,
@@ -327,7 +328,7 @@ export interface VaultForcePreview {
 /** Count what `--force` would strip/delete without mutating the vault. */
 export async function getVaultForcePreview(
     date: string,
-    vaultDataFolder = 'vault-data',
+    vaultDataFolder = vaultDataDir(),
 ): Promise<VaultForcePreview> {
     const loaded = await loadEntityFiles(vaultDataFolder);
     let entityLogsToReplace = 0;
@@ -521,8 +522,8 @@ export async function loadEntities(vaultDataFolder: string): Promise<EntityData[
 
 export async function getVaultProgress(
     date: string,
-    summariesFolder = 'summaries',
-    vaultDataFolder = 'vault-data',
+    summariesFolder = summariesRoot(),
+    vaultDataFolder = vaultDataDir(),
 ): Promise<{
     hasMerged: boolean;
     hasSessionLog: boolean;
@@ -563,8 +564,8 @@ export async function vaultNeedsWork(
     if (options.force) return true;
     const progress = await getVaultProgress(
         date,
-        options.summariesFolder ?? 'summaries',
-        options.vaultDataFolder ?? 'vault-data',
+        options.summariesFolder ?? summariesRoot(),
+        options.vaultDataFolder ?? vaultDataDir(),
     );
     if (!progress.hasMerged) return true;
     if (!progress.hasSessionLog) return true;
@@ -1118,7 +1119,7 @@ async function main() {
     }
     console.log(`[vault] Starting vault data generation${dateArg ? ` for ${dateArg}` : ' for all sessions'}...`);
     await withAiPool(async (pool) => {
-        await generateVaultData(pool, 'summaries', 'vault-data', { date: dateArg, force });
+        await generateVaultData(pool, summariesRoot(), vaultDataDir(), { date: dateArg, force });
     });
 }
 

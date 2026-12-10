@@ -6,6 +6,7 @@ import path from "node:path";
 import { afterEach, describe, it } from "node:test";
 import { fileURLToPath } from "node:url";
 import { generateSessionData } from "./session-data-gen.ts";
+import { summariesRoot } from "./paths.ts";
 import { chunkMetaPath, mergedJsonPath, setSummariesSubdir, summariesDir, summaryChunkPath } from "./summarize.ts";
 
 const REPO_ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -14,9 +15,9 @@ describe("summaries subdir", () => {
   afterEach(() => setSummariesSubdir(undefined));
 
   it("puts every run file under summaries/<date>/<subdir>/", () => {
-    assert.equal(summariesDir("2026-11-30"), path.join("summaries", "2026-11-30"));
+    assert.equal(summariesDir("2026-11-30"), path.join(summariesRoot(), "2026-11-30"));
     setSummariesSubdir("c200-r1");
-    const dir = path.join("summaries", "2026-11-30", "c200-r1");
+    const dir = path.join(summariesRoot(), "2026-11-30", "c200-r1");
     assert.equal(summariesDir("2026-11-30"), dir);
     assert.equal(mergedJsonPath("2026-11-30"), path.join(dir, "merged.json"));
     assert.equal(summaryChunkPath("2026-11-30", 3), path.join(dir, "summary-3.json"));

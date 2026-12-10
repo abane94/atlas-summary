@@ -1,0 +1,16 @@
+[prompt]
+name = "session-summary"
+description = "Writes the one-paragraph campaign-log summary of a session."
+usedBy = "lib/vault-data.ts buildSessionSummaryPrompt"
+output = "json"
+
+[[input]]
+name = "date"
+description = "Session date, YYYY-MM-DD."
+
+[[input]]
+name = "sessionData"
+description = """
+Pretty-printed JSON (2-space indent) of the merged session's plotSections, \
+chronologicalEvents, and entityNames (the entity keys only, not their notes).\
+"""

@@ -6,6 +6,7 @@ import { startPromptLog } from "../lib/ai/prompt-log.js";
 import { aiBackend } from "../lib/ai.js";
 import { formatUsageSummary, startUsageTracking, usageRequested, withUsagePhase } from "../lib/ai/usage.js";
 import { applySettingOverride, formatSettings, settingsSummaryLine } from "../lib/config.ts";
+import { campaignDir, campaignDirSource, campaignRelative, summariesRoot, transcriptsDir, vaultDataDir } from "../lib/paths.ts";
 
 /**
  * Every command that runs AI goes through here: the first call empties the
@@ -53,7 +54,8 @@ import {
 const HELP = `
 dnd-transcribe-summary
 
-Local pipeline (Cursor agents; AI_CONCURRENCY at a time, default 4):
+Local pipeline (Cursor agents; AI_CONCURRENCY at a time, default 4).
+Data folders below live in the campaign folder (campaignDir in project.config.json):
   transcripts/YYYY-MM-DD/{recap.md,transcript.md}
     → chunks    summaries/YYYY-MM-DD/summary-N.json
     → merge     summaries/YYYY-MM-DD/merged.json
@@ -298,7 +300,7 @@ async function stepNeedsWork(
 async function printStatus(date?: string): Promise<void> {
   const dates = date
     ? [date]
-    : [...new Set([...listDatedFolders("transcripts"), ...listDatedFolders("summaries")])].sort();
+    : [...new Set([...listDatedFolders(transcriptsDir()), ...listDatedFolders(summariesRoot())])].sort();
 
   if (dates.length === 0) {
     console.log("No sessions found in transcripts/ or summaries/.");
@@ -393,7 +395,7 @@ async function runSelectedSteps(
       await withUsagePhase(step, async () => {
         if (step === "chunks") await generateChunks(pool, date, { force });
         else if (step === "merge") await generateMerged(pool, date, { force });
-        else await generateVaultData(pool, "summaries", "vault-data", { date, force });
+        else await generateVaultData(pool, summariesRoot(), vaultDataDir(), { date, force });
       });
     }
   });
@@ -421,6 +423,7 @@ async function main(): Promise<void> {
   }
 
   if (args.command === "config") {
+    console.log(`Campaign folder: ${campaignDir()} (${campaignDirSource()})\n`);
     console.log("Settings (--set NAME=value > env / .env > default):");
     console.log(formatSettings());
     return;
@@ -476,7 +479,7 @@ async function main(): Promise<void> {
         "vault --force requires a session date, e.g. vault 2026-08-17 --force",
       );
     }
-    const dates = listDatedFolders("summaries");
+    const dates = listDatedFolders(summariesRoot());
     const needed: string[] = [];
     for (const sessionDate of dates) {
       if (await vaultNeedsWork(sessionDate, { force: false })) {
@@ -493,7 +496,7 @@ async function main(): Promise<void> {
     if (args.dryRun) return;
     await withAiPool(async (pool) => {
       await withUsagePhase("vault", () =>
-        generateVaultData(pool, "summaries", "vault-data", {}),
+        generateVaultData(pool, summariesRoot(), vaultDataDir(), {}),
       );
     });
     return;
@@ -509,7 +512,7 @@ async function main(): Promise<void> {
   }
   if (args.subdir) {
     promptLogDirOverride = path.join(summariesDir(date), "ai-log");
-    console.log(`Writing to ${summariesDir(date)}/`);
+    console.log(`Writing to ${campaignRelative(summariesDir(date))}/`);
   }
 
   const steps: PipelineStep[] =

@@ -6,6 +6,7 @@ import type { AiClient, AiPool } from "./ai.js";
 import { withAiPool } from "./ai.js";
 import { stripProcessPreamble } from "./ai/response-text.js";
 import { isDirectRun } from "./is-main.ts";
+import { campaignPath, campaignRelative, vaultDataDir } from "./paths.ts";
 import { renderPrompt } from "./prompts.ts";
 import { unionTags, validateEntityTags } from "./entity-tags.ts";
 import {
@@ -81,7 +82,7 @@ export function buildEntityTable(loaded: LoadedEntity[]): string {
     for (const { filepath, entity } of sorted) {
         const aliases = entity.aliases?.length ? entity.aliases.join("; ") : "";
         rows.push(
-            `| ${cell(filepath)} | ${cell(entity.name)} | ${cell(aliases)} | ${cell(typeLabel(entity.type))} | ${clipDescription(entity.description ?? "")} |`,
+            `| ${cell(campaignRelative(filepath))} | ${cell(entity.name)} | ${cell(aliases)} | ${cell(typeLabel(entity.type))} | ${clipDescription(entity.description ?? "")} |`,
         );
     }
     return rows.join("\n");
@@ -201,7 +202,7 @@ export function formatDedupReport(result: DedupResult): string {
 
 export async function findDuplicateEntities(
     ai: AiClient,
-    vaultDataFolder = "vault-data",
+    vaultDataFolder = vaultDataDir(),
 ): Promise<DedupResult> {
     const loaded = await loadEntityFiles(vaultDataFolder);
     if (loaded.length === 0) {
@@ -210,7 +211,8 @@ export async function findDuplicateEntities(
     }
 
     const table = buildEntityTable(loaded);
-    const knownPaths = new Set(loaded.map((item) => item.filepath));
+    // The table shows campaign-relative paths, so the AI answers with those.
+    const knownPaths = new Set(loaded.map((item) => campaignRelative(item.filepath)));
     console.log(`[dedup] Asking Cursor to review ${loaded.length} entities...`);
 
     await ai.resetConversation();
@@ -221,7 +223,7 @@ export async function findDuplicateEntities(
     return parseDedupResult(raw, knownPaths);
 }
 
-export async function previewEntityTable(vaultDataFolder = "vault-data"): Promise<string> {
+export async function previewEntityTable(vaultDataFolder = vaultDataDir()): Promise<string> {
     const loaded = await loadEntityFiles(vaultDataFolder);
     const table = buildEntityTable(loaded);
     return `Would send ${loaded.length} entit${loaded.length === 1 ? "y" : "ies"} to Cursor:\n\n${table}`;
@@ -325,7 +327,7 @@ export async function reviewDuplicateGroups(
             }
 
             approved.push({
-                paths: group.entities.map((entity) => entity.path),
+                paths: group.entities.map((entity) => campaignPath(entity.path)),
                 canonicalName,
                 canonicalType,
             });
@@ -483,7 +485,7 @@ async function loadEntityAtPath(filepath: string): Promise<EntityData | null> {
 export async function applyApprovedMerges(
     pool: AiPool | null,
     approved: ApprovedMerge[],
-    vaultDataFolder = "vault-data",
+    vaultDataFolder = vaultDataDir(),
     options: { dryRun?: boolean } = {},
 ): Promise<void> {
     if (approved.length === 0) {
@@ -584,7 +586,7 @@ export async function applyApprovedMerges(
 export async function runInteractiveDedup(
     options: { dryRun?: boolean; vaultDataFolder?: string } = {},
 ): Promise<void> {
-    const vaultDataFolder = options.vaultDataFolder ?? "vault-data";
+    const vaultDataFolder = options.vaultDataFolder ?? vaultDataDir();
     if (!input.isTTY || !output.isTTY) {
         throw new Error(
             "dedup --interactive requires a TTY (interactive terminal). Run it in a terminal, not a pipe.",
