@@ -227,6 +227,17 @@
         "Worries about having to fight other relatives in Allenbu.",
         "As a returning great warrior, could call a Shardok Mar feast."
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "summary": "Gerk is so widely recognizable in the city that being spotted could set off a public celebration, so for the palace infiltration he was disguised as a plain orc laborer. He reluctantly gave up his Yonk hammer and door, which were stowed in Walker's bag of holding, though he kept his armor on. Despite the disguise, he drew the most attention from the palace scribes. Afterward, he returned to the conclave with Dana by cart.",
+      "notes": [
+        "Widely recognizable in the city; being spotted could trigger a public celebration.",
+        "Disguised as a plain orc laborer for the palace infiltration.",
+        "Reluctantly gave up his Yonk hammer and door, which were stowed in Walker's bag of holding, but kept his armor on.",
+        "Drew the most attention from the palace scribes.",
+        "Returned to the conclave with Dana by cart."
+      ]
     }
   ],
   "openQuestions": [
@@ -239,7 +250,7 @@
   ],
   "linkTargets": [],
   "createdAt": "2026-08-11T14:01:01.004Z",
-  "updatedAt": "2026-12-09T14:53:56.931Z",
+  "updatedAt": "2026-12-10T19:56:47.934Z",
   "normalizedAliases": [
     "gerk"
   ]

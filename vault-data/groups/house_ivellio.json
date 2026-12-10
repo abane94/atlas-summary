@@ -1,0 +1,27 @@
+{
+  "name": "House Ivellio",
+  "tags": [],
+  "slug": "A teal-and-white noble household embedded in the palace that helped the party infiltrate it.",
+  "aliases": [],
+  "normalizedAliases": [
+    "house ivellio"
+  ],
+  "filename": "groups/house_ivellio.md",
+  "description": "House Ivellio is a noble household whose colors are teal and white. Its lesser members serve as guards of the war table in the palace war room, and its scribes and scholars work on the Emperor's records and the seasement.",
+  "type": "GROUP",
+  "log": [
+    {
+      "date": "2026-12-07",
+      "summary": "House Ivellio aided the party's palace infiltration by diverting hallway traffic and supplying a cart, teal-and-white household tunics as disguises, and attendants. The session also established the house's presence within the palace: lesser household members guard the war table in the war room, while Ivellio scribes and scholars work on the Emperor's records and the seasement.",
+      "notes": [
+        "Household colors are teal and white.",
+        "Diverted hallway traffic and supplied the cart, household tunics as disguises, and attendants for the party's palace infiltration.",
+        "Lesser household members guard the war table in the palace war room, and Ivellio scribes and scholars work on the Emperor's records and the seasement."
+      ]
+    }
+  ],
+  "openQuestions": [],
+  "linkTargets": [],
+  "createdAt": "2026-12-10T19:57:05.181Z",
+  "updatedAt": "2026-12-10T19:57:05.181Z"
+}

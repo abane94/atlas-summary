@@ -245,6 +245,18 @@
         "Refuses to bathe before the conclave meeting so it won't seem like he is slacking.",
         "Would be most disappointed if Walker courted his sister."
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "summary": "Sylan stayed at his villa attached to the conclave building in Allenbu to keep up appearances while the rest of the party infiltrated the palace. He entered his sword's realm and consulted the Raven Queen in the plains of Gilbrick, learning that the three people he seeks (his sister Shava and the missing council members) have not died or crossed the falls. He bears a 'golden tether' that gave him a second chance after he was thought wayward in the mountains; it is not easily cut and can be given away, with unexpected results. He states that he is held in high regard by the Raven Queen, who granted him abilities. Sylan is preparing to represent the party at the conclave council, though he suspects not all council members are on their side, and he notes they may need support to reach places tied to where the Emperor sat.",
+      "notes": [
+        "Stayed at his villa attached to the conclave building in Allenbu to keep up appearances while the others infiltrated the palace.",
+        "Entered his sword's realm and consulted the Raven Queen in the plains of Gilbrick; learned the three people he seeks, his sister Shava and the missing council members, have not died or crossed the falls.",
+        "Bears a 'golden tether' that gave him a second chance after he was thought wayward in the mountains; it is not easily cut and can be given away, with unexpected results.",
+        "States he is held in high regard by the Raven Queen, who granted him abilities.",
+        "Preparing to represent the party at the conclave council; suspects not all council members are on the party's side.",
+        "Says they may need support to reach places tied to where the Emperor sat."
+      ]
     }
   ],
   "openQuestions": [
@@ -254,7 +266,7 @@
   ],
   "linkTargets": [],
   "createdAt": "2026-08-11T14:02:08.336Z",
-  "updatedAt": "2026-12-09T14:54:02.159Z",
+  "updatedAt": "2026-12-10T19:56:51.339Z",
   "normalizedAliases": [
     "sylan"
   ]

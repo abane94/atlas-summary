@@ -1,0 +1,25 @@
+{
+  "name": "Seasement rune scholar",
+  "tags": [],
+  "slug": "A flustered Ivellio scholar who linked the seasement runes to soul-rending magic and the Raven Queen.",
+  "aliases": [],
+  "normalizedAliases": [
+    "seasement rune scholar"
+  ],
+  "filename": "npcs/seasement_rune_scholar.md",
+  "description": "A scholar associated with Ivellio who studies the seasement runes, known for a flustered demeanor.",
+  "type": "NPC",
+  "log": [
+    {
+      "date": "2026-12-07",
+      "summary": "The scholar was found **redrawing the seasement runes** in a flustered state. They identified the runes as **soul-rending** in nature and suggested they are likely tied to the **Raven Queen**.",
+      "notes": [
+        "Flustered Ivellio scholar redrawing the seasement runes; identified them as soul-rending and likely tied to the Raven Queen."
+      ]
+    }
+  ],
+  "openQuestions": [],
+  "linkTargets": [],
+  "createdAt": "2026-12-10T19:57:08.646Z",
+  "updatedAt": "2026-12-10T19:57:08.646Z"
+}

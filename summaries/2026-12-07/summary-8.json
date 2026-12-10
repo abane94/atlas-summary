@@ -1,0 +1,284 @@
+{
+    "plotSections": [
+        {
+            "title": "Escape from the Investigation",
+            "bullets": [
+                "Ciri stays behind to investigate a table and does not return in time.",
+                "Dana urges Gerk back down the hallway so his absence from the conclave isn't noticed; they cross the east side between the buildings and find Raylan waiting with a cart, arriving back just a little late."
+            ]
+        },
+        {
+            "title": "Preparing for the Conclave",
+            "bullets": [
+                "Sylan and Mikkel wait in an antechamber while Carrick prepares to formally announce Sylan; orcs are rowdy in the hall.",
+                "Gerk returns to the waiting area with Khaleth, the intermediary who has been readying him for the conclave.",
+                "Carrick asks Sylan for anything they can truthfully promise to win over the other two elf families, the orcs, and the few hobgoblins; he notes Mesric was intrigued by their return but has said little and, per Carrick's informants, has strangely held no counsel with his advisors.",
+                "Sylan reveals their sister Shava is still alive, as are the missing council members, on the authority of the Raven Queen, with whom Sylan is in high regard; they have not passed under her purview and are not in her hands.",
+                "Carrick decides the angle is that the captives are alive, Sylan is actively hunting for them, and the absent comrades are late because they are helping; support can come from the other families or Ivellio influence.",
+                "Sylan says they may need support to reach places tied to where the Emperor sat.",
+                "Carrick embraces Sylan: \"May your words be as sharp as your sword.\""
+            ]
+        },
+        {
+            "title": "The Conclave Arena",
+            "bullets": [
+                "The orcs are led by Mandrel on a throne-like wooden seat flanked by two orc council members on lesser thrones; she holds the Grace of the Shardok Mar as Gerk's stand-in.",
+                "The hobgoblins are a sad half dozen in plain gray, led by Mesric with a few advisors.",
+                "The three elf families each bring about twenty household members; Kendall Dorkin attends with his cupbearer and scribes, looking irritated and unwell, while Cerillia Vaxina looks intrigued.",
+                "Session ends as everyone is assembled."
+            ]
+        }
+    ],
+    "chronologicalEvents": [
+        "Ciri stays to investigate a table; Dana and Gerk leave without her.",
+        "Dana and Gerk meet Raylan with a cart and return to the conclave slightly late.",
+        "Sylan and Mikkel wait to be announced by Carrick; Gerk arrives with Khaleth.",
+        "Carrick and Sylan agree to stress that Shava and the council members are alive and being sought, backed by the Raven Queen.",
+        "Carrick enters the conclave arena; the orc, hobgoblin, and elf delegations are described.",
+        "Session ends."
+    ],
+    "entities": {
+        "Carrick": {
+            "existing": "Sylan's younger brother holding the Ivellio seat.",
+            "entityType": "NPC",
+            "notes": [
+                "Formally announces Sylan to the conclave.",
+                "Seeks truthful promises to sway naysayers; has informants watching Mesric.",
+                "Offers Ivellio influence or other families' support if needed."
+            ],
+            "titles": [],
+            "personality": [
+                "Politically savvy; believes the masses must be made to believe, not merely told."
+            ],
+            "quotesThemes": [
+                "\"May your words be as sharp as your sword.\"",
+                "\"We need more than just to explain it. We must make the masses believe.\""
+            ],
+            "openQuestions": []
+        },
+        "Sylan": {
+            "existing": "Half-elf rogue, Gilbrick Gatekeeper.",
+            "entityType": "PLAYER",
+            "notes": [
+                "Claims their sister Shava and the council members are alive, per the Raven Queen.",
+                "States he is in high regard with the Raven Queen, who granted him abilities.",
+                "Says they may need support to reach places tied to where the Emperor sat."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Sylan's sister": {
+            "existing": "Sylan's sister, whom he hopes to bring home.",
+            "entityType": "NPC",
+            "notes": [
+                "Named Shava.",
+                "Said to be alive and not under the Raven Queen's purview."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Mesric": {
+            "existing": "Elderly hobgoblin leader on the Council of Nyx.",
+            "entityType": "NPC",
+            "notes": [
+                "Was intrigued by the party's return but has said little.",
+                "Has strangely held no counsel with his advisors, per Carrick's informants.",
+                "Leads a delegation of only about six hobgoblins dressed in plain gray."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Why has Mesric not consulted his advisors?"
+            ]
+        },
+        "Mandrel": {
+            "existing": "She-orc chieftain of the Shadow Fist and Gerk's stand-in.",
+            "entityType": "NPC",
+            "notes": [
+                "Sits front and center on a throne-like wooden seat, flanked by two orc council members.",
+                "Holds the Grace of the Shardok Mar as Gerk's stand-in."
+            ],
+            "titles": [
+                "Holder of the Grace of the Shardok Mar"
+            ],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Kendall Dorkin": {
+            "existing": "Acting head of House Dorkin.",
+            "entityType": "NPC",
+            "notes": [
+                "Attends with his cupbearer, scribes, and judicial officials.",
+                "Appears irritated and unwell."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Cerillia Vaxina": {
+            "existing": "Elderly elf matron of House Vaxina.",
+            "entityType": "NPC",
+            "notes": [
+                "Looks intrigued at the conclave.",
+                "Carrick expects her to be more receptive if deities are involved."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Khaleth": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Intermediary who has been preparing Gerk for the conclave."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Raylan": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Waited with a cart to bring Dana and Gerk back to the conclave."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Mikkel": {
+            "existing": "Spymaster crew member.",
+            "entityType": "NPC",
+            "notes": [
+                "Waits with Sylan before the conclave; Carrick eyes him quizzically."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Ciri": {
+            "existing": "Half-elf rogue.",
+            "entityType": "PLAYER",
+            "notes": [
+                "Stayed behind investigating a table and did not return with Dana and Gerk."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "What did Ciri find at the table?"
+            ]
+        }
+    },
+    "misTranscriptions": [
+        {
+            "heard": "Garrick",
+            "likely": "Carrick",
+            "notes": "Sylan addressing his brother."
+        },
+        {
+            "heard": "Kerr",
+            "likely": "Carrick",
+            "notes": "Sylan addressing his brother."
+        },
+        {
+            "heard": "Meserich",
+            "likely": "Mesric",
+            "notes": "Hobgoblin leader."
+        },
+        {
+            "heard": "Serial",
+            "likely": "Cerillia Vaxina",
+            "notes": "Elf matron."
+        },
+        {
+            "heard": "Syrial",
+            "likely": "Cerillia Vaxina",
+            "notes": ""
+        },
+        {
+            "heard": "Sirlin",
+            "likely": "Cerillia Vaxina",
+            "notes": ""
+        },
+        {
+            "heard": "Cerulean",
+            "likely": "Cerillia Vaxina",
+            "notes": "The DM's own pronunciation of the name varied."
+        },
+        {
+            "heard": "Alcar",
+            "likely": "Elkar Dorkin",
+            "notes": ""
+        },
+        {
+            "heard": "Dorcan",
+            "likely": "Dorkin",
+            "notes": ""
+        },
+        {
+            "heard": "Avelios",
+            "likely": "Ivellio",
+            "notes": "Sylan's family."
+        },
+        {
+            "heard": "Mikel",
+            "likely": "Mikkel",
+            "notes": ""
+        },
+        {
+            "heard": "Mandrill",
+            "likely": "Mandrel",
+            "notes": ""
+        },
+        {
+            "heard": "Shardok Mar",
+            "likely": "",
+            "notes": "An orc title or honor; spelling unknown."
+        },
+        {
+            "heard": "Shava",
+            "likely": "",
+            "notes": "Name of Sylan's sister; confirm spelling."
+        },
+        {
+            "heard": "Khaleth",
+            "likely": "",
+            "notes": "Gerk's intermediary; confirm spelling."
+        },
+        {
+            "heard": "Raylan",
+            "likely": "",
+            "notes": "The cart driver; confirm spelling."
+        }
+    ],
+    "openQuestions": [
+        "What did Ciri find at the table, and when will she return?",
+        "How will the conclave react to Sylan's news?"
+    ],
+    "newTerms": [
+        {
+            "name": "Grace of the Shardok Mar",
+            "notes": [
+                "An orc honor granted to Mandrel that makes her Gerk's stand-in at the conclave."
+            ]
+        },
+        {
+            "name": "Conclave",
+            "notes": [
+                "A three-part council of Nyx (orcs, hobgoblins, elf families) convened in an arena."
+            ]
+        }
+    ]
+}

@@ -38,10 +38,17 @@
         "Sylan believes entering his sword is his only way to reach the Raven Queen's realm.",
         "Can be sheathed while inside the gray field."
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "summary": "Sylan used the sword to enter its gray spirit realm and consult the Raven Queen, asking whether his sister and the other prisoners are still alive.",
+      "notes": [
+        "Sylan used it to enter its realm and consult the Raven Queen about whether his sister and the other prisoners are alive."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-10-21T20:05:03.935Z",
-  "updatedAt": "2026-11-28T18:09:40.206Z"
+  "updatedAt": "2026-12-10T19:56:50.288Z"
 }

@@ -1,0 +1,942 @@
+{
+  "plotSections": [
+    {
+      "title": "Planning the Covert Trip to the Emperor's Palace",
+      "bullets": [
+        "Before the council conclave, the party plans to slip out of the conclave building for a quick, covert search of the old Emperor's palace in Allenbu for the missing war table.",
+        "Walker, Dana, and Ciri will wear simple House Ivellio robes or tunics with long sleeves and no hood so they pass as members of Sylan's household. Walker reasons that few people would recognize him: he has worn his helmet almost constantly since the first battle with the Emperor, and his main identifying trait is his association with his dragon.",
+        "Gerk is too recognizable to pass as an Ivellio. An orc in Ivellio colors would draw attention, so the plan is to dress him as a plain orc laborer with no armor, carrying a sack of flour. In the end he surrenders his hammer but keeps his armor on, and he feels naked without the hammer. The party chooses a covered cart so they can travel unseen.",
+        "Walker wears robes and gloves, though his earrings remain visible.",
+        "The party strips down to light gear. Walker carries their weapons and extra equipment in his bag of holding (500 lb capacity) so they can still fight in disguise. This includes Gerk's Yonk hammer, Gerk's door, Walker's bow, and Dana's magic broom.",
+        "Mikkel arranges a nondescript covered wagon through Sylan's family house. He says the Ivellio household will be fishing the party out through back routes. He warns that getting into the palace through back passages will be easy, but getting out means going up the palace stairs.",
+        "Mikkel tells the party to answer other families' greetings with normal Elvish etiquette if those families show respect to the 'Ivellio' members. He warns that Gerk must look as plain as possible, because if Gerk is recognized in the city a public celebration could break out whether the council likes it or not."
+      ]
+    },
+    {
+      "title": "Departure with Kaleth and Railwyn",
+      "bullets": [
+        "Kaleth of House Ivellio, a quiet and astute secretary-like attendant, leads the party through halls whose foot traffic the Ivellios have diverted. She brings them to a side stable of the conclave building.",
+        "An elf farmer named Railwyn drives the tent-style covered wagon, which holds two benches and straw.",
+        "Kaleth gives the party about 45 minutes before the conclave. That allows 5 to 10 minutes of travel each way and about half an hour to investigate.",
+        "After investigating, the party must leave through the east side of the circular palace, where Railwyn will be waiting.",
+        "If they are back within 10 minutes of the meeting's start, Kaleth can bring them into the council without anyone noticing they were gone. Otherwise Sylan attends with Mikkel.",
+        "Walker confirms the deadline with the party over the blind speech token."
+      ]
+    },
+    {
+      "title": "Cover at the Conclave",
+      "bullets": [
+        "Sylan stays behind to keep up the appearance that the party is present, and Ord waits with him.",
+        "Glimmen stays behind and tells everyone that Walker is ill.",
+        "Mikkel stays as Gerk's assistant to screen the absent party from political attention.",
+        "Sylan is weighing whether to use his sword to learn if his sister, and the rest of the prisoners, are still alive. He considers this information useful for the council, whatever the answer turns out to be."
+      ]
+    },
+    {
+      "title": "Inside the Palace",
+      "bullets": [
+        "Ciri, Dana, Walker, and Gerk arrive in disguise at the front gate of the palace with 40 minutes left.",
+        "The palace is a stepped, pyramid-like rectangular building. It has a central front stair leading to administrative rooms, entrances on all four sides, a courtyard, the Emperor's war room, a mezzanine tier, and a semi-enclosed hallway that loops around the whole building.",
+        "The search options are the administrative rooms (about 15 minutes, possibly with NPCs), the war room (about 20 minutes), and the surrounding areas (about 15 minutes or more).",
+        "In the administrative hall, elf, half-elf, human, and gnome scribes are sorting through the Emperor's books and records, with the work divided by household. House Vaxina (crimson and silver) has tables, and House Dorkin acts as runners carrying scrolls between tables. There is no Ivellio table, and the war table is not in sight."
+      ]
+    },
+    {
+      "title": "The Courtyard Scribe and the Famine in Nyx",
+      "bullets": [
+        "In the courtyard, an aged House Vaxina scholar in crimson robes is cross-referencing a scroll against a tome, and he notices the party.",
+        "Ciri sits beside him to distract him while the others pass. She greets him with a Misty Isles greeting and rolls a natural 20 on her Performance check.",
+        "The scribe is cross-referencing hobgoblin ration distribution records against local farm production. He hopes to find surplus resources to ease the famine gripping the city.",
+        "He reports that the hobgoblins kept meticulous records, managed their goods carefully, and did not war-profiteer. The shortage comes mainly from burning after the war and from ongoing raids.",
+        "When the scribe grows suspicious and asks where Ciri sits, she knocks him unconscious with a non-lethal throat punch. She hides him in the bushes and stacks his papers neatly beside him.",
+        "The party reaches the cross hall just outside the Emperor's war room with about 22.5 minutes remaining."
+      ]
+    },
+    {
+      "title": "Sylan and the Raven Queen",
+      "bullets": [
+        "In his villa attached to the conclave building, Sylan enters his sword's spirit realm in Gilbrick. He walks the plains away from the other spirits and, in a quiet, darkening field, calls on the Raven Queen.",
+        "The Raven Queen appears in her cloaked, porcelain-masked form and calls him 'Razor'.",
+        "She tells him that the three people he seeks have not passed into 'our realm'. They have not crossed the falls, so they are not dead. Sylan resolves to find them.",
+        "Sylan asks whether he should give her Vecna's book, the Raskina, if he recovers it. She says the book counters their beliefs but can be used as a weapon. Either keeping it or delivering it to her would harm their enemies and lessen Vecna, although Vecna does not currently possess it.",
+        "She tells him to trust the path he has sought. She says he was thought wayward in the mountains but was given a second chance through a 'golden tether'.",
+        "She warns that a golden tether is not easily cut or woven, and that he should remember this the next time he seeks death. He may give the tether away if he does not want it, but 'what you give is not what you expect.'",
+        "Sylan nods solemnly and returns, reassured ahead of the conclave meeting."
+      ]
+    },
+    {
+      "title": "Preparing for the Council",
+      "bullets": [
+        "The party has been away roughly two to three months, most of it likely lost to realm hopping. Their route was Gilbrick (the main time jump), Montvalia, Dullhurst to return a keystone, Twin Peaks, home for Ciri's grandma, the mountains (where they killed a yeti), back to Montvalia, and then Allenbu.",
+        "Sylan prepares to attend the council alone if needed. He worries that not all council members are on their side.",
+        "The party agrees not to tell the council about their meeting with the gods, but Sylan wants the council to understand the scope of the undertaking.",
+        "Araden and Elrus were left in New Navel. Hanzuni, the ancient copper dragon, is milling about there with new friends."
+      ]
+    },
+    {
+      "title": "The War Room Reconstruction",
+      "bullets": [
+        "The Emperor's war room, once nearly empty, is now a full archaeological site. Scaffolding covers the back wall, and about half a dozen noble houses, including Ivellio, Vaxina, Dorkin, and lesser families, have color-coded command tables.",
+        "Workers are rebuilding the shattered obsidian seasement from stockpiled obsidian blocks. The houses want to learn about the Emperor's power and possibly follow the adventuring party that went through it.",
+        "The war table is no longer in the center of the room.",
+        "Dana, Ciri, Gerk, and Walker, still in Ivellio robes, approach the Ivellio table. Soren, House Ivellio's lead artifact inquisitor, rejects Dana's claim to be a 'hand of Ivellio' and says there are no such hands. He names Caleth as the Ivellio cupbearer and asks pointedly where Sylan Ivellio is.",
+        "Dana warns that the seasement is a door, not a container, and explains that the party is concerned with the war table's markers.",
+        "Soren says only the seasement and a marble war table were found, and that the markers were already missing when the room was found. The war table sits in the back-left corner as an ordinary relic, guarded by lesser household members."
+      ]
+    },
+    {
+      "title": "Soul Runes and the Raven Queen",
+      "bullets": [
+        "Dana suggests consulting servants of the Raven Queen about the seasement's runes and its realm.",
+        "A rune scholar confirms he had already found the runes to be soul-related. Any deity of souls could fit, but he believes it is the Raven Queen.",
+        "A body found at the site was identified as an attendant of the Raven Queen's fields on the cliffsides. The scholar could not recall the fields' name.",
+        "Dana reveals that the seasement went dark when the Emperor was slain and was later reopened by a sacrifice. The scholar says this explains the soul-rending symbols.",
+        "Dana explains that the party has been away a long time, which is why they did not know about the reconstruction effort. She offers to help, but they must first return to the conclave for Lord Sylan and the Council.",
+        "Soren and the scholar promise that after the conclave, three scribes will record the party's recollections of everything they saw at the seasement."
+      ]
+    },
+    {
+      "title": "Walker Vanishes at the War Table",
+      "bullets": [
+        "Ithrin, a novice Ivellio scribe, is copying ledgers beside the marble war table in the back corner. The table holds only cracked spare obsidian pieces and some books.",
+        "Walker tells Ithrin that Lord Carrick urgently sent for him and gives his own name as 'Cordell'. The persuasion fails, but Ithrin is low enough in rank that he leaves anyway. He storms off angry, memorizes Walker's face, and vows consequences.",
+        "Ithrin mutters that his mother is low-ranked in the Ivellio family and wishes she had married a Dorkin like her cousin.",
+        "Alone at the table, Walker places the hunched eagle marker, the 'Worn Eagle', on it and pops out of existence. The marker vanishes with him.",
+        "With about a minute and a half left on the timer, Ciri goes to search the war table where Walker vanished, while Dana and Gerk head into the hall."
+      ]
+    },
+    {
+      "title": "Escape from the Palace",
+      "bullets": [
+        "Ciri stays behind to investigate the table and does not return in time.",
+        "Dana urges Gerk back down the hallway so his absence from the conclave isn't noticed. They cross the east side between the buildings, find Railwyn waiting with the cart, and arrive back just a little late."
+      ]
+    },
+    {
+      "title": "Preparing for the Conclave",
+      "bullets": [
+        "Sylan and Mikkel wait in an antechamber while Carrick prepares to formally announce Sylan. The orcs are rowdy in the hall.",
+        "Gerk returns to the waiting area with Kaleth, who has been readying him for the conclave.",
+        "Carrick asks Sylan for anything they can truthfully promise to win over the other two elf families, the orcs, and the few hobgoblins.",
+        "Carrick notes that Mesric was intrigued by the party's return but has said little. According to Carrick's informants, Mesric has strangely held no counsel with his advisors.",
+        "Sylan reveals that their sister Shava is still alive, as are the missing council members, on the authority of the Raven Queen, who holds Sylan in high regard. They have not passed under her purview and are not in her hands.",
+        "Carrick settles on the angle: the captives are alive, Sylan is actively hunting for them, and the absent comrades are late because they are helping. Support can come from the other families or through Ivellio influence.",
+        "Sylan says they may need support to reach places tied to where the Emperor sat.",
+        "Carrick embraces Sylan: \"May your words be as sharp as your sword.\""
+      ]
+    },
+    {
+      "title": "The Conclave Arena",
+      "bullets": [
+        "The orcs are led by Mandrel, who sits on a throne-like wooden seat flanked by two orc council members on lesser thrones. She holds the Grace of the Shardok Mar as Gerk's stand-in.",
+        "The hobgoblins are a sad half dozen in plain gray, led by Mesric with a few advisors.",
+        "Each of the three elf families brings about twenty household members.",
+        "Kendall Dorkin attends with his cupbearer and scribes and looks irritated and unwell. Cerillia Vaxina looks intrigued.",
+        "The session ends as everyone is assembled."
+      ]
+    }
+  ],
+  "chronologicalEvents": [
+    "The party plans disguises for a trip to the Emperor's palace: Ivellio house robes for most members and a plain laborer look for Gerk, since Walker decides his helmet keeps him anonymous.",
+    "The party picks a covered cart and travels light, and Walker packs their weapons, Gerk's door, and Dana's broom into his bag of holding.",
+    "Mikkel arranges the cart and warns about the exit route, Elvish greetings, and the risk of Gerk being recognized.",
+    "Kaleth escorts the party to a side stable and explains the 45-minute window and the east-side pickup.",
+    "Railwyn, the elf farmer driver, loads the party into the covered wagon.",
+    "Glimmen and Mikkel remain at the conclave as cover, while Ord stays with Sylan.",
+    "Sylan decides to use his sword to check whether his sister and the other prisoners are alive.",
+    "After a short ride to the old Emperor's Palace in Allenbu, Railwyn taps twice to signal arrival, and the party gets out with 40 minutes left.",
+    "The party walks in through the front doors, where scribes glance at the armored orc but nobody stops them.",
+    "They cross the administrative hall, where the noble houses are auditing the Emperor's books by household, and find no sign of the war table.",
+    "In the courtyard, an elderly elf scholar of House Vaxina notices the party, and Ciri distracts him with a brilliant performance while asking about his famine and ration research.",
+    "When the scribe questions Ciri's identity, she knocks him unconscious with a throat punch, hides him in the bushes, and neatly stacks his papers beside him.",
+    "The party crosses the hall toward the war room with about 22 minutes left before the council meeting.",
+    "Sylan enters his sword's realm in Gilbrick from his villa and summons the Raven Queen.",
+    "The Raven Queen confirms that the three people Sylan seeks are not dead and have not crossed the falls into her realm.",
+    "The Raven Queen gives her view on the Raskina and tells Sylan to trust his path.",
+    "The Raven Queen warns Sylan about the golden tether that gave him a second chance.",
+    "Sylan returns and prepares for the council meeting, reflecting on the roughly two to three months the party has spent traveling since entering the seasement.",
+    "The party agrees to withhold the meeting with the gods from the council.",
+    "The party enters the war room and finds the seasement reconstruction under way.",
+    "Dana speaks with Soren at the Ivellio command table and learns the war table markers were missing when the table was found.",
+    "Walker heads to the back-left corner to inspect the war table.",
+    "A rune scholar confirms the runes are soul-based and likely tied to the Raven Queen, noting that a body found there was a Raven Queen attendant.",
+    "Dana reveals that the seasement was reopened through a sacrifice after the Emperor's death and offers the party's testimony, which the scribes will record after the conclave.",
+    "Dana suggests consulting the Raven Queen's servants about the rune work.",
+    "Using the alias Cordell, Walker sends the scribe Ithrin away from the war table with a fake summons from Lord Carrick.",
+    "Walker places the hunched eagle marker on the war table and vanishes along with it.",
+    "With about 90 seconds left, Ciri stays behind to investigate the war table while Dana and Gerk leave for the hall without her.",
+    "Dana and Gerk meet Railwyn with the cart and return to the conclave slightly late.",
+    "Sylan and Mikkel wait to be announced by Carrick, and Gerk arrives with Kaleth.",
+    "Carrick and Sylan agree to stress that Shava and the council members are alive and being sought, backed by the Raven Queen's word.",
+    "Carrick enters the conclave arena, where the orc, hobgoblin, and elf delegations are gathered."
+  ],
+  "entities": {
+    "Mikkel": {
+      "existing": "Spymaster crew member",
+      "entityType": "NPC",
+      "notes": [
+        "Arranged a nondescript covered wagon and Ivellio attendants through the Ivellio household.",
+        "Warned that getting into the palace is easy through back passages, but getting out requires going up the palace stairs.",
+        "Advised following normal Elvish greetings if other families pay respects, and keeping Gerk plain so that recognizing him does not spark a city celebration.",
+        "Stays behind as Gerk's assistant to deflect political attention from the party.",
+        "Waits with Sylan before the conclave; Carrick eyes him quizzically."
+      ],
+      "titles": [],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": []
+    },
+    "Kaleth": {
+      "existing": "Attendant of House Ivellio",
+      "entityType": "NPC",
+      "notes": [
+        "Guided the party to the covered wagon at a side stable of the conclave building.",
+        "Set the timeline: 45 minutes before the conclave, with a return required within 10 minutes of the meeting so she can slip them into the council.",
+        "Has been acting as an intermediary preparing Gerk for the conclave."
+      ],
+      "titles": [
+        "Attendant of House Ivellio"
+      ],
+      "personality": [
+        "Quiet and astute, like a capable secretary, clearly thinking a lot behind the scenes"
+      ],
+      "quotesThemes": [],
+      "openQuestions": []
+    },
+    "Railwyn": {
+      "existing": "",
+      "entityType": "NPC",
+      "notes": [
+        "Elf farmer in brown wool clothes who drives the Ivellio covered wagon.",
+        "Waited on the east side of the palace with the cart and brought Dana and Gerk back to the conclave."
+      ],
+      "titles": [
+        "Wagon driver"
+      ],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": []
+    },
+    "Walker": {
+      "existing": "Half-elf dragon rider and fighter",
+      "entityType": "PLAYER",
+      "notes": [
+        "Has worn his helmet nearly constantly since the first battle with the Emperor, so his face is largely unknown.",
+        "Carries a bag of holding that holds potions and the party's weapons.",
+        "Disguised in robes and gloves for the palace infiltration, though his earrings remained visible; his cover story at the conclave is that he is ill.",
+        "Used the alias 'Cordell' and a fake urgent summons from 'Lord Carrick' to trick the scribe Ithrin into leaving the war table.",
+        "Placed the Worn Eagle marker on the marble war table and vanished along with it."
+      ],
+      "titles": [],
+      "personality": [
+        "Bold and improvisational bluffer"
+      ],
+      "quotesThemes": [
+        "\"I am not taking any blame for your tardiness.\""
+      ],
+      "openQuestions": [
+        "Where was Walker taken when he placed the Worn Eagle on the war table?"
+      ]
+    },
+    "Gerk": {
+      "existing": "Half-orc barbarian",
+      "entityType": "PLAYER",
+      "notes": [
+        "Widely recognizable in the city; being spotted could trigger a public celebration.",
+        "Disguised as a plain orc laborer for the palace infiltration.",
+        "Reluctantly gave up his Yonk hammer and door, which were stowed in Walker's bag of holding, but kept his armor on.",
+        "Drew the most attention from the palace scribes.",
+        "Returned to the conclave with Dana by cart."
+      ],
+      "titles": [],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": []
+    },
+    "Grixto": {
+      "existing": "The Emperor, hobgoblin lich",
+      "entityType": "NPC",
+      "notes": [
+        "His palace in Allenbu has circular internal hallways."
+      ],
+      "titles": [],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": []
+    },
+    "Glimmen": {
+      "existing": "Walker's dragon",
+      "entityType": "NPC",
+      "notes": [
+        "Stays at the conclave to cover for Walker's absence, telling everyone Walker is ill."
+      ],
+      "titles": [],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": []
+    },
+    "Sylan": {
+      "existing": "Half-elf rogue, Ivellio heir, Gilbrick Gatekeeper",
+      "entityType": "PLAYER",
+      "notes": [
+        "Stayed at his villa attached to the conclave building in Allenbu to keep up appearances while the others infiltrated the palace.",
+        "Entered his sword's realm and consulted the Raven Queen in the plains of Gilbrick; learned the three people he seeks, his sister Shava and the missing council members, have not died or crossed the falls.",
+        "Bears a 'golden tether' that gave him a second chance after he was thought wayward in the mountains; it is not easily cut and can be given away, with unexpected results.",
+        "States he is held in high regard by the Raven Queen, who granted him abilities.",
+        "Preparing to represent the party at the conclave council; suspects not all council members are on the party's side.",
+        "Says they may need support to reach places tied to where the Emperor sat."
+      ],
+      "titles": [
+        "Razor (as the Raven Queen addresses him)"
+      ],
+      "personality": [
+        "Fearful of bad news about his missing people but compelled to know; relieved after hearing it.",
+        "Resolved to find the three missing people."
+      ],
+      "quotesThemes": [
+        "\"I don't wanna know, but I gotta know.\"",
+        "\"I have a question that I don't know if I am prepared for the answer for.\""
+      ],
+      "openQuestions": [
+        "Will Sylan keep or give away his golden tether, and to whom?"
+      ]
+    },
+    "Sylan's sword": {
+      "existing": "Opens a gray spirit field",
+      "entityType": "ITEM",
+      "notes": [
+        "Sylan used it to enter its realm and consult the Raven Queen about whether his sister and the other prisoners are alive."
+      ],
+      "titles": [],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": []
+    },
+    "Shava": {
+      "existing": "Sylan's sister, whom he hopes to bring home.",
+      "entityType": "NPC",
+      "notes": [
+        "Alive and not under the Raven Queen's purview, according to the Raven Queen."
+      ],
+      "titles": [],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": []
+    },
+    "Ciri": {
+      "existing": "Half-elf rogue",
+      "entityType": "PLAYER",
+      "notes": [
+        "Raised with noble elven etiquette; demonstrated a Misty Isles male-to-male greeting: touching together two fingers held in a peace sign.",
+        "Distracted an elderly scribe in the palace courtyard with a performance, then knocked him out with a throat punch, hid him in the bushes, and stacked his papers neatly beside him so he would think it was a dream.",
+        "Went to search the war table after Walker vanished, and stayed behind investigating it rather than returning with Dana and Gerk."
+      ],
+      "titles": [],
+      "personality": [
+        "Impulsive and unapologetic.",
+        "Did not want to kill the scribe: 'a nice old man doing good work, just asking too many questions.'"
+      ],
+      "quotesThemes": [],
+      "openQuestions": [
+        "What did Ciri find at the war table?"
+      ]
+    },
+    "Dana": {
+      "existing": "",
+      "entityType": "PLAYER",
+      "notes": [
+        "Led negotiations with Soren and shared that a sacrifice reopened the seasement.",
+        "Returned to the conclave with Gerk by cart."
+      ],
+      "titles": [],
+      "personality": [
+        "Diplomatic but impatient under time pressure"
+      ],
+      "quotesThemes": [
+        "\"It is not a container of itself, it is a door.\""
+      ],
+      "openQuestions": []
+    },
+    "Yonk hammer": {
+      "existing": "",
+      "entityType": "ITEM",
+      "notes": [
+        "Gerk's war hammer; stowed in Walker's bag of holding during the palace infiltration."
+      ],
+      "titles": [],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": []
+    },
+    "Bag of holding": {
+      "existing": "",
+      "entityType": "ITEM",
+      "notes": [
+        "Walker's bag, holding up to 500 lb; it was stolen once before.",
+        "Currently holds potions, the party's weapons, and Gerk's hammer and door."
+      ],
+      "titles": [],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": []
+    },
+    "Emperor's Palace": {
+      "existing": "",
+      "entityType": "LOCATION",
+      "notes": [
+        "The old Emperor's palace in Allenbu: a stepped, pyramid-like rectangular building with a front stair and entrances on all four sides leading into a mezzanine and a looping outer hallway.",
+        "Contains administrative rooms, a central courtyard with vegetation and benches, and a cross hall that opens into the war room.",
+        "Now used by scribes from the noble houses to audit the Emperor's records; very lightly guarded."
+      ],
+      "titles": [],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": []
+    },
+    "House Ivellio": {
+      "existing": "",
+      "entityType": "GROUP",
+      "notes": [
+        "Household colors are teal and white.",
+        "Diverted hallway traffic and supplied the cart, household tunics as disguises, and attendants for the party's palace infiltration.",
+        "Lesser household members guard the war table in the palace war room, and Ivellio scribes and scholars work on the Emperor's records and the seasement."
+      ],
+      "titles": [],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": []
+    },
+    "House Vaxina": {
+      "existing": "",
+      "entityType": "GROUP",
+      "notes": [
+        "House colors are crimson and silver.",
+        "Has tables in the palace auditing the Emperor's books."
+      ],
+      "titles": [],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": []
+    },
+    "House Dorkin": {
+      "existing": "",
+      "entityType": "GROUP",
+      "notes": [
+        "Its members serve as runners carrying scrolls between tables in the palace audit."
+      ],
+      "titles": [],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": []
+    },
+    "Elderly scribe": {
+      "existing": "",
+      "entityType": "NPC",
+      "notes": [
+        "Elderly elf scribe of House Ivellio reading in the palace courtyard, researching hobgoblin rations to relieve the city's famine.",
+        "Ciri knocked him unconscious and hid him in the courtyard bushes with his papers stacked beside him."
+      ],
+      "titles": [],
+      "personality": [
+        "Studious and inquisitive"
+      ],
+      "quotesThemes": [],
+      "openQuestions": []
+    },
+    "War table": {
+      "existing": "Holds the maps and markers taken from the Emperor",
+      "entityType": "ITEM",
+      "notes": [
+        "The marble war table in the Allenbu war room was archived as ordinary and moved to the back-left corner, where lesser Ivellio household members guard it; it holds cracked spare obsidian pieces and books.",
+        "Its markers were missing when the houses recovered it.",
+        "Placing the Worn Eagle on it teleported Walker away."
+      ],
+      "titles": [],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": [
+        "Where are the rest of the war table's missing markers?"
+      ]
+    },
+    "Worn Eagle": {
+      "existing": "High-ranking hobgoblin legion standard",
+      "entityType": "ITEM",
+      "notes": [
+        "Hunched gold eagle marker.",
+        "When Walker placed it on the Allenbu marble war table, he teleported away and the marker disappeared with him."
+      ],
+      "titles": [],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": []
+    },
+    "Raven Queen": {
+      "existing": "Elder god of death",
+      "entityType": "NPC",
+      "notes": [
+        "Appeared to Sylan in the plains of Gilbrick within his sword realm in her cloaked, porcelain-masked form with gold accents; the world dimmed and fell silent around her.",
+        "Confirmed the three people Sylan seeks have not been seen in her realm nor crossed the falls.",
+        "Said the Raskina counters her order's beliefs but can be used as a weapon; Sylan either keeping it or delivering it would weaken Vecna and their enemies.",
+        "Told Sylan to trust the path he has sought, and warned him about his golden tether.",
+        "The soul-rending runes on the seasement are believed to be tied to her; a body found there was one of her attendants from fields on the cliffsides."
+      ],
+      "titles": [],
+      "personality": [
+        "Cryptic, measured and solemn"
+      ],
+      "quotesThemes": [
+        "\"Trust the path that you have sought.\"",
+        "\"A golden tether is not easily cut or woven. Keep that in mind the next time you seek death.\"",
+        "\"What you give is not what you expect.\""
+      ],
+      "openQuestions": [
+        "What is the name of the Raven Queen's fields on the cliffsides?"
+      ]
+    },
+    "Raskina": {
+      "existing": "",
+      "entityType": "ITEM",
+      "notes": [
+        "The Raven Queen says it counters her order's beliefs but can be used as a weapon.",
+        "Vecna does not currently possess it."
+      ],
+      "titles": [],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": []
+    },
+    "Golden tether": {
+      "existing": "",
+      "entityType": "CONCEPT",
+      "notes": [
+        "A bond on Sylan that prevents death from easily taking him and gave him a second chance at life.",
+        "It is not easily cut or woven; it can be given away, but the result will not be what he expects."
+      ],
+      "titles": [],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": [
+        "Who could Sylan give the golden tether to, and what would that do?"
+      ]
+    },
+    "Hobgoblins": {
+      "existing": "",
+      "entityType": "GROUP",
+      "notes": [
+        "Kept meticulous ration records and did not war-profiteer."
+      ],
+      "titles": [],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": []
+    },
+    "Allenbu": {
+      "existing": "",
+      "entityType": "LOCATION",
+      "notes": [
+        "Suffering famine, caused mainly by burning after the war and by ongoing raids rather than hobgoblin profiteering."
+      ],
+      "titles": [],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": []
+    },
+    "Soren": {
+      "existing": "",
+      "entityType": "NPC",
+      "notes": [
+        "Lead artifact inquisitor of House Ivellio, overseeing the seasement reconstruction.",
+        "Stated the war table markers were missing when the table was found.",
+        "Named Caleth as the current Ivellio cupbearer.",
+        "Promised three scribes to record the party's recollections after the conclave."
+      ],
+      "titles": [
+        "Lead artifact inquisitor of House Ivellio"
+      ],
+      "personality": [
+        "Stoic, skeptical, precise and dismissive"
+      ],
+      "quotesThemes": [],
+      "openQuestions": []
+    },
+    "Caleth": {
+      "existing": "",
+      "entityType": "NPC",
+      "notes": [
+        "Current cupbearer of the Ivellio family, according to Soren."
+      ],
+      "titles": [
+        "Cupbearer of House Ivellio"
+      ],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": []
+    },
+    "Seasement": {
+      "existing": "",
+      "entityType": "OTHER",
+      "otherEntityType": "Artifact/portal",
+      "notes": [
+        "Obsidian wall structure on the back wall of the Emperor's war room; it went dark when the Emperor was slain, opened as a door after a sacrifice, and shattered after use.",
+        "Multiple noble houses are rebuilding it with obsidian blocks to study the Emperor's power and possibly follow the party through it.",
+        "Its runes are soul-rending, likely tied to the Raven Queen.",
+        "A body found there was an attendant of the Raven Queen's fields on the cliffsides."
+      ],
+      "titles": [],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": []
+    },
+    "Seasement rune scholar": {
+      "existing": "",
+      "entityType": "NPC",
+      "notes": [
+        "Flustered Ivellio scholar redrawing the seasement runes; identified them as soul-rending and likely tied to the Raven Queen."
+      ],
+      "titles": [],
+      "personality": [
+        "Feverish, vindicated"
+      ],
+      "quotesThemes": [],
+      "openQuestions": []
+    },
+    "Ithrin": {
+      "existing": "",
+      "entityType": "NPC",
+      "notes": [
+        "Novice, low-tier Ivellio scribe who was copying ledgers by the marble war table.",
+        "Walker tricked him into leaving with a fake urgent summons from 'Lord Carrick', a title Ithrin found strange.",
+        "His mother is a lesser member of the Ivellio household; her cousin married into House Dorkin.",
+        "Memorized Walker's face and the alias 'Cordell' and vowed revenge."
+      ],
+      "titles": [],
+      "personality": [
+        "Fussy, proud, status-conscious and indignant",
+        "Vindictive"
+      ],
+      "quotesThemes": [
+        "\"I am never tardy.\""
+      ],
+      "openQuestions": []
+    },
+    "Elrus": {
+      "existing": "",
+      "entityType": "NPC",
+      "notes": [
+        "Left in New Navel with Araden."
+      ],
+      "titles": [],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": []
+    },
+    "Hanzuni": {
+      "existing": "",
+      "entityType": "NPC",
+      "notes": [
+        "Left milling about in New Navel with new friends; doesn't appear to know Benji."
+      ],
+      "titles": [],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": []
+    },
+    "Carrick": {
+      "existing": "Sylan's younger brother holding the Ivellio seat",
+      "entityType": "NPC",
+      "notes": [
+        "Walker invoked the title 'Lord Carrick' to bluff Ithrin.",
+        "Formally announces Sylan to the conclave.",
+        "Seeks truthful promises to sway naysayers; has informants watching Mesric.",
+        "Offers Ivellio influence or other families' support if needed.",
+        "Expects Cerillia Vaxina to be more receptive if deities are involved."
+      ],
+      "titles": [],
+      "personality": [
+        "Politically savvy; believes the masses must be made to believe, not merely told."
+      ],
+      "quotesThemes": [
+        "\"May your words be as sharp as your sword.\"",
+        "\"We need more than just to explain it. We must make the masses believe.\""
+      ],
+      "openQuestions": []
+    },
+    "Mesric": {
+      "existing": "Elderly hobgoblin leader on the Council of Nyx",
+      "entityType": "NPC",
+      "notes": [
+        "Was intrigued by the party's return but has said little.",
+        "Has strangely held no counsel with his advisors, per Carrick's informants.",
+        "Leads a delegation of only about six hobgoblins dressed in plain gray."
+      ],
+      "titles": [],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": [
+        "Why has Mesric not consulted his advisors?"
+      ]
+    },
+    "Mandrel": {
+      "existing": "She-orc chieftain of the Shadow Fist and Gerk's stand-in",
+      "entityType": "NPC",
+      "notes": [
+        "Sits front and center at the conclave on a throne-like wooden seat, flanked by two orc council members.",
+        "Holds the Grace of the Shardok Mar as Gerk's stand-in."
+      ],
+      "titles": [
+        "Holder of the Grace of the Shardok Mar"
+      ],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": []
+    },
+    "Kendall Dorkin": {
+      "existing": "Acting head of House Dorkin",
+      "entityType": "NPC",
+      "notes": [
+        "Attends the conclave with his cupbearer, scribes, and judicial officials.",
+        "Appears irritated and unwell."
+      ],
+      "titles": [],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": []
+    },
+    "Cerillia Vaxina": {
+      "existing": "Elderly elf matron of House Vaxina",
+      "entityType": "NPC",
+      "notes": [
+        "Looks intrigued at the conclave.",
+        "Carrick expects her to be more receptive if deities are involved."
+      ],
+      "titles": [],
+      "personality": [],
+      "quotesThemes": [],
+      "openQuestions": []
+    }
+  },
+  "dedupedEntities": {},
+  "misTranscriptions": [
+    {
+      "likely": "Kaleth",
+      "heard": [
+        "Caliph",
+        "Caleth",
+        "Calith",
+        "Khaleth"
+      ],
+      "notes": "Ivellio attendant and cupbearer who acts as Gerk's intermediary."
+    },
+    {
+      "likely": "Mikkel",
+      "heard": [
+        "Mikal",
+        "Mikel"
+      ],
+      "notes": "Arranged the cart and walks into the conclave with Sylan."
+    },
+    {
+      "likely": "Ivellio",
+      "heard": [
+        "Avalios",
+        "Avelios",
+        "AIvellio",
+        "evelios",
+        "Villi V EIvellio",
+        "Villio's",
+        "IIvellio",
+        "EIvellio",
+        "Avelius",
+        "Velius",
+        "Vilio",
+        "Vilio's",
+        "Velios"
+      ],
+      "notes": "Sylan's family and noble house."
+    },
+    {
+      "likely": "Sylan Ivellio",
+      "heard": [
+        "Silonovelios"
+      ],
+      "notes": "Sylan's full name."
+    },
+    {
+      "likely": "Sylan",
+      "heard": [
+        "Son",
+        "silence"
+      ],
+      "notes": "Member of the Ivellio family who walks into the conclave with Mikkel."
+    },
+    {
+      "likely": "Railwyn",
+      "heard": [
+        "railwind",
+        "Raylan"
+      ],
+      "notes": "Ivellio household wagon or cart driver."
+    },
+    {
+      "likely": "Yonk hammer",
+      "heard": [
+        "yawn camera"
+      ],
+      "notes": "Name of Gerk's hammer; spelling uncertain."
+    },
+    {
+      "likely": "Vaxina",
+      "heard": [
+        "vaccina"
+      ],
+      "notes": "Noble house and its colors."
+    },
+    {
+      "likely": "Cerillia Vaxina",
+      "heard": [
+        "Serial",
+        "Syrial",
+        "Sirlin",
+        "Cerulean"
+      ],
+      "notes": "Elf matron of House Vaxina."
+    },
+    {
+      "likely": "Dorkin",
+      "heard": [
+        "Dork",
+        "Dorcan"
+      ],
+      "notes": "Family or house name."
+    },
+    {
+      "likely": "Elkar Dorkin",
+      "heard": [
+        "Alcar"
+      ],
+      "notes": "Member of the Dorkin family."
+    },
+    {
+      "likely": "Glimmen",
+      "heard": [
+        "GGlimmen"
+      ],
+      "notes": ""
+    },
+    {
+      "likely": "Misty Isles",
+      "heard": [
+        "Mesti Isles",
+        "Misty Isle"
+      ],
+      "notes": "Elven region; possible homeland of Ciri."
+    },
+    {
+      "likely": "Gilbrick",
+      "heard": [
+        "Gilbrook"
+      ],
+      "notes": "Sylan's realm."
+    },
+    {
+      "likely": "Raskina",
+      "heard": [
+        "Ragascina"
+      ],
+      "notes": "Vecna's book."
+    },
+    {
+      "likely": "conclave",
+      "heard": [
+        "Conclays",
+        "enclave"
+      ],
+      "notes": "The governing gathering the party attends."
+    },
+    {
+      "likely": "Dullhurst",
+      "heard": [
+        "Dalhurst"
+      ],
+      "notes": ""
+    },
+    {
+      "likely": "New Navel",
+      "heard": [
+        "new Navelle"
+      ],
+      "notes": ""
+    },
+    {
+      "likely": "Ithrin",
+      "heard": [
+        "Itharin"
+      ],
+      "notes": "Ivellio scribe."
+    },
+    {
+      "likely": "Soren",
+      "heard": [
+        "Solon"
+      ],
+      "notes": "Spoke to Dana and glared at the departing party; possibly the rune scholar."
+    },
+    {
+      "likely": "Carrick",
+      "heard": [
+        "Garrick",
+        "Kerr"
+      ],
+      "notes": "Sylan's brother."
+    },
+    {
+      "likely": "Mesric",
+      "heard": [
+        "Meserich"
+      ],
+      "notes": "Hobgoblin leader."
+    },
+    {
+      "likely": "Mandrel",
+      "heard": [
+        "Mandrill"
+      ],
+      "notes": ""
+    }
+  ],
+  "openQuestions": [
+    "Where are Shava and the missing council members now, given the Raven Queen says they are not dead?",
+    "Who took the Emperor's war table markers, and where are they now?",
+    "What does Sylan's golden tether mean, and what would happen if he gave it away?",
+    "Where did Walker go when he placed the Worn Eagle on the war table, and how will he return?",
+    "What did Ciri find at the war table, and when will she rejoin the party?",
+    "Are all the council members truly on the party's side?",
+    "How will the conclave react to Sylan's news that the captives are alive and that he is hunting for them?"
+  ],
+  "newTerms": [
+    {
+      "name": "Misty Isles greeting",
+      "notes": [
+        "Among the elves of the Misty Isles, a closed-off isle with its own customs tied to Ciri's upbringing, men greet each other by touching together two fingers held in a peace sign."
+      ]
+    },
+    {
+      "name": "Cordell",
+      "notes": [
+        "The false name Walker gave to the scribe Ithrin."
+      ]
+    },
+    {
+      "name": "Grace of the Shardok Mar",
+      "notes": [
+        "An orc honor granted to Mandrel that makes her Gerk's stand-in at the conclave."
+      ]
+    },
+    {
+      "name": "Conclave",
+      "notes": [
+        "A three-part council of Nyx, made up of the orcs, the hobgoblins, and the elf families, convened in an arena."
+      ]
+    }
+  ]
+}

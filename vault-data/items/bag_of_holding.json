@@ -1,0 +1,28 @@
+{
+  "name": "Bag of holding",
+  "tags": [
+    "artifact"
+  ],
+  "slug": "Walker's bag of holding, which carries the party's potions, weapons, and Gerk's hammer and door.",
+  "aliases": [],
+  "normalizedAliases": [
+    "bag of holding"
+  ],
+  "filename": "items/bag_of_holding.md",
+  "description": "A bag of holding belonging to Walker, capable of holding up to 500 lb. It has been stolen once before.",
+  "type": "ITEM",
+  "log": [
+    {
+      "date": "2026-12-07",
+      "summary": "The bag currently holds the party's potions and weapons, along with Gerk's hammer and door. It is noted as Walker's bag with a 500 lb capacity, and it was previously stolen once.",
+      "notes": [
+        "Walker's bag, holding up to 500 lb; it was stolen once before.",
+        "Currently holds potions, the party's weapons, and Gerk's hammer and door."
+      ]
+    }
+  ],
+  "openQuestions": [],
+  "linkTargets": [],
+  "createdAt": "2026-12-10T19:57:03.127Z",
+  "updatedAt": "2026-12-10T19:57:03.127Z"
+}

@@ -110,12 +110,19 @@
         "Exhausted from recent travels, she slept curled on the deck during the arrival at Allenbu.",
         "Stays with the boat to avoid the conclave politics."
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "summary": "Glimmen stays behind at the conclave to cover for Walker's absence, telling everyone that Walker is ill.",
+      "notes": [
+        "Stays at the conclave to cover for Walker's absence, telling everyone Walker is ill."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-08-11T15:46:29.731Z",
-  "updatedAt": "2026-12-09T14:54:04.982Z",
+  "updatedAt": "2026-12-10T19:56:49.240Z",
   "normalizedAliases": [
     "glimmen"
   ]

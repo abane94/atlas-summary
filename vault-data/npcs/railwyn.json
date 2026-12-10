@@ -1,0 +1,26 @@
+{
+  "name": "Railwyn",
+  "tags": [],
+  "slug": "Elf farmer who drives the Ivellio covered wagon.",
+  "aliases": [],
+  "normalizedAliases": [
+    "railwyn"
+  ],
+  "filename": "npcs/railwyn.md",
+  "description": "Railwyn is an elf farmer who wears brown wool clothes and drives the Ivellio covered wagon.",
+  "type": "NPC",
+  "log": [
+    {
+      "date": "2026-12-07",
+      "summary": "Railwyn waited on the east side of the palace with the cart, then drove Dana and Gerk back to the conclave.",
+      "notes": [
+        "Elf farmer in brown wool clothes who drives the Ivellio covered wagon.",
+        "Waited on the east side of the palace with the cart and brought Dana and Gerk back to the conclave."
+      ]
+    }
+  ],
+  "openQuestions": [],
+  "linkTargets": [],
+  "createdAt": "2026-12-10T19:57:01.557Z",
+  "updatedAt": "2026-12-10T19:57:01.557Z"
+}

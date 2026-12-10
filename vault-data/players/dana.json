@@ -161,6 +161,14 @@
         "Fidgets with her throwing bones when anxious.",
         "Deeply fears Vemir, has bad feelings about him, and warns against speaking to him."
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "summary": "Dana led the negotiations with Soren, during which she shared that a sacrifice had reopened the seasement. Afterward, she returned to the conclave with Gerk by cart.",
+      "notes": [
+        "Led negotiations with Soren and shared that a sacrifice reopened the seasement.",
+        "Returned to the conclave with Gerk by cart."
+      ]
     }
   ],
   "openQuestions": [
@@ -168,7 +176,7 @@
   ],
   "linkTargets": [],
   "createdAt": "2026-08-11T14:54:14.175Z",
-  "updatedAt": "2026-12-09T14:53:58.478Z",
+  "updatedAt": "2026-12-10T19:56:52.147Z",
   "normalizedAliases": [
     "dana"
   ]

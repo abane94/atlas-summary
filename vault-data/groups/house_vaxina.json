@@ -16,10 +16,18 @@
       "notes": [
         "Elf council house of Nyx; its head Arton is missing, and his mother Cerillia stands in for him."
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "summary": "House Vaxina's colors are crimson and silver. The house has tables in the palace where it audits the Emperor's books.",
+      "notes": [
+        "House colors are crimson and silver.",
+        "Has tables in the palace auditing the Emperor's books."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-12-09T14:54:11.092Z",
-  "updatedAt": "2026-12-09T14:54:11.092Z"
+  "updatedAt": "2026-12-10T19:56:52.226Z"
 }

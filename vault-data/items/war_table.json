@@ -1,6 +1,8 @@
 {
   "name": "War table",
-  "tags": [],
+  "tags": [
+    "artifact"
+  ],
   "slug": "The stronghold library's war table, holding the maps and markers Ord took from the Emperor in Allenbu.",
   "aliases": [],
   "normalizedAliases": [
@@ -19,6 +21,15 @@
         "Has been set up for two to three weeks.",
         "Ciri has spent time there, and Walker studied it."
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "summary": "The marble war table in the Allenbu war room had been archived as ordinary and moved to the back-left corner, where lesser members of the Ivellio household guard it; it holds cracked spare obsidian pieces and books. When the houses recovered the table, its markers were missing. Placing the Worn Eagle on the table teleported Walker away.",
+      "notes": [
+        "The marble war table in the Allenbu war room was archived as ordinary and moved to the back-left corner, where lesser Ivellio household members guard it; it holds cracked spare obsidian pieces and books.",
+        "Its markers were missing when the houses recovered it.",
+        "Placing the Worn Eagle on it teleported Walker away."
+      ]
     }
   ],
   "openQuestions": [
@@ -26,5 +37,5 @@
   ],
   "linkTargets": [],
   "createdAt": "2026-11-28T18:10:08.636Z",
-  "updatedAt": "2026-11-28T18:10:08.636Z"
+  "updatedAt": "2026-12-10T19:56:54.270Z"
 }

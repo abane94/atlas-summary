@@ -1,0 +1,26 @@
+{
+  "name": "Elderly scribe",
+  "tags": [],
+  "slug": "An elderly House Ivellio elf scribe researching famine relief, knocked out and hidden in the palace courtyard bushes by Ciri.",
+  "aliases": [],
+  "normalizedAliases": [
+    "elderly scribe"
+  ],
+  "filename": "npcs/elderly_scribe.md",
+  "description": "An elderly elf scribe in the service of House Ivellio, engaged in research into hobgoblin rations as a possible means of relieving the city's famine.",
+  "type": "NPC",
+  "log": [
+    {
+      "date": "2026-12-07",
+      "summary": "Ciri knocked the scribe unconscious while he was reading in the palace courtyard, then hid him in the courtyard bushes with his papers stacked neatly beside him. At the time he was researching hobgoblin rations to help address the city's famine.",
+      "notes": [
+        "Elderly elf scribe of House Ivellio reading in the palace courtyard, researching hobgoblin rations to relieve the city's famine.",
+        "Ciri knocked him unconscious and hid him in the courtyard bushes with his papers stacked beside him."
+      ]
+    }
+  ],
+  "openQuestions": [],
+  "linkTargets": [],
+  "createdAt": "2026-12-10T19:57:04.661Z",
+  "updatedAt": "2026-12-10T19:57:04.661Z"
+}

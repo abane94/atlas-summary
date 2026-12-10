@@ -20,10 +20,21 @@
         "Has matured and gained presence since last seen, but is not haggard.",
         "Will convene the conclave within about an hour and debrief Sylan privately afterward."
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "summary": "Walker invoked the title 'Lord Carrick' to bluff Ithrin. Carrick formally announced Sylan to the conclave and sought truthful promises from the party to help sway the naysayers, revealing that he has informants watching Mesric. He offered the Ivellio family's influence, or the support of other families if needed, and expects Cerillia Vaxina to be more receptive if deities are involved.",
+      "notes": [
+        "Walker invoked the title 'Lord Carrick' to bluff Ithrin.",
+        "Formally announces Sylan to the conclave.",
+        "Seeks truthful promises to sway naysayers; has informants watching Mesric.",
+        "Offers Ivellio influence or other families' support if needed.",
+        "Expects Cerillia Vaxina to be more receptive if deities are involved."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-12-09T14:54:08.153Z",
-  "updatedAt": "2026-12-09T14:54:08.153Z"
+  "updatedAt": "2026-12-10T19:56:58.654Z"
 }

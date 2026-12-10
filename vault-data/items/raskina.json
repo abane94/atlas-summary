@@ -44,6 +44,14 @@
       "notes": [
         "Walker calls it the 'sister skin book' and believes it boosts Grixto's magic."
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "summary": "The Raven Queen says Raskina runs counter to her order's beliefs but can still be used as a weapon. Vecna does not currently possess the tome.",
+      "notes": [
+        "The Raven Queen says it counters her order's beliefs but can be used as a weapon.",
+        "Vecna does not currently possess it."
+      ]
     }
   ],
   "openQuestions": [
@@ -52,5 +60,5 @@
   ],
   "linkTargets": [],
   "createdAt": "2026-09-29T18:46:27.532Z",
-  "updatedAt": "2026-11-28T18:09:46.922Z"
+  "updatedAt": "2026-12-10T19:56:55.566Z"
 }

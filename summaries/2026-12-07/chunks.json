@@ -1,0 +1,13 @@
+{
+  "chunkSize": 200,
+  "chunkCount": 9,
+  "messageCount": 1755,
+  "usage": {
+    "contextTokens": 245604,
+    "outputTokens": 24876,
+    "thinkingTokens": 590,
+    "maxContextTokens": 29039,
+    "costUsd": 2.4623,
+    "callTimeMs": 209163
+  }
+}

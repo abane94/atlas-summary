@@ -1,0 +1,27 @@
+{
+  "name": "Kaleth",
+  "tags": [],
+  "slug": "House Ivellio attendant who arranges the party's covert entry into the conclave and prepares Gerk for it.",
+  "aliases": [],
+  "normalizedAliases": [
+    "kaleth"
+  ],
+  "filename": "npcs/kaleth.md",
+  "description": "Kaleth is an attendant of House Ivellio.",
+  "type": "NPC",
+  "log": [
+    {
+      "date": "2026-12-07",
+      "summary": "Kaleth guided the party to a covered wagon waiting at a side stable of the conclave building and set their timeline: they had 45 minutes before the conclave and needed to return within 10 minutes of the meeting so she could slip them into the council. She has also been acting as an intermediary, preparing Gerk for the conclave.",
+      "notes": [
+        "Guided the party to the covered wagon at a side stable of the conclave building.",
+        "Set the timeline: 45 minutes before the conclave, with a return required within 10 minutes of the meeting so she can slip them into the council.",
+        "Has been acting as an intermediary preparing Gerk for the conclave."
+      ]
+    }
+  ],
+  "openQuestions": [],
+  "linkTargets": [],
+  "createdAt": "2026-12-10T19:57:01.140Z",
+  "updatedAt": "2026-12-10T19:57:01.140Z"
+}

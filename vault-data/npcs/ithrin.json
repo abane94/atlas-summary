@@ -1,0 +1,30 @@
+{
+  "name": "Ithrin",
+  "tags": [
+    "antagonist"
+  ],
+  "slug": "A novice Ivellio scribe who was duped by Walker and has sworn revenge on the man he knows as Cordell.",
+  "aliases": [],
+  "normalizedAliases": [
+    "ithrin"
+  ],
+  "filename": "npcs/ithrin.md",
+  "description": "Ithrin is a novice, low-tier scribe in service to the Ivellio household. His mother is a lesser member of the Ivellio family, and her cousin married into House Dorkin.",
+  "type": "NPC",
+  "log": [
+    {
+      "date": "2026-12-07",
+      "summary": "Ithrin was copying ledgers by the marble war table when Walker tricked him into leaving with a fake urgent summons from \"Lord Carrick,\" a title Ithrin found strange. He memorized Walker's face and the alias \"Cordell\" and vowed revenge.",
+      "notes": [
+        "Novice, low-tier Ivellio scribe who was copying ledgers by the marble war table.",
+        "Walker tricked him into leaving with a fake urgent summons from 'Lord Carrick', a title Ithrin found strange.",
+        "His mother is a lesser member of the Ivellio household; her cousin married into House Dorkin.",
+        "Memorized Walker's face and the alias 'Cordell' and vowed revenge."
+      ]
+    }
+  ],
+  "openQuestions": [],
+  "linkTargets": [],
+  "createdAt": "2026-12-10T19:57:09.764Z",
+  "updatedAt": "2026-12-10T19:57:09.764Z"
+}

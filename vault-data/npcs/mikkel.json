@@ -70,6 +70,17 @@
         "Advises keeping the Emperor's lich nature quiet.",
         "Accompanies the party to Allenbu, wearing a fine greenish tunic he saves for special occasions."
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "summary": "Mikkel arranged a nondescript covered wagon and Ivellio attendants through the Ivellio household. He warned that entering the palace is easy through back passages, but leaving requires going up the palace stairs. He advised following normal Elvish greetings if other families pay respects, and keeping Gerk plain so that being recognized does not spark a city celebration. Mikkel stays behind as Gerk's assistant to deflect political attention from the party, and waits with Sylan before the conclave, where Carrick eyes him quizzically.",
+      "notes": [
+        "Arranged a nondescript covered wagon and Ivellio attendants through the Ivellio household.",
+        "Warned that getting into the palace is easy through back passages, but getting out requires going up the palace stairs.",
+        "Advised following normal Elvish greetings if other families pay respects, and keeping Gerk plain so that recognizing him does not spark a city celebration.",
+        "Stays behind as Gerk's assistant to deflect political attention from the party.",
+        "Waits with Sylan before the conclave; Carrick eyes him quizzically."
+      ]
     }
   ],
   "openQuestions": [
@@ -77,5 +88,5 @@
   ],
   "linkTargets": [],
   "createdAt": "2026-09-01T18:33:55.962Z",
-  "updatedAt": "2026-12-09T14:53:57.524Z"
+  "updatedAt": "2026-12-10T19:56:48.228Z"
 }

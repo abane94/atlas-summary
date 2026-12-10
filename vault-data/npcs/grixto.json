@@ -117,6 +117,13 @@
         "A fragment of his essence was in Walker's helm and was removed by Sylan.",
         "Dana believes he saw the party in Nyx through Vemir."
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "summary": "Grixto's palace in Allenbu is noted to have circular internal hallways.",
+      "notes": [
+        "His palace in Allenbu has circular internal hallways."
+      ]
     }
   ],
   "openQuestions": [
@@ -132,5 +139,5 @@
   ],
   "linkTargets": [],
   "createdAt": "2026-08-21T18:10:14.833Z",
-  "updatedAt": "2026-12-09T20:43:56.804Z"
+  "updatedAt": "2026-12-10T19:56:47.448Z"
 }

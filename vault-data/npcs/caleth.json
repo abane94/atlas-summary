@@ -1,0 +1,25 @@
+{
+  "name": "Caleth",
+  "tags": [],
+  "slug": "The Ivellio family's current cupbearer, as named by Soren.",
+  "aliases": [],
+  "normalizedAliases": [
+    "caleth"
+  ],
+  "filename": "npcs/caleth.md",
+  "description": "Caleth is the current cupbearer of the Ivellio family, according to Soren.",
+  "type": "NPC",
+  "log": [
+    {
+      "date": "2026-12-07",
+      "summary": "Soren identified Caleth as the current cupbearer of the Ivellio family.",
+      "notes": [
+        "Current cupbearer of the Ivellio family, according to Soren."
+      ]
+    }
+  ],
+  "openQuestions": [],
+  "linkTargets": [],
+  "createdAt": "2026-12-10T19:57:06.935Z",
+  "updatedAt": "2026-12-10T19:57:06.935Z"
+}

@@ -2,9 +2,12 @@
   "name": "Sylan's sister",
   "tags": [],
   "slug": "Sylan's sister, whom he hopes to bring home.",
-  "aliases": [],
+  "aliases": [
+    "Shava"
+  ],
   "normalizedAliases": [
-    "sylans sister"
+    "sylans sister",
+    "shava"
   ],
   "filename": "npcs/sylan__s_sister.md",
   "description": "Sylan's sister.",
@@ -23,6 +26,13 @@
       "notes": [
         "Sylan suggests using Gerk's doorway to reach her and get back out quickly. They do not try it. Gerk will not doorway to her after the failed attempt to reach Ciri without knowing where she was."
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "summary": "According to the Raven Queen, Sylan's sister is alive and does not fall under the Raven Queen's purview. This confirms she has not died, which supports Sylan's hope of bringing her home.",
+      "notes": [
+        "Alive and not under the Raven Queen's purview, according to the Raven Queen."
+      ]
     }
   ],
   "openQuestions": [
@@ -30,5 +40,5 @@
   ],
   "linkTargets": [],
   "createdAt": "2026-09-29T18:44:48.686Z",
-  "updatedAt": "2026-10-06T21:09:47.171Z"
+  "updatedAt": "2026-12-10T19:56:50.398Z"
 }

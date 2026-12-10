@@ -1,0 +1,310 @@
+{
+    "plotSections": [
+        {
+            "title": "Infiltrating the Emperor's Palace in Allenbu",
+            "bullets": [
+                "Disguised in Ivellio robes, Ciri, Dana, Walker and Gerk pass through a palace courtyard where an elderly elf scribe is cross-referencing hobgoblin ration records against local farm output, hoping to find surplus to ease the famine gripping the city.",
+                "The scribe reports that the hobgoblins managed their goods carefully and did not war-profiteer. The shortage comes mainly from burning after the war and from ongoing raids.",
+                "When the scribe asks where Ciri sits, she throat-punches him unconscious without killing him. She hides him in the bushes and stacks his papers neatly beside him.",
+                "The party reaches the Emperor's war room. It is now an archaeological site: scaffolding covers the back wall, and command tables for about half a dozen families are set up, including Ivellio, Vaxina and Dorkin.",
+                "Workers are reconstructing the shattered seasement with stockpiled obsidian blocks to learn about the Emperor's power and possibly follow the adventurers who went through it.",
+                "The war table is no longer in the center of the room. Soren, the Ivellio lead artifact inquisitor, says it is in the back-left corner under guard by lesser household members.",
+                "Soren rejects Dana's claim to be a 'hand of Ivellio'. He names Calith as the Ivellio cupbearer and asks pointedly where Sylan Ivellio is.",
+                "Dana warns that the seasement is a door, not a container. She explains the party is concerned with the war table's markers.",
+                "Soren says only the seasement and a marble war table were found, and that the markers were already missing when the table was found. Walker goes to inspect the table."
+            ]
+        },
+        {
+            "title": "Sylan and the Raven Queen",
+            "bullets": [
+                "In his villa attached to the Conclave building, Sylan enters his sword's realm in Gilbrick and walks the plains away from other spirits. In a quiet, darkening field he calls on the Raven.",
+                "The Raven Queen appears in her cloaked, porcelain-masked form and calls him 'Razor'. She tells him the three people he seeks have not passed into 'our realm', meaning they are not dead.",
+                "Sylan asks whether he should give her Vecna's book, the Raskina, if he recovers it. She says it counters their beliefs but can be used as a weapon. Either way it would harm their enemies and lessen Vecna, even though Vecna does not currently possess it.",
+                "She tells him to trust the path he has sought. She says he was thought wayward in the mountains but was given a second chance through a 'golden tether'.",
+                "A golden tether is not easily cut or woven, and Sylan should keep that in mind the next time he seeks death. If he does not want it he may give it away, but 'what you give is not what you expect.'",
+                "Sylan leaves reassured before the council meeting. The party agrees not to tell the council about their meeting with the gods."
+            ]
+        }
+    ],
+    "chronologicalEvents": [
+        "Ciri questions an elderly elf scribe about his ration research in the palace courtyard.",
+        "The scribe grows suspicious, and Ciri knocks him unconscious with a throat punch, then hides him with his papers.",
+        "The party enters the cross hall toward the war room. They have about 22 minutes left before the council meeting.",
+        "Sylan enters his sword's realm in Gilbrick and summons the Raven Queen.",
+        "The Raven Queen confirms the three people he seeks are not dead and gives her view on the Raskina.",
+        "The Raven Queen warns Sylan about the golden tether that gave him a second chance.",
+        "Sylan returns and prepares for the council meeting. The party reviews the roughly two to three months they have been away.",
+        "The party enters the war room and finds the seasement reconstruction under way.",
+        "Dana speaks with Soren at the Ivellio command table and learns the war table markers were missing when the table was found.",
+        "Walker heads to the back-left corner to inspect the war table."
+    ],
+    "entities": {
+        "Sylan": {
+            "existing": "",
+            "entityType": "PLAYER",
+            "notes": [
+                "Spoke with the Raven Queen in Gilbrick and learned the three people he seeks have not died.",
+                "Bears a 'golden tether' that gave him a second chance after he was thought wayward in the mountains.",
+                "Has a villa attached to the Conclave building in Allenbu."
+            ],
+            "titles": [
+                "Razor"
+            ],
+            "personality": [
+                "Fearful of bad news about his missing people, and relieved after hearing it."
+            ],
+            "quotesThemes": [
+                "\"I have a question that I don't know if I am prepared for the answer for.\""
+            ],
+            "openQuestions": []
+        },
+        "Raven Queen": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Appeared to Sylan in Gilbrick in her cloaked, porcelain-masked form with gold accents.",
+                "Said the Raskina counters their beliefs but can be used as a weapon, and that it would lessen Vecna either way.",
+                "Warned Sylan about his golden tether."
+            ],
+            "titles": [],
+            "personality": [
+                "Cryptic and solemn."
+            ],
+            "quotesThemes": [
+                "\"Trust the path that you have sought.\"",
+                "\"A golden tether is not easily cut or woven. Keep that in mind the next time you seek death.\"",
+                "\"What you give is not what you expect.\""
+            ],
+            "openQuestions": [
+                "Who could Sylan give the golden tether to, and what would that do?"
+            ]
+        },
+        "Raskina": {
+            "existing": "",
+            "entityType": "ITEM",
+            "notes": [
+                "The Raven Queen said it counters her order's beliefs but is usable as a weapon.",
+                "Vecna does not currently possess it."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Golden tether": {
+            "existing": "",
+            "entityType": "CONCEPT",
+            "notes": [
+                "Gave Sylan a second chance at life.",
+                "It is not easily cut or woven, and it can be given away with unexpected results."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Soren": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Lead artifact inquisitor of the Ivellio family.",
+                "Oversees the seasement reconstruction and says the war table markers were missing when the table was found."
+            ],
+            "titles": [
+                "Lead artifact inquisitor"
+            ],
+            "personality": [
+                "Stoic, precise and dismissive."
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Calith": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Current cupbearer of the Ivellio family, according to Soren."
+            ],
+            "titles": [
+                "Ivellio cupbearer"
+            ],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Seasement": {
+            "existing": "",
+            "entityType": "ITEM",
+            "notes": [
+                "The shattered structure on the war room's back wall, which opened a door after a sacrifice.",
+                "The noble houses are rebuilding it with obsidian blocks to study the Emperor's power and possibly follow the party through it."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "War table": {
+            "existing": "",
+            "entityType": "ITEM",
+            "notes": [
+                "The marble war table now sits in the back-left corner of the war room, guarded by lesser Ivellio household members.",
+                "Its markers were missing when the houses recovered it."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Where are the missing war table markers?"
+            ]
+        },
+        "Allenbu": {
+            "existing": "",
+            "entityType": "LOCATION",
+            "notes": [
+                "Suffering famine, caused mainly by burning after the war and by ongoing raids rather than hobgoblin profiteering."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Ciri": {
+            "existing": "",
+            "entityType": "PLAYER",
+            "notes": [
+                "Knocked out an elderly Ivellio scribe without killing him, and hid him with his papers stacked neatly beside him."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Elrus": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Left in New Navel with Araden."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        }
+    },
+    "misTranscriptions": [
+        {
+            "heard": "seasement",
+            "likely": "",
+            "notes": "The structure on the war room's back wall. Spelling is unknown."
+        },
+        {
+            "heard": "seasmint",
+            "likely": "",
+            "notes": "Possibly the same term as seasement."
+        },
+        {
+            "heard": "C S Mint",
+            "likely": "",
+            "notes": "Possibly the same term as seasement."
+        },
+        {
+            "heard": "Gilbrook",
+            "likely": "Gilbrick",
+            "notes": ""
+        },
+        {
+            "heard": "Ragascina",
+            "likely": "Raskina",
+            "notes": ""
+        },
+        {
+            "heard": "Mount Otfelia",
+            "likely": "",
+            "notes": "Where Sylan last saw the Raven Queen. Possibly the same place as Montvalia."
+        },
+        {
+            "heard": "Montvalia",
+            "likely": "",
+            "notes": "A recent location. Spelling is unknown."
+        },
+        {
+            "heard": "Mount Valley",
+            "likely": "",
+            "notes": "Possibly Montvalia."
+        },
+        {
+            "heard": "Dalhurst",
+            "likely": "Dullhurst",
+            "notes": ""
+        },
+        {
+            "heard": "Conclays",
+            "likely": "",
+            "notes": "Possibly 'Conclave'."
+        },
+        {
+            "heard": "EIvellio",
+            "likely": "Ivellio",
+            "notes": ""
+        },
+        {
+            "heard": "Avelius",
+            "likely": "Ivellio",
+            "notes": ""
+        },
+        {
+            "heard": "Velius",
+            "likely": "Ivellio",
+            "notes": ""
+        },
+        {
+            "heard": "Silonovelios",
+            "likely": "Sylan Ivellio",
+            "notes": ""
+        },
+        {
+            "heard": "Vaccina",
+            "likely": "Vaxina",
+            "notes": ""
+        },
+        {
+            "heard": "Caleth",
+            "likely": "",
+            "notes": "The Ivellio cupbearer. Spelling is unknown; also heard as Calith."
+        },
+        {
+            "heard": "new Navelle",
+            "likely": "New Navel",
+            "notes": ""
+        },
+        {
+            "heard": "Hogadak",
+            "likely": "",
+            "notes": "A tower holding the oldest people, where anyone can learn about the world. Unknown name."
+        },
+        {
+            "heard": "Glaive",
+            "likely": "",
+            "notes": "Where Walker traveled and learned about ley lines and Vecna. Unknown name."
+        }
+    ],
+    "openQuestions": [
+        "Where are the missing war table markers?",
+        "What does Sylan's golden tether mean, and to whom could it be given?"
+    ],
+    "newTerms": [
+        {
+            "name": "Golden tether",
+            "notes": [
+                "The bond that gave Sylan a second chance. It is hard to cut, and giving it away has unexpected results."
+            ]
+        },
+        {
+            "name": "Seasement",
+            "notes": [
+                "The Emperor's obsidian door-structure in the war room, now being rebuilt by the noble houses."
+            ]
+        }
+    ]
+}

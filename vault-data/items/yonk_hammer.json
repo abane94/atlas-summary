@@ -1,0 +1,25 @@
+{
+  "name": "Yonk hammer",
+  "tags": [],
+  "slug": "Gerk's war hammer, carried in Walker's bag of holding during the palace infiltration.",
+  "aliases": [],
+  "normalizedAliases": [
+    "yonk hammer"
+  ],
+  "filename": "items/yonk_hammer.md",
+  "description": "Yonk Hammer is the war hammer belonging to Gerk.",
+  "type": "ITEM",
+  "log": [
+    {
+      "date": "2026-12-07",
+      "summary": "During the palace infiltration, Gerk's war hammer was stowed away in Walker's bag of holding.",
+      "notes": [
+        "Gerk's war hammer; stowed in Walker's bag of holding during the palace infiltration."
+      ]
+    }
+  ],
+  "openQuestions": [],
+  "linkTargets": [],
+  "createdAt": "2026-12-10T19:57:01.560Z",
+  "updatedAt": "2026-12-10T19:57:01.560Z"
+}

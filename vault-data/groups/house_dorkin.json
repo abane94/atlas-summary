@@ -19,10 +19,17 @@
         "Akar is its fiery heir.",
         "Wary of the Ivellios."
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "summary": "Members of House Dorkin served as runners during the palace audit, carrying scrolls between the tables. This places the elf council house of Nyx in a supporting role in the audit proceedings, while Kendall Dorkin continues to lead the house in the absence of its missing head, Elkar Dorkin.",
+      "notes": [
+        "Its members serve as runners carrying scrolls between tables in the palace audit."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-12-09T14:54:08.365Z",
-  "updatedAt": "2026-12-09T14:54:08.365Z"
+  "updatedAt": "2026-12-10T19:56:53.637Z"
 }

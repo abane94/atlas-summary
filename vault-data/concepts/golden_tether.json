@@ -1,0 +1,28 @@
+{
+  "name": "Golden tether",
+  "tags": [],
+  "slug": "A bond on Sylan that holds back death and granted him a second chance at life.",
+  "aliases": [],
+  "normalizedAliases": [
+    "golden tether"
+  ],
+  "filename": "concepts/golden_tether.md",
+  "description": "The Golden tether is a bond on Sylan that prevents death from easily taking him and gave him a second chance at life. It is not easily cut or woven. It can be given away, but the result will not be what he expects.",
+  "type": "CONCEPT",
+  "log": [
+    {
+      "date": "2026-12-07",
+      "summary": "The Golden tether was revealed as a bond on Sylan that keeps death from easily claiming him and granted him a second chance at life. It was learned that the tether cannot easily be cut or woven, and that although Sylan can give it away, doing so will not have the result he expects.",
+      "notes": [
+        "A bond on Sylan that prevents death from easily taking him and gave him a second chance at life.",
+        "It is not easily cut or woven; it can be given away, but the result will not be what he expects."
+      ]
+    }
+  ],
+  "openQuestions": [
+    "Who could Sylan give the golden tether to, and what would that do?"
+  ],
+  "linkTargets": [],
+  "createdAt": "2026-12-10T19:57:06.217Z",
+  "updatedAt": "2026-12-10T19:57:06.217Z"
+}

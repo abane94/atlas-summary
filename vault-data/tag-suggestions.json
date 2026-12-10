@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T14:54:17.677Z",
+  "updatedAt": "2026-12-10T19:57:09.767Z",
   "suggestions": [
     {
       "tag": "ability",
@@ -129,13 +129,21 @@
     },
     {
       "tag": "noble-house",
-      "reason": "Council or noble houses are a recurring faction facet not covered by the closed list.; Council or noble houses are a recurring political facet not covered by the existing catalog.; Noble families and their members recur, and no catalog tag captures house or lineage affiliation.",
+      "reason": "Council or noble houses are a recurring faction facet not covered by the closed list.; Council or noble houses are a recurring political facet not covered by the existing catalog.; Noble families and their members recur, and no catalog tag captures house or lineage affiliation.; Noble families are a recurring facet that no current tag covers.",
       "exampleEntities": [
         "House Dorkin",
         "House Vaxina",
         "Kendall Dorkin",
         "Elkar Dorkin",
-        "Akar"
+        "Akar",
+        "House Ivellio"
+      ]
+    },
+    {
+      "tag": "portal",
+      "reason": "Gateway or door structures that transport characters are a distinct recurring facet not covered by landmark or artifact.",
+      "exampleEntities": [
+        "Seasement"
       ]
     },
     {

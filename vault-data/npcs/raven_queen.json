@@ -61,6 +61,17 @@
         "Would permit Sylan to pull souls if he asks and the soul is needed for his quest.",
         "Could trade the Grixto fragment to Sylan as a 'great trade'."
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "summary": "The Raven Queen appeared to Sylan on the plains of Gilbrick within his sword realm, wearing her cloaked, porcelain-masked form with gold accents as the world dimmed and fell silent around her. She confirmed that the three people Sylan seeks have not been seen in her realm and have not crossed the falls. She said the Raskina runs counter to her order's beliefs but can be used as a weapon, and that whether Sylan keeps it or delivers it, doing so would weaken Vecna and their enemies. She told Sylan to trust the path he has sought and warned him about his golden tether. Separately, the soul-rending runes on the seasement are believed to be tied to her, and a body found there was identified as one of her attendants from the fields on the cliffsides.",
+      "notes": [
+        "Appeared to Sylan in the plains of Gilbrick within his sword realm in her cloaked, porcelain-masked form with gold accents; the world dimmed and fell silent around her.",
+        "Confirmed the three people Sylan seeks have not been seen in her realm nor crossed the falls.",
+        "Said the Raskina counters her order's beliefs but can be used as a weapon; Sylan either keeping it or delivering it would weaken Vecna and their enemies.",
+        "Told Sylan to trust the path he has sought, and warned him about his golden tether.",
+        "The soul-rending runes on the seasement are believed to be tied to her; a body found there was one of her attendants from fields on the cliffsides."
+      ]
     }
   ],
   "openQuestions": [
@@ -69,7 +80,7 @@
   ],
   "linkTargets": [],
   "createdAt": "2026-08-11T15:56:39.240Z",
-  "updatedAt": "2026-11-28T18:09:29.709Z",
+  "updatedAt": "2026-12-10T19:56:55.565Z",
   "normalizedAliases": [
     "raven queen"
   ]

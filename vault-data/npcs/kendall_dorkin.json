@@ -18,10 +18,18 @@
         "Described both as a female elf, eldest of the family, and as Elkar's son.",
         "Parent of Akar."
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "summary": "Kendall Dorkin attends the conclave accompanied by a cupbearer, scribes, and judicial officials. During the gathering, Kendall appears irritated and unwell. Kendall continues to serve as acting head of House Dorkin.",
+      "notes": [
+        "Attends the conclave with his cupbearer, scribes, and judicial officials.",
+        "Appears irritated and unwell."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-12-09T14:54:11.524Z",
-  "updatedAt": "2026-12-09T14:54:11.524Z"
+  "updatedAt": "2026-12-10T19:56:59.487Z"
 }

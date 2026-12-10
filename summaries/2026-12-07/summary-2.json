@@ -1,0 +1,283 @@
+{
+    "plotSections": [
+        {
+            "title": "Infiltrating the Old Emperor's Palace",
+            "bullets": [
+                "While the conclave gathers, most of the party slips away from Allenbu politics to find the Emperor's war table. They wear Ivellio household tunics and ride in an inconspicuous cart supplied by Sylan's family house.",
+                "Walker carries the party's weapons in the bag of holding so they can still fight in disguise, including Gerk's Yonk hammer, his own bow, Gerk's door and Dana's magic broom. Gerk keeps his armor on but feels naked without his hammer.",
+                "Glimmen stays behind and tells everyone Walker is sick. Mikkel stays as Gerk's assistant to draw political attention away from the absent party.",
+                "Ord waits with Sylan. Sylan stays behind to keep up appearances, and plans to use his sword to learn whether his sister, and the other prisoners, are still alive. That information would matter to the conclave either way.",
+                "The party has 40 minutes. If they return within ten minutes of the conclave starting, a contact (possibly Caleb) can slip them in unnoticed. Otherwise Sylan walks in with Mikkel."
+            ]
+        },
+        {
+            "title": "Inside the Palace",
+            "bullets": [
+                "The palace is a stepped, pyramid-like rectangular building. It has a central front stair, entrances on all four sides, and a mezzanine tier. A semi-enclosed hallway loops around the whole building. Inside are administrative rooms, a courtyard, and the war room.",
+                "In the administrative hall, elves, half-elves, humans and gnomes are sorting through the Emperor's books. The work is divided by household. House Vaxina (crimson and silver) has a table. House Dorkin is running scrolls between tables. There is no Ivellio table, and the war table is not in sight.",
+                "In the courtyard, an aged House Vaxina scholar in crimson robes is cross-referencing a scroll against a tome and notices the party. Ciri sits beside him to distract him while the others pass, and rolls a natural 20 on her Performance check."
+            ]
+        }
+    ],
+    "chronologicalEvents": [
+        "Walker packs the party's weapons, Gerk's door and Dana's broom into the bag of holding.",
+        "Glimmen and Mikkel stay at the conclave as cover. Ord stays with Sylan.",
+        "Sylan decides to use his sword to check whether his sister and the other prisoners are alive.",
+        "The party, in Ivellio disguise, takes a short cart ride to the old Emperor's Palace in Allenbu. The driver, possibly named Raylan, taps twice to signal arrival.",
+        "The party enters by the front door. Scribes glance at the armored orc but nobody stops them.",
+        "They cross the administrative hall, where the noble houses are auditing the Emperor's books. There is no sign of the war table.",
+        "In the courtyard, a House Vaxina scholar notices them. Ciri distracts him with a natural 20 Performance check so the party can head toward the war room."
+    ],
+    "entities": {
+        "Sylan": {
+            "existing": "Half-elf rogue, Gilbrick Gatekeeper",
+            "entityType": "PLAYER",
+            "notes": [
+                "Stays at the conclave to keep up appearances while the others search the palace.",
+                "Plans to use his sword to determine whether his sister and the other prisoners are alive."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Is Sylan's sister still alive?"
+            ]
+        },
+        "Sylan's sword": {
+            "existing": "Opens a gray spirit field",
+            "entityType": "ITEM",
+            "notes": [
+                "Sylan intends to use it to learn whether his sister and other prisoners are alive."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Walker": {
+            "existing": "Half-elf dragon rider",
+            "entityType": "PLAYER",
+            "notes": [
+                "Carries the party's weapons in the bag of holding.",
+                "Disguised in robes and gloves, though his earrings are still visible.",
+                "His cover story is that he is ill."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Gerk": {
+            "existing": "Half-orc barbarian",
+            "entityType": "PLAYER",
+            "notes": [
+                "Keeps his armor on, but his hammer and door are stored in the bag of holding.",
+                "Draws the most attention from the palace scribes."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Ciri": {
+            "existing": "Half-elf rogue",
+            "entityType": "PLAYER",
+            "notes": [
+                "Raised with noble elven etiquette.",
+                "Describes a Misty Isles male-to-male greeting: touching together two fingers held in a peace sign.",
+                "Distracts a House Vaxina scholar with a natural 20 Performance check."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Mikkel": {
+            "existing": "Spymaster",
+            "entityType": "NPC",
+            "notes": [
+                "Stays behind as Gerk's assistant to deflect political attention from the party."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Glimmen": {
+            "existing": "Walker's dragon",
+            "entityType": "NPC",
+            "notes": [
+                "Stays behind and tells everyone Walker is ill."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "House Vaxina": {
+            "existing": "",
+            "entityType": "GROUP",
+            "notes": [
+                "House colors are crimson and silver.",
+                "Has a table auditing the Emperor's books.",
+                "An aged Vaxina scholar was reading in the palace courtyard."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "House Dorkin": {
+            "existing": "",
+            "entityType": "GROUP",
+            "notes": [
+                "Its members serve as runners carrying scrolls between tables in the palace audit."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Old Emperor's Palace": {
+            "existing": "",
+            "entityType": "LOCATION",
+            "notes": [
+                "Located in Allenbu.",
+                "A stepped, pyramid-like rectangular building with a front stair, four entrances, a mezzanine and a looping outer hallway.",
+                "Contains administrative rooms, a vegetated courtyard and the war room.",
+                "Now used by the noble houses to audit the Emperor's records."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "War table": {
+            "existing": "Holds the maps and markers taken from the Emperor",
+            "entityType": "ITEM",
+            "notes": [
+                "The party is searching for it in the palace war room."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Is the war table still in the war room?"
+            ]
+        },
+        "Ivellio household": {
+            "existing": "",
+            "entityType": "GROUP",
+            "notes": [
+                "Supplied the cart and household tunics used as the party's disguise.",
+                "Has no table at the palace audit."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        }
+    },
+    "misTranscriptions": [
+        {
+            "heard": "Villio's",
+            "likely": "Ivellio's",
+            "notes": "Sylan's family name."
+        },
+        {
+            "heard": "IIvellio",
+            "likely": "Ivellio",
+            "notes": ""
+        },
+        {
+            "heard": "AIvellio",
+            "likely": "Ivellio",
+            "notes": ""
+        },
+        {
+            "heard": "vaccina",
+            "likely": "Vaxina",
+            "notes": ""
+        },
+        {
+            "heard": "Dork",
+            "likely": "Dorkin",
+            "notes": ""
+        },
+        {
+            "heard": "Mikel",
+            "likely": "Mikkel",
+            "notes": ""
+        },
+        {
+            "heard": "GGlimmen",
+            "likely": "Glimmen",
+            "notes": ""
+        },
+        {
+            "heard": "Yonk hammer",
+            "likely": "",
+            "notes": "Name of Gerk's hammer; the same weapon is also heard as 'yawn camera'."
+        },
+        {
+            "heard": "yawn camera",
+            "likely": "",
+            "notes": "Possibly 'Yonk hammer', Gerk's hammer."
+        },
+        {
+            "heard": "Raylan",
+            "likely": "",
+            "notes": "Name of the cart driver from the Ivellio household."
+        },
+        {
+            "heard": "Caleb",
+            "likely": "",
+            "notes": "The conclave contact; the DM was unsure of the name and called the contact 'her' and 'he'."
+        },
+        {
+            "heard": "silence",
+            "likely": "Sylan",
+            "notes": "Refers to Sylan walking into the conclave with Mikkel."
+        },
+        {
+            "heard": "Son",
+            "likely": "Sylan",
+            "notes": ""
+        },
+        {
+            "heard": "Mesti Isles",
+            "likely": "",
+            "notes": "Also heard as 'Misty Isle'; a possible elven homeland of Ciri."
+        },
+        {
+            "heard": "Misty Isle",
+            "likely": "",
+            "notes": "Also heard as 'Mesti Isles'; a possible elven homeland of Ciri."
+        },
+        {
+            "heard": "Joyce",
+            "likely": "",
+            "notes": "Possibly 'door's', as in 'door's in the bag'."
+        }
+    ],
+    "openQuestions": [
+        "Where is the Emperor's war table?",
+        "Will the party return within ten minutes of the conclave starting?"
+    ],
+    "newTerms": [
+        {
+            "name": "Misty Isles",
+            "notes": [
+                "An elven isle with its own culture, closed off from the realm. It appears connected to Ciri's upbringing.",
+                "Its male-to-male greeting is touching together two fingers held in a peace sign."
+            ]
+        },
+        {
+            "name": "Bag of holding",
+            "notes": [
+                "The party's storage bag, carried by Walker. Removing an item from it takes an action.",
+                "It was stolen once before."
+            ]
+        }
+    ]
+}

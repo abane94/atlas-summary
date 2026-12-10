@@ -18,10 +18,19 @@
         "The party freed him from the stockades next to the Emperor's palace.",
         "Keeps hobgoblin sympathizers peaceful, but some legions openly oppose him."
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "summary": "Mesric was intrigued by the party's return but has said little. According to Carrick's informants, he has strangely held no counsel with his advisors. He leads a small delegation of only about six hobgoblins, all dressed in plain gray.",
+      "notes": [
+        "Was intrigued by the party's return but has said little.",
+        "Has strangely held no counsel with his advisors, per Carrick's informants.",
+        "Leads a delegation of only about six hobgoblins dressed in plain gray."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-12-09T14:54:13.619Z",
-  "updatedAt": "2026-12-09T14:54:13.619Z"
+  "updatedAt": "2026-12-10T19:56:58.451Z"
 }

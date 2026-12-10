@@ -1,0 +1,28 @@
+{
+  "name": "Soren",
+  "tags": [],
+  "slug": "House Ivellio's lead artifact inquisitor overseeing the seasement reconstruction.",
+  "aliases": [],
+  "normalizedAliases": [
+    "soren"
+  ],
+  "filename": "npcs/soren.md",
+  "description": "Soren is the lead artifact inquisitor of House Ivellio, overseeing the seasement reconstruction.",
+  "type": "NPC",
+  "log": [
+    {
+      "date": "2026-12-07",
+      "summary": "Soren stated that the war table markers were already missing when the table was found. He named Caleth as the current Ivellio cupbearer and promised the party three scribes to record their recollections after the conclave.",
+      "notes": [
+        "Lead artifact inquisitor of House Ivellio, overseeing the seasement reconstruction.",
+        "Stated the war table markers were missing when the table was found.",
+        "Named Caleth as the current Ivellio cupbearer.",
+        "Promised three scribes to record the party's recollections after the conclave."
+      ]
+    }
+  ],
+  "openQuestions": [],
+  "linkTargets": [],
+  "createdAt": "2026-12-10T19:57:06.987Z",
+  "updatedAt": "2026-12-10T19:57:06.987Z"
+}

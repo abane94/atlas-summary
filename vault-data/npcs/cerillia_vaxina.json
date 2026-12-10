@@ -16,10 +16,18 @@
       "notes": [
         "Gray, elderly elf matron leading the Vaxina family on the council, standing in for her missing son Arton."
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "summary": "Cerillia Vaxina appeared intrigued during the conclave. Carrick anticipates that she will be more receptive if deities are involved in the matter.",
+      "notes": [
+        "Looks intrigued at the conclave.",
+        "Carrick expects her to be more receptive if deities are involved."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-12-09T14:54:11.008Z",
-  "updatedAt": "2026-12-09T14:54:11.008Z"
+  "updatedAt": "2026-12-10T19:57:00.298Z"
 }

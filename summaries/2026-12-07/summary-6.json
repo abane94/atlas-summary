@@ -1,0 +1,174 @@
+{
+    "plotSections": [
+        {
+            "title": "Soul Runes and the Raven Queen",
+            "bullets": [
+                "Dana suggests that servants of the Raven Queen could help with the rune work tied to the 'seasement' (exact term unclear) and its realm.",
+                "A rune scholar confirms he had already found the runes to be soul-related. Any deity of souls could fit, but he believes it is the Raven Queen.",
+                "A body found at the site was identified as an attendant of the Raven Queen's fields on the cliffsides. The scholar could not recall the fields' name.",
+                "Dana reveals the 'seasement' was reopened after it went dark when the Emperor was slain. The scholar says this sacrifice explains the soul-rending symbols.",
+                "Dana explains the party has been away a long time, which is why they did not know about the reconstruction effort, and offers to help. They must return to the conclave for Lord Sylan and the Council.",
+                "The scholar promises that after the conclave three scribes will record the party's recollections of everything they saw."
+            ]
+        },
+        {
+            "title": "Walker and the War Table",
+            "bullets": [
+                "A novice Ivellio scribe, Ithrin, is copying ledgers beside the marble war table in a back corner. The table holds only cracked spare obsidian pieces and some books.",
+                "Walker tells Ithrin that Lord Carrick urgently sent for him and gives his own name as 'Cordell'. Walker fails the persuasion check, but Ithrin is low enough in rank that he leaves anyway, angry. He memorizes Walker's face and threatens consequences.",
+                "Ithrin mutters that his mother is low-ranked in the Ivellio family and wishes she had married a Dorkin like her cousin.",
+                "Alone at the table, Walker places the hunched eagle marker (the 'Worn Eagle') on it and pops out of existence. The marker vanishes with him.",
+                "Ciri walks over to the war table to search where Walker vanished. Gerk and Dana head into the hall. The party has about a minute and a half left on their timer."
+            ]
+        }
+    ],
+    "chronologicalEvents": [
+        "Dana suggests consulting the Raven Queen's servants about the rune work.",
+        "A rune scholar confirms the runes are soul-based and likely tied to the Raven Queen, noting a body found there was a Raven Queen attendant.",
+        "Dana reveals the 'seasement' was reopened after the Emperor's death and offers the party's testimony; scribes will record it after the conclave.",
+        "Walker sends the scribe Ithrin away with a fake summons from Lord Carrick, using the alias 'Cordell'.",
+        "Walker places the hunched eagle marker on the war table and vanishes along with it.",
+        "Ciri moves to the war table while Gerk and Dana exit to the hall, with about 1.5 minutes left on their timer."
+    ],
+    "entities": {
+        "Ithrin": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Novice, low-tier Ivellio scribe who was copying ledgers by the marble war table.",
+                "Walker tricked him into leaving with a fake urgent summons from Lord Carrick.",
+                "His mother is low in the Ivellio household; her cousin married into House Dorkin."
+            ],
+            "titles": [],
+            "personality": [
+                "Fussy and proud; insists he is 'never tardy'.",
+                "Vindictive: he memorized Walker's face and the alias 'Cordell'."
+            ],
+            "quotesThemes": [
+                "\"I am never tardy.\""
+            ],
+            "openQuestions": []
+        },
+        "Walker": {
+            "existing": "Half-elf dragon rider and fighter.",
+            "entityType": "PLAYER",
+            "notes": [
+                "Used the alias 'Cordell' to trick the scribe Ithrin into leaving.",
+                "Placed the hunched eagle marker on the war table and vanished along with it."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Where was Walker taken when he touched the marker to the war table?"
+            ]
+        },
+        "Hunched eagle marker": {
+            "existing": "High-ranking hobgoblin legion standard.",
+            "entityType": "ITEM",
+            "notes": [
+                "Called the 'Worn Eagle' at the table.",
+                "When Walker placed it on the Allenbu marble war table, he teleported away and the marker disappeared with him."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "War table": {
+            "existing": "",
+            "entityType": "ITEM",
+            "notes": [
+                "A marble war table sits in the back corner of the hall, holding cracked spare obsidian pieces and books.",
+                "Placing the eagle marker on it teleported Walker away."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Raven Queen": {
+            "existing": "Elder god of death.",
+            "entityType": "NPC",
+            "notes": [
+                "The soul-rending runes at the site are believed to be tied to her.",
+                "A body found at the site was one of her attendants, from fields on the cliffsides."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "What is the name of the Raven Queen's fields on the cliffsides?"
+            ]
+        },
+        "Carrick": {
+            "existing": "Sylan's younger brother.",
+            "entityType": "NPC",
+            "notes": [
+                "Walker invoked the title 'Lord Carrick'. Ithrin found the title strange and unfamiliar."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        }
+    },
+    "misTranscriptions": [
+        {
+            "heard": "seasement",
+            "likely": "",
+            "notes": "Recurring term for the place reopened after the Emperor was slain and later went dark; tied to the soul runes."
+        },
+        {
+            "heard": "seasmint",
+            "likely": "",
+            "notes": "Variant hearing of the same term as 'seasement'."
+        },
+        {
+            "heard": "Englave",
+            "likely": "",
+            "notes": "A place the party returned to from the 'seasement'."
+        },
+        {
+            "heard": "Worn Eagle",
+            "likely": "Hunched eagle marker",
+            "notes": "Gold eagle marker that Walker placed on the war table."
+        },
+        {
+            "heard": "Vilio's",
+            "likely": "Ivellio",
+            "notes": "Ivellio house."
+        },
+        {
+            "heard": "Velios",
+            "likely": "Ivellio",
+            "notes": "Ivellio scribe."
+        },
+        {
+            "heard": "Itharin",
+            "likely": "Ithrin",
+            "notes": "Scribe's name."
+        },
+        {
+            "heard": "Solon",
+            "likely": "",
+            "notes": "The individual who spoke to Dana and glared at the departing party; possibly the rune scholar."
+        },
+        {
+            "heard": "locus",
+            "likely": "",
+            "notes": "Someone who identified the body as an attendant of the Raven Queen."
+        }
+    ],
+    "openQuestions": [
+        "What happens to Walker after vanishing from the war table?"
+    ],
+    "newTerms": [
+        {
+            "name": "Cordell",
+            "notes": [
+                "Alias Walker gave to the scribe Ithrin."
+            ]
+        }
+    ]
+}

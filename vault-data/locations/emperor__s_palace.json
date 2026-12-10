@@ -1,0 +1,29 @@
+{
+  "name": "Emperor's Palace",
+  "tags": [
+    "landmark"
+  ],
+  "slug": "The stepped old palace of Allenbu, now a lightly guarded archive where noble-house scribes audit the Emperor's records.",
+  "aliases": [],
+  "normalizedAliases": [
+    "emperors palace"
+  ],
+  "filename": "locations/emperor__s_palace.md",
+  "description": "The old Emperor's palace in Allenbu, a stepped, pyramid-like rectangular building with a front stair and entrances on all four sides. Each entrance leads into a mezzanine and a looping outer hallway. Inside are administrative rooms, a central courtyard with vegetation and benches, and a cross hall that opens into the war room. Scribes from the noble houses now use it to audit the Emperor's records, and it is very lightly guarded.",
+  "type": "LOCATION",
+  "log": [
+    {
+      "date": "2026-12-07",
+      "summary": "The palace's layout was described in detail. It is a stepped, pyramid-like structure with a front stair and entrances on all four sides that lead into a mezzanine and a looping outer hallway. Inside are administrative rooms, a central courtyard with vegetation and benches, and a cross hall that opens into the war room. Scribes from the noble houses now work there auditing the Emperor's records, and the building is very lightly guarded.",
+      "notes": [
+        "The old Emperor's palace in Allenbu: a stepped, pyramid-like rectangular building with a front stair and entrances on all four sides leading into a mezzanine and a looping outer hallway.",
+        "Contains administrative rooms, a central courtyard with vegetation and benches, and a cross hall that opens into the war room.",
+        "Now used by scribes from the noble houses to audit the Emperor's records; very lightly guarded."
+      ]
+    }
+  ],
+  "openQuestions": [],
+  "linkTargets": [],
+  "createdAt": "2026-12-10T19:57:04.978Z",
+  "updatedAt": "2026-12-10T19:57:04.978Z"
+}

@@ -29,6 +29,13 @@
         "One of the three factions of the Council of Nyx.",
         "Clashing with orcs within the Nyx borders; some legions openly oppose Mesric."
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "summary": "The Hobgoblins kept meticulous ration records and did not engage in war-profiteering, underscoring the disciplined, orderly character of this martial people.",
+      "notes": [
+        "Kept meticulous ration records and did not war-profiteer."
+      ]
     }
   ],
   "openQuestions": [
@@ -36,5 +43,5 @@
   ],
   "linkTargets": [],
   "createdAt": "2026-11-28T18:10:12.329Z",
-  "updatedAt": "2026-12-09T14:54:03.951Z"
+  "updatedAt": "2026-12-10T19:56:55.922Z"
 }

@@ -1,0 +1,30 @@
+{
+  "name": "Seasement",
+  "tags": [
+    "landmark"
+  ],
+  "slug": "A shattered obsidian gateway in the Emperor's war room, bound by soul-rending runes likely tied to the Raven Queen.",
+  "aliases": [],
+  "normalizedAliases": [
+    "seasement"
+  ],
+  "filename": "other/seasement.md",
+  "description": "Seasement is an obsidian wall structure on the back wall of the Emperor's war room. Its runes are soul-rending and likely tied to the Raven Queen.",
+  "type": "OTHER",
+  "log": [
+    {
+      "date": "2026-12-07",
+      "summary": "Seasement went dark when the Emperor was slain, then opened as a door after a sacrifice and shattered after use. A body found there belonged to an attendant of the Raven Queen's fields on the cliffsides. Its soul-rending runes are thought to be connected to the Raven Queen. Several noble houses are now rebuilding it with obsidian blocks, both to study the Emperor's power and possibly to follow the party through it.",
+      "notes": [
+        "Obsidian wall structure on the back wall of the Emperor's war room; it went dark when the Emperor was slain, opened as a door after a sacrifice, and shattered after use.",
+        "Multiple noble houses are rebuilding it with obsidian blocks to study the Emperor's power and possibly follow the party through it.",
+        "Its runes are soul-rending, likely tied to the Raven Queen.",
+        "A body found there was an attendant of the Raven Queen's fields on the cliffsides."
+      ]
+    }
+  ],
+  "openQuestions": [],
+  "linkTargets": [],
+  "createdAt": "2026-12-10T19:57:09.490Z",
+  "updatedAt": "2026-12-10T19:57:09.490Z"
+}

@@ -4,9 +4,12 @@
     "artifact"
   ],
   "slug": "High-ranking hunched eagle Elrus calls a hobgoblin legion standard.",
-  "aliases": [],
+  "aliases": [
+    "Worn Eagle"
+  ],
   "normalizedAliases": [
-    "hunched eagle marker"
+    "hunched eagle marker",
+    "worn eagle"
   ],
   "filename": "items/hunched_eagle_marker.md",
   "description": "A high-ranking hunched eagle on a decorative base, separate from the poker-chip troop tokens. Elrus calls it a hobgoblin legion standard.",
@@ -37,10 +40,18 @@
         "A troop marker or troop identifier rather than a chess piece, brought back by Walker from Grixto's hideout. Walker holds it.",
         "Tested in the Soul identifier and came back clean, with no phylactery or soul fragment. It has been crossed off the list."
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "summary": "The hunched eagle marker is described as gold. When Walker placed it on the Allenbu marble war table, he teleported away, and the marker vanished along with him.",
+      "notes": [
+        "Hunched gold eagle marker.",
+        "When Walker placed it on the Allenbu marble war table, he teleported away and the marker disappeared with him."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-10-06T21:13:01.953Z",
-  "updatedAt": "2026-11-10T15:43:49.516Z"
+  "updatedAt": "2026-12-10T19:56:53.988Z"
 }

@@ -105,6 +105,13 @@
         "Walker's teacher, who made him study. He taught Walker about the Weave and urged him to meditate on it.",
         "Has a say in how long Araden stays in New Navel."
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "summary": "Elrus was left in New Navel with Araden.",
+      "notes": [
+        "Left in New Navel with Araden."
+      ]
     }
   ],
   "openQuestions": [
@@ -112,5 +119,5 @@
   ],
   "linkTargets": [],
   "createdAt": "2026-08-21T18:09:04.587Z",
-  "updatedAt": "2026-11-28T18:09:48.660Z"
+  "updatedAt": "2026-12-10T19:56:57.193Z"
 }

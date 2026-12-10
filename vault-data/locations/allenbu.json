@@ -33,10 +33,17 @@
         "Busy post-war streets with fighting rings and street entertainment.",
         "Contains the conclave building, which houses the ruling families and serves as the seat of government, with private family docks."
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "summary": "Allenbu is suffering a famine. The shortage stems mainly from the burning that followed the war and from ongoing raids, rather than from hobgoblin profiteering.",
+      "notes": [
+        "Suffering famine, caused mainly by burning after the war and by ongoing raids rather than hobgoblin profiteering."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-11-28T18:10:11.109Z",
-  "updatedAt": "2026-12-09T14:54:02.603Z"
+  "updatedAt": "2026-12-10T19:56:56.364Z"
 }

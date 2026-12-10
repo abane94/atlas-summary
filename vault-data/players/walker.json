@@ -212,12 +212,23 @@
         "Remarks that he had been the one suspected of being compromised, mainly by Sylan.",
         "His helm held a fragment of the Emperor's essence, which Sylan removed."
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "summary": "Walker has worn his helmet nearly constantly since the first battle with the Emperor, leaving his face largely unknown, and carries a bag of holding stocked with potions and the party's weapons. For the palace infiltration he disguised himself in robes and gloves, though his earrings stayed visible, and his cover story at the conclave is that he is ill. Using the alias 'Cordell' and a fake urgent summons from 'Lord Carrick', he tricked the scribe Ithrin into leaving the war table. He then placed the Worn Eagle marker on the marble war table and vanished along with it.",
+      "notes": [
+        "Has worn his helmet nearly constantly since the first battle with the Emperor, so his face is largely unknown.",
+        "Carries a bag of holding that holds potions and the party's weapons.",
+        "Disguised in robes and gloves for the palace infiltration, though his earrings remained visible; his cover story at the conclave is that he is ill.",
+        "Used the alias 'Cordell' and a fake urgent summons from 'Lord Carrick' to trick the scribe Ithrin into leaving the war table.",
+        "Placed the Worn Eagle marker on the marble war table and vanished along with it."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-08-11T15:15:38.663Z",
-  "updatedAt": "2026-12-09T14:53:59.904Z",
+  "updatedAt": "2026-12-10T19:56:48.374Z",
   "normalizedAliases": [
     "walker"
   ]

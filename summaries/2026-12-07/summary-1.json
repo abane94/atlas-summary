@@ -1,0 +1,247 @@
+{
+    "plotSections": [
+        {
+            "title": "Sneaking Out to Find the War Table",
+            "bullets": [
+                "Before the conclave, the party plans to slip out of the conclave building to search the old Emperor's palace in Allenbu for the missing war table.",
+                "Disguise plan: Walker, Dana, and Ciri wear simple long-sleeved, hoodless House Ivellio robes or tunics so they pass as members of Sylan's household. Walker reasons that few people would recognize his face, since he has worn his helmet almost constantly since the first Emperor battle.",
+                "Gerk is too recognizable to pass as an Ivellio. The plan is to strip him down to look like a plain orc laborer, and the group travels in a covered cart.",
+                "Mikkel says the Ivellio household will be fishing the party out through back routes. He warns that if Gerk is recognized in the city, a celebration could break out whether the council likes it or not. He also advises using normal Elvish greetings if other families show respect to the 'Ivellio' members.",
+                "Weapons, Gerk's Yonk hammer, Gerk's door, Walker's bow, and Dana's broom go into Walker's bag of holding (500 lb capacity) so the group is not left helpless.",
+                "Kaleth of House Ivellio, a quiet and astute attendant, leads the party through halls whose foot traffic the Ivellios have diverted. She brings them to a side stable and a covered wagon driven by the elf farmer Railwyn.",
+                "Kaleth gives them about 45 minutes before the conclave. The ride is 5 to 10 minutes. Afterward they must exit the palace's east side, where Railwyn will be waiting, and be back within 10 minutes of the council meeting.",
+                "The party arrives at the palace with 40 minutes left.",
+                "The palace is a stepped, pyramid-like rectangular building. It has front stairs leading to administrative rooms, a courtyard, the Emperor's war room, an encircling semi-enclosed hallway, and a mezzanine level. Search options are the administrative rooms (about 15 minutes, possibly with NPCs), the war room (about 20 minutes), and the surrounding areas (about 15 minutes or more). The group leans toward running a straight timer."
+            ]
+        },
+        {
+            "title": "Cover at the Conclave",
+            "bullets": [
+                "Sylan stays behind to keep up the appearance that the party is present, and Ord waits with him.",
+                "Glimmen stays behind to tell people that Walker is ill, and Mikkel stays as Gerk's assistant to screen the party from political attention.",
+                "Sylan is weighing whether to use his sword to learn if his sister, and the rest of the prisoners, are still alive. He considers this information useful for the council, whatever the answer turns out to be."
+            ]
+        }
+    ],
+    "chronologicalEvents": [
+        "The party plans disguises: Ivellio tunics for most members, a plain laborer look for Gerk, and a covered cart.",
+        "Gear is stowed in Walker's bag of holding.",
+        "Mikkel confirms the cart and warns about Gerk being recognized.",
+        "Kaleth guides the party to a side stable and the covered wagon, explaining the 45-minute window and the east-side pickup by Railwyn.",
+        "Sylan, Ord, Glimmen, and Mikkel remain at the conclave as cover.",
+        "Sylan contemplates using his sword to check on his sister and the prisoners.",
+        "The party arrives at the Emperor's palace with 40 minutes left and reviews its layout."
+    ],
+    "entities": {
+        "Kaleth": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Attendant of House Ivellio who guided the party to the covered wagon and set the timetable for their return before the conclave."
+            ],
+            "titles": [
+                "Attendant of House Ivellio"
+            ],
+            "personality": [
+                "Quiet, astute, secretary-like, clearly thinking a lot behind the scenes"
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Railwyn": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Elf farmer in brown wool clothes who drives the Ivellio covered wagon and will pick the party up on the palace's east side."
+            ],
+            "titles": [
+                "Wagon driver"
+            ],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Mikkel": {
+            "existing": "Spymaster crew member",
+            "entityType": "NPC",
+            "notes": [
+                "Arranged the covered cart with Ivellio attendants.",
+                "Warned that recognition of Gerk could spark a city celebration.",
+                "Stays behind as Gerk's assistant to deflect political attention."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Glimmen": {
+            "existing": "Walker's dragon",
+            "entityType": "NPC",
+            "notes": [
+                "Stays at the conclave to cover for Walker's absence by claiming Walker is ill."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Sylan": {
+            "existing": "Half-elf rogue, Ivellio heir",
+            "entityType": "PLAYER",
+            "notes": [
+                "Stays at the conclave as cover.",
+                "Considering using his sword to determine whether his sister and the other prisoners are alive."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Will Sylan use the sword to learn whether his sister is alive?"
+            ]
+        },
+        "Walker": {
+            "existing": "",
+            "entityType": "PLAYER",
+            "notes": [
+                "Has worn his helmet almost constantly since the first Emperor battle, so his face is largely unknown.",
+                "Carries the party's weapons in his bag of holding."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Yonk hammer": {
+            "existing": "",
+            "entityType": "ITEM",
+            "notes": [
+                "Gerk's hammer, treated as a war hammer and set at about 5 lb; stowed in Walker's bag of holding."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Bag of holding": {
+            "existing": "",
+            "entityType": "ITEM",
+            "notes": [
+                "Walker's bag, holding up to 500 lb; removing an item takes an action. It was stolen once before."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Emperor's Palace": {
+            "existing": "",
+            "entityType": "LOCATION",
+            "notes": [
+                "Stepped, pyramid-like rectangular palace in Allenbu with front stairs, administrative rooms, a courtyard, a war room, an encircling hallway, and a mezzanine.",
+                "The party searches it for the war table."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Where has the war table gone?"
+            ]
+        },
+        "House Ivellio": {
+            "existing": "",
+            "entityType": "GROUP",
+            "notes": [
+                "Its household colors are teal and white.",
+                "Diverted hallway traffic and supplied disguises and a cart for the party."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        }
+    },
+    "misTranscriptions": [
+        {
+            "heard": "Caliph",
+            "likely": "Kaleth",
+            "notes": "Ivellio attendant"
+        },
+        {
+            "heard": "Valeus",
+            "likely": "",
+            "notes": "DM's first attempt at the attendant's name; possibly Kaleth"
+        },
+        {
+            "heard": "Raylan",
+            "likely": "Railwyn",
+            "notes": "wagon driver"
+        },
+        {
+            "heard": "railwind",
+            "likely": "Railwyn",
+            "notes": ""
+        },
+        {
+            "heard": "Mikal",
+            "likely": "Mikkel",
+            "notes": ""
+        },
+        {
+            "heard": "Mikel",
+            "likely": "Mikkel",
+            "notes": ""
+        },
+        {
+            "heard": "Derek",
+            "likely": "",
+            "notes": "possibly Mikkel, who arranged the cart"
+        },
+        {
+            "heard": "Avelios",
+            "likely": "Ivellio",
+            "notes": ""
+        },
+        {
+            "heard": "Villi V EIvellio",
+            "likely": "Ivellio",
+            "notes": ""
+        },
+        {
+            "heard": "AIvellio",
+            "likely": "Ivellio",
+            "notes": ""
+        },
+        {
+            "heard": "Shardok Mar",
+            "likely": "",
+            "notes": "unclear reference in the disguise discussion"
+        },
+        {
+            "heard": "yawn camera",
+            "likely": "Yonk hammer",
+            "notes": ""
+        },
+        {
+            "heard": "boar hammer",
+            "likely": "war hammer",
+            "notes": ""
+        },
+        {
+            "heard": "Son",
+            "likely": "Sylan",
+            "notes": ""
+        }
+    ],
+    "openQuestions": [
+        "Where is the Emperor's war table now?",
+        "Is Sylan's sister still alive?"
+    ],
+    "newTerms": [
+        {
+            "name": "Yonk hammer",
+            "notes": [
+                "Gerk's hammer weapon"
+            ]
+        }
+    ]
+}

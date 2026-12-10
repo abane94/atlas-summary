@@ -1,0 +1,174 @@
+{
+    "plotSections": [
+        {
+            "title": "Planning the Covert Trip to the Emperor's Palace",
+            "bullets": [
+                "Before the council conclave, the party plans a quick, covert trip to the Emperor's palace in Allenbu to look for a table (likely the war table), disguised in simple House Ivellio house-style robes or tunics with long sleeves and no hood.",
+                "Walker reasons he is unlikely to be recognized: he has worn his helmet almost constantly since the first battle with the Emperor, and his main identifying trait is his association with his dragon.",
+                "Gerk is a problem. An orc in Ivellio colors would draw attention, so the DM suggests dressing him as a simple laborer with no armor, carrying a sack of flour. The party chooses a covered cart so they can travel unseen, and they strip down to light gear, putting extra equipment in Walker's bag of holding (capacity 500 lbs).",
+                "Mikkel arranges a nondescript covered wagon. He warns that getting into the palace will be easy through back passages, but getting out means going up the palace stairs. He tells the party to answer other families' greetings with normal Elvish etiquette, and says Gerk must look as plain as possible: if Gerk is recognized in the city, a public celebration could break out whether the council likes it or not."
+            ]
+        },
+        {
+            "title": "Departure with Kaleth and Railwyn",
+            "bullets": [
+                "Kaleth of House Ivellio, a quiet and astute secretary-like attendant, leads the party through halls the Ivellios have cleared of foot traffic to a side stable of the conclave building.",
+                "An elf farmer named Railwyn drives the tent-style covered wagon, which holds two benches and straw. The party has about 45 minutes before the conclave: 5 to 10 minutes of travel each way and about half an hour to investigate.",
+                "After investigating, the party must leave through the east side of the circular palace, where Railwyn will be waiting. If they are back within 10 minutes of the meeting, Kaleth can bring them into the council without anyone noticing they were gone.",
+                "Walker confirms the deadline with the party over the blind speech token."
+            ]
+        }
+    ],
+    "chronologicalEvents": [
+        "1. The party plans disguises in Ivellio house robes for a trip to the Emperor's palace.",
+        "2. Walker decides his helmet keeps him anonymous, but Gerk needs a laborer disguise.",
+        "3. The party picks a covered cart and travels light, using Walker's bag of holding for gear.",
+        "4. Mikkel arranges the cart and gives warnings about the exit route, Elvish greetings, and Gerk being recognized.",
+        "5. Kaleth escorts the party to a side stable and explains the 45-minute timeline and the east-side pickup.",
+        "6. Railwyn, the elf farmer driver, loads the party into the wagon."
+    ],
+    "entities": {
+        "Mikkel": {
+            "existing": "Spymaster crew member",
+            "entityType": "NPC",
+            "notes": [
+                "Arranged a nondescript covered wagon through the Ivellio household.",
+                "Warned that getting into the palace is easy through back passages, but getting out requires going up the palace stairs.",
+                "Advised following normal Elvish greetings if other families pay respects, and keeping Gerk plain so that recognizing him does not spark a public celebration."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Kaleth": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Attendant of House Ivellio who guided the party to a side stable of the conclave building.",
+                "Set the timeline: 45 minutes before the conclave, with a return required within 10 minutes of the meeting so she can slip them into the council."
+            ],
+            "titles": [
+                "Attendant of House Ivellio"
+            ],
+            "personality": [
+                "Quiet and astute, like a capable secretary, with a lot going on in her head"
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Railwyn": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Elf farmer in brown wool who drives the party's covered wagon.",
+                "Will wait on the east side of the palace to bring the party back."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Walker": {
+            "existing": "Half-elf dragon rider and fighter",
+            "entityType": "PLAYER",
+            "notes": [
+                "Has worn his helmet nearly constantly since the first battle with the Emperor, so he is rarely recognized by face.",
+                "Carries a bag of holding (500 lb capacity) that currently holds little more than potions."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Gerk": {
+            "existing": "Half-orc barbarian",
+            "entityType": "PLAYER",
+            "notes": [
+                "Is widely recognizable in the city; being spotted could trigger a public celebration.",
+                "Disguised as a plain orc laborer and reluctant to leave his door and Yonk hammer behind."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Grixto": {
+            "existing": "The Emperor, hobgoblin lich",
+            "entityType": "NPC",
+            "notes": [
+                "His palace in Allenbu has circular internal hallways."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        }
+    },
+    "misTranscriptions": [
+        {
+            "heard": "Valeus",
+            "likely": "",
+            "notes": "The DM first gives this name for the attendant, then calls her Caliph or Kaleth; possibly the same character as Kaleth."
+        },
+        {
+            "heard": "Caliph",
+            "likely": "Kaleth",
+            "notes": "Name of the Ivellio attendant."
+        },
+        {
+            "heard": "Mikal",
+            "likely": "Mikkel",
+            "notes": ""
+        },
+        {
+            "heard": "Avalios",
+            "likely": "Ivellio",
+            "notes": ""
+        },
+        {
+            "heard": "Avelios",
+            "likely": "Ivellio",
+            "notes": ""
+        },
+        {
+            "heard": "AIvellio",
+            "likely": "Ivellio",
+            "notes": ""
+        },
+        {
+            "heard": "evelios",
+            "likely": "Ivellio",
+            "notes": ""
+        },
+        {
+            "heard": "Shardok Mar",
+            "likely": "",
+            "notes": "Unclear; it seems to relate to recognizability or a council member."
+        },
+        {
+            "heard": "railwind",
+            "likely": "Railwyn",
+            "notes": ""
+        },
+        {
+            "heard": "Derek",
+            "likely": "",
+            "notes": "Possibly a mishearing of Gerk, or of an Ivellio attendant."
+        },
+        {
+            "heard": "Yonk hammer",
+            "likely": "",
+            "notes": "Gerk's hammer; the correct spelling is unknown."
+        }
+    ],
+    "openQuestions": [],
+    "newTerms": [
+        {
+            "name": "Yonk hammer",
+            "notes": [
+                "Gerk's hammer, which has war hammer stats and weighs about 15 lb."
+            ]
+        }
+    ]
+}

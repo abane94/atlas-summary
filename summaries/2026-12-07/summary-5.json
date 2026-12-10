@@ -1,0 +1,354 @@
+{
+    "plotSections": [
+        {
+            "title": "Raven Queen's Reassurance and Council Preparation",
+            "bullets": [
+                "Sylan receives word (via the Raven Queen) that the three individuals the party seeks have not been seen in their shared realm; they have not crossed the falls, which reassures Sylan ahead of the conclave meeting.",
+                "The party has been away roughly two to three months: Gilbrick (main time jump), Montvalia, Dullhurst to return a keystone, Twin Peaks, home for Ciri's grandma, the mountains (killed a yeti), back to Montvalia, then Allenbu. Most of the time was likely lost to realm hopping.",
+                "Sylan prepares to attend the council alone if needed; the party agrees not to tell the council about their meeting with the gods, but Sylan wants them to understand the scope of the undertaking. Sylan worries not all council members are on their side.",
+                "Araden and Elrus were left in New Navel; Hanzuni, the ancient copper dragon, is milling about there with new friends."
+            ]
+        },
+        {
+            "title": "The War Room Reconstruction",
+            "bullets": [
+                "The Emperor's war room in Allenbu, once nearly empty, now hosts a full archaeological effort: the noble houses (Ivellio, Vaxina, Dorkin, and lesser families, about half a dozen) have color-coded command tables and are rebuilding the shattered obsidian seasement using scaffolding and stockpiled obsidian blocks.",
+                "The houses aim to learn about the Emperor's power and potentially follow the adventuring party that went through the seasement.",
+                "Earlier, Ciri throat-punched an inquisitive old man in the courtyard, knocking him out.",
+                "Dana, Ciri, Gerk and Walker (in Ivellio robes) approach the Ivellio table. Soren, lead artifact inquisitor for House Ivellio, corrects Dana that there are no 'hands of Ivellio'; the cupbearer is Caleth, and he asks after Sylan.",
+                "Soren says only the seasement and a marble war table were found; the war table markers were missing when the room was found. The war table sits in the back-left corner as an ordinary relic.",
+                "Dana advises consulting servants of the Raven Queen about the seasement runes and reveals a sacrifice reopened it. The rune scholar confirms the runes are soul-related, likely Raven Queen, and notes a body found there was an attendant of the Raven Queen's fields on the cliffsides.",
+                "Soren promises three scribes will record the party's recollections of the seasement after the conclave."
+            ]
+        },
+        {
+            "title": "Walker Vanishes at the War Table",
+            "bullets": [
+                "Walker bluffs the guarding scribe Ithrin away, claiming 'Lord Carrick' summoned him and giving the false name Cordell; the persuasion fails, but Ithrin storms off vowing revenge.",
+                "Walker places the Worn Eagle marker on the war table and pops out of existence; the marker disappears with him.",
+                "The party has about one and a half minutes left on their timer; Dana and Gerk head to the hall while Ciri goes to search the war table."
+            ]
+        }
+    ],
+    "chronologicalEvents": [
+        "Sylan learns the three sought individuals have not crossed the falls into the Raven Queen's realm.",
+        "Party recaps roughly two to three months of travel since entering the seasement.",
+        "Party agrees to withhold the gods' meeting from the council.",
+        "Ciri's courtyard throat punch is recounted.",
+        "Party enters the war room and finds the seasement reconstruction underway.",
+        "Dana speaks with Soren at the Ivellio table; learns war table markers were missing when found.",
+        "Rune scholar ties seasement runes to the Raven Queen; Dana reveals a sacrifice opened it.",
+        "Walker tricks scribe Ithrin away from the war table using the alias Cordell.",
+        "Walker places the Worn Eagle on the war table and vanishes.",
+        "Dana and Gerk exit to the hall; Ciri heads to the war table with about 90 seconds remaining."
+    ],
+    "entities": {
+        "Walker": {
+            "existing": "",
+            "entityType": "PLAYER",
+            "notes": [
+                "Used the alias Cordell to send away scribe Ithrin.",
+                "Placed the Worn Eagle on the war table and teleported away."
+            ],
+            "titles": [],
+            "personality": [
+                "Bold and improvisational bluffer"
+            ],
+            "quotesThemes": [
+                "\"I am not taking any blame for your tardiness.\""
+            ],
+            "openQuestions": [
+                "Where was Walker taken by the war table?"
+            ]
+        },
+        "Ciri": {
+            "existing": "",
+            "entityType": "PLAYER",
+            "notes": [
+                "Throat-punched an inquisitive old man in the courtyard, knocking him out.",
+                "Went to search the war table after Walker vanished."
+            ],
+            "titles": [],
+            "personality": [
+                "Impulsive and unapologetic"
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Dana": {
+            "existing": "",
+            "entityType": "PLAYER",
+            "notes": [
+                "Led negotiations with Soren and shared that a sacrifice reopened the seasement."
+            ],
+            "titles": [],
+            "personality": [
+                "Diplomatic but impatient under time pressure"
+            ],
+            "quotesThemes": [
+                "\"It is not a container of itself, it is a door.\""
+            ],
+            "openQuestions": []
+        },
+        "Sylan": {
+            "existing": "",
+            "entityType": "PLAYER",
+            "notes": [
+                "Preparing to represent the party at the conclave council.",
+                "Suspects not all council members are on the party's side."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Soren": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Lead artifact inquisitor for House Ivellio, overseeing the seasement reconstruction.",
+                "Stated the war table markers were missing when the room was found.",
+                "Promised three scribes to record the party's recollections after the conclave."
+            ],
+            "titles": [
+                "Lead artifact inquisitor of House Ivellio"
+            ],
+            "personality": [
+                "Stoic, skeptical, precise"
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Caleth": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Current cupbearer of the Ivellio family per Soren."
+            ],
+            "titles": [
+                "Cupbearer of House Ivellio"
+            ],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Ithrin": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Low-tier Ivellio scribe transcribing ledgers beside the war table; tricked away by Walker.",
+                "His mother is a lesser family member; a cousin married into House Dorkin.",
+                "Memorized Walker's face and the name Cordell and vowed revenge."
+            ],
+            "titles": [],
+            "personality": [
+                "Fussy, status-conscious, indignant"
+            ],
+            "quotesThemes": [
+                "\"I am never tarty.\""
+            ],
+            "openQuestions": []
+        },
+        "Seasement rune scholar": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Flustered Ivellio scholar redrawing seasement runes; identified them as soul-rending and likely Raven Queen-related."
+            ],
+            "titles": [],
+            "personality": [
+                "Feverish, vindicated"
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Seasement": {
+            "existing": "",
+            "entityType": "OTHER",
+            "otherEntityType": "Artifact/portal",
+            "notes": [
+                "Obsidian wall in the Emperor's war room, shattered after use, now being reconstructed by multiple noble houses.",
+                "Runes are soul-related, likely tied to the Raven Queen; reopened by a sacrifice after going dark when the Emperor was slain.",
+                "A body found there was an attendant of the Raven Queen's fields on the cliffsides."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "What is the name of the Raven Queen's fields on the cliffsides?"
+            ]
+        },
+        "War table": {
+            "existing": "",
+            "entityType": "ITEM",
+            "notes": [
+                "The marble war table in the Allenbu war room was archived as ordinary and moved to the back-left corner; its markers were missing when found.",
+                "Placing the Worn Eagle on it teleported Walker away."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Worn Eagle": {
+            "existing": "",
+            "entityType": "ITEM",
+            "notes": [
+                "Gold eagle marker Walker placed on the war table; it vanished along with Walker."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Raven Queen": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Indicated the three sought individuals have not been seen in her and Sylan's realm, nor crossed the falls."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Hanzuni": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Left milling about in New Navel with new friends; doesn't appear to know Benji."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Carrick": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Walker invoked 'Lord Carrick' to bluff Ithrin; Ithrin found the title strange."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        }
+    },
+    "misTranscriptions": [
+        {
+            "heard": "seasement",
+            "likely": "",
+            "notes": "Obsidian portal wall in the war room; spelling uncertain."
+        },
+        {
+            "heard": "seasmint",
+            "likely": "",
+            "notes": "Same as seasement."
+        },
+        {
+            "heard": "C S Mint",
+            "likely": "",
+            "notes": "Same as seasement."
+        },
+        {
+            "heard": "EIvellio",
+            "likely": "Ivellio",
+            "notes": "Sylan's family."
+        },
+        {
+            "heard": "Avelius",
+            "likely": "Ivellio",
+            "notes": ""
+        },
+        {
+            "heard": "Vilio",
+            "likely": "Ivellio",
+            "notes": ""
+        },
+        {
+            "heard": "Silonovelios",
+            "likely": "Sylan Ivellio",
+            "notes": ""
+        },
+        {
+            "heard": "Vaccina",
+            "likely": "Vaxina",
+            "notes": ""
+        },
+        {
+            "heard": "Montvalia",
+            "likely": "",
+            "notes": "Location visited after Gilbrick; also heard as Mot Valia and Mount Valley."
+        },
+        {
+            "heard": "Mount Valley",
+            "likely": "",
+            "notes": "Possibly Montvalia."
+        },
+        {
+            "heard": "Dalhurst",
+            "likely": "Dullhurst",
+            "notes": ""
+        },
+        {
+            "heard": "Englave",
+            "likely": "",
+            "notes": "Possibly a location name; unclear."
+        },
+        {
+            "heard": "Glaive",
+            "likely": "",
+            "notes": "Walker's trip destination; unclear."
+        },
+        {
+            "heard": "new Navelle",
+            "likely": "New Navel",
+            "notes": ""
+        },
+        {
+            "heard": "Hogadak",
+            "likely": "",
+            "notes": "Tower with the oldest people; possibly Haven Hold."
+        },
+        {
+            "heard": "Calith",
+            "likely": "Caleth",
+            "notes": "Ivellio cupbearer."
+        },
+        {
+            "heard": "Itharin",
+            "likely": "Ithrin",
+            "notes": ""
+        },
+        {
+            "heard": "Solon",
+            "likely": "Soren",
+            "notes": ""
+        },
+        {
+            "heard": "Worn Eagle",
+            "likely": "",
+            "notes": "Possibly the hunched eagle marker."
+        }
+    ],
+    "openQuestions": [
+        "Where did Walker go when he placed the Worn Eagle on the war table?",
+        "Who took the missing war table markers?",
+        "Are all council members on the party's side?"
+    ],
+    "newTerms": [
+        {
+            "name": "Seasement",
+            "notes": [
+                "Obsidian soul-rune portal wall in the Emperor's war room, being rebuilt by the noble houses."
+            ]
+        },
+        {
+            "name": "Cordell",
+            "notes": [
+                "False name Walker gave Ithrin."
+            ]
+        }
+    ]
+}
