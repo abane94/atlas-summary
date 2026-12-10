@@ -9,14 +9,14 @@
     "white dragons hoard"
   ],
   "filename": "items/white_dragon__s_hoard.md",
-  "description": "The white dragon's looted hoard, dated in the DM's notes to November 3 of the previous year. It held coin, about two dozen gemstones of various values, art objects of various values, mundane goods, and four or five magic items. Pieces called out are Dana's magic broom, a set of bone dice, a shrine with a statuette, a brazier, and an altar to a god of dragon minions, a scroll with a poem, the skull of a fiend or celestial, seven candlesticks with a holy symbol, a gold birdcage, a box of turquoise animal figurines, Ciri's starburst ring or bracelet, and the lantern now fused to the staff.",
+  "description": "The white dragon's looted hoard, looted on November 3 of the previous year. It held coin, about two dozen gemstones of various values, art objects of various values, mundane goods, and four or five magic items. Pieces called out are Dana's magic broom, a set of bone dice, a shrine with a statuette, a brazier, and an altar to a god of dragon minions, a scroll with a poem, the skull of a fiend or celestial, seven candlesticks with a holy symbol, a gold birdcage, a box of turquoise animal figurines, Ciri's starburst ring or bracelet, and the lantern now fused to the staff.",
   "type": "ITEM",
   "log": [
     {
       "date": "2026-10-12",
-      "summary": "The looted hoard is dated in the DM's notes to November 3 of the previous year and inventoried as coin, about two dozen gemstones, art objects, mundane goods, and four or five magic items. Named pieces include Dana's magic broom, bone dice, a shrine with a statuette, a brazier, and an altar to a god of dragon minions, a poem scroll, a fiend or celestial skull, seven candlesticks with a holy symbol, a gold birdcage later given to the crew, a box of turquoise animal figurines, Ciri's starburst ring or bracelet, and the lantern now fused to the staff.",
+      "summary": "The looted hoard dates to November 3 of the previous year and is inventoried as coin, about two dozen gemstones, art objects, mundane goods, and four or five magic items. Named pieces include Dana's magic broom, bone dice, a shrine with a statuette, a brazier, and an altar to a god of dragon minions, a poem scroll, a fiend or celestial skull, seven candlesticks with a holy symbol, a gold birdcage later given to the crew, a box of turquoise animal figurines, Ciri's starburst ring or bracelet, and the lantern now fused to the staff.",
       "notes": [
-        "Looted hoard dated in the DM's notes to November 3 of the previous year.",
+        "Looted hoard, dated to November 3 of the previous year.",
         "Contained coin, about two dozen gemstones of various values, art objects of various values, mundane goods, and four or five magic items.",
         "Pieces called out: Dana's magic broom, a set of bone dice, a shrine with a statuette, a brazier, and an altar to a god of dragon minions, a scroll with a poem, the skull of a fiend or celestial, seven candlesticks with a holy symbol, a gold birdcage later given to the crew, a box of turquoise animal figurines, Ciri's starburst ring or bracelet, and the lantern now fused to the staff."
       ]
@@ -25,5 +25,5 @@
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-10-19T20:38:43.408Z",
-  "updatedAt": "2026-10-19T20:51:02.631Z"
+  "updatedAt": "2026-12-10T21:38:24.191Z"
 }

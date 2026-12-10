@@ -32,9 +32,9 @@
     },
     {
       "date": "2026-09-21",
-      "summary": "Walker finishes speaking with Hanzuni in the hoard room at Haven Hold and leaves. The DM calls Hanzuni the hoard master of Haven Hold.",
+      "summary": "Walker finishes speaking with Hanzuni in the hoard room at Haven Hold and leaves. Hanzuni is the hoard master of Haven Hold.",
       "notes": [
-        "Walker has just spoken with him in the hoard room at Haven Hold and is leaving. The DM calls him the hoard master of Haven Hold."
+        "Walker has just spoken with him in the hoard room at Haven Hold and is leaving. He is the hoard master of Haven Hold."
       ]
     },
     {
@@ -55,5 +55,5 @@
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-09-01T18:34:26.243Z",
-  "updatedAt": "2026-12-10T19:56:57.482Z"
+  "updatedAt": "2026-12-10T21:38:24.191Z"
 }

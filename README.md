@@ -22,7 +22,7 @@ This repo holds only the campaign data. The tool that produces it is
 Check out `dnd-transcribe` next to this repo and point its `project.config.json` here:
 
 ```json
-{ "campaignDir": "../dnd-transcribe-summary" }
+{ "campaignDir": "../atlas-summary" }
 ```
 
 Then add `transcripts/<date>/transcript.md` (and `recap.md`) here, and run the pipeline from

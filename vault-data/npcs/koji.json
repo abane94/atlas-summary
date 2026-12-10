@@ -21,9 +21,9 @@
     },
     {
       "date": "2026-10-12",
-      "summary": "Koji's name is the one written on the keep's people map. While the party tries to identify the little white monkey, the DM gives that name as the monkey's father. Ord keeps confusing him with Benji. Sylan does not remember him well and has not spent much time with him.",
+      "summary": "Koji's name is the one written on the keep's people map. While the party tries to identify the little white monkey, Koji turns out to be the monkey's father. Ord keeps confusing him with Benji. Sylan does not remember him well and has not spent much time with him.",
       "notes": [
-        "His name is the one written on the keep's people map. The DM gives it as the father of the little white monkey while the party tries to identify that figure.",
+        "His name is the one written on the keep's people map. He is the father of the little white monkey the party was trying to identify.",
         "Ord keeps confusing him with Benji. Sylan does not remember him well and has not spent much time with him."
       ]
     },
@@ -39,5 +39,5 @@
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-08-21T18:38:59.731Z",
-  "updatedAt": "2026-12-09T14:53:55.722Z"
+  "updatedAt": "2026-12-10T21:38:24.191Z"
 }

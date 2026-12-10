@@ -9,10 +9,10 @@
         "Walker uses his small portal cube to pop out in The Reach near the Whispering Abyss.",
         "Sylan notes Walker can navigate by mind link and treats the outing as a short, low-risk adventure.",
         "From the Whispering Abyss, Walker plans to fly north toward the Lost Isles to reach the Dragon Rider training grounds.",
-        "The DM places the training guild on the largest unnamed island in the hex between the Lost Islands, Camp Two, and the Howling tunnels.",
-        "Elrus previously said Last Word Chasm to the training grounds is about five days by flight; Walker initially estimated eight days, but the DM treats the straight-line route as essentially the same and settles on about five days.",
+        "The training guild is on the largest unnamed island in the hex between the Lost Islands, Camp Two, and the Howling tunnels.",
+        "Elrus previously said Last Word Chasm to the training grounds is about five days by flight; Walker initially estimated eight days, but the straight-line route works out to about five days.",
         "Walker finalizes a broader 49-day itinerary in The Reach, spending five dragon energy per day for 245 total energy and accepting one exhaustion level per day for the full stay.",
-        "The DM confirms this plan can still be changed mid-journey and that Walker will have disadvantage on ability checks throughout unless he adjusts course.",
+        "This plan can still be changed mid-journey, and Walker will have disadvantage on ability checks throughout unless he adjusts course.",
         "Dragon-rider exhaustion has no reliable cure except labor-intensive potions; cleric or paladin magic can help, but Dana and Ord are not with Walker, and Elrus cannot cure exhaustion daily.",
         "Nicotine can help short-term but causes harsh withdrawal without supply; Walker makes a mental note to acquire it after giving up alcohol."
       ]
@@ -21,7 +21,7 @@
       "title": "Sunder detour and group split",
       "bullets": [
         "Walker plans to fly with Elrus and Plymouth toward the training grounds, routing over Sunder to shop for exhaustion relief.",
-        "The DM agrees Sunder may carry exhaustion potions and other rare supplies.",
+        "Sunder may carry exhaustion potions and other rare supplies.",
         "Elrus declines supplies, says he dislikes frequenting Sunder, and will meet Walker in the mountains with Araden.",
         "Plymouth flies into Sunder with Walker while Elrus and Araden head for the mountains.",
         "Glimmen waits outside shops while Walker goes inside."
@@ -30,7 +30,7 @@
     {
       "title": "Communication while separated",
       "bullets": [
-        "Walker tells Ciri mind-link communication is open if she needs anything, though the DM notes mind chat is likely out of range without a spell.",
+        "Walker tells Ciri mind-link communication is open if she needs anything, though mind chat is likely out of range without a spell.",
         "Elrus's dragon could use fire bursts as a signal.",
         "Elrus and Plymouth teach Walker rudimentary SOS fire signals and basic flag-communique recognition, but not as a proficiency.",
         "Dragon-rider guild flags exist for ground observers to signal riders, not for riders to signal others."
@@ -88,7 +88,7 @@
       "title": "Cross-realm economics",
       "bullets": [
         "Gerk asks whether gold has the same value across Atlas's realms.",
-        "The DM confirms exchange differences exist and notes the party has access to six of eight Arch realms.",
+        "Exchange differences exist, and the party has access to six of eight Arch realms.",
         "The party could theoretically create a cross-realm market and exploit foreknowledge of keystone door openings to cause economic hardship against the lich.",
         "Gerk jokingly names the market The Gerkin."
       ]
@@ -127,7 +127,7 @@
         "The spectral door floats over and slightly behind Gerk, shut and frameless, resembling Gerk's shield-door but more functional.",
         "With guidance, Gerk's investigation total of 18 reveals it is not a real door but protective magic with no portal or opening capability.",
         "Gerk, Sylan, and Ord find their hands pass through it into slightly thicker air without physical effect.",
-        "The DM confirms passing through the spectral door would not simply restore sight or hearing."
+        "Passing through the spectral door would not simply restore sight or hearing."
       ]
     },
     {
@@ -226,30 +226,29 @@
   "log": [
     "Walker confirms Plymouth Gawater is accompanying him.",
     "After a brief out-of-game break, Walker uses his portal cube and pops out near the Whispering Abyss in The Reach.",
-    "Walker locates the Reach map and confirms the exit point with the DM.",
+    "Walker locates the Reach map and confirms the exit point.",
     "The party identifies the flight destination as the Dragon Rider training grounds near the Lost Isles.",
-    "The DM specifies the guild sits on the largest unnamed island in the hex between the Lost Islands, Camp Two, and the Howling tunnels.",
+    "The guild sits on the largest unnamed island in the hex between the Lost Islands, Camp Two, and the Howling tunnels.",
     "Walker recalls Elrus's estimate of about five days from Last Word Chasm to the training grounds and proposes about eight days from the Whispering Abyss.",
-    "The DM accepts about five days of flight as close enough for travel time.",
-    "Walker and the DM review exhaustion rules for dragon energy expenditure.",
+    "The flight takes about five days.",
     "Walker settles on spending five dragon energy per day for 49 days, totaling 245 energy and one exhaustion level per day.",
-    "The DM confirms Walker will operate at disadvantage on ability checks for the duration of his Reach stay.",
-    "The DM explains dragon-rider exhaustion has no easy cure except potions or cleric/paladin aid.",
+    "Walker will operate at disadvantage on ability checks for the duration of his Reach stay.",
+    "Dragon-rider exhaustion has no easy cure except potions or cleric/paladin aid.",
     "Walker asks about daily exhaustion relief from Elrus and is told no.",
-    "The DM describes nicotine as a short-term aid with severe withdrawal if supply runs out; Walker notes he should get nicotine.",
+    "Nicotine is a short-term aid with severe withdrawal if supply runs out; Walker notes he should get nicotine.",
     "Walker commits to the daily exhaustion plan and prepares to fly with Elrus and Plymouth.",
     "Walker proposes flying over Sunder and stopping there for shopping.",
-    "The DM agrees Sunder may sell exhaustion potions and other rare supplies.",
+    "Sunder may sell exhaustion potions and other rare supplies.",
     "Elrus says he dislikes frequenting Sunder and declines supply requests, including jerky and salt leaf.",
     "The party agrees to meet in the mountains.",
     "Walker opens mind-link communication with Ciri for the separated group.",
-    "The DM says mind chat is likely out of range unless they use a spell.",
-    "The DM discovers Walker has not been taught fire signals and asks about flag signaling.",
+    "Mind chat is likely out of range unless they use a spell.",
+    "Walker has not been taught fire signals, so flag signaling comes up instead.",
     "Elrus and Plymouth teach Walker basic SOS fire signals and simple flag recognition.",
     "Walker learns guild flags are for others to signal dragon riders, not for riders to use outbound.",
     "Elrus and Araden fly to the mountains; Plymouth accompanies Walker into Sunder.",
     "Walker and Plymouth arrive in the floating city of Sunder.",
-    "The DM describes Sunder's districts, the Haven Hold dragon hoard prize tied to Sunder Chase, and Calypso's vending route.",
+    "Sunder's districts are described, along with the Haven Hold dragon hoard prize tied to Sunder Chase and Calypso's vending route.",
     "Walker and Plymouth discuss their separate shopping goals for exhaustion relief and alchemical supplies.",
     "Plymouth recommends greater restoration or a rare potion of vitality for exhaustion.",
     "They purchase herbs and ingredients from street vendors, then enter Qualin's Quax.",
@@ -272,7 +271,7 @@
     "Gerk remains confused and unable to act.",
     "The party discusses cross-realm gold value and the possibility of exploiting Arch-realm trade against the lich.",
     "Sylan notes the floating spectral door is now closed.",
-    "The DM confirms the ship is floating in place and otherwise back to normal aside from invisibility and silence.",
+    "The ship is floating in place and otherwise back to normal aside from invisibility and silence.",
     "Sylan writes detect magic on the floor with coins.",
     "Sylan begins physically wrangling invisible Gerk to break the confusion effect.",
     "Gerk grabs back and becomes slightly more lucid.",

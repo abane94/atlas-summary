@@ -4,7 +4,9 @@
   "tags": [
     "title"
   ],
-  "aliases": [],
+  "aliases": [
+    "Sylan Ivellio"
+  ],
   "filename": "players/sylan.md",
   "description": "Sylan is a half-elf rogue and a Gatekeeper associated with Gilbrick. He possesses a handwritten journal containing information about the Navi, including their search for a surviving child and a plot against his family, and he remains cautious about the Navi and the Mother’s Prayer. Sylan accepted the Gilbrick keystone and was identified by Plymouth as a child of the lord of Gilbrick. He can interact with doorways through the keystone, though he has only experienced a brief sensation from it so far. Sylan can also see the mysterious white-flower girl and has committed to investigating her trail with the party. He has a connection to the Raven Queen, who considers him a talon of her order rather than a butcher and urged him to value what he has rather than focus on death. Sylan carefully records important guidance and has demonstrated caution in accepting further favors from the Raven Queen.",
   "type": "PLAYER",
@@ -107,7 +109,7 @@
         "He expects to check Carlkin and Benji for leads and otherwise return to Nyx, which he does not want to do. Once home, with about two days before Walker is expected back, he plans to visit Carlkin, possibly Benji, practice doors privately away from untrusted onlookers, and study his relic. He looks toward someone or something called Caracas while saying he does not want untrusted people watching.",
         "He reminds Walker that the training grounds are where dragon things were stored and dragons were lured to be killed, and orders Walker and his companion to retreat if Grixto is there.",
         "At Carlkin's lighthouse he jokes that the sign means they need an appointment, asks whether Gerk can read, and tells him to knock. He had forgotten Carlkin's voice and is not sure they have spoken before. He introduces Gerk as the party's ambassador, asks to discuss matters of great importance, and checks with Dana and Ord before sharing the relics. He then agrees to hide nothing and offers Carlkin an exchange of knowledge.",
-        "He declares that his own door opens into the room where Walker is facing Vecna, and the DM confirms that destination.",
+        "He declares that his own door opens into the room where Walker is facing Vecna, and it does.",
         "He is next closest to the tentacles after Gerk because he followed Gerk in. Initiative 26, including Ord's bonus. He sets aside his psychic sword, which does not cut, and draws his +1 magic greatsword. He deals 26 magical slashing plus 3 radiant; only the last attack damages the tentacle holding Gerk. Maneuvering strike lets Dana move half her speed away.",
         "A legendary tentacle attack of 29 hits him. His Strength save of 22 succeeds, and he takes 14 bludgeoning. He asks whether they are fighting a god-tier monster, and Dana says yes.",
         "With Sentinel he reacts when Ord is hit and crits that tentacle for 29 total damage, part of it radiant from a d8, leaving tendrils still holding it. He cannot flank a tentacle coming out of a door. He then deals 75 damage across three attacks: Distracting Strike so the next ally has advantage, a Trip Attack that fails because the creature is too large, and a further slash funded by a resource heard as warp priest points. That finishes the visible tendrils and leaves a wriggling stump. He warns Carlkin out of the splash zone, considers Action Surge, and does not need it.",
@@ -151,7 +153,7 @@
         "He checks Gerk's doorway practice, says he pushed Gerk to rein the Doorman ability in, and expects about a day before Walker returns. After training he leads the group back toward the pub or the keep to find Dana and hopes she has recovered from Carlkin.",
         "He was on the short hive adventure with Patty that supplied the tavern's mead. He plans a tavern night, morning preparation, and a meeting with Walker tomorrow. He intends to talk to Ord about a lantern and a staff, hoping Ord learns to use them.",
         "On the morning of the eighth day he has already been up a couple of hours and has been working with Gerk before he checks on Ord. He agrees to help with the lantern. They have about an hour. He intends to ride out to the woods again, which worked last time, and says he has an ability prepared so they do not blind themselves.",
-        "He found a staff at Shades and Trades and thought it belonged with the lantern Ord found in Volga. The DM later confirms the two are fused. Sylan does not have the fused lantern on his sheet. He remembers the staff as the Staff of the Lantern Keeper and, in play, calls the active item the staff of the lantern bearer. He wants the lantern inscription tried on its own if the pieces can be separated. He remembers the blinding setting and looks away, eyes closed, for this activation.",
+        "He found a staff at Shades and Trades and thought it belonged with the lantern Ord found in Volga. The two turn out to be fused. Sylan does not have the fused lantern on his sheet. He remembers the staff as the Staff of the Lantern Keeper and, in play, calls the active item the staff of the lantern bearer. He wants the lantern inscription tried on its own if the pieces can be separated. He remembers the blinding setting and looks away, eyes closed, for this activation.",
         "He recalls the heat-stone landing, then the trip on to Jotunheim and the seeing stones. He suggests a monk might explain what the Grunkle's fight did to Ord's strength. He gave the gold birdcage from the white dragon hoard to the crew. He suspects the turquoise animal figurines might turn into creatures.",
         "He presses the party to test Walker's hat as a phylactery once Walker is back, publicly or in secret. He argues for destroying a phylactery carefully, in case the lich can replace it, and thinks holding the soul would make the lich easier to locate, provided the hat is a phylactery and has not corrupted Walker. He remembers the first time Walker put it on as questionable.",
         "In the ethereal view he is several shades darker than the woods, with about half a dozen cloudy figures milling half above and half through him. He cannot see the spirits; he only sees the staff jerk. He grabs it to wrench it back to Ord and asks whether the sight transfers. He says they should never touch the thing again because it always brings those terrible things, then keeps hold anyway.",
@@ -266,8 +268,9 @@
   ],
   "linkTargets": [],
   "createdAt": "2026-08-11T14:02:08.336Z",
-  "updatedAt": "2026-12-10T19:56:51.339Z",
+  "updatedAt": "2026-12-10T21:38:24.191Z",
   "normalizedAliases": [
-    "sylan"
+    "sylan",
+    "sylan ivellio"
   ]
 }

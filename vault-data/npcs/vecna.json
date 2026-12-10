@@ -20,11 +20,11 @@
     },
     {
       "date": "2026-09-21",
-      "summary": "Vecna is already waiting in the dragon roost from Emhet's vision, seated at a square slab table of crumbling maps and military-planning figurines, one of which hovers in his hand. The tapping stops as Walker reaches the door, and a faint humming stops seconds later. His face is sullen and white, with amusement under a vague smile, and he sits in a stone chair he dragged through the dust; of the three chairs, one is overturned and one is against the back wall. His hand and arm are an alchemical or mechanical replacement for a limb lost in a battle over an item the party reached first, which the DM compares to Walker's own. He expected Walker sooner and asks Walker to help retrieve his book. Walker refuses. The book is not identified.",
+      "summary": "Vecna is already waiting in the dragon roost from Emhet's vision, seated at a square slab table of crumbling maps and military-planning figurines, one of which hovers in his hand. The tapping stops as Walker reaches the door, and a faint humming stops seconds later. His face is sullen and white, with amusement under a vague smile, and he sits in a stone chair he dragged through the dust; of the three chairs, one is overturned and one is against the back wall. His hand and arm are an alchemical or mechanical replacement for a limb lost in a battle over an item the party reached first, much like Walker's own. He expected Walker sooner and asks Walker to help retrieve his book. Walker refuses. The book is not identified.",
       "notes": [
         "He is already waiting in the dragon roost from Emhet's vision, seated at a square slab table of crumbling maps and military-planning figurines. One figurine hovers in his hand. The tapping stops as Walker reaches the door, and a faint humming stops seconds later.",
         "His face is sullen and white, with amusement under a vague smile. He sits in a stone chair he dragged through the dust. Of the three chairs, one is overturned and one is against the back wall.",
-        "His hand and arm are an alchemical or mechanical replacement for a limb lost in a battle over an item the party reached first. The DM compares that replacement to Walker's own.",
+        "His hand and arm are an alchemical or mechanical replacement for a limb lost in a battle over an item the party reached first, much like Walker's own replacement.",
         "He expected Walker sooner and asks Walker to help retrieve his book. Walker refuses. The book is not identified."
       ]
     },
@@ -42,9 +42,9 @@
     },
     {
       "date": "2026-10-05",
-      "summary": "Vecna spoke with Walker in the cave under the Dragon Rider guild ruins, in a conversation tied to the landmark diagram. The DM suggests Walker may now be in a book club with him; Walker refuses to write in the book to ask whether Vecna is still below. Vecna has left the realm: a deity-left notification fires while Walker waits above, and the room is empty when Walker returns. His strong smell has faded to a faint linger, and no manifesto or written plan was left. He left his chair pushed back. In the vision and in Walker's memory he sat tapping a high-ranking hunched-eagle troop marker on and off; that piece stayed on the table, and Walker later pocketed it. He is associated with special rocks, distinct from the ordinary markers scattered in the room.",
+      "summary": "Vecna spoke with Walker in the cave under the Dragon Rider guild ruins, in a conversation tied to the landmark diagram. Walker may now be in a book club with him; Walker refuses to write in the book to ask whether Vecna is still below. Vecna has left the realm: a deity-left notification fires while Walker waits above, and the room is empty when Walker returns. His strong smell has faded to a faint linger, and no manifesto or written plan was left. He left his chair pushed back. In the vision and in Walker's memory he sat tapping a high-ranking hunched-eagle troop marker on and off; that piece stayed on the table, and Walker later pocketed it. He is associated with special rocks, distinct from the ordinary markers scattered in the room.",
       "notes": [
-        "He talked with Walker in the cave under the Dragon Rider guild ruins, in a conversation tied to the landmark diagram. The DM suggests Walker may now be in a book club with him. Walker refuses to write in the book to ask whether he is still below.",
+        "He talked with Walker in the cave under the Dragon Rider guild ruins, in a conversation tied to the landmark diagram. Walker may now be in a book club with him. Walker refuses to write in the book to ask whether he is still below.",
         "He has left the realm. A deity-left notification fires while Walker waits above, and the room is empty when Walker returns. His strong smell has faded to a faint linger. No manifesto or written plan was left.",
         "He left his chair pushed back. In the vision and in Walker's memory he sat tapping a high-ranking hunched-eagle troop marker on and off. That piece stayed on the table; Walker later pocketed it. He is associated with special rocks, distinct from the ordinary markers scattered in the room."
       ]
@@ -71,7 +71,7 @@
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-08-11T15:58:30.225Z",
-  "updatedAt": "2026-10-21T19:52:36.952Z",
+  "updatedAt": "2026-12-10T21:38:24.191Z",
   "normalizedAliases": [
     "vecna"
   ]

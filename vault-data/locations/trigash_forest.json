@@ -9,14 +9,14 @@
     "trigash forest"
   ],
   "filename": "locations/trigash_forest.md",
-  "description": "A forest. The session ends with the party on its outskirts, which the DM identifies with the southern stream clearing.",
+  "description": "A forest. The party last stopped on its outskirts, at the southern stream clearing.",
   "type": "LOCATION",
   "log": [
     {
       "date": "2026-10-12",
-      "summary": "The session ends on the outskirts of Trigash Forest, which the DM names for clarity. The black beacon, Ord's wireframe sight, and the lurking spirits are all placed here. Silhouettes stayed about sixty feet out and did not close in, and what the spirits want is left unresolved.",
+      "summary": "The party ends up on the outskirts of Trigash Forest. The black beacon, Ord's wireframe sight, and the lurking spirits are all placed here. Silhouettes stayed about sixty feet out and did not close in, and what the spirits want is left unresolved.",
       "notes": [
-        "The session ends on the outskirts of Trigash Forest, which the DM names for clarity. The black beacon, Ord's wireframe sight, and the lurking spirits are all placed here. Silhouettes stayed about sixty feet out and did not close in. What the spirits want is left unresolved."
+        "The party ends up on the outskirts of Trigash Forest. The black beacon, Ord's wireframe sight, and the lurking spirits are all placed here. Silhouettes stayed about sixty feet out and did not close in. What the spirits want is left unresolved."
       ]
     },
     {
@@ -39,5 +39,5 @@
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-10-19T20:35:54.550Z",
-  "updatedAt": "2026-11-28T18:09:45.480Z"
+  "updatedAt": "2026-12-10T21:38:24.191Z"
 }

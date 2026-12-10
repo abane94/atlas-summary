@@ -7,14 +7,14 @@
     "flavian"
   ],
   "filename": "npcs/flavian.md",
-  "description": "Flavian is the uncertain name the DM attaches to a woman on the staff of the party's tavern, recalled as the bar manager.",
+  "description": "Flavian is the uncertain name of a woman on the staff of the party's tavern, recalled as the bar manager.",
   "type": "NPC",
   "log": [
     {
       "date": "2026-10-05",
-      "summary": "During the drinking night, the DM named a woman on the tavern staff Flavian without being sure of the name, and recalled her as the bar manager. As owners, the party was not asked to pay.",
+      "summary": "During the drinking night, a woman on the tavern staff was named as Flavian, though the name is uncertain; she is recalled as the bar manager. As owners, the party was not asked to pay.",
       "notes": [
-        "Name the DM attaches, without certainty, to a woman on the tavern staff during the drinking night. Recalled as the bar manager. The party was not asked to pay as owners."
+        "Uncertain name for a woman on the tavern staff during the drinking night. Recalled as the bar manager. The party was not asked to pay as owners."
       ]
     },
     {
@@ -27,7 +27,7 @@
     },
     {
       "date": "2026-11-30",
-      "summary": "Flavian has the party's tavern under control, and business is good. She is the woman recalled as the bar manager on the tavern's staff, though the DM remains uncertain about her name.",
+      "summary": "Flavian has the party's tavern under control, and business is good. She is the woman recalled as the bar manager on the tavern's staff, though her name is still uncertain.",
       "notes": [
         "Has the party's tavern under control, and business is good."
       ]
@@ -36,5 +36,5 @@
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-10-06T21:14:14.528Z",
-  "updatedAt": "2026-12-09T14:53:59.488Z"
+  "updatedAt": "2026-12-10T21:38:24.191Z"
 }

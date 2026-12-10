@@ -11,7 +11,7 @@
   "log": [
     {
       "date": "2026-08-03",
-      "summary": "Gerk was confirmed as the surviving child foretold by the Mother’s Prayer and one of the Children of the Great Eldarin Tree. He accepted the unique role of **Doorman**, gaining the ability to open, close, and protect Arch doorways, and chose the **Midgard keystone**, taking responsibility for using it to help make Midgard greater rather than simply hiding it. Gerk was formally welcomed as a Child of the Tree and honorary member of the Navi. He began experimenting with his new power to create seamless doorways through reality, successfully reaching an unknown beach, a rainy gray mountainside, and a forest near Langdale, though he could not yet control where the portals lead and failed to reach the Great Hall of the Stronghold. The DM warned him that closing a portal may make returning to the exact same location difficult and that portals should not be left unattended. Gerk also saw the mysterious white-flower girl and became interested in following her trail.",
+      "summary": "Gerk was confirmed as the surviving child foretold by the Mother’s Prayer and one of the Children of the Great Eldarin Tree. He accepted the unique role of **Doorman**, gaining the ability to open, close, and protect Arch doorways, and chose the **Midgard keystone**, taking responsibility for using it to help make Midgard greater rather than simply hiding it. Gerk was formally welcomed as a Child of the Tree and honorary member of the Navi. He began experimenting with his new power to create seamless doorways through reality, successfully reaching an unknown beach, a rainy gray mountainside, and a forest near Langdale, though he could not yet control where the portals lead and failed to reach the Great Hall of the Stronghold. He was warned that closing a portal may make returning to the exact same location difficult and that portals should not be left unattended. Gerk also saw the mysterious white-flower girl and became interested in following her trail.",
       "notes": [
         "Confirmed as the child foretold by the Mother's Prayer and one of the children of the Great Eldarin Tree.",
         "Sylan's meditation in Jotunheim identified Gerk as the surviving child referenced in Sylan's journal and as a keeper who would open doors.",
@@ -25,7 +25,7 @@
         "Gerk can create seamless doorways through reality by grasping an invisible handle.",
         "His first doorway led to an unknown beach on Midgard; subsequent attempts reached a rainy gray mountainside and a forest near Langdale.",
         "Gerk currently cannot reliably control the destination of his doorways and failed to deliberately reach the Great Hall of the Stronghold.",
-        "The DM warned that closing a portal may make reopening it to the exact same location difficult and advised Gerk not to leave portals unattended.",
+        "Closing a portal may make reopening it to the exact same location difficult, and Gerk should not leave portals unattended.",
         "Gerk can see the mysterious white-flower girl and wants to follow her trail.",
         "Gerk is experimenting with his new portal abilities and is beginning to learn how to operate them."
       ]
@@ -80,11 +80,11 @@
         "A giant spectral door appears near where Gerk had been after the magical discharge.",
         "The spectral door resembles Gerk's door when it is in shield form.",
         "Gerk is still incoherent and unable to understand what is happening during the separation.",
-        "Gerk cannot normally move during this phenomenon, although the DM allows him to fall to the floor.",
+        "Gerk cannot normally move during this phenomenon, although he can let himself fall to the floor.",
         "Sylan can physically locate and support Gerk despite being unable to see him.",
         "A spectral door appears near Gerk and resembles Gerk's door when his shield is in door form.",
         "Gerk is affected by the strange invisibility/disappearance phenomenon and cannot be seen even though he remains physically present.",
-        "Gerk appears unable to move normally while affected, although the DM permits him to fall to the ground by giving up his attempt to remain standing.",
+        "Gerk appears unable to move normally while affected, although he can fall to the ground by giving up his attempt to remain standing.",
         "Gerk remains physically tangible: Sylan can collide with, strike, support, and shake him despite being unable to see him.",
         "A very shiny spectral door is hovering above Gerk while he is affected by the phenomenon.",
         "Gerk is currently being affected by an unseen force that shakes and moves him despite his apparent inability to move normally.",
@@ -250,7 +250,7 @@
   ],
   "linkTargets": [],
   "createdAt": "2026-08-11T14:01:01.004Z",
-  "updatedAt": "2026-12-10T19:56:47.934Z",
+  "updatedAt": "2026-12-10T21:38:24.191Z",
   "normalizedAliases": [
     "gerk"
   ]

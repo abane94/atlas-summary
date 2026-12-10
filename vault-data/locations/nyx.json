@@ -37,9 +37,9 @@
     },
     {
       "date": "2026-10-05",
-      "summary": "The party reaches Nyx by boat across Lake Nyx, a voyage the DM puts at about one to two months. Their visit to the Bouncing Betty came before they crossed to Lake Nyx, and they were still in Nyx’s area afterward.",
+      "summary": "The party reaches Nyx by boat across Lake Nyx, a voyage of about one to two months. Their visit to the Bouncing Betty came before they crossed to Lake Nyx, and they were still in Nyx’s area afterward.",
       "notes": [
-        "Reached via Lake Nyx by boat. The DM describes that voyage as about one to two months. The Bouncing Betty visit was before the party went over to Lake Nyx, and they were still in Nyx's area afterward."
+        "Reached via Lake Nyx by boat, a voyage of about one to two months. The Bouncing Betty visit was before the party went over to Lake Nyx, and they were still in Nyx's area afterward."
       ]
     },
     {
@@ -84,7 +84,7 @@
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-08-21T17:59:08.827Z",
-  "updatedAt": "2026-12-09T14:54:02.922Z",
+  "updatedAt": "2026-12-10T21:38:24.191Z",
   "marker": [
     {
       "mapName": "mit-gar-map",
