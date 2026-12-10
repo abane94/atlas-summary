@@ -6,7 +6,7 @@
     "sha256": "887e03e53020f87a"
   },
   "key": {
-    "path": "/home/aris/repos/dnd-transcribe-summary/bench/keys/2026-11-30.json",
+    "path": "bench/keys/2026-11-30.json",
     "sha256": "33f0969fb98012fb"
   },
   "judge": {

@@ -1,5 +1,0 @@
-[prompt]
-name = "system"
-description = "System prompt for the Anthropic API backend."
-usedBy = "lib/ai/claude.js"
-output = "fragment"

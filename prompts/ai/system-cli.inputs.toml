@@ -1,8 +1,0 @@
-[prompt]
-name = "system-cli"
-description = """
-System prompt for the Claude Code CLI backend. Replaces Claude Code's \
-coding-agent system prompt, so the model needs no tools or repo context.\
-"""
-usedBy = "lib/ai/claude-cli.js"
-output = "fragment"

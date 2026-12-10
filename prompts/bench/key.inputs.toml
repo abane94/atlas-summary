@@ -1,9 +1,0 @@
-[prompt]
-name = "key"
-description = "Drafts a bench answer key (facts, names, mishearings) from a session transcript."
-usedBy = "bench/lib/key.ts draftKey"
-output = "json"
-
-[[input]]
-name = "transcript"
-description = "The session's transcript.md, as is (no cleanup, no chunking)."

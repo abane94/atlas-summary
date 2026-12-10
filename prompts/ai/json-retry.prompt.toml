@@ -1,5 +1,0 @@
-# Inputs: json-retry.inputs.toml (none)
-
-[[promptPart]]
-type = "text"
-text = "Reply with one JSON value only. No markdown fences and no other text."

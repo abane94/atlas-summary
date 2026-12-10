@@ -4,6 +4,8 @@ on:
   push:
     branches:
       - main
+  # Manual run from the Actions tab, e.g. to pick up a dnd-transcribe change.
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -17,6 +19,8 @@ concurrency:
 env:
   # Pin Quartz so builds stay reproducible. Bump intentionally when upgrading.
   QUARTZ_COMMIT: 97a2d05f80c4c50534959b1d0d41cc4b3895625e  # 075afd3f712da0088a07f5284a7b3aba37dd61b6
+  # Branch, tag or commit of abane94/dnd-transcribe used to generate the site.
+  TOOL_REF: main
 
 jobs:
   build:
@@ -32,10 +36,28 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Install dependencies
-        run: npm i
+      # The tool lives in its own repo. While it is private, checkout needs the
+      # TOOL_DEPLOY_KEY secret (a read-only deploy key on dnd-transcribe); if the
+      # repo is public, the secret can be left unset.
+      - name: Checkout tool
+        uses: actions/checkout@v4
+        with:
+          repository: abane94/dnd-transcribe
+          ref: ${{ env.TOOL_REF }}
+          path: tool
+          ssh-key: ${{ secrets.TOOL_DEPLOY_KEY }}
+
+      # The data is this checkout, one level up from tool/.
+      - name: Point the tool at this campaign
+        run: |
+          echo '{ "campaignDir": ".." }' > tool/project.config.json
+
+      - name: Install tool dependencies
+        working-directory: tool
+        run: npm ci
 
       - name: Generate vault markdown
+        working-directory: tool
         run: node lib/generate-markdown.ts
 
       - name: Checkout Quartz

@@ -1,9 +1,0 @@
-# Inputs: system-cli.inputs.toml (none)
-
-[[promptPart]]
-type = "import"
-prompt = "ai/system"
-
-[[promptPart]]
-type = "text"
-text = " Answer from the message alone."

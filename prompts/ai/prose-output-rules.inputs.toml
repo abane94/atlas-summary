@@ -1,5 +1,0 @@
-[prompt]
-name = "prose-output-rules"
-description = "Appended to every runProsePrompt prompt, after a blank line."
-usedBy = "lib/ai/response-text.js wrapProsePrompt"
-output = "fragment"

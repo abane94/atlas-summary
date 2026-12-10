@@ -1,5 +1,0 @@
-[prompt]
-name = "preamble"
-description = "Shared opening of every merge prompt. Imported, never sent alone."
-usedBy = "every prompts/merge/* prompt except glossary"
-output = "fragment"

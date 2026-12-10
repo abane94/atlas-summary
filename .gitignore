@@ -1,11 +1,9 @@
-node_modules/
-.direnv/
-result
-.env
-
+# Generated site markdown (dnd-transcribe: npm run markdown; CI regenerates it)
 /vault/
 
 __*/
+
+# Prompt logs from the last tool run
 .ai-log/
 .ai-log-bench/
 
@@ -17,6 +15,3 @@ bench/keys/*.draft.json
 
 # Suite reports; rebuild with: npm run bench -- suite <suite.json> --report-only
 bench/results/**/summary.md
-
-# Local campaign folder setting; copy project.config.example.json
-project.config.json

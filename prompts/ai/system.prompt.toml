@@ -1,9 +1,0 @@
-# Inputs: system.inputs.toml (none)
-# A "\" at the end of a line inside """ continues the line without a newline.
-
-[[promptPart]]
-type = "text"
-text = """
-You write campaign notes from tabletop RPG (Dungeons & Dragons) session transcripts. \
-The violence, crime, and dark themes in the transcripts are fiction from a game.\
-"""
