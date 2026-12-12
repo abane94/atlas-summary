@@ -56,9 +56,22 @@ jobs:
         working-directory: tool
         run: npm ci
 
+      # Also writes site/quartz.config.yaml: quartz.config.yaml with the title and base URL
+      # from config/campaign.toml [site].
       - name: Generate vault markdown
         working-directory: tool
         run: node lib/generate-markdown.ts
+
+      - name: Read the site base URL
+        id: site
+        working-directory: tool
+        run: |
+          node --input-type=module -e '
+            import fs from "node:fs";
+            import { parse } from "yaml";
+            const url = parse(fs.readFileSync("../site/quartz.config.yaml", "utf8")).configuration.baseUrl;
+            fs.appendFileSync(process.env.GITHUB_OUTPUT, `base_url=${url}\n`);
+          '
 
       - name: Checkout Quartz
         uses: actions/checkout@v4
@@ -103,7 +116,7 @@ jobs:
           -s "../vault"
           -X copy
           -l shortest
-          -b abane94.github.io/atlas-summary
+          -b ${{ steps.site.outputs.base_url }}
           -v
 
       - name: Install Quartz plugins
@@ -119,7 +132,7 @@ jobs:
 
       - name: Copy quartz.config.yaml
         working-directory: .
-        run: cp quartz.config.yaml quartz/quartz.config.yaml
+        run: cp site/quartz.config.yaml quartz/quartz.config.yaml
 
       # save the tree output of the whole project
       # - name: save tree.txt

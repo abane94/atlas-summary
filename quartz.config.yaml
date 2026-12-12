@@ -1,13 +1,13 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
+# pageTitle and baseUrl come from [site] in config/campaign.toml: dnd-transcribe's
+# `npm run markdown` writes them into site/quartz.config.yaml, which CI copies into Quartz.
 configuration:
-  pageTitle: Arches of Atlas
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: abane94.github.io/atlas-summary
   ignorePatterns:
     - private
     - templates

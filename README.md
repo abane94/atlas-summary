@@ -15,7 +15,9 @@ This repo holds only the campaign data. The tool that produces it is
 | `vault-data/` | Entity JSON (`npcs/`, `locations/`, …) and session logs (`log/`) |
 | `vault-data/existing/` | Hand-written Obsidian notes and map images, merged into the site |
 | `bench/keys/`, `bench/results/`, `bench/suites/` | Benchmark answer keys, scored runs and suite definitions |
-| `quartz.config.yaml` | Site configuration |
+| `config/` | Campaign config the tool reads: `campaign.toml` (DM, players, premise, site title and URL, extra tags) and `transcript-typos.toml` (transcript corrections and ambiguous hearings) |
+| `quartz.config.yaml` | Site configuration. The title and base URL come from `[site]` in `config/campaign.toml` |
+| `site/` | Generated `quartz.config.yaml` with the `[site]` values filled in (not committed) |
 
 ## Adding a session
 
@@ -26,7 +28,15 @@ Check out `dnd-transcribe` next to this repo and point its `project.config.json`
 ```
 
 Then add `transcripts/<date>/transcript.md` (and `recap.md`) here, and run the pipeline from
-the tool repo (`npm start -- <date>`, then `npm start -- vault <date>`). See its README.
+the tool repo:
+
+```bash
+npm start -- config check <date>   # a new player or changed screen name shows up here
+npm start -- <date>
+npm start -- vault <date>
+```
+
+See its README. When a new player joins, add a `[[players]]` block to `config/campaign.toml`.
 Commit the new `transcripts/`, `summaries/` and `vault-data/` files here.
 
 ## Site

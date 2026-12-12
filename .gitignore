@@ -1,6 +1,9 @@
 # Generated site markdown (dnd-transcribe: npm run markdown; CI regenerates it)
 /vault/
 
+# Generated Quartz config with the title and URL from config/campaign.toml (npm run markdown)
+/site/
+
 __*/
 
 # Prompt logs from the last tool run

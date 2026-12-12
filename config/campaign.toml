@@ -1,0 +1,79 @@
+# Campaign config for dnd-transcribe. Format: see dnd-transcribe/docs/campaign-agnostic-plan.md.
+version = 1
+name = "Atlas"
+
+# Background for the model, not for readers of the site. Drafted from vault-data
+# (keystones, eldarin_tree, mother's_prayer, keystone_keepers, doorman, gatekeeper, grixto,
+# and the 2026-11-30 / 2026-12-07 logs); keep it to settled facts.
+premise = """
+Atlas is a world of Arch realms, among them Midgard, Gilbrick, Pitel, The Reach, Feldspar, \
+Lith, La-rel and Turof. Eight keystones, one per realm, are used with the arches to open and \
+connect the realms. The ancient Navi made the keystones from knowledge distilled from the \
+rings of the sacred Great Eldarin Tree, and in doing so unintentionally set in motion the \
+Mother's Prayer, a prophecy about children of the Tree who are brought forth when Atlas needs \
+them.
+
+The party are six of the keystone keepers, recognized as Children of the Great Eldarin Tree \
+and honorary Navi. Gerk is the Doorman of Midgard, and the others are Gatekeepers of their \
+realms. They are caught up in the struggle against the lich pursuing the keystones: Grixto, \
+the Emperor, a hobgoblin lich the party has killed twice. His phylactery is unknown, and he \
+still reaches into the party's minds.
+
+Recent sessions take place in Nyx, in the city of Allenbu, where the elf houses (Ivellio, \
+Dorkin and Vaxina), the hobgoblins and the orc tribes meet in council.
+"""
+
+# The DM has no entity file, so this block carries everything an entity would.
+[dm]
+screenName = "tongatank"   # case-insensitive: also matches the "TongaTank" label
+name = "K"
+aliases = ["Alex"]
+notes = "Narrates and voices the NPCs."
+
+[site]
+title = "Arches of Atlas"
+baseUrl = "abane94.github.io/atlas-summary"
+# Fallback only: vault-data/existing/index.md overrides it.
+welcome = """
+# Welcome to the world of Atlas!
+
+Join our party as we seek to collect all of the keystones and unlock their ancient secrets.
+"""
+
+[[players]]
+screenName = "Skeletorrrrrrrrrr"
+realName = "Ian"
+character = "Gerk"
+
+[[players]]
+screenName = '"Triple Champ"-E-Tan'
+realName = "Theron"
+character = "Sylan"
+
+[[players]]
+screenName = "bbobrien"
+realName = "Brennan"
+aliases = ["B Man"]
+character = "Walker"
+
+[[players]]
+screenName = "Kyle"
+realName = "Kyle"
+character = "Ciri"
+
+[[players]]
+screenName = "abane94"
+realName = "Aris"
+character = "Ord"
+
+[[players]]
+screenName = "Beccaaaaa"
+realName = "Becca"
+character = "Dana"
+
+[tags]
+extra = ["dragon-rider"]   # added to the tool's default closed list
+
+# Per-campaign defaults for tool settings. --set and .env still win.
+# [settings]
+# CHUNK_SIZE = 200

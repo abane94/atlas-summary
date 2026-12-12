@@ -1,0 +1,364 @@
+# Transcript corrections for dnd-transcribe, converted from the typoMap in lib/transcript.js.
+#
+# Blocks apply in file order. Inside a block, the longest pattern runs first.
+# Patterns are plain text, not regexes.
+#   from                    exact case, anywhere (also inside words)
+#   fromIgnoreCase          any case, anywhere
+#   fromWholeWord           any case, whole words only
+#   fromWholeWordMatchCase  exact case, whole words only
+#
+# Not in this file:
+#   - Speaker handles (tongatank, Skeletorrrrrrrrrr, "Triple Champ"-E-Tan, bbobrien, Beccaaaaa)
+#     are generated from campaign.toml and become real names, not characters.
+#   - Real names and nicknames (Aris, Kyle, B Man) stay as they are; campaign.toml links them
+#     to characters.
+#   - dragonborn, phylactery and lich are built-in tool defaults.
+version = 1
+
+[[typo]]
+to = "hoard room"
+fromIgnoreCase = ["horde room"]
+
+[[typo]]
+to = "Haven Hold"
+fromIgnoreCase = ["Haven Hordes"]
+fromWholeWord = ["Haven Horde"]
+
+[[typo]]
+to = "Sunder Chase"
+fromIgnoreCase = ["Thunder Chase"]
+
+[[typo]]
+to = "Gerk"
+fromIgnoreCase = ["Virk", "Burke", "Guck", "Gert"]
+# Greg and Gurk are whole words: as substrings they turned "aggregate" into
+# "agGerkate". The Gurk- spellings below were all Gerk in context.
+fromWholeWord = [
+    "Skirk", "Girk", "Kirk", "Dirk", "Gerg", "Urk", "Burk", "Girks", "Skerk",
+    "Gurkhore", "Gerkhore",
+    "Greg", "Gurk", "Gurkha", "Gurkia", "Gurkin", "Augurk",
+]
+# "Kerrick" is not a typo: it is also heard for Carrick (Sylan's brother). See [[ambiguous]] at the end.
+# Today's "Gurks" entry is left out: "Gurk" already turns "Gurks" into "Gerks". Listing it
+# would now run first (longest pattern first) and give "Gerk", dropping the s.
+
+[[typo]]
+to = "Ciri"
+fromWholeWord = ["Syria", "Siri", "Siria"]
+
+[[typo]]
+to = "Vecna"
+fromIgnoreCase = ["Vecta", "Bechna", "Vacna"]
+fromWholeWord = ["Fecna"]
+
+# Galixta/Galixtar is a different person. Keep those spellings out of this block.
+[[typo]]
+to = "Grixto"
+fromIgnoreCase = ["Erixto", "Erxito", "Gal Gorixto"]
+fromWholeWord = ["Gorixdale", "Garixto", "Karixto", "Grickstone", "Gerixto"]
+# Today's "GGrixto" entry only undid "Gerixto" → "GGrixto" (via "Erixto"). "Gerixto" is listed directly.
+
+[[typo]]
+to = "Nevarr"
+fromWholeWord = ["Navar", "Navarre", "Navarra"]
+
+[[typo]]
+to = "Ire"
+fromIgnoreCase = ["Tryr"]
+fromWholeWord = ["Tyr"]
+
+[[typo]]
+to = "Nira"
+fromIgnoreCase = ["Nereana"]
+
+[[typo]]
+to = "Plymouth"
+fromIgnoreCase = ["Pliveth", "Klymouth", "Clymouth"]
+
+[[typo]]
+to = "Gawater"
+fromIgnoreCase = ["Guile water", "Guilewater", "Guy Water", "Gowater"]
+
+# "Jotun Prime" before bare "Jotun", so the person is not rewritten as the place.
+[[typo]]
+to = "Juten Prime"
+fromIgnoreCase = ["Yoden Prime", "Jotun Prime", "Jotin Prime"]
+
+[[typo]]
+to = "Jotunheim"
+fromIgnoreCase = ["Jogelheim", "Jagelheim", "Jogoheim"]
+fromWholeWord = ["Jotun"]
+
+# "Silent" is exact case only, so the ordinary word "silent" is left alone.
+[[typo]]
+to = "Sylan"
+fromIgnoreCase = ["Leotin", "Zylin"]
+fromWholeWord = ["Silen", "Silon", "silin", "Silan"]
+fromWholeWordMatchCase = ["Silent"]
+
+[[typo]]
+to = "Araden"
+fromIgnoreCase = ["Ray Itin"]
+fromWholeWord = ["Raiden", "Raedon", "Rayoden", "Brayaden"]
+
+# Today's pattern is "na V " with a trailing space, which the replacement swallowed
+# ("na V said" became "Navisaid"). As a whole-word match the space is kept.
+[[typo]]
+to = "Navi"
+fromIgnoreCase = ["Navee", "Narvee"]
+fromWholeWord = ["na V"]
+
+[[typo]]
+to = "Ivellio"
+fromIgnoreCase = ["Ivellion"]
+# Whole words: as a substring, Vilios turned "Avilios" into "AIvellio".
+fromWholeWord = ["Vilios", "Avilios", "Evilios", "Ivilios"]
+
+[[typo]]
+to = "Glimmen"
+fromIgnoreCase = ["Clement", "Clemin", "Glimmund", "Glimond", "Glimmond", "Glimmend"]
+fromWholeWord = ["Glimmind", "Glimmin", "Glimmand", "Glimind", "Glemond"]
+# "Glemond" is listed directly; today it was fixed by a chain ("Lemon", then "Glimmend").
+# "Lemon" is exact case only: lowercase "lemon" is the fruit ("thyme, lemon", 2026-08-31).
+fromWholeWordMatchCase = ["Lemon"]
+
+[[typo]]
+to = "Mahali"
+fromIgnoreCase = ["Bahali"]
+
+[[typo]]
+to = "Elrus"
+fromIgnoreCase = ["Elris", "Elder's"]
+fromWholeWord = ["Elruss", "Elriss", "Bellers"]
+# "Elriss" is listed directly; today it was fixed by a chain ("Elris" gives "Elruss", then "Elruss").
+
+[[typo]]
+to = "Atlas"
+fromIgnoreCase = ["Atlantic"]
+
+[[typo]]
+to = "Feldspar"
+fromIgnoreCase = ["Feld Space", "Feldspietes", "Welt spar", "Felsba", "Beld Spar", "Fell spa"]
+
+[[typo]]
+to = "Renard"
+fromIgnoreCase = ["Bernard"]
+
+# "Met" is exact case only, so the ordinary word "met" is left alone.
+[[typo]]
+to = "Emhet"
+fromWholeWord = ["Emet", "Amet", "Emmet"]
+fromWholeWordMatchCase = ["Met"]
+
+[[typo]]
+to = "Langdale"
+fromIgnoreCase = ["Lyingdale"]
+
+[[typo]]
+to = "Pitel"
+fromIgnoreCase = ["Patel", "Petel"]
+
+[[typo]]
+to = "Gilbrick"
+fromIgnoreCase = ["Gilbricks", "Kilbrick", "Kill Brick", "kill bricks", "Gilbert"]
+
+[[typo]]
+to = "Mit-gar"
+fromIgnoreCase = ["Mid Guard"]
+# Whole word, so "Mitgard" (Midgard) is left alone.
+fromWholeWord = ["Mitgar"]
+
+# "Lif" is exact case only.
+[[typo]]
+to = "Lith"
+fromWholeWord = ["Lithe"]
+fromWholeWordMatchCase = ["Lif"]
+
+[[typo]]
+to = "La-rel"
+fromIgnoreCase = ["Lorel", "Laurel", "Tollerel", "Thorell"]
+
+[[typo]]
+to = "Al Kurin"
+fromIgnoreCase = ["Alcurin", "L curin"]
+fromWholeWord = ["Al Kirin", "Alkurin"]
+
+[[typo]]
+to = "Raskina"
+fromIgnoreCase = ["Rex Kina"]
+
+# Capital Nick/Nicks/Nix only. Lowercase "nick" is "nix nay" in "the nick ix nay".
+[[typo]]
+to = "Nyx"
+fromWholeWordMatchCase = ["Nicks", "Nick", "Nix"]
+
+[[typo]]
+to = "Carlkin"
+fromIgnoreCase = [
+    "Carl can't s", "Carla Kid", "Carl Kid", "Carl, Ken", "Carl again", "Carl could",
+    "Carl Carlkin", "Carl Kn",
+]
+fromWholeWord = ["Carlton", "Carl can", "Carl Clinton", "Carl Ken"]
+
+# Mishearings of the player's real name. Today these were rewritten to the character (Ord).
+# "Eric" is not a typo: it is heard for Aris, Gerk and Carrick. See [[ambiguous]] at the end.
+[[typo]]
+to = "Aris"
+fromWholeWord = ["Eris", "Aeris"]
+
+# Mishearings of Ord, the character.
+[[typo]]
+to = "Ord"
+fromWholeWord = ["Orde", "org", "Orb", "Ordin"]
+
+[[typo]]
+to = "Dana"
+fromIgnoreCase = ["Danae"]
+
+# The DM calling to Becca (2026-09-21). Today these were rewritten to Dana.
+[[typo]]
+to = "Becca"
+fromWholeWord = ["Iberka", "Ecco"]
+
+[[typo]]
+to = "Kit Anger"
+fromIgnoreCase = ["Kit Angel"]
+
+[[typo]]
+to = "New Navel"
+fromIgnoreCase = ["Nuneville", "New Nivelle"]
+
+[[typo]]
+to = "Sea of Nyx"
+fromWholeWord = ["Sea of Nicks", "Sea of Nick"]
+
+[[typo]]
+to = "Alanboo"
+fromIgnoreCase = ["Callan Boo"]
+fromWholeWord = ["Alamboo"]
+
+[[typo]]
+to = "Twin Peaks"
+fromIgnoreCase = ["Twid Peaks"]
+
+[[typo]]
+to = "Bouncing Betty"
+fromIgnoreCase = ["bouncing beddies", "bouncing bedding", "bouncing beddy", "bouncy and Betty"]
+fromWholeWord = ["Bouncing Benny"]
+
+
+# ---------------------------------------------------------------------------
+# Ambiguous hearings: never rewritten in the text. The chunk-summary prompt lists them so the
+# model picks the right name from the scene, and the merge glossary never rewrites them.
+
+[[ambiguous]]
+heard = ["Eric"]
+candidates = ["Ord", "Gerk", "Carrick"]
+notes = "Never a separate person in this campaign."
+
+[[ambiguous]]
+heard = ["Kerrick"]
+candidates = ["Carrick", "Gerk"]
+
+# ---------------------------------------------------------------------------
+# Added 2026-12-11 from `typos suggest`: hearings seen in 2+ sessions or 3+
+# times, each checked in transcript context. Left out as ordinary words or
+# too risky: girls, factory, Ford, ledge, Simon, boxes, maxi, Dallas, Horn,
+# spare, Harris (a player's real name), Yotin (clashes with "Yotin Prime").
+
+[[typo]]
+to = "Gerk"
+fromWholeWord = ["Gark", "Birk", "Kurt"]
+
+[[typo]]
+to = "phylactery"
+fromWholeWord = ["phlactory", "phylactory"]
+
+[[typo]]
+to = "Ord"
+fromWholeWord = ["Od", "Aud", "Orden"]
+
+[[typo]]
+to = "Mikkel"
+fromWholeWord = ["Mikhail", "Mikel", "Mikael", "McKell"]
+
+[[typo]]
+to = "lich"
+fromWholeWord = ["litch", "slitch"]
+
+[[typo]]
+to = "New Navel"
+fromWholeWord = ["New Navelle", "New Novelle", "Nunavell", "Navelle", "Novelle"]
+
+[[typo]]
+to = "Juten Prime"
+fromWholeWord = ["Yotin Prime"]
+
+[[typo]]
+to = "Grixto"
+fromWholeWord = ["Garixo"]
+
+[[typo]]
+to = "Carlkin"
+fromWholeWord = ["Karlkin"]
+
+[[typo]]
+to = "Elrus"
+fromWholeWord = ["Ellers"]
+
+[[typo]]
+to = "Ponchi"
+fromWholeWord = ["Ponchy", "Panchy", "Panchi"]
+
+[[typo]]
+to = "Mahali"
+fromWholeWord = ["Maholly"]
+
+# Sarah is a common name; every use so far was Ciri. Remove if an NPC Sarah appears.
+[[typo]]
+to = "Ciri"
+fromWholeWord = ["Sarah", "Steery"]
+
+[[typo]]
+to = "Allenbu"
+fromWholeWord = ["Alan Boo", "Allenboo", "Alanboo"]
+
+[[typo]]
+to = "Ivellio"
+fromWholeWord = ["Avelios"]
+
+[[typo]]
+to = "Dullhurst"
+fromWholeWord = ["Dalhurst"]
+
+[[typo]]
+to = "Hanzuni"
+fromWholeWord = ["Hazuni"]
+
+[[typo]]
+to = "Mandrel"
+fromWholeWord = ["Mandrill"]
+
+[[typo]]
+to = "Dorkin"
+fromWholeWord = ["Dorcan"]
+
+[[typo]]
+to = "Walker"
+fromWholeWord = ["Waka"]
+
+[[typo]]
+to = "Kuroka"
+fromWholeWord = ["Karoka"]
+
+[[typo]]
+to = "See Invisibility"
+fromWholeWord = ["C invisibility"]
+
+[[typo]]
+to = "Vemir"
+fromWholeWord = ["Vermeer"]
+
+[[typo]]
+to = "Agenheim"
+fromWholeWord = ["Eckenheim"]
