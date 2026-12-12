@@ -1,0 +1,9 @@
+{
+  "description": "Improvement pass: the [[ambiguous]] hearings table (Eric, Kerrick) on vs off. noamb-r* folders were run by hand with the [[ambiguous]] blocks removed from transcript-typos.toml; after-r* are shared with the campaign-config suite.",
+  "dates": ["2026-11-30"],
+  "repeat": 2,
+  "runs": [
+    { "name": "after" },
+    { "name": "noamb" }
+  ]
+}

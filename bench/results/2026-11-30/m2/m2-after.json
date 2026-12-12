@@ -1,0 +1,738 @@
+{
+  "label": "m2-after",
+  "scoredAt": "2026-12-10T23:28:18.019Z",
+  "merged": {
+    "path": "summaries/2026-11-30/m2-after/merged.json",
+    "sha256": "f054ce1461e8a14d"
+  },
+  "key": {
+    "path": "bench/keys/2026-11-30.json",
+    "sha256": "33f0969fb98012fb"
+  },
+  "judge": {
+    "ran": true,
+    "backend": "claude-cli",
+    "model": "claude-opus-5-5"
+  },
+  "metrics": {
+    "counts": {
+      "plotSections": 13,
+      "plotBullets": 83,
+      "chronologicalEvents": 37,
+      "entities": 30,
+      "entityNotes": 105,
+      "sessionQuestions": 6,
+      "entityQuestions": 8,
+      "misTranscriptions": 38,
+      "newTerms": 3,
+      "noteChars": 27710
+    },
+    "cleanliness": {
+      "leakWords": [],
+      "forbidden": [],
+      "misheardInNotes": [
+        "Shardokmar"
+      ],
+      "emptyLikely": 0,
+      "termsThatAreEntities": [],
+      "duplicateQuestions": [],
+      "nearDuplicateBullets": []
+    },
+    "accuracy": {
+      "unknownNames": [],
+      "wrongMishearings": [
+        {
+          "heard": "Avelios",
+          "likely": "House Ivellio",
+          "expected": "Ivellio"
+        },
+        {
+          "heard": "Dorcan",
+          "likely": "House Dorkin",
+          "expected": "Dorkin"
+        }
+      ]
+    },
+    "chunks": {
+      "count": 10,
+      "misTranscriptionRows": 170,
+      "emptyLikelyRows": 21
+    }
+  },
+  "facts": [
+    {
+      "id": "mikkel-joins-to-nyx",
+      "weight": 3,
+      "status": "correct",
+      "evidence": "Mikkel already has informants in Nyx. He will send runners out that night to build a larger network there, then wait for the party on the ship.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "mikkel-left-dullhurst",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "Mikkel was once again left behind by the party, this time only in Dullhurst, and needed about a week by pig cart to get back.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "moxie-care",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "Mikkel advises against bringing Moxie, who is untrained and would hinder stealth. Ponchi has been looking after her, and Mikkel plans to ask Koji to take her on as an apprentice.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "dana-trance-tower",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "Dana comes out of her trance and returns from her tower shaken. Mikkel offers her a swig of his well-aged whiskey, which she takes",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "emperor-targets-dana",
+      "weight": 3,
+      "status": "correct",
+      "evidence": "This time he spoke to her alone while the party was in the Great Hall, not to the whole group.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "emperor-offer",
+      "weight": 3,
+      "status": "correct",
+      "evidence": "When she asked 'from what?', he gave no answer, and she refused him again.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "emperor-quote",
+      "weight": 3,
+      "status": "correct",
+      "evidence": "Grixto told her: 'A king is a tyrant to those who don't see the path.' Dana reads this as paternalistic",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "emperor-mechanism",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "Dana told Grixto the party would find whatever mechanism lets him watch and reach them. He replied that this was essentially impossible.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "raskina-refusal",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "Dana does not believe the offer was directly about the Raskina, but she told Grixto she wants nothing to do with it.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "watch-dana-plan",
+      "weight": 3,
+      "status": "correct",
+      "evidence": "She asks Walker to watch her and to use detect magic or something similar if she goes glassy-eyed or vacant again.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "walker-compromised-irony",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "He notes that Sylan had suspected Walker himself of being the compromised one.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "ciri-crown-mindlink",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "Ciri says she can connect to minds through her crown when she has contact or line of sight.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "ciri-past-mindcontact",
+      "weight": 1,
+      "status": "wrong",
+      "evidence": "Ciri was once inside his mind.",
+      "evidenceVerified": true,
+      "scoredStatus": "wrong",
+      "note": "Reverses it: the Emperor was once in Ciri's mind, and he has not reached out to her since."
+    },
+    {
+      "id": "helmet-phylactery",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "Sylan tells Ciri that Walker's helm may once have been a phylactery holding a fragment of Grixto's essence.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "tavern-doing-well",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "It is making coin and has steady regulars, and Flavian has it under control.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "ciri-cannot-swim",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "Ciri admits she cannot swim and avoids water that has monsters in it.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "vemir-in-lake",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "Sylan says Vemir has apparently moved into the lake near the stronghold and is rumored to be scaring children there.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "vemir-cursed-sight",
+      "weight": 3,
+      "status": "correct",
+      "evidence": "Dana is sure Vemir is how 'the dark one' saw the party in Nyx.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "deal-with-vemir-later",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "Sylan suggests dealing with him after the lich, since Vemir should not stay that close to town.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "plan-emperor-table",
+      "weight": 3,
+      "status": "correct",
+      "evidence": "The party decides to go first to Allenbu in Nyx to find Grixto's old war table.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "emperor-is-lich",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "they have learned Grixto is a lich and have killed him twice",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "journey-eight-days",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "The flight to Allenbu takes eight days across the Mergen tides.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "gerk-leadership-talk",
+      "weight": 2,
+      "status": "partial",
+      "evidence": "He jokes that when he is ready to die, he will return to the orcs and let them kill him in combat to pass on the mantle.",
+      "evidenceVerified": true,
+      "scoredStatus": "partial",
+      "note": "Omits Sylan telling Gerk he has the respect to lead."
+    },
+    {
+      "id": "gerk-uncle",
+      "weight": 1,
+      "status": "partial",
+      "evidence": "Holds the title of Shardokmar, earned by killing his uncle",
+      "evidenceVerified": true,
+      "scoredStatus": "partial",
+      "note": "Does not name the uncle, Kurtz."
+    },
+    {
+      "id": "nyx-patrol-flag",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "The third rung of its wheel is blacked out, leaving only the axe and arrow of the orcs and elves.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "allenbu-war-footing",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "Orcs are drilling in training regiments on the fields around Allenbu. Wartime camps are set up, though the area is not fully militarized.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "dorkin-escort",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "They escort it to the private landing reserved for House Ivellio",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "no-colors-banners",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "It flies no house colors; the party owns a blackened Twin Peaks banner and pieces of a Legion banner but chose not to fly them.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "gerk-barrel",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "Gerk hides in a barrel behind his door-shield to avoid council duties.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "dorkin-family",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "House Dorkin: Elkar Dorkin is still missing. His son Kendall Dorkin acts as head",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "vaxina-family",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "House Vaxina: Cerillia Vaxina, a gray elder elf and elderly matron, stands in for her missing son Arton Vaxina.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "hobgoblin-council",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "The hobgoblins are led by Mesric, the elderly hobgoblin the party freed from the stockades next to the Emperor's Palace.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "mandrel-proxy",
+      "weight": 3,
+      "status": "correct",
+      "evidence": "In his absence, Mandrel stands in for him, counseled by the chiefs of two other tribes, the Crowbag and the Bad Bogs.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "uprising-chieftains-dead",
+      "weight": 2,
+      "status": "partial",
+      "evidence": "The orc chieftains on the council were all killed in the revolt, which was led by the Yagak, the Bad Bog, and the Crowbag.",
+      "evidenceVerified": true,
+      "scoredStatus": "partial",
+      "note": "Does not state that no orc council members are missing, despite Gerk thinking some were."
+    },
+    {
+      "id": "other-orc-tribes",
+      "weight": 1,
+      "status": "partial",
+      "evidence": "The other current orc chieftains are Clagmore (Bone Breakers), Bragag (Long Fangs), and Gok or Gork (tribe unclear).",
+      "evidenceVerified": true,
+      "scoredStatus": "partial",
+      "note": "Omits that there are twelve orc tribes."
+    },
+    {
+      "id": "conclave-dock-arrival",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "House Ivellio guards are posted at the dock and salute the party.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "carrick-ship",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "Carrick's lavish brigantine-style skyship, built of silver birch with red wood accents, is already moored at the Ivellio dock.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "glimmen-stays",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "Glimmen stays with the boat to avoid the political chatter.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "mikkel-new-garb",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "Mikkel appears in a fine greenish tunic, dressed to blend in with any of the families.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "mikkel-assistant",
+      "weight": 3,
+      "status": "correct",
+      "evidence": "Mikkel offers to act as Gerk's assistant or advisor in Allenbu and to attend meetings for him.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "mikkel-lich-advice",
+      "weight": 3,
+      "status": "correct",
+      "evidence": "Sylan thinks at least the elder elven families should know.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "mikkel-fighting-rings",
+      "weight": 1,
+      "status": "missing",
+      "evidence": "",
+      "evidenceVerified": true,
+      "scoredStatus": "missing",
+      "note": "Mikkel's suggestion of fighting rings for Gerk is not mentioned."
+    },
+    {
+      "id": "carrick-greets",
+      "weight": 3,
+      "status": "correct",
+      "evidence": "Sylan admits the party has not found their sister or the missing council members.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "carrick-mantle",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "He confides that he dislikes running the family business and would rather return to the vineyards once Sylan resumes the mantle.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "sylan-family-tragedy",
+      "weight": 2,
+      "status": "partial",
+      "evidence": "Sylan left the family seat to Carrick when he went to find his sister and the missing council members",
+      "evidenceVerified": true,
+      "scoredStatus": "partial",
+      "note": "Omits the father's assassination and the sister's kidnapping."
+    },
+    {
+      "id": "conclave-meeting-called",
+      "weight": 3,
+      "status": "correct",
+      "evidence": "Sylan declines to delay, because House Dorkin has likely already spread word of the party's return and a delay might look like they are hiding information.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "dorkin-hostility",
+      "weight": 2,
+      "status": "partial",
+      "evidence": "Wary of House Ivellio and has likely already spread word of the party's return.",
+      "evidenceVerified": true,
+      "scoredStatus": "partial",
+      "note": "Omits that the Vaxinas would accept a delay and the Dorkins would want a meaningful update."
+    },
+    {
+      "id": "sylan-carrick-debrief",
+      "weight": 3,
+      "status": "correct",
+      "evidence": "Sylan plans to debrief privately with Carrick over a bottle after the meeting, with Gerk included.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "sylan-stays-unwashed",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "chose to face the conclave immediately and unwashed so as not to seem idle",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "gilbrick-told",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "They last told the council they were going to Gilbrick, then vanished for a couple of months.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "session-ends-villa",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "The party is shown to House Ivellio's villa-style quarters, staffed with servants, to prepare.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "ord-god-unknown",
+      "weight": 1,
+      "status": "missing",
+      "evidence": "",
+      "evidenceVerified": true,
+      "scoredStatus": "missing",
+      "note": "Ord never revealing his god is not mentioned."
+    },
+    {
+      "id": "gerk-fears-secrets",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "Gerk is uneasy around Mikkel because he fears having secrets told to him.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "no-more-doors",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "Sylan reminds Gerk: no more doors on the boat. Gerk answers, 'only windows.'",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "mikkel-quarters",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "he lives in a half-converted storage closet under the stairs",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "recall-rupert-elemental",
+      "weight": 1,
+      "status": "missing",
+      "evidence": "",
+      "evidenceVerified": true,
+      "scoredStatus": "missing",
+      "note": "The Rupert and Calothrine recap is not mentioned."
+    },
+    {
+      "id": "dana-languages",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "Dana can translate Orc and Elvish but not Goblin.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "mother-tree-furniture",
+      "weight": 1,
+      "status": "missing",
+      "evidence": "",
+      "evidenceVerified": true,
+      "scoredStatus": "missing",
+      "note": "Gerk's tree-furniture joke is not mentioned."
+    },
+    {
+      "id": "walker-courts-sister",
+      "weight": 1,
+      "status": "missing",
+      "evidence": "",
+      "evidenceVerified": true,
+      "scoredStatus": "missing",
+      "note": "Sylan naming Walker as the most disappointing suitor is not mentioned."
+    }
+  ],
+  "questions": [
+    {
+      "id": "S1",
+      "owner": "session",
+      "text": "Can Mikkel be trusted?",
+      "verdict": "vague"
+    },
+    {
+      "id": "S2",
+      "owner": "session",
+      "text": "Does Mikkel expect the party to pay for the secrets he trades with them?",
+      "verdict": "open"
+    },
+    {
+      "id": "S3",
+      "owner": "session",
+      "text": "Why is Grixto now targeting Dana individually?",
+      "verdict": "open"
+    },
+    {
+      "id": "S4",
+      "owner": "session",
+      "text": "What mechanism lets Grixto watch the party and reach into their minds?",
+      "verdict": "open"
+    },
+    {
+      "id": "S5",
+      "owner": "session",
+      "text": "Is Grixto trying to splinter the party by targeting members one by one, or does he have another goal?",
+      "verdict": "open"
+    },
+    {
+      "id": "S6",
+      "owner": "session",
+      "text": "Will Grixto's old war table in Allenbu lead to the missing council members?",
+      "verdict": "open"
+    },
+    {
+      "id": "E1",
+      "owner": "Mikkel",
+      "text": "Can Mikkel be trusted?",
+      "verdict": "vague"
+    },
+    {
+      "id": "E2",
+      "owner": "Mikkel",
+      "text": "Does Mikkel expect the party to pay for the secrets he trades with them?",
+      "verdict": "open"
+    },
+    {
+      "id": "E3",
+      "owner": "Dana",
+      "text": "Why is Grixto targeting Dana specifically?",
+      "verdict": "open"
+    },
+    {
+      "id": "E4",
+      "owner": "Dana",
+      "text": "Will Grixto keep targeting Dana, or turn to other party members one by one?",
+      "verdict": "open"
+    },
+    {
+      "id": "E5",
+      "owner": "Grixto",
+      "text": "What mechanism lets Grixto watch and reach the party?",
+      "verdict": "open"
+    },
+    {
+      "id": "E6",
+      "owner": "Grixto",
+      "text": "What does Grixto claim he would save everyone from?",
+      "verdict": "open"
+    },
+    {
+      "id": "E7",
+      "owner": "Elkar Dorkin",
+      "text": "Where is Elkar Dorkin?",
+      "verdict": "open"
+    },
+    {
+      "id": "E8",
+      "owner": "Kyros",
+      "text": "Where is Kyros?",
+      "verdict": "open"
+    }
+  ],
+  "judgeErrors": [
+    {
+      "quote": "Was once inside Grixto's mind.",
+      "problem": "The Emperor was once inside Ciri's mind, not the other way around.",
+      "verified": true
+    },
+    {
+      "quote": "the Long Fangs (Bra Gag), the Gork, and a wolf tribe",
+      "problem": "Gork is named as a new orc chieftain, not a tribe.",
+      "verified": true
+    }
+  ],
+  "pipelineUsage": {
+    "chunks": {
+      "calls": 10,
+      "contextTokens": 278811,
+      "outputTokens": 29061,
+      "costUsd": 2.8399091000000007
+    },
+    "merge": {
+      "calls": 6,
+      "contextTokens": 55730,
+      "outputTokens": 21245,
+      "costUsd": 0.8768327000000001
+    }
+  },
+  "benchUsage": {
+    "calls": 1,
+    "contextTokens": 17886,
+    "outputTokens": 8670,
+    "costUsd": 0.3183107
+  },
+  "score": {
+    "coverage": {
+      "points": 35.8,
+      "max": 40,
+      "detail": "47 correct, 6 partial, 1 wrong, 5 missing of 59"
+    },
+    "accuracy": {
+      "points": 14,
+      "max": 25,
+      "detail": "1 weight of wrong facts (-3), 2 other contradictions (-4), 2 wrong mishearing mappings (-4)"
+    },
+    "questions": {
+      "points": 12.9,
+      "max": 15,
+      "detail": "12 open of 14 (0 answered, 0 duplicate, 2 vague)"
+    },
+    "cleanliness": {
+      "points": 19,
+      "max": 20,
+      "detail": "1 misheard spellings in notes (-1)"
+    },
+    "total": 81.7,
+    "max": 100,
+    "judged": true
+  }
+}

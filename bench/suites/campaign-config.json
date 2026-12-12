@@ -1,0 +1,9 @@
+{
+  "description": "Improvement pass: old code (d453a17, before milestone 2; before-r* folders filled by hand) vs current code with milestones 2-7 and the improvement-pass fixes. Two runs each.",
+  "dates": ["2026-11-23", "2026-11-30"],
+  "repeat": 2,
+  "runs": [
+    { "name": "before" },
+    { "name": "after" }
+  ]
+}
