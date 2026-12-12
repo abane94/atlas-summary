@@ -1,0 +1,8 @@
+{
+  "description": "Chunk-summary prompt rewrite (r1), plus quoted-name rules in the chunk and merge-preamble prompts (r2). One run each, compared with campaign-config chars-r1 (84.6).",
+  "dates": ["2026-11-23"],
+  "repeat": 2,
+  "runs": [
+    { "name": "prompts" }
+  ]
+}
