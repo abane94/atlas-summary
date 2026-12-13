@@ -67,17 +67,23 @@
     {
       "id": "mikkel-joins-to-nyx",
       "weight": 3,
+      "at": "06:55:24 PM",
+      "until": "06:56:15 PM",
       "fact": "Sylan asked Mikkel, the party's spymaster ('master of secrets'), to come to Nyx. Mikkel agreed, saying he already has a couple of informants there and should build more connections. He sent runners out that night and boarded the party's ship.",
       "judgeNote": "Mikkel is the rat-like spymaster NPC; the transcript also renders his name as Mikael, Mikhail, McHale or McKell."
     },
     {
       "id": "mikkel-left-dullhurst",
       "weight": 1,
+      "at": "06:45:24 PM",
+      "until": "06:45:32 PM",
       "fact": "Mikkel had complained that the party left him behind again, this time only in Dullhurst, a week's pig-cart ride home."
     },
     {
       "id": "moxie-care",
       "weight": 2,
+      "at": "06:56:23 PM",
+      "until": "06:58:00 PM",
       "fact": "Mikkel decided not to bring Moxie, an untrained, wild child he has been keeping an eye on, because she would hinder stealth work. Ponchi has been looking after her. Mikkel planned to ask Koji, the monkey-folk (simian) guard who trained his own little one well, to take her on as an apprentice.",
       "judgeNote": "'Simeon' in the transcript is the word 'simian' (monkey-folk), not a name. The transcript mishears Moxie as 'Mark C'.",
       "wrong": [
@@ -87,11 +93,15 @@
     {
       "id": "dana-trance-tower",
       "weight": 2,
+      "at": "06:54:08 PM",
+      "until": "06:59:26 PM",
       "fact": "Dana had snapped out of a trance and left the conversation shakily for her tower. She returned looking like she had seen a ghost and took a swig of Mikkel's well-aged whiskey."
     },
     {
       "id": "emperor-targets-dana",
       "weight": 3,
+      "at": "07:01:01 PM",
+      "until": "07:02:01 PM",
       "fact": "Dana told Walker privately that the Emperor reached into her mind again, this time targeting her alone rather than the whole party as in earlier 'mass' contacts. She fears he is changing tactics, perhaps to splinter the group.",
       "wrong": [
         "the Emperor is Vecna",
@@ -102,83 +112,114 @@
     {
       "id": "emperor-offer",
       "weight": 3,
+      "at": "07:02:49 PM",
+      "until": "07:30:09 PM",
       "fact": "The Emperor offered Dana 'a chance to give up myself to save everyone and find my purpose.' When she asked what she would save them from, he gave no answer. She refused again."
     },
     {
       "id": "emperor-quote",
       "weight": 3,
+      "at": "07:03:48 PM",
+      "until": "07:04:32 PM",
       "fact": "The Emperor told Dana: 'A king is a tyrant to those who don't see the path.' Dana read it as paternalistic, as if he believes he knows better for everyone than they do."
     },
     {
       "id": "emperor-mechanism",
       "weight": 2,
+      "at": "07:31:06 PM",
+      "until": "07:32:50 PM",
       "fact": "Dana told the Emperor the party would find the mechanism he uses to watch and reach them. He said that was essentially impossible. Dana insists some connecting mechanism must exist."
     },
     {
       "id": "raskina-refusal",
       "weight": 1,
+      "at": "07:03:25 PM",
+      "until": "07:03:36 PM",
       "fact": "Dana told the Emperor she wanted nothing to do with the Raskina, which she believes he has. She does not think his offer was directly tied to it.",
       "judgeNote": "Heard as 'raxina'/'vaccine'; Raskina is the established item name."
     },
     {
       "id": "watch-dana-plan",
       "weight": 3,
+      "at": "07:02:11 PM",
+      "until": "07:28:26 PM",
       "fact": "Dana asked Walker, and later Ciri, to watch her. If she goes glassy-eyed or vacant again, they should use detect magic or similar to find out what is happening. Walker now keeps a comically suspicious eye on her."
     },
     {
       "id": "walker-compromised-irony",
       "weight": 1,
+      "at": "07:01:16 PM",
+      "until": "07:01:20 PM",
       "fact": "Walker remarked that everyone, meaning Sylan, had suspected him of being the compromised one."
     },
     {
       "id": "ciri-crown-mindlink",
       "weight": 2,
+      "at": "07:31:32 PM",
+      "until": "07:36:58 PM",
       "fact": "Ciri can connect to minds through her crown when she touches or sees the person. She offered to search Dana's head for the Emperor's influence. Dana preferred Ciri in her head to him but deferred, and Ciri promised to jump in if he returns."
     },
     {
       "id": "ciri-past-mindcontact",
       "weight": 1,
+      "at": "07:26:19 PM",
+      "until": "07:26:38 PM",
       "fact": "Ciri said the Emperor has not reached out to her again since he was in her mind once before."
     },
     {
       "id": "helmet-phylactery",
       "weight": 2,
+      "at": "07:09:24 PM",
+      "until": "07:09:59 PM",
       "fact": "Sylan told Ciri that the helmet Walker took from the Emperor may once have been a phylactery and held a fragment of the Emperor's essence, which Sylan removed and sent away. Seeing this had shaken Dana."
     },
     {
       "id": "tavern-doing-well",
       "weight": 1,
+      "at": "07:07:10 PM",
+      "until": "07:07:20 PM",
       "fact": "Ciri reported that the party's tavern is doing well and making coin with regulars, and that Flavian has it under control."
     },
     {
       "id": "ciri-cannot-swim",
       "weight": 1,
+      "at": "07:07:43 PM",
+      "until": "07:07:52 PM",
       "fact": "Ciri revealed she does not know how to swim and refuses to go into water with monsters."
     },
     {
       "id": "vemir-in-lake",
       "weight": 2,
+      "at": "07:07:25 PM",
+      "until": "07:08:30 PM",
       "fact": "Vemir has apparently moved into the lake near the stronghold and is rumored to be a monster scaring children. He once told Ciri she was 'trying to fill a hole.'",
       "judgeNote": "Vemir is misheard as Vermeer/Vimeo/Vermea."
     },
     {
       "id": "vemir-cursed-sight",
       "weight": 3,
+      "at": "07:16:00 PM",
+      "until": "07:19:05 PM",
       "fact": "Dana warned that Vemir was cursed with sight as punishment for carrying the keystone beyond where it could be held safely. She said 'the dark one' saw the party in Nyx through him, so whoever is watching may see whatever he sees when he looks at them. The party chose not to visit him."
     },
     {
       "id": "deal-with-vemir-later",
       "weight": 1,
+      "at": "07:18:24 PM",
       "fact": "Sylan suggested dealing with Vemir once the lich is handled, since he should not be so close to town if he draws such forces."
     },
     {
       "id": "plan-emperor-table",
       "weight": 3,
+      "at": "07:15:41 PM",
+      "until": "07:21:04 PM",
       "fact": "The party's plan in Nyx is to find the Emperor's old table inside his castle in Allenbu, which Walker said might yield more information. They believe his belongings are still in the capital."
     },
     {
       "id": "emperor-is-lich",
       "weight": 2,
+      "at": "08:31:50 PM",
+      "until": "08:33:57 PM",
       "fact": "The party now knows the Emperor (Grixto) is a lich and that they have slain him twice. They had previously told the Nyx council only that he was not quite dead.",
       "wrong": [
         "the Emperor is Vecna"
@@ -187,11 +228,15 @@
     {
       "id": "journey-eight-days",
       "weight": 2,
+      "at": "07:21:57 PM",
+      "until": "07:24:31 PM",
       "fact": "The party flew their skyship eight days across the Mergen Tides to Nyx, heading northwest over the Vogar mountain ranges. Glimmen came along, as did the ship's crew of four, all still alive."
     },
     {
       "id": "gerk-leadership-talk",
       "weight": 2,
+      "at": "07:38:23 PM",
+      "until": "08:41:41 PM",
       "fact": "On the voyage Sylan pressed Gerk about his responsibility as leader of the orcs. Gerk, who dreads council politics and elves, said he will return to be killed in combat when he is ready to die. Sylan said Gerk has the respect to lead.",
       "wrong": [
         "Sylan calls Ord a leader / tries to bolster Ord's belief by calling him a leader"
@@ -201,36 +246,50 @@
     {
       "id": "gerk-uncle",
       "weight": 1,
+      "at": "08:03:40 PM",
+      "until": "08:04:23 PM",
       "fact": "Gerk gained his orc title by killing his uncle Kurtz. Gerk's own family tribe is the Plain Demons."
     },
     {
       "id": "nyx-patrol-flag",
       "weight": 2,
+      "at": "07:42:18 PM",
+      "until": "07:45:09 PM",
       "fact": "Near the Nyx border an elvish patrol ship of a minor family watched but did not approach. Its Nyx banner has the third rung of the wheel (the hobgoblins) blackened out, leaving only the orc and elf axe and arrow. The old onboarding checks are gone under the new regime."
     },
     {
       "id": "allenbu-war-footing",
       "weight": 2,
+      "at": "07:45:48 PM",
+      "until": "07:46:10 PM",
       "fact": "Around Allenbu, orcs are drilling in the fields and wartime camps are set up, though the city is not fully militarized. Hobgoblins have been waging guerrilla attacks, and the orcs have been fighting them."
     },
     {
       "id": "dorkin-escort",
       "weight": 2,
+      "at": "08:12:30 PM",
+      "until": "08:20:06 PM",
       "fact": "Longboats flying the Dorkin family sigil intercepted the party, and a herald with a brass megaphone demanded their business. Recognizing Sylan by spyglass, they escorted the ship to the Ivellio family's landing area, noting it flew no house colours."
     },
     {
       "id": "no-colors-banners",
       "weight": 1,
+      "at": "08:13:03 PM",
+      "until": "08:14:02 PM",
       "fact": "The party's ship is a painted-black, well-patched brigantine flying no colours. Sylan has a blackened Twin Peaks banner and the party has pieces of the Wind Legion banner, neither suitable to fly."
     },
     {
       "id": "gerk-barrel",
       "weight": 1,
+      "at": "08:20:45 PM",
+      "until": "08:23:28 PM",
       "fact": "Gerk hid below deck in a barrel half-concealed by his shield to avoid council duties, until Sylan coaxed him out."
     },
     {
       "id": "dorkin-family",
       "weight": 2,
+      "at": "08:41:56 PM",
+      "until": "08:42:05 PM",
       "fact": "Of the Dorkin family, Alcar Dorkin, the head, is missing, and his hot-blooded son Kendall Dorkin has taken over.",
       "judgeNote": "The DM briefly confused this, calling Kendall female and the eldest. His final clarification: Kendall Dorkin is the son acting for the missing Alcar. Sylan's notes spell the father Elkar; accept Alcar or Elkar. Akar is mentioned as a fiery heir (Kendall's son) before the correction; not required.",
       "wrong": [
@@ -240,23 +299,30 @@
     {
       "id": "vaxina-family",
       "weight": 2,
+      "at": "08:42:26 PM",
       "fact": "Of the Vaxina family, Cerillia Vaxina, an elderly grey matron, leads in place of the missing head of the family, Arton Vaxina.",
       "judgeNote": "The DM read the name as Cerillia from his notes and later said Cerulean/Cerelian; accept any of these."
     },
     {
       "id": "hobgoblin-council",
       "weight": 2,
+      "at": "07:57:42 PM",
+      "until": "07:58:16 PM",
       "fact": "The hobgoblins on the Council of Nyx are led by Mesric, an elderly hobgoblin the party freed from the stockades beside the Emperor's Palace. He keeps sympathizers peaceful, but some legions openly oppose him. Kyros has not been seen since the fall."
     },
     {
       "id": "mandrel-proxy",
       "weight": 3,
+      "at": "07:58:35 PM",
+      "until": "08:11:39 PM",
       "fact": "Gerk, as Shardok Mar, holds the orcs' seat on the conclave; the orcs defer to him whoever stands in. In his absence he left Mandrel in charge, advised by the Carbag and Bad Bog tribes. She is the chieftain of the Shadow Fist tribe who replaced Korgrak, killed in the attack on the palace, and was one of the party's lieutenants.",
       "judgeNote": "The name is Mandrel (spelled M-A-N-D-R-E-L at the table), not Mandrill or Morg."
     },
     {
       "id": "uprising-chieftains-dead",
       "weight": 2,
+      "at": "08:32:48 PM",
+      "until": "08:43:00 PM",
       "fact": "No orc council members are among the missing: the old orc chieftains were all killed in the revolt, which the Yagak, Bad Bog and Carbag tribes led. Gerk had thought some orcs were missing too.",
       "wrong": [
         "the Yagak, Bad Bog and Carbag tribes have no chieftains",
@@ -266,114 +332,157 @@
     {
       "id": "other-orc-tribes",
       "weight": 1,
+      "at": "08:11:59 PM",
+      "until": "08:43:42 PM",
       "fact": "New orc chieftains were named: Mandrel (Shadow Fist), Clagmore (Bone Breakers), Bragag (Long Fangs) and Gork. The shamanistic Ganash tribe lives outside the city. There are twelve orc tribes.",
       "judgeNote": "The Ganash lore figure is heard as 'Mama Ba lore'; any reasonable rendering is fine."
     },
     {
       "id": "conclave-dock-arrival",
       "weight": 2,
+      "at": "08:44:43 PM",
+      "until": "08:45:30 PM",
       "fact": "The ship moored at the Ivellio family's private dock off the central conclave building in Allenbu, which houses the families and is the seat of government. Guards in Ivellio colours saluted the party."
     },
     {
       "id": "carrick-ship",
       "weight": 1,
+      "at": "08:45:48 PM",
+      "until": "08:46:42 PM",
       "fact": "Moored at the Ivellio dock is Carrick's lavish brigantine skyship, silver birch-toned with reddish wood accents and a standing crew."
     },
     {
       "id": "glimmen-stays",
       "weight": 1,
+      "at": "08:18:42 PM",
+      "until": "08:48:14 PM",
       "fact": "Glimmen, tired from her travels, napped on deck. She asked to skip the conclave chatter and stays with the ship, near Walker in case he needs help."
     },
     {
       "id": "mikkel-new-garb",
       "weight": 1,
+      "at": "08:48:45 PM",
+      "until": "08:49:44 PM",
       "fact": "Mikkel came along in a fine, well-pressed greenish tunic that fits any of the families, saved for special occasions."
     },
     {
       "id": "mikkel-assistant",
       "weight": 3,
+      "at": "08:27:55 PM",
+      "until": "08:29:23 PM",
       "fact": "Mikkel offered to serve as Gerk's assistant or advisor in Allenbu and attend council meetings and handle politics for him. Mikkel is literate in Elvish, knows a fair bit of Goblin, and speaks conversational Orcish. Gerk was hesitant."
     },
     {
       "id": "mikkel-lich-advice",
       "weight": 3,
+      "at": "08:32:08 PM",
+      "until": "08:32:34 PM",
       "fact": "Mikkel advised the party not to reveal to the council that the Emperor who conquered the nation was a lich, since it could sow animosity between the factions. Sylan thinks at least the elder elven families should know."
     },
     {
       "id": "mikkel-fighting-rings",
       "weight": 1,
+      "at": "08:26:48 PM",
+      "until": "08:27:15 PM",
       "fact": "Mikkel suggested Gerk could find fighting rings and post-war street entertainment in Allenbu for coin."
     },
     {
       "id": "carrick-greets",
       "weight": 3,
+      "at": "08:52:36 PM",
+      "until": "08:55:43 PM",
       "fact": "Sylan's younger brother Carrick Ivellio, who has run the family seat in Sylan's absence, met the party with a bodyguard and aides. Sylan admitted they have not found the missing council members or brought their sister home.",
       "judgeNote": "Carrick is misheard as Karak, Eric, Derek and Kerrick."
     },
     {
       "id": "carrick-mantle",
       "weight": 2,
+      "at": "08:56:16 PM",
+      "until": "08:57:19 PM",
       "fact": "Carrick finds running the family business a pill and would rather be in the vineyards. He will hand the mantle back whenever Sylan returns. He has visibly matured into the role."
     },
     {
       "id": "sylan-family-tragedy",
       "weight": 2,
+      "at": "08:30:48 PM",
+      "until": "08:36:27 PM",
       "fact": "Sylan's father was assassinated, his mother turned into a tree, which he hopes she can return from, and his sister was kidnapped. He left the house to Carrick to search for her and the missing council members."
     },
     {
       "id": "conclave-meeting-called",
       "weight": 3,
+      "at": "08:58:40 PM",
+      "until": "09:02:18 PM",
       "fact": "Carrick warned that the Dorkin family has likely already notified the others, and delay could look like hiding information. He offered to let Gerk call a Shardok Mar feast to buy a day. Sylan refused to delay, and Carrick will convene the conclave in about an hour.",
       "judgeNote": "The DM voices both Carrick and Mikkel here; credit the feast suggestion to either."
     },
     {
       "id": "dorkin-hostility",
       "weight": 2,
+      "at": "09:01:49 PM",
+      "until": "09:02:07 PM",
       "fact": "Carrick said the Vaxinas would accept a delay with some prompting, but the Dorkins, who are wary of the Ivellios, would want a meaningful update to justify the long absence."
     },
     {
       "id": "sylan-carrick-debrief",
       "weight": 3,
+      "at": "09:03:34 PM",
+      "until": "09:03:52 PM",
       "fact": "Sylan arranged to talk with Carrick after the meeting about who sympathizes with the old regime and what has happened in his absence. Carrick will bring a bottle, and Gerk is invited."
     },
     {
       "id": "sylan-stays-unwashed",
       "weight": 1,
+      "at": "08:58:08 PM",
+      "until": "09:01:13 PM",
       "fact": "Carrick told Sylan he badly needs a bath and herbal soak. Sylan chose to stay unwashed so the families would not think he was idling instead of searching."
     },
     {
       "id": "gilbrick-told",
       "weight": 1,
+      "at": "08:24:06 PM",
+      "until": "08:24:16 PM",
       "fact": "The party had previously told the council they were going to Gilbrick and have not been back for months."
     },
     {
       "id": "session-ends-villa",
       "weight": 2,
+      "at": "09:04:18 PM",
+      "until": "09:05:22 PM",
       "fact": "The session ends with the party led into the Ivellio family's interconnected villa rooms in the conclave, with servants available, preparing for the council meeting."
     },
     {
       "id": "ord-god-unknown",
       "weight": 1,
+      "at": "08:40:40 PM",
       "fact": "Sylan and Gerk noted that Ord has never told the party who his god is."
     },
     {
       "id": "gerk-fears-secrets",
       "weight": 1,
+      "at": "06:44:58 PM",
+      "until": "07:05:58 PM",
       "fact": "Gerk is afraid of having secrets told to him, so he sits in the far corner of the hall, away from Mikkel the master of secrets, and asks whether Mikkel might be a bad guy."
     },
     {
       "id": "no-more-doors",
       "weight": 1,
+      "at": "07:20:06 PM",
+      "until": "07:20:12 PM",
       "fact": "Sylan reminds Gerk there are to be no more doors on the boat; Gerk agrees: only windows."
     },
     {
       "id": "mikkel-quarters",
       "weight": 1,
+      "at": "07:14:49 PM",
+      "until": "07:15:15 PM",
       "fact": "Mikkel lives aboard the ship in a half-converted storage closet under the stairs."
     },
     {
       "id": "recall-rupert-elemental",
       "weight": 1,
+      "at": "07:50:49 PM",
+      "until": "07:51:36 PM",
       "fact": "While the DM searched his notes, the party recalled Rupert (one of the gold-rush people Dana talked to) and the giant elemental Calothrine they gave life to, which carved a path underground.",
       "wrong": [
         "Rupert is the giant elemental"
@@ -383,16 +492,22 @@
     {
       "id": "dana-languages",
       "weight": 1,
+      "at": "08:50:36 PM",
+      "until": "08:51:35 PM",
       "fact": "Mikkel asked who would translate for the goblins. Dana can translate Orc and Elvish but not Goblin; Mikkel knows Goblin."
     },
     {
       "id": "mother-tree-furniture",
       "weight": 1,
+      "at": "08:36:34 PM",
+      "until": "08:37:06 PM",
       "fact": "Gerk tactlessly suggested making Sylan's tree-mother into a table and chairs as a family heirloom; Mikkel signalled him to stop (hand across the throat)."
     },
     {
       "id": "walker-courts-sister",
       "weight": 1,
+      "at": "08:39:53 PM",
+      "until": "08:39:58 PM",
       "fact": "Asked who courting his sister would disappoint him most, Sylan said Walker (the 'half blood')."
     }
   ],
