@@ -1,0 +1,29 @@
+# Pipeline settings: tune the summarize and vault steps for this campaign. Every setting is
+# optional; a missing one uses the default shown. --set NAME=value, the shell and .env win over
+# this file (they use the env name in brackets). Check it with: npm start -- config check
+version = 1
+
+[summarize]
+# Max transcript messages per summarize chunk. Chunks are evened out, so none is tiny. At or
+# above the session's message count the transcript is one chunk, and merge runs without AI.
+# (CHUNK_SIZE)
+# chunkSize = 200
+
+# How many messages from the end of the previous chunk each chunk prompt shows, marked as
+# context only (not to be summarized again). A previous chunk with fewer messages is shown
+# whole. all: the whole previous chunk; 0: none. (CONTEXT_MESSAGES)
+# contextMessages = 30
+
+# Which vault entities the chunk prompts list. mentioned: players, entities the session's
+# transcript names (name or alias, whole words), and entities from the 2 sessions before it;
+# all: every entity. The choice and the list are written to summaries/<date>/context.json.
+# (ENTITY_TABLE)
+# entityTable = "mentioned"
+
+# on: before the chunk summaries, one AI call reads the whole session and settles each
+# misheard, new or unclear name (summaries/<date>/names.json); every chunk prompt then uses
+# those decisions. off: each chunk decides alone. (NAMES_PASS)
+# namesPass = "off"
+
+[vault]
+# (no settings yet)

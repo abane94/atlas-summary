@@ -1,0 +1,6 @@
+{
+  "description": "Second run of the uncertain-details rule (idea 7) on 2026-11-23, to confirm rule-r1's 92.1. Same settings as uncertain.json's rule run; CLI caching off.",
+  "dates": ["2026-11-23"],
+  "repeat": 1,
+  "runs": [{ "name": "confirm" }]
+}

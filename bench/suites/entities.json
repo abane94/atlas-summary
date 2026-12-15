@@ -1,0 +1,9 @@
+{
+  "description": "ENTITY_TABLE=mentioned (players, entities the transcript names, and the 2 sessions before) plus the idea 5 prompt fixes: the DM's \"I\" is the voiced NPC, \"part N of M\" chunk position, transcript before the instructions. Partial run on chunks 8-10; compare with prompts-r2's grades on the same facts.",
+  "dates": ["2026-11-23"],
+  "chunks": "8-10",
+  "repeat": 2,
+  "runs": [
+    { "name": "entities" }
+  ]
+}

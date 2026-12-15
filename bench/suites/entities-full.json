@@ -1,0 +1,8 @@
+{
+  "description": "Whole-session check of the entities suite's change: ENTITY_TABLE=mentioned (players, entities the transcript names, and the 2 sessions before) plus the idea 5 prompt fixes (the DM's \"I\" is the voiced NPC, \"part N of M\" chunk position, transcript before the instructions). Compare with prompts-r1/r2.",
+  "dates": ["2026-11-23"],
+  "repeat": 2,
+  "runs": [
+    { "name": "entfull" }
+  ]
+}

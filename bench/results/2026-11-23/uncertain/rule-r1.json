@@ -1,0 +1,688 @@
+{
+  "label": "rule-r1",
+  "scoredAt": "2026-12-14T04:27:00.914Z",
+  "merged": {
+    "path": "summaries/2026-11-23/rule-r1/merged.json",
+    "sha256": "a0e4c71b6aec5270"
+  },
+  "key": {
+    "path": "bench/keys/2026-11-23.json",
+    "sha256": "f6eba83c1dd99f2d"
+  },
+  "judge": {
+    "ran": true,
+    "backend": "claude-cli",
+    "model": "claude-opus-5-5"
+  },
+  "metrics": {
+    "counts": {
+      "plotSections": 16,
+      "plotBullets": 106,
+      "chronologicalEvents": 55,
+      "entities": 39,
+      "entityNotes": 139,
+      "sessionQuestions": 8,
+      "entityQuestions": 8,
+      "misTranscriptions": 29,
+      "newTerms": 5,
+      "noteChars": 40581
+    },
+    "cleanliness": {
+      "leakWords": [],
+      "forbidden": [],
+      "misheardInNotes": [],
+      "emptyLikely": 0,
+      "termsThatAreEntities": [],
+      "duplicateQuestions": [],
+      "nearDuplicateBullets": []
+    },
+    "accuracy": {
+      "unknownNames": [
+        {
+          "name": "Fey",
+          "count": 1,
+          "example": "There is no catalogue of known magic items. The closest sources would be the notes of gifted arcanists, alchemical enchanters or runesmiths, or the divine route"
+        }
+      ],
+      "wrongMishearings": [
+        {
+          "heard": "beastline",
+          "likely": "beaverine",
+          "expected": "beastling"
+        }
+      ]
+    },
+    "chunks": {
+      "count": 10,
+      "misTranscriptionRows": 98,
+      "emptyLikelyRows": 18
+    }
+  },
+  "facts": [
+    {
+      "id": "grand-poobah",
+      "weight": 3,
+      "status": "correct",
+      "evidence": "because the 'grand poopoo' sits on the party's doorstep",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "golden-eagle-plan",
+      "weight": 3,
+      "status": "correct",
+      "evidence": "He proposes taking this eagle to the Emperor's map table in Allenbu, in Nyx, to gain insight",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "vemir-reveal",
+      "weight": 3,
+      "status": "correct",
+      "evidence": "That 'roommate' is Vemir, a tentacled, one-eyed creature (possibly a Northic) who emerged alive from Nyx along with everyone else.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "vemir-keystone",
+      "weight": 3,
+      "status": "correct",
+      "evidence": "once owned a keystone and fared poorly ('tripped, fell')",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "moxie-shadow-gale",
+      "weight": 3,
+      "status": "correct",
+      "evidence": "He found her alone, lost and starving in the fields near a tomato field, and gave her a home. She has lived in the stronghold basement for about a week",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "keep-from-kuroka",
+      "weight": 3,
+      "status": "correct",
+      "evidence": "He asks the party not to tell Kuroka that Moxie has changed residence, or at least to leave his name out, citing a mutual understanding with Kuroka.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "fenric-teleport",
+      "weight": 3,
+      "status": "correct",
+      "evidence": "The Teleport page has the most notes, which continue onto the following pages, along with about 400–500 tally marks.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "fragment-gone",
+      "weight": 3,
+      "status": "correct",
+      "evidence": "He explains that the fragment is gone, pulled from the other side, and was a fragment, not part of a whole.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "walker-travel-item",
+      "weight": 3,
+      "status": "correct",
+      "evidence": "Walker shakes on it and reveals only that he has an item that lets him travel to far-away lands.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "set-sail",
+      "weight": 3,
+      "status": "correct",
+      "evidence": "plans to set sail next week after talking to Vemir",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "phylactery-theory",
+      "weight": 2,
+      "status": "partial",
+      "evidence": "Sylan theorizes that Grixto's first helmet was his phylactery and was spent when the party first killed him.",
+      "evidenceVerified": true,
+      "scoredStatus": "partial",
+      "note": "Does not identify the helmet as Walker's helm."
+    },
+    {
+      "id": "emissary-priest",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "closely resembles the priest in Allenbu who sacrificed himself to open the Seasement, only more hunched and birdlike",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "lantern-staff",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "says it is not the Queen's work. It simply makes seeing souls easier, and Sylan can send souls on without it as long as he can interact with them",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "ask-permission",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "the emissary tells him not to refrain but to ask permission",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "find-and-kill",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "The emissary answers yes: find and kill.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "great-trade",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "Sylan could ask the Raven Queen for it, but it would be 'a great trade'.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "fragment-source",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "Walker insists it came from the helmet, says he feels fine, and is mainly sad that his helmet is not as cool as it used to be.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "walker-young-grixto",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "he was younger, more chivalrous and respectful, and understood that they were enemies",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "helm-of-brilliance",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "He suggests Shades and Trades might order one at great expense, or that making one would need a skilled wizard or a magical smith.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "atlas",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "Walker leaves the spell book but takes the atlas",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "shadow-gale-activity",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "They avoid the stronghold but are around 'the veil', have been seen in 'Ritter' a couple of times, and are all through Dullhurst now",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "kuroka-leader",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "Mikkel shares that the Shadow Gale are prevalent in the area and that Kuroka is their leader.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "walker-fury",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "bursting out of a 'tauntaun' at him right after he grabbed 'Gloom and Zag'",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "glimmen-gouging",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "whenever she is around her informants charge Mikkel double, citing her hoard",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "araden",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "Walker identifies him as Araden and says how long he stays is up to him and Elrus, whom Walker calls his teacher.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "nyx-unrest",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "squads of about eight or nine hit supply trains, postal services and information lines",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "council-return",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "It means returning to the council without success, and Sylan says he will bear the brunt of that with his brother. Walker suggests they could sneak in.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "mahali-god",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "Ord offers the secret that Mahali is actually a god. Mikkel says it wasn't confirmed, but the party whispers loudly.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "moxie-handler",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "either has no handler or may have failed to make the cut",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "garrett-moxie",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "Sylan recalls Garrett coming through yelling about her.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "orcs",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "Mikkel also says the orcs are crushing the rebellions",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "elves-admin",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "The truce is lax at best, and hobgoblins are treated as sympathizers.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "infighting",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "He infers that their pre-Emperor infighting has returned, which would make uniting them under one leader difficult",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "emperor-story",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "suspects more of the Emperor's story lies in Allenbu",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "mikkel-nyx-informants",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "He wants to come along to touch base with his informants there.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "sylan-brother",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "Mikkel says Sylan's brother is probably doing fine.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "keystones-recap",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "which turned out to be a gatehouse for the keystones. They regained the keystones and, through fate, became their guardians.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "tavern-business",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "The mountain mines (called 'Outlast' or 'Outgrave') are reopening too, bringing in miners and creating a boom-town feel.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "mikkel-tavern-visits",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "Flavian reports that Mikkel has visited the bar often over the last two to three weeks, chatting with seemingly random citizens",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "ord-c2",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "He will keep sleeping in the bunk room with Ponchi, who has been good to him.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "mikkel-left-behind",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "The party had forgotten Mikkel in Dullhurst, and he had to ride back on a pig cart, a journey of several days by wagon.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "ice-fad",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "he imports ice from the mountains and keeps a good supply in the old root cellar",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "lord-of-secrets",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "now styling himself 'Lord of Secrets' (a self-promotion from spymaster that Ord teases him about)",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "walker-gems-weave",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "Walker thinks Grixto taps into magic the same way he does, plus more now that Grixto has the Raskina.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "barlin",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "Walker plans to talk to Barlin in Rita tomorrow about his helmet.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "eagle-compare",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "The Reach eagle is older and tarnished but little used, while this one is scratched, hatched and worn at the corners from heavy use.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "war-plans",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "None of them anticipated an enemy coming from below and blowing out the bottom of the keep.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "benji",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "Sylan reveals that the party spoke with Carlkin and his roommate, believed to be Benji.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "gilbrick-field",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "It feels tonally like Gilbrick, though he can't tell how the two places relate.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "araden-helmet-idea",
+      "weight": 1,
+      "status": "missing",
+      "evidence": "",
+      "evidenceVerified": true,
+      "scoredStatus": "missing",
+      "note": "Walker crediting Araden with the new-helmet idea is not stated."
+    },
+    {
+      "id": "library-contents",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "He also finds tales of divine items blessed by gods of light, including Bahamut, and some stories of Fey lords granting power.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "walker-god",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "Walker declares that his goal is to become a god.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    }
+  ],
+  "questions": [
+    {
+      "id": "S1",
+      "owner": "session",
+      "text": "Why wouldn't Grixto return in the same location after one of his phylacteries is spent?",
+      "verdict": "open"
+    },
+    {
+      "id": "S2",
+      "owner": "session",
+      "text": "Did Fenric Langdale ever succeed in making a teleportation circle?",
+      "verdict": "open"
+    },
+    {
+      "id": "S3",
+      "owner": "session",
+      "text": "Did the Grixto soul fragment come out of Walker himself or out of his helmet?",
+      "verdict": "open"
+    },
+    {
+      "id": "S4",
+      "owner": "session",
+      "text": "Has Walker had more conversations with Grixto than the one he told the party about?",
+      "verdict": "open"
+    },
+    {
+      "id": "S5",
+      "owner": "session",
+      "text": "Can Walker's current helmet be made into a Helm of Brilliance?",
+      "verdict": "open"
+    },
+    {
+      "id": "S6",
+      "owner": "session",
+      "text": "Is the golden eagle a teleportation key?",
+      "verdict": "open"
+    },
+    {
+      "id": "S7",
+      "owner": "session",
+      "text": "What will the golden eagle reveal when placed on the Emperor's war table in Allenbu?",
+      "verdict": "open"
+    },
+    {
+      "id": "S8",
+      "owner": "session",
+      "text": "Why is Glimmen being rebellious?",
+      "verdict": "open"
+    },
+    {
+      "id": "E1",
+      "owner": "Grixto",
+      "text": "Was Grixto's helmet his phylactery, and what object was spent the second time he died?",
+      "verdict": "open"
+    },
+    {
+      "id": "E2",
+      "owner": "Grixto",
+      "text": "Why wouldn't Grixto return in the same location after dying?",
+      "verdict": "open"
+    },
+    {
+      "id": "E3",
+      "owner": "Raven emissary",
+      "text": "Is the raven emissary the same individual as the Allenbu priest who sacrificed himself to open the Seasement?",
+      "verdict": "open"
+    },
+    {
+      "id": "E4",
+      "owner": "Helm of Brilliance",
+      "text": "Can a magic item's appearance be changed?",
+      "verdict": "open"
+    },
+    {
+      "id": "E5",
+      "owner": "Phylactery",
+      "text": "Does a lich revive where its phylactery is?",
+      "verdict": "open"
+    },
+    {
+      "id": "E6",
+      "owner": "Fenric Langdale",
+      "text": "Did Fenric Langdale succeed in making a teleportation circle?",
+      "verdict": "open"
+    },
+    {
+      "id": "E7",
+      "owner": "Golden eagle marker",
+      "text": "Will the golden eagle activate the Emperor's war table in Allenbu, and what will it reveal?",
+      "verdict": "open"
+    },
+    {
+      "id": "E8",
+      "owner": "Golden eagle marker",
+      "text": "Is the golden eagle a teleportation key?",
+      "verdict": "open"
+    }
+  ],
+  "judgeErrors": [
+    {
+      "quote": "Walker says Araden's teacher Elrus decides how long Araden stays",
+      "problem": "Elrus is Walker's teacher, not Araden's.",
+      "verified": true,
+      "mistake": "elrus-araden-teacher"
+    },
+    {
+      "quote": "has adopted Ord as her handler",
+      "problem": "Mikkel thinks Moxie has no handler yet or did not make the cut.",
+      "verified": true,
+      "mistake": "moxie-has-handler"
+    }
+  ],
+  "pipelineUsage": {
+    "chunks": {
+      "calls": 10,
+      "contextTokens": 242387,
+      "outputTokens": 38322,
+      "costUsd": 1.7606332999999998
+    },
+    "merge": {
+      "calls": 6,
+      "contextTokens": 70286,
+      "outputTokens": 26340,
+      "costUsd": 0.8152090000000001
+    }
+  },
+  "benchUsage": {
+    "calls": 1,
+    "contextTokens": 21249,
+    "outputTokens": 7878,
+    "costUsd": 0.24472
+  },
+  "score": {
+    "coverage": {
+      "points": 39.1,
+      "max": 40,
+      "detail": "50 correct, 1 partial, 0 wrong, 1 missing of 52"
+    },
+    "accuracy": {
+      "points": 18,
+      "max": 25,
+      "detail": "2 other contradictions (-4), 1 wrong mishearing mappings (-2), 1 unknown names (-1)"
+    },
+    "questions": {
+      "points": 15,
+      "max": 15,
+      "detail": "16 open of 16 (0 answered, 0 duplicate, 0 vague)"
+    },
+    "cleanliness": {
+      "points": 20,
+      "max": 20,
+      "detail": "no deductions"
+    },
+    "total": 92.1,
+    "max": 100,
+    "judged": true
+  }
+}

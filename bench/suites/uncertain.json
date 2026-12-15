@@ -1,0 +1,9 @@
+{
+  "description": "Uncertain-details rule plus final name check in the chunk prompt (rule), and the same with the names pass on (names). Prompt caching off. Whole session, graded with one deduction per mistake; compare with bench/results/2026-11-23/regrade/.",
+  "dates": ["2026-11-23"],
+  "repeat": 1,
+  "runs": [
+    { "name": "rule" },
+    { "name": "names", "set": { "NAMES_PASS": "on" } }
+  ]
+}

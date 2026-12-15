@@ -74,6 +74,4 @@ character = "Dana"
 [tags]
 extra = ["dragon-rider"]   # added to the tool's default closed list
 
-# Per-campaign defaults for tool settings. --set and .env still win.
-# [settings]
-# CHUNK_SIZE = 200
+# Pipeline settings (chunk size, context, ...) are in pipeline.toml.

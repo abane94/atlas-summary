@@ -1,0 +1,6 @@
+{
+  "description": "Idea 4: chunk prompts show only the last 30 messages of the previous chunk (CONTEXT_MESSAGES default), marked as context only. Compare with uncertain/rule-r1 and uncertain-confirm/confirm-r1 (whole previous chunk, unmarked).",
+  "dates": ["2026-11-23"],
+  "repeat": 2,
+  "runs": [{ "name": "ctx30" }]
+}

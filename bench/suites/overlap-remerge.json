@@ -1,0 +1,6 @@
+{
+  "description": "Idea 4: re-merge ctx30-r1's chunk summaries with the glossary fix (a known name mapped to another name is dropped), to score the shorter context without the Nyx → Gilbrick rewrite. Merge and judge only.",
+  "dates": ["2026-11-23"],
+  "repeat": 2,
+  "runs": [{ "name": "ctx30-remerge", "reuseChunks": "ctx30-r1" }]
+}

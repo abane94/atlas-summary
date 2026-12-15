@@ -1,0 +1,393 @@
+{
+  "label": "entities-r1",
+  "scoredAt": "2026-12-13T06:00:29.100Z",
+  "merged": {
+    "path": "summaries/2026-11-23/entities-r1/merged.json",
+    "sha256": "96976c9720fa55df"
+  },
+  "key": {
+    "path": "bench/keys/2026-11-23.json",
+    "sha256": "f6eba83c1dd99f2d"
+  },
+  "judge": {
+    "ran": true,
+    "backend": "claude-cli",
+    "model": "claude-opus-5-5"
+  },
+  "metrics": {
+    "counts": {
+      "plotSections": 7,
+      "plotBullets": 57,
+      "chronologicalEvents": 19,
+      "entities": 20,
+      "entityNotes": 73,
+      "sessionQuestions": 2,
+      "entityQuestions": 2,
+      "misTranscriptions": 18,
+      "newTerms": 3,
+      "noteChars": 17327
+    },
+    "cleanliness": {
+      "leakWords": [],
+      "forbidden": [],
+      "misheardInNotes": [
+        "Ritter",
+        "next"
+      ],
+      "emptyLikely": 0,
+      "termsThatAreEntities": [],
+      "duplicateQuestions": [],
+      "nearDuplicateBullets": []
+    },
+    "accuracy": {
+      "unknownNames": [],
+      "wrongMishearings": [
+        {
+          "heard": "beastline",
+          "likely": "beaverine",
+          "expected": "beastling"
+        }
+      ]
+    },
+    "chunks": {
+      "count": 3,
+      "misTranscriptionRows": 56,
+      "emptyLikelyRows": 10
+    }
+  },
+  "facts": [
+    {
+      "id": "golden-eagle-plan",
+      "weight": 3,
+      "status": "correct",
+      "evidence": "Walker proposes taking the Emperor's eagle back to Allenbu and the war table in Nyx to gain insight.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "vemir-reveal",
+      "weight": 3,
+      "status": "correct",
+      "evidence": "He now lives in an underwater cave off the shoreline near Carlkin's lighthouse in New Navel, staying in the cave by day and coming out at night.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "vemir-keystone",
+      "weight": 3,
+      "status": "correct",
+      "evidence": "Vemir, once owned one of the keystones but 'tripped and fell' with it",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "walker-travel-item",
+      "weight": 3,
+      "status": "correct",
+      "evidence": "Walker shakes on it and reveals only that he has an item that lets him travel to far-away lands, without naming it.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "set-sail",
+      "weight": 3,
+      "status": "correct",
+      "evidence": "Sylan hopes to set sail next week after talking to Vemir.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "walker-fury",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "when one burst out of a tauntaun at him right after he grabbed Gloom and Zag",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "glimmen-gouging",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "Whenever she is in town, none of his paid informants (who call themselves 'birds') get through, and her informants charge him double, which he blames on her hoard.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "nyx-unrest",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "Hobgoblin attacks are splinter-cell guerrilla raids by squads of about eight or nine",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "council-return",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "Sylan supports the plan as the first real lead in a while, though it means returning to the council without success.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "mahali-god",
+      "weight": 2,
+      "status": "correct",
+      "evidence": "Ord offers that Mahali is actually a god. Mikkel says this was unconfirmed, but he had overheard the party whispering about it.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "moxie-handler",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "Mikkel speculates she has no handler yet or didn't make the cut",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "garrett-moxie",
+      "weight": 1,
+      "status": "missing",
+      "evidence": "",
+      "evidenceVerified": true,
+      "scoredStatus": "missing",
+      "note": "Garrett screaming through the basement about Moxie is not mentioned."
+    },
+    {
+      "id": "orcs",
+      "weight": 1,
+      "status": "wrong",
+      "evidence": "Orcs are running amok there and are crushing the rebellions.",
+      "evidenceVerified": true,
+      "scoredStatus": "wrong",
+      "note": "Describes orcs as running amok, a listed wrong version."
+    },
+    {
+      "id": "elves-admin",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "The elves enjoy the administrative side and also enjoy brutally suppressing hobgoblins.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "infighting",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "Sylan concludes the old infighting from before the Emperor has likely returned",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "emperor-story",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "Sylan suspects there is more to the Emperor's story in Allenbu.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "mikkel-nyx-informants",
+      "weight": 1,
+      "status": "partial",
+      "evidence": "Mikkel's informants report that the hobgoblins are not taking their defeat well",
+      "evidenceVerified": true,
+      "scoredStatus": "partial",
+      "note": "Mentions his Nyx informants but not that he wants to touch base with them."
+    },
+    {
+      "id": "sylan-brother",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "Mikkel thinks Sylan's brother is probably doing fine.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "lord-of-secrets",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "Mikkel, now styling himself 'Lord of Secrets' (previously 'master')",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "eagle-compare",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "The Reach eagle is older and tarnished but less used. The Emperor's eagle is scratched, hatched and worn at the corners from heavy use.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "war-plans",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "None of them anticipated an enemy coming from below and blowing out the bottom of the keep.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "benji",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "Sylan says the party recently talked to Carlkin and his roommate, believed to be Benji.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    },
+    {
+      "id": "walker-god",
+      "weight": 1,
+      "status": "correct",
+      "evidence": "Walker declares he wants to become a god.",
+      "evidenceVerified": true,
+      "scoredStatus": "correct",
+      "note": ""
+    }
+  ],
+  "questions": [
+    {
+      "id": "S1",
+      "owner": "session",
+      "text": "What will the Emperor's golden eagle reveal when placed on the war table in Allenbu?",
+      "verdict": "open"
+    },
+    {
+      "id": "S2",
+      "owner": "session",
+      "text": "Is the golden eagle a teleportation key?",
+      "verdict": "open"
+    },
+    {
+      "id": "E1",
+      "owner": "Hunched eagle marker",
+      "text": "Is the eagle a teleportation key?",
+      "verdict": "open"
+    },
+    {
+      "id": "E2",
+      "owner": "Hunched eagle marker",
+      "text": "What will the Emperor's eagle reveal when placed on the Allenbu war table?",
+      "verdict": "open"
+    }
+  ],
+  "judgeErrors": [
+    {
+      "quote": "Ciri's network is now blocking them",
+      "problem": "The network troubling Mikkel is Glimmen's, not Ciri's.",
+      "verified": true
+    },
+    {
+      "quote": "Asked Walker to get Ciri to let his informants through, and asked for a raise.",
+      "problem": "Mikkel's complaint and request concern Glimmen, not Ciri.",
+      "verified": true
+    },
+    {
+      "quote": "Runs an information network in the area that is blocking Mikkel's informants and allegedly price gouging him.",
+      "problem": "This describes Glimmen, not Ciri.",
+      "verified": true
+    },
+    {
+      "quote": "His presence is blocking Mikkel's informants.",
+      "problem": "Mikkel is upset with Glimmen, not the dragon Araden.",
+      "verified": true
+    },
+    {
+      "quote": "Says the dragon is messing with his network.",
+      "problem": "Mikkel says his problem is Glimmen, not the dragon.",
+      "verified": true
+    },
+    {
+      "quote": "Mikkel says the dragon is interfering with his network",
+      "problem": "Mikkel's issue is with Glimmen, not the dragon.",
+      "verified": true
+    },
+    {
+      "quote": "Glimmen's bird network is blocking his informants",
+      "problem": "The 'birds' are Mikkel's own informants, not Glimmen's network.",
+      "verified": true
+    },
+    {
+      "quote": "Mikkel's secret is that Ord's roommate, Moxie, is a young Shadow Gale.",
+      "problem": "Mikkel's big secret is Vemir, not Moxie.",
+      "verified": true
+    }
+  ],
+  "pipelineUsage": {
+    "chunks": {
+      "calls": 3,
+      "contextTokens": 74420,
+      "outputTokens": 13625,
+      "costUsd": 0.8753976
+    },
+    "merge": {
+      "calls": 6,
+      "contextTokens": 34583,
+      "outputTokens": 14371,
+      "costUsd": 0.5678551000000001
+    }
+  },
+  "benchUsage": {
+    "calls": 1,
+    "contextTokens": 10153,
+    "outputTokens": 3873,
+    "costUsd": 0.1597304
+  },
+  "slice": {
+    "chunks": "8-10",
+    "chunkCount": 10,
+    "firstMessage": 1357,
+    "lastMessage": 1937,
+    "from": "08:26:25 PM",
+    "to": "09:05:27 PM",
+    "facts": 23,
+    "keyFacts": 52,
+    "weight": 38,
+    "keyWeight": 90,
+    "straddling": []
+  },
+  "score": {
+    "coverage": {
+      "points": 37.4,
+      "max": 40,
+      "detail": "20 correct, 1 partial, 1 wrong, 1 missing of 23"
+    },
+    "accuracy": {
+      "points": 4,
+      "max": 25,
+      "detail": "1 weight of wrong facts (-3), 8 other contradictions (-16), 1 wrong mishearing mappings (-2)"
+    },
+    "questions": {
+      "points": 15,
+      "max": 15,
+      "detail": "4 open of 4 (0 answered, 0 duplicate, 0 vague)"
+    },
+    "cleanliness": {
+      "points": 18,
+      "max": 20,
+      "detail": "2 misheard spellings in notes (-2)"
+    },
+    "total": 74.4,
+    "max": 100,
+    "judged": true
+  }
+}
