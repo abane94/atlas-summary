@@ -24,10 +24,19 @@
         "House colors are crimson and silver.",
         "Has tables in the palace auditing the Emperor's books."
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "summary": "House Vaxina's chief law advisor, Therolyn, is seeking assault charges against House Ivellio. The house holds a command table in the war room and has asked to be included in the side council.",
+      "notes": [
+        "Its chief law advisor Therolyn seeks assault charges against House Ivellio.",
+        "Has a command table in the war room.",
+        "Asked to be included in the side council."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-12-09T14:54:11.092Z",
-  "updatedAt": "2026-12-10T19:56:52.226Z"
+  "updatedAt": "2026-12-15T02:12:54.006Z"
 }

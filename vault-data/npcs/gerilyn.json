@@ -1,0 +1,25 @@
+{
+  "name": "Gerilyn",
+  "tags": [],
+  "slug": "Kaleth's assistant, sent back to the conclave at Sylan's request.",
+  "aliases": [],
+  "normalizedAliases": [
+    "gerilyn"
+  ],
+  "filename": "npcs/gerilyn.md",
+  "description": "Gerilyn is an assistant to Kaleth.",
+  "type": "NPC",
+  "log": [
+    {
+      "date": "2026-12-14",
+      "summary": "Gerilyn was sent back to the conclave at Sylan's request.",
+      "notes": [
+        "An assistant to Kaleth, sent back to the conclave at Sylan's request."
+      ]
+    }
+  ],
+  "openQuestions": [],
+  "linkTargets": [],
+  "createdAt": "2026-12-15T02:12:58.185Z",
+  "updatedAt": "2026-12-15T02:12:58.185Z"
+}

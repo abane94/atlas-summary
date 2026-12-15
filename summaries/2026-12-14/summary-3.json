@@ -1,0 +1,231 @@
+{
+    "plotSections": [
+        {
+            "title": "Conclave Closes and Side Council Agreed",
+            "bullets": [
+                "Cerillia Vaxina asked whether Sylan spoke of a side council outside the conclave; side councils are normal but holding one without proper notice is bad form and seen as collusion rather than conversation.",
+                "Sylan said that once the rest of his party returns he will gather the offered aid (House Dorkin's wizards and the hobgoblins' cultural insight) and explain what they suspect.",
+                "Cerillia formally asked that House Vaxina be included in the side council; Sylan accepted, and she spoke of all three families working as one to find the missing council members.",
+                "Mesric offered to formally step back, saying the hobgoblin race has been shunned; Sylan insisted they attend at least one meeting for their insight on hobgoblin lands.",
+                "Mesric said 'the Legionless' accept House Ivellio's offer of a side council; the Ivellios should send runners and the hobgoblins will send a representative.",
+                "Kendall Dorkin, looking hearty, asked whether anyone had further business; Carrick scoffed under his breath. Kendall formally asked that the conclave rest until the next matter is brought forward. The Vaxina family muttered and Cerillia stomped her shillelagh-like staff."
+            ]
+        },
+        {
+            "title": "Walker Vanishes and the Party Disperses",
+            "bullets": [
+                "Ciri told Sylan that Walker has literally disappeared; the matter was taken outside the conclave room.",
+                "Sylan whispered to Gerk through his pendant that they must find the rest of the party.",
+                "Kendall Dorkin pressed Sylan for a schedule for the side council and asked where his comrades went; Sylan deflected, admitting only that he needs to find his party. Kendall inferred there is a problem and left for the Dorkin household.",
+                "Ciri whispered 'weather boy' into Kendall's ear and vanished, removed her Ivellio clothing (worn over her own), raised her cloak hood and followed Kendall and the Dorkin family into the dispersing crowd to eavesdrop.",
+                "The hobgoblins filed out of the conclave quickly.",
+                "Gerk told the orcs he must assist his friends but promised to return for dinner; Mandrel (possibly) gave him the whole platter of roast lamb, saying it would make him strong, and promised more lamb and pig next time. Ord had been fed lamb among the orcs."
+            ]
+        }
+    ],
+    "chronologicalEvents": [
+        "Cerillia Vaxina questions Sylan about a side council outside the conclave.",
+        "Sylan agrees to convene a side council once his party regroups; House Vaxina asks to be included and Sylan accepts.",
+        "Mesric offers to withdraw; Sylan asks the hobgoblins to attend; the Legionless accept and will send a representative.",
+        "Kendall Dorkin has the conclave rest until the next matter; Carrick scoffs and Cerillia stomps her staff.",
+        "Ciri reveals Walker has literally vanished.",
+        "Sylan whispers to Gerk via his pendant to regroup.",
+        "Kendall presses Sylan about scheduling and the missing comrades, then leaves for the Dorkin household.",
+        "Ciri whispers 'weather boy' to Kendall, disappears, sheds her Ivellio clothing and follows the Dorkin family with her hood up.",
+        "Gerk leaves the orcs promising to return for dinner, and is given a platter of roast lamb."
+    ],
+    "entities": {
+        "Walker": {
+            "existing": "Half-elf dragon rider, Gatekeeper of The Reach",
+            "entityType": "PLAYER",
+            "notes": [
+                "Has literally vanished, according to Ciri."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Where did Walker disappear to?"
+            ]
+        },
+        "Sylan": {
+            "existing": "Half-elf rogue, Gilbrick Gatekeeper",
+            "entityType": "PLAYER",
+            "notes": [
+                "Agreed to call a side council with Houses Dorkin and Vaxina and the hobgoblins once his party is gathered.",
+                "Uses a pendant to whisper messages to Gerk.",
+                "Deflected Kendall Dorkin's questions about the missing party members."
+            ],
+            "titles": [],
+            "personality": [
+                "Diplomatic but guarded."
+            ],
+            "quotesThemes": [
+                "\"I'm not here to dilly-dally.\""
+            ],
+            "openQuestions": []
+        },
+        "Ciri": {
+            "existing": "Half-elf rogue, keeper of Lith's keystone",
+            "entityType": "PLAYER",
+            "notes": [
+                "Whispered 'weather boy' to Kendall Dorkin and vanished.",
+                "Shed her Ivellio disguise and, hood up, followed the Dorkin family to eavesdrop."
+            ],
+            "titles": [],
+            "personality": [
+                "Mischievous."
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Gerk": {
+            "existing": "Half-orc barbarian Doorman",
+            "entityType": "PLAYER",
+            "notes": [
+                "Left the orcs to help find his friends, promising to return for dinner; given a platter of roast lamb."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Ord": {
+            "existing": "Dragonborn paladin, Gatekeeper of Feldspar",
+            "entityType": "PLAYER",
+            "notes": [
+                "Was fed roast lamb among the orcs beside Gerk."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Cerillia Vaxina": {
+            "existing": "Matron of the Vaxina family",
+            "entityType": "NPC",
+            "notes": [
+                "Raised the side council propriety issue and formally asked for House Vaxina's inclusion.",
+                "Stomped her shillelagh-like staff when the conclave rested."
+            ],
+            "titles": [],
+            "personality": [
+                "Protective of procedure."
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Mesric": {
+            "existing": "Elderly hobgoblin leader on the Council of Nyx",
+            "entityType": "NPC",
+            "notes": [
+                "Offered to step back as the hobgoblins have been shunned, then accepted the side council for 'the Legionless'."
+            ],
+            "titles": [],
+            "personality": [
+                "Humble, formal."
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Kendall Dorkin": {
+            "existing": "Acting head of House Dorkin",
+            "entityType": "NPC",
+            "notes": [
+                "Called the conclave to rest; pressed Sylan for a side council schedule and about the missing comrades, then concluded there is a problem."
+            ],
+            "titles": [],
+            "personality": [
+                "Impatient, prying."
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Carrick": {
+            "existing": "Sylan's younger brother",
+            "entityType": "NPC",
+            "notes": [
+                "Scoffed under his breath as the conclave closed."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        }
+    },
+    "misTranscriptions": [
+        {
+            "heard": "Rezeric",
+            "likely": "Mesric",
+            "notes": "Sylan addressing the hobgoblin leader."
+        },
+        {
+            "heard": "Vaxena",
+            "likely": "Vaxina",
+            "notes": ""
+        },
+        {
+            "heard": "Cyrillan",
+            "likely": "Cerillia Vaxina",
+            "notes": ""
+        },
+        {
+            "heard": "Cyrillian",
+            "likely": "Cerillia Vaxina",
+            "notes": ""
+        },
+        {
+            "heard": "Filio's",
+            "likely": "Ivellio",
+            "notes": ""
+        },
+        {
+            "heard": "Ivilio's",
+            "likely": "Ivellio",
+            "notes": ""
+        },
+        {
+            "heard": "Dorkin",
+            "likely": "Dorkin",
+            "notes": ""
+        },
+        {
+            "heard": "Dorikan",
+            "likely": "Kendall Dorkin",
+            "notes": ""
+        },
+        {
+            "heard": "Kelden",
+            "likely": "Kendall Dorkin",
+            "notes": "DM self-correcting."
+        },
+        {
+            "heard": "Kendall",
+            "likely": "Kendall Dorkin",
+            "notes": ""
+        },
+        {
+            "heard": "Shardok Mar",
+            "likely": "",
+            "notes": "Gerk's joke reference; unclear."
+        }
+    ],
+    "openQuestions": [
+        "When will the side council be held?",
+        "Where has Walker disappeared to?"
+    ],
+    "newTerms": [
+        {
+            "name": "Side council",
+            "notes": [
+                "A meeting outside the conclave; normal, but holding one without proper notice is seen as collusion."
+            ]
+        },
+        {
+            "name": "The Legionless",
+            "notes": [
+                "Name the hobgoblins at the conclave use for themselves."
+            ]
+        }
+    ]
+}

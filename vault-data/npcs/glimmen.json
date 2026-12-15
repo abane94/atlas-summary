@@ -117,12 +117,19 @@
       "notes": [
         "Stays at the conclave to cover for Walker's absence, telling everyone Walker is ill."
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "summary": "While Walker was missing, Glimmen took off with a roar and disappeared into the clouds without telling the party where she was going. Her sudden departure left the group without any word on her intentions or destination.",
+      "notes": [
+        "Took off with a roar and disappeared into the clouds while Walker was missing, without telling the party."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-08-11T15:46:29.731Z",
-  "updatedAt": "2026-12-10T19:56:49.240Z",
+  "updatedAt": "2026-12-15T02:12:52.421Z",
   "normalizedAliases": [
     "glimmen"
   ]

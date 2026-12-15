@@ -18,10 +18,21 @@
         "Set the timeline: 45 minutes before the conclave, with a return required within 10 minutes of the meeting so she can slip them into the council.",
         "Has been acting as an intermediary preparing Gerk for the conclave."
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "summary": "Kaleth guided Gerk and Ciri into the conclave and warned them about the questioning that awaited them. She is revealed to be Carrick's cupbearer and a lower cousin of Sylan. She brought news that Glimmen had flown off. She carries a silver pen-like implement, which she drew without any parchment when danger was mentioned. She will investigate the 'assassin' together with Carrick.",
+      "notes": [
+        "Guided Gerk and Ciri into the conclave and warned them about the questioning ahead.",
+        "Carrick's cupbearer and a lower cousin of Sylan.",
+        "Brought news that Glimmen had flown off.",
+        "Carries a silver pen-like implement, which she drew without parchment when danger was mentioned.",
+        "Will investigate the 'assassin' with Carrick."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-12-10T19:57:01.140Z",
-  "updatedAt": "2026-12-10T19:57:01.140Z"
+  "updatedAt": "2026-12-15T02:12:51.962Z"
 }

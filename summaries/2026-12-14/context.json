@@ -1,0 +1,654 @@
+{
+  "mode": "mentioned",
+  "date": "2026-12-14",
+  "total": 227,
+  "sent": 72,
+  "recentSessions": [
+    "2026-11-30",
+    "2026-12-07"
+  ],
+  "entities": [
+    {
+      "name": "Ciri",
+      "type": "PLAYER",
+      "mentioned": [
+        "Ciri"
+      ],
+      "recent": [
+        "2026-11-30",
+        "2026-12-07"
+      ],
+      "player": true
+    },
+    {
+      "name": "Dana",
+      "type": "PLAYER",
+      "mentioned": [
+        "Dana"
+      ],
+      "recent": [
+        "2026-11-30",
+        "2026-12-07"
+      ],
+      "player": true
+    },
+    {
+      "name": "Gerk",
+      "type": "PLAYER",
+      "mentioned": [
+        "Gerk"
+      ],
+      "recent": [
+        "2026-11-30",
+        "2026-12-07"
+      ],
+      "player": true
+    },
+    {
+      "name": "Ord",
+      "type": "PLAYER",
+      "mentioned": [
+        "Ord"
+      ],
+      "recent": [],
+      "player": true
+    },
+    {
+      "name": "Sylan",
+      "type": "PLAYER",
+      "mentioned": [
+        "Sylan"
+      ],
+      "recent": [
+        "2026-11-30",
+        "2026-12-07"
+      ],
+      "player": true
+    },
+    {
+      "name": "Walker",
+      "type": "PLAYER",
+      "mentioned": [
+        "Walker"
+      ],
+      "recent": [
+        "2026-11-30",
+        "2026-12-07"
+      ],
+      "player": true
+    },
+    {
+      "name": "Akar Dorkin",
+      "type": "NPC",
+      "mentioned": [],
+      "recent": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "name": "Arton Vaxina",
+      "type": "NPC",
+      "mentioned": [],
+      "recent": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "name": "Caleth",
+      "type": "NPC",
+      "mentioned": [
+        "Caleth"
+      ],
+      "recent": [
+        "2026-12-07"
+      ]
+    },
+    {
+      "name": "Carrick",
+      "type": "NPC",
+      "mentioned": [
+        "Carrick"
+      ],
+      "recent": [
+        "2026-11-30",
+        "2026-12-07"
+      ]
+    },
+    {
+      "name": "Cerillia Vaxina",
+      "type": "NPC",
+      "mentioned": [],
+      "recent": [
+        "2026-11-30",
+        "2026-12-07"
+      ]
+    },
+    {
+      "name": "Elderly scribe",
+      "type": "NPC",
+      "mentioned": [],
+      "recent": [
+        "2026-12-07"
+      ]
+    },
+    {
+      "name": "Elkar Dorkin",
+      "type": "NPC",
+      "mentioned": [],
+      "recent": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "name": "Elrus",
+      "type": "NPC",
+      "mentioned": [],
+      "recent": [
+        "2026-12-07"
+      ]
+    },
+    {
+      "name": "Emhet",
+      "type": "NPC",
+      "mentioned": [
+        "Emhet"
+      ],
+      "recent": []
+    },
+    {
+      "name": "Flavian",
+      "type": "NPC",
+      "mentioned": [],
+      "recent": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "name": "Gerk's uncle",
+      "type": "NPC",
+      "mentioned": [],
+      "recent": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "name": "Glimmen",
+      "type": "NPC",
+      "mentioned": [],
+      "recent": [
+        "2026-11-30",
+        "2026-12-07"
+      ]
+    },
+    {
+      "name": "Grixto",
+      "type": "NPC",
+      "mentioned": [
+        "The Emperor"
+      ],
+      "recent": [
+        "2026-11-30",
+        "2026-12-07"
+      ]
+    },
+    {
+      "name": "Hanzuni",
+      "type": "NPC",
+      "mentioned": [],
+      "recent": [
+        "2026-12-07"
+      ]
+    },
+    {
+      "name": "Ithrin",
+      "type": "NPC",
+      "mentioned": [
+        "Ithrin"
+      ],
+      "recent": [
+        "2026-12-07"
+      ]
+    },
+    {
+      "name": "Kaleth",
+      "type": "NPC",
+      "mentioned": [
+        "Kaleth"
+      ],
+      "recent": [
+        "2026-12-07"
+      ]
+    },
+    {
+      "name": "Kendall Dorkin",
+      "type": "NPC",
+      "mentioned": [
+        "Kendall Dorkin"
+      ],
+      "recent": [
+        "2026-11-30",
+        "2026-12-07"
+      ]
+    },
+    {
+      "name": "Koji",
+      "type": "NPC",
+      "mentioned": [],
+      "recent": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "name": "Korgrak",
+      "type": "NPC",
+      "mentioned": [],
+      "recent": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "name": "Kyros",
+      "type": "NPC",
+      "mentioned": [],
+      "recent": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "name": "Lich",
+      "type": "NPC",
+      "mentioned": [
+        "Lich"
+      ],
+      "recent": []
+    },
+    {
+      "name": "Mama Balore",
+      "type": "NPC",
+      "mentioned": [],
+      "recent": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "name": "Mandrel",
+      "type": "NPC",
+      "mentioned": [
+        "Mandrel"
+      ],
+      "recent": [
+        "2026-11-30",
+        "2026-12-07"
+      ]
+    },
+    {
+      "name": "Mesric",
+      "type": "NPC",
+      "mentioned": [
+        "Mesric"
+      ],
+      "recent": [
+        "2026-11-30",
+        "2026-12-07"
+      ]
+    },
+    {
+      "name": "Mikkel",
+      "type": "NPC",
+      "mentioned": [
+        "Mikkel"
+      ],
+      "recent": [
+        "2026-11-30",
+        "2026-12-07"
+      ]
+    },
+    {
+      "name": "Moxie",
+      "type": "NPC",
+      "mentioned": [],
+      "recent": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "name": "Plymouth Gawater",
+      "type": "NPC",
+      "mentioned": [
+        "Plymouth Gawater"
+      ],
+      "recent": []
+    },
+    {
+      "name": "Ponchi",
+      "type": "NPC",
+      "mentioned": [],
+      "recent": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "name": "Railwyn",
+      "type": "NPC",
+      "mentioned": [],
+      "recent": [
+        "2026-12-07"
+      ]
+    },
+    {
+      "name": "Raven Queen",
+      "type": "NPC",
+      "mentioned": [
+        "Raven Queen"
+      ],
+      "recent": [
+        "2026-12-07"
+      ]
+    },
+    {
+      "name": "Seasement rune scholar",
+      "type": "NPC",
+      "mentioned": [],
+      "recent": [
+        "2026-12-07"
+      ]
+    },
+    {
+      "name": "Soren",
+      "type": "NPC",
+      "mentioned": [],
+      "recent": [
+        "2026-12-07"
+      ]
+    },
+    {
+      "name": "Sylan's sister",
+      "type": "NPC",
+      "mentioned": [],
+      "recent": [
+        "2026-12-07"
+      ]
+    },
+    {
+      "name": "Vemir",
+      "type": "NPC",
+      "mentioned": [],
+      "recent": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "name": "Bag of holding",
+      "type": "ITEM",
+      "mentioned": [
+        "Bag of holding"
+      ],
+      "recent": [
+        "2026-12-07"
+      ]
+    },
+    {
+      "name": "Cosmic loom",
+      "type": "ITEM",
+      "mentioned": [
+        "Cosmic loom"
+      ],
+      "recent": []
+    },
+    {
+      "name": "Door",
+      "type": "ITEM",
+      "mentioned": [
+        "Door"
+      ],
+      "recent": []
+    },
+    {
+      "name": "Hunched eagle marker",
+      "type": "ITEM",
+      "mentioned": [],
+      "recent": [
+        "2026-12-07"
+      ]
+    },
+    {
+      "name": "Keystones",
+      "type": "ITEM",
+      "mentioned": [
+        "Keystones"
+      ],
+      "recent": []
+    },
+    {
+      "name": "Raskina",
+      "type": "ITEM",
+      "mentioned": [],
+      "recent": [
+        "2026-12-07"
+      ]
+    },
+    {
+      "name": "Sending Stone",
+      "type": "ITEM",
+      "mentioned": [
+        "Sending Stone"
+      ],
+      "recent": []
+    },
+    {
+      "name": "Sylan's sword",
+      "type": "ITEM",
+      "mentioned": [],
+      "recent": [
+        "2026-12-07"
+      ]
+    },
+    {
+      "name": "Walker's helm",
+      "type": "ITEM",
+      "mentioned": [],
+      "recent": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "name": "War table",
+      "type": "ITEM",
+      "mentioned": [
+        "War table"
+      ],
+      "recent": [
+        "2026-12-07"
+      ]
+    },
+    {
+      "name": "Yonk hammer",
+      "type": "ITEM",
+      "mentioned": [],
+      "recent": [
+        "2026-12-07"
+      ]
+    },
+    {
+      "name": "Allenbu",
+      "type": "LOCATION",
+      "mentioned": [],
+      "recent": [
+        "2026-11-30",
+        "2026-12-07"
+      ]
+    },
+    {
+      "name": "Dullhurst",
+      "type": "LOCATION",
+      "mentioned": [
+        "Dullhurst"
+      ],
+      "recent": []
+    },
+    {
+      "name": "Emperor's Palace",
+      "type": "LOCATION",
+      "mentioned": [
+        "Emperor's Palace"
+      ],
+      "recent": [
+        "2026-12-07"
+      ]
+    },
+    {
+      "name": "Gilbrick",
+      "type": "LOCATION",
+      "mentioned": [
+        "Gilbrick"
+      ],
+      "recent": []
+    },
+    {
+      "name": "Midgar",
+      "type": "LOCATION",
+      "mentioned": [
+        "Midgard"
+      ],
+      "recent": []
+    },
+    {
+      "name": "New Navel",
+      "type": "LOCATION",
+      "mentioned": [
+        "New Navel"
+      ],
+      "recent": []
+    },
+    {
+      "name": "Nyx",
+      "type": "LOCATION",
+      "mentioned": [
+        "Nyx"
+      ],
+      "recent": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "name": "Sunder",
+      "type": "LOCATION",
+      "mentioned": [
+        "Sunder"
+      ],
+      "recent": []
+    },
+    {
+      "name": "The Reach",
+      "type": "LOCATION",
+      "mentioned": [
+        "The Reach",
+        "Reach"
+      ],
+      "recent": []
+    },
+    {
+      "name": "Gate",
+      "type": "CONCEPT",
+      "mentioned": [
+        "Gate"
+      ],
+      "recent": []
+    },
+    {
+      "name": "Golden tether",
+      "type": "CONCEPT",
+      "mentioned": [],
+      "recent": [
+        "2026-12-07"
+      ]
+    },
+    {
+      "name": "Sunder Chase",
+      "type": "CONCEPT",
+      "mentioned": [
+        "Sunder Chase"
+      ],
+      "recent": []
+    },
+    {
+      "name": "The Weave",
+      "type": "CONCEPT",
+      "mentioned": [
+        "The Weave"
+      ],
+      "recent": []
+    },
+    {
+      "name": "Council of Nyx",
+      "type": "GROUP",
+      "mentioned": [],
+      "recent": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "name": "Hobgoblins",
+      "type": "GROUP",
+      "mentioned": [
+        "Hobgoblins"
+      ],
+      "recent": [
+        "2026-11-30",
+        "2026-12-07"
+      ]
+    },
+    {
+      "name": "House Dorkin",
+      "type": "GROUP",
+      "mentioned": [],
+      "recent": [
+        "2026-11-30",
+        "2026-12-07"
+      ]
+    },
+    {
+      "name": "House Ivellio",
+      "type": "GROUP",
+      "mentioned": [],
+      "recent": [
+        "2026-12-07"
+      ]
+    },
+    {
+      "name": "House Vaxina",
+      "type": "GROUP",
+      "mentioned": [],
+      "recent": [
+        "2026-11-30",
+        "2026-12-07"
+      ]
+    },
+    {
+      "name": "Orc tribes",
+      "type": "GROUP",
+      "mentioned": [],
+      "recent": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "name": "Calothrine",
+      "type": "OTHER",
+      "mentioned": [],
+      "recent": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "name": "Seasement",
+      "type": "OTHER",
+      "mentioned": [
+        "Seasement"
+      ],
+      "recent": [
+        "2026-12-07"
+      ]
+    }
+  ]
+}

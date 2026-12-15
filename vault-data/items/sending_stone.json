@@ -25,6 +25,14 @@
         "Dana can also cast Sending as a spell, providing another means of communication.",
         "Walker remembers to retrieve his sending stone from the gatehouse before departing for The Reach."
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "summary": "The sending stone has been with Walker since his departure for The Reach, kept in his bag of holding. Sylan plans to use it to contact Walker.",
+      "notes": [
+        "Has been with Walker since his departure for The Reach. It is in his bag of holding.",
+        "Sylan plans to use it to contact Walker."
+      ]
     }
   ],
   "openQuestions": [
@@ -33,5 +41,5 @@
   ],
   "linkTargets": [],
   "createdAt": "2026-08-21T18:23:26.470Z",
-  "updatedAt": "2026-08-21T18:23:26.470Z"
+  "updatedAt": "2026-12-15T02:12:57.122Z"
 }

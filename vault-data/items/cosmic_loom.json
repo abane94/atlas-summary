@@ -20,10 +20,18 @@
         "Elrus has tried that setting once or twice and does not know where a loom is now. He could start the carvings and try to procure pillar materials. It would take time. Plymouth says the party cannot readily make one. Walker had never heard of it and does not yet see how an imbued stone would help with the loom in play.",
         "Creating stones at the convergence is a separate step from setting them. The loom is the missing step for Walker's helmet."
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "summary": "The Weavers use the Cosmic Loom to examine woven magics in depth and to unwind wards with precision. The warded war table is to be placed on the loom, presumably so its wards can be studied or unwound.",
+      "notes": [
+        "The Weavers use it to look in depth into woven magics and unwind wards precisely.",
+        "The warded war table will be placed on it."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-10-19T20:36:33.425Z",
-  "updatedAt": "2026-10-19T20:36:33.425Z"
+  "updatedAt": "2026-12-15T02:12:56.843Z"
 }

@@ -21,10 +21,19 @@
         "His mother is a lesser member of the Ivellio household; her cousin married into House Dorkin.",
         "Memorized Walker's face and the alias 'Cordell' and vowed revenge."
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "summary": "Ithrin was pulled away from transferring letters in the Emperor's chambers by a false summons purportedly from 'Cordell'. Carrick subsequently gave him the day off. He also declined Gerk's offer of lamb.",
+      "notes": [
+        "A false summons from 'Cordell' pulled him from transferring letters in the Emperor's chambers.",
+        "Carrick gave him the day off.",
+        "Declined Gerk's offer of lamb."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-12-10T19:57:09.764Z",
-  "updatedAt": "2026-12-10T19:57:09.764Z"
+  "updatedAt": "2026-12-15T02:12:52.370Z"
 }

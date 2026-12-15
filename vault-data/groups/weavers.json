@@ -1,0 +1,31 @@
+{
+  "name": "Weavers",
+  "tags": [
+    "people"
+  ],
+  "slug": "Three Weave-attuned sisters of House Ivellio, bound by oracle rather than blood, who unravel magic with a cosmic loom.",
+  "aliases": [],
+  "normalizedAliases": [
+    "weavers"
+  ],
+  "filename": "groups/weavers.md",
+  "description": "The Weavers are three sisters of House Ivellio. They are sisters not by birth but by oracle intervention. Attuned to the Weave, they spend their time unraveling magics and making charms for the household, including agricultural and wartime charms. They use a cosmic loom to examine wards and unwind them precisely. Diverting them from their duties requires Carrick's sign-off.",
+  "type": "GROUP",
+  "log": [
+    {
+      "date": "2026-12-14",
+      "summary": "Sylan chose the Weavers for the war table investigation, relying on their ability to examine wards with their cosmic loom and unwind them precisely. They are currently in the city. Any diversion of the sisters from their household work requires Carrick's sign-off.",
+      "notes": [
+        "Three sisters of House Ivellio, sisters not by birth but by oracle intervention.",
+        "Attuned to the Weave. They spend their time unraveling magics and making charms for the household, such as agricultural and wartime charms.",
+        "Use a cosmic loom to examine wards and unwind them precisely. They are currently in the city.",
+        "Diverting them requires Carrick's sign-off.",
+        "Sylan chose them for the war table investigation."
+      ]
+    }
+  ],
+  "openQuestions": [],
+  "linkTargets": [],
+  "createdAt": "2026-12-15T02:13:01.148Z",
+  "updatedAt": "2026-12-15T02:13:01.148Z"
+}

@@ -1,0 +1,198 @@
+{
+    "plotSections": [
+        {
+            "title": "Wagon Debrief",
+            "bullets": [
+                "On the roughly ten-minute wagon ride to the Emperor's Palace, Sylan questions Gerk privately about what happened while Sylan was away; Dana rides in the other wagon.",
+                "Gerk explains that Walker told a scribe his name was Cordell and that the scribe was needed elsewhere, sending him off on a pointless errand.",
+                "Gerk admits Ciri knocked a man out, says Gerk himself hurt no one and didn't purposely lie (though he may have lied a little), and suspects Ciri 'just wanted to murder someone'.",
+                "Ciri states she hates the city; Sylan replies everyone hates the city.",
+                "Gerk wishes Dana could send Walker a message about his being gone; Sylan says they must get to the palace and figure it out, likening the situation to being 'in the dark ages'."
+            ]
+        },
+        {
+            "title": "Confrontation at the Emperor's Palace",
+            "bullets": [
+                "The party enters by the main front stairs using the Ivellio name, with Carrick and Kaleth in tow.",
+                "In the bustling main office area, Vaxina household members surround the elderly scribe Ciri throat-punched about an hour and a half earlier; he points at the party.",
+                "The scribe is Therolin, chief law advisor of House Vaxina (not House Ivellio as previously noted). He says he was studying records of ration shortages against farm exports when he was accosted and punched in the throat by a blonde woman.",
+                "Therolin demands further charges against House Ivellio for assault on House Vaxina.",
+                "Sylan, playing it off to Carrick, says he left them on a simple mission and thought they were ready.",
+                "Therolin recognizes Ciri most clearly, then Gerk, Walker less so; Ciri is not present, having slipped off into the crowd.",
+                "Gerk first pretends not to know him and acts offended that Therolin doesn't know the leader of the orcs, then claims the blonde woman was a spy who used him, assaulted Therolin, and then assaulted Gerk twenty minutes later, and that he is looking for her too (performance 16).",
+                "Carrick is dumbfounded that Gerk was used by a spy.",
+                "Sylan asks what the penalty is for assault between lower households."
+            ]
+        }
+    ],
+    "chronologicalEvents": [
+        "Sylan, Gerk and others ride in the front wagon toward the palace while Dana rides in the other.",
+        "Gerk recounts Walker sending the scribe 'Cordell' story and Ciri knocking a man out.",
+        "The party arrives at the Emperor's Palace and climbs the front stairs.",
+        "Therolin of House Vaxina, recovered, points at the party amid Vaxina household members.",
+        "Therolin demands assault charges against House Ivellio and describes the blonde attacker.",
+        "Therolin singles out Gerk; Gerk feigns ignorance, then claims a spy used him.",
+        "Carrick is dumbfounded; Sylan asks about the penalty for inter-household assault."
+    ],
+    "entities": {
+        "Therolin": {
+            "existing": "An elderly elf scribe knocked out by Ciri in the palace.",
+            "entityType": "NPC",
+            "notes": [
+                "Chief law advisor of House Vaxina (corrects earlier note listing him as House Ivellio).",
+                "Was studying ration shortage records against farm exports when Ciri punched him in the throat.",
+                "Seeks more charges against House Ivellio for assault on House Vaxina.",
+                "Remembers Ciri best, then Gerk, Walker less; describes attacker as blonde."
+            ],
+            "titles": [
+                "Chief law advisor of House Vaxina"
+            ],
+            "personality": [
+                "Indignant, legalistic"
+            ],
+            "quotesThemes": [
+                "'I would very much like to press for more charges on the Ivellio household for assault against the Vaxina household.'"
+            ],
+            "openQuestions": []
+        },
+        "Gerk": {
+            "existing": "Half-orc barbarian Doorman.",
+            "entityType": "PLAYER",
+            "notes": [
+                "Claimed to Therolin that the blonde attacker was a spy who used him and later assaulted him too.",
+                "Says he hurt no one and only lied a little."
+            ],
+            "titles": [],
+            "personality": [
+                "Bluffs dramatically under pressure"
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Ciri": {
+            "existing": "Half-elf rogue, keeper of Lith's keystone.",
+            "entityType": "PLAYER",
+            "notes": [
+                "Throat-punched Therolin; slipped away into the crowd before the confrontation.",
+                "Hates the city."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [
+                "'Maybe I should have killed him.'"
+            ],
+            "openQuestions": []
+        },
+        "Sylan": {
+            "existing": "Half-elf rogue, Gilbrick Gatekeeper.",
+            "entityType": "PLAYER",
+            "notes": [
+                "Questioned Gerk privately about events and Walker's disappearance.",
+                "Asked about the penalty for inter-household assault."
+            ],
+            "titles": [],
+            "personality": [
+                "Wants to limit who knows sensitive information"
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Carrick": {
+            "existing": "Sylan's younger brother.",
+            "entityType": "NPC",
+            "notes": [
+                "Accompanied the party to the palace; dumbfounded by Gerk's spy story."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Walker": {
+            "existing": "Half-elf dragon rider.",
+            "entityType": "PLAYER",
+            "notes": [
+                "Reported missing/gone; earlier told a scribe his name was Cordell."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Where has Walker gone?"
+            ]
+        },
+        "House Vaxina": {
+            "existing": "Elf council house of Nyx.",
+            "entityType": "GROUP",
+            "notes": [
+                "Its chief law advisor Therolin seeks assault charges against House Ivellio."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        }
+    },
+    "misTranscriptions": [
+        {
+            "heard": "Theroline",
+            "likely": "Therolin",
+            "notes": "Vaxina law advisor"
+        },
+        {
+            "heard": "Sarahlin",
+            "likely": "Therolin",
+            "notes": ""
+        },
+        {
+            "heard": "Carolyn",
+            "likely": "Therolin",
+            "notes": ""
+        },
+        {
+            "heard": "Ferrin",
+            "likely": "Therolin",
+            "notes": ""
+        },
+        {
+            "heard": "vaccina",
+            "likely": "Vaxina",
+            "notes": ""
+        },
+        {
+            "heard": "Khaleth",
+            "likely": "Kaleth",
+            "notes": ""
+        },
+        {
+            "heard": "theory",
+            "likely": "Ciri",
+            "notes": ""
+        },
+        {
+            "heard": "Jerry",
+            "likely": "Ciri",
+            "notes": ""
+        },
+        {
+            "heard": "Derek",
+            "likely": "Carrick",
+            "notes": "stops dead beside party"
+        },
+        {
+            "heard": "data",
+            "likely": "Dana",
+            "notes": ""
+        },
+        {
+            "heard": "Harlan",
+            "likely": "",
+            "notes": "possibly Therolin"
+        }
+    ],
+    "openQuestions": [
+        "What happened to Walker?",
+        "What penalty applies for assault between households?"
+    ],
+    "newTerms": []
+}

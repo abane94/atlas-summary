@@ -1,0 +1,153 @@
+{
+    "plotSections": [
+        {
+            "title": "The Warded Table",
+            "bullets": [
+                "An Ivellio NPC (voiced by the DM) examining the table believes it is a two-way teleportation key: if Walker, who vanished through it, places it/whatever he went to back appropriately, he could teleport back to this location.",
+                "The table's ward is woven directly into the table with no gaps, cracks, or leaking magic; it was filed as a mundane table and the NPC is impressed it escaped notice.",
+                "The NPC could try to dispel the ward but risks disrupting any teleportation magic woven into the table and might leave residue; Sylan's friend (likely Ord) could then detect the teleportation magic.",
+                "The NPC recommends the household Weavers instead, who could place the table on their cosmic loom and unwind the wards precisely; using them requires Carrick's sign-off since it pulls them off household work.",
+                "Sylan vouched for the urgency (council level, all three families relying on it) and offered to explain how the party used the seasement in exchange for help.",
+                "Sylan chose the Weavers as safer, sending Ord to get Carrick's sign-off. The session paused with Carrick being brought in and the table loaded into wagons to be taken to the Weavers, who are currently in the city."
+            ]
+        },
+        {
+            "title": "Walker, Glimmen and the Sending Stone",
+            "bullets": [
+                "Walker is still separated from the party after being teleported away, apparently unintentionally this time.",
+                "Glimmen, Walker's dragon, has flown off without telling the party; Sylan believes they know why.",
+                "Walker is the last documented holder of the ship's Sending Stone, taken when he departed for The Reach, and it is in his bag of holding. The party plans for Sylan to contact Walker via the stone at the start of next session to tell him the table may be a two-way door."
+            ]
+        }
+    ],
+    "chronologicalEvents": [
+        "The Ivellio NPC explains the table's seamless ward and suggests it is a two-way teleportation key.",
+        "The NPC offers to dispel the ward but recommends the Weavers and their cosmic loom.",
+        "Sylan asks Ord to get Carrick's sign-off to summon the Weavers.",
+        "The table is loaded into wagons to be taken to the Weavers in the city.",
+        "The party notes Glimmen has flown off unannounced.",
+        "The party realizes Walker holds the ship's Sending Stone and plans to contact him."
+    ],
+    "entities": {
+        "Weavers": {
+            "existing": "",
+            "entityType": "GROUP",
+            "notes": [
+                "Three sisters of House Ivellio, sisters not by birth but by oracle intervention.",
+                "Attuned to the Weave; spend their time unraveling magics and making charms for the household (agricultural, wartime, etc.).",
+                "Use a cosmic loom to examine and precisely unwind wards; currently in the city.",
+                "Diverting them requires Carrick's sign-off."
+            ],
+            "titles": [
+                "The Weavers"
+            ],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Cosmic loom": {
+            "existing": "A four-pillar containment table that sets a primal stone into an object.",
+            "entityType": "ITEM",
+            "notes": [
+                "Used by the Weavers to look in depth into woven magics and unwind wards precisely; the warded table will be placed on it."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Carrick": {
+            "existing": "Sylan's younger brother holding the Ivellio seat in Allenbu.",
+            "entityType": "NPC",
+            "notes": [
+                "Must sign off on using the Weavers; Ord sent to fetch him while he deals with a matter involving the gods and a family member being accosted."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Sylan": {
+            "existing": "Half-elf rogue and Gilbrick Gatekeeper.",
+            "entityType": "PLAYER",
+            "notes": [
+                "Vouched for the table investigation and chose the Weavers; plans to contact Walker via the Sending Stone.",
+                "Feels most elves in Allenbu don't like him, but expects to like the Weavers."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Walker": {
+            "existing": "Half-elf dragon rider, Gatekeeper of The Reach.",
+            "entityType": "PLAYER",
+            "notes": [
+                "Teleported away from the party, apparently unintentionally; carries the ship's Sending Stone in his bag of holding."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Where did Walker go?"
+            ]
+        },
+        "Glimmen": {
+            "existing": "Walker's mind-linked dragon.",
+            "entityType": "NPC",
+            "notes": [
+                "Has flown off without telling the party."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Why did Glimmen leave?"
+            ]
+        },
+        "Sending Stone": {
+            "existing": "A ship-linked sending stone.",
+            "entityType": "ITEM",
+            "notes": [
+                "Last documented with Walker since his departure for The Reach; in his bag of holding."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Ord": {
+            "existing": "Dragonborn paladin, Gatekeeper of Feldspar.",
+            "entityType": "PLAYER",
+            "notes": [
+                "Sent to get Carrick's sign-off."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        }
+    },
+    "misTranscriptions": [
+        {
+            "heard": "Carak",
+            "likely": "Carrick",
+            "notes": "Sylan asks Ord to fetch him."
+        },
+        {
+            "heard": "Odd",
+            "likely": "Ord",
+            "notes": "Addressed by Sylan."
+        },
+        {
+            "heard": "Hallowhart",
+            "likely": "",
+            "notes": "Place Sylan asks about; unknown."
+        }
+    ],
+    "openQuestions": [
+        "What magic lies beneath the table's wards?",
+        "Can Walker return through the table as a two-way door?"
+    ],
+    "newTerms": []
+}

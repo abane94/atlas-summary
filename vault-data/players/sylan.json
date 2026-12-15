@@ -259,6 +259,24 @@
         "Preparing to represent the party at the conclave council; suspects not all council members are on the party's side.",
         "Says they may need support to reach places tied to where the Emperor sat."
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "summary": "Introduced by Carrick, Sylan represented the party before the emergency conclave and revealed that Grixto is a lich. He struggled to explain the forgotten Arch realms to the council, deflected questions about the forgotten places, and claimed his team was exploring the city for clues about the Emperor's castle. Suspecting Cerillia Vaxina of using spies, he nonetheless accepted the offers of aid pending his party's return and agreed to call a side council with Houses Dorkin and Vaxina and the hobgoblins once the party is gathered. Using a pendant to whisper messages to Gerk, he deflected Kendall Dorkin's questions about the missing party members and sought to keep Walker's disappearance within a small circle, riding with Carrick to discuss what happened. He privately questioned Gerk about events and Walker's disappearance and asked about the penalty for inter-household assault. After apologizing to Therolyn, he went to the war room and found the eagle missing. He vouched for the war table investigation, chose the Weavers, and plans to contact Walker via the Sending Stone. He feels most elves in Allenbu dislike him but expects to like the Weavers.",
+      "notes": [
+        "Introduced by Carrick, he represented the party before the emergency conclave and revealed that Grixto is a lich.",
+        "Struggled to explain the forgotten Arch realms to the council and deflected questions about the forgotten places.",
+        "Claimed his team is exploring the city for clues about the Emperor's castle.",
+        "Suspects Cerillia Vaxina of using spies. Accepted the aid offers, pending his party's return.",
+        "Agreed to call a side council with Houses Dorkin and Vaxina and the hobgoblins once his party is gathered.",
+        "Uses a pendant to whisper messages to Gerk.",
+        "Deflected Kendall Dorkin's questions about the missing party members.",
+        "Wants to keep Walker's disappearance within a small circle. Rode with Carrick to discuss what happened.",
+        "Questioned Gerk privately about events and Walker's disappearance, and asked about the penalty for inter-household assault.",
+        "Apologized to Therolyn, then went to the war room and found the eagle missing.",
+        "Vouched for the war table investigation and chose the Weavers. Plans to contact Walker via the Sending Stone.",
+        "Feels most elves in Allenbu don't like him, but expects to like the Weavers."
+      ]
     }
   ],
   "openQuestions": [
@@ -268,7 +286,7 @@
   ],
   "linkTargets": [],
   "createdAt": "2026-08-11T14:02:08.336Z",
-  "updatedAt": "2026-12-10T21:38:24.191Z",
+  "updatedAt": "2026-12-15T02:12:44.443Z",
   "normalizedAliases": [
     "sylan",
     "sylan ivellio"

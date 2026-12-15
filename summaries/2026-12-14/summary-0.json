@@ -1,0 +1,221 @@
+{
+    "plotSections": [
+        {
+            "title": "The Emergency Conclave",
+            "bullets": [
+                "The party arrives at the palace for an emergency conclave called by Carrick after Sylan's return to Allenbu.",
+                "Present: the orcs, with Mandrel on a throne flanked by two other orcs; Houses Dorkin and Vaxina; Mikkel with the party; Mesric leading about half a dozen hobgoblins dressed in simple gray tunics.",
+                "Gerk is not yet present; he is returning with Ciri and Dana. Walker is away on his own side mission. Ord accompanies Sylan into the conclave.",
+                "Carrick calls for silence and announces that Sylan has returned from searching for the missing council members held hostage by Grixto. The members have not been found, but Sylan assures that they are alive. Carrick admits Sylan has not fully told him where he went or how he got back to Allenbu.",
+                "Sylan addresses the assembly. The party went to a terrible place Grixto is known to frequent, fought him, and thwarted his plans, but the council members were not there. The rest of the party is alive and is running down more leads within the city."
+            ]
+        },
+        {
+            "title": "Questioning by the Council",
+            "bullets": [
+                "An elf objects that Sylan said they fought Grixto when he had previously claimed to have killed him. Sylan says Gerk is on his way and, like most orcs, does not care for such proceedings.",
+                "Kendall Dorkin stands with arms folded, questioning Sylan. Sylan explains that Grixto is beyond a normal being: an undead thing, which the party has determined to be a lich. The revelation causes murmurs, especially among the orcs. Mesric and the hobgoblins listen attentively but stay silent.",
+                "Kendall says the seasement is being repaired so the elves could follow, but that seems less necessary now that the party came back elsewhere. Kendall demands to know where it led and where that leaves them.",
+                "Sylan struggles to explain that these places have been forgotten and are not meant to be known. Kendall dismisses this and sums it up as the party defeating Grixto yet getting no closer to the council members.",
+                "Sylan insists they are closer, having travelled far over the last few months.",
+                "Cerillia Vaxina asks what the other party members are doing in the city. Sylan says they suspect there is more to the Emperor's castle than meets the eye, and that they have learned more about Grixto's past.",
+                "Setting note: almost no one in Nyx knows of the Arch realms or keystones. An organization exists that is tasked with making people forget them; it is tied to someone the DM recalls as possibly named Fitzroy."
+            ]
+        }
+    ],
+    "chronologicalEvents": [
+        "The conclave convenes at the palace with the orcs, Houses Dorkin and Vaxina, the hobgoblins and the party present.",
+        "Carrick opens the meeting and gives Sylan the floor.",
+        "Sylan reports that the party fought Grixto in a terrible place but did not find the council members, who are still alive.",
+        "An elf challenges the claim that Grixto had been killed; Sylan says Gerk is on the way.",
+        "Sylan reveals that Grixto is a lich, causing murmurs among the assembly.",
+        "Kendall Dorkin presses Sylan about the seasement and where it leads; Sylan says these places are forgotten.",
+        "Cerillia Vaxina asks what the rest of the party is doing; Sylan says they are investigating the Emperor's castle."
+    ],
+    "entities": {
+        "Sylan": {
+            "existing": "Half-elf rogue, Gilbrick Gatekeeper",
+            "entityType": "PLAYER",
+            "notes": [
+                "Addressed the conclave and revealed that Grixto is a lich.",
+                "Struggled to explain the forgotten Arch realms to the council."
+            ],
+            "titles": [],
+            "personality": [
+                "Guarded about revealing the realms."
+            ],
+            "quotesThemes": [
+                "\"These places have been forgotten... are not meant to be known.\""
+            ],
+            "openQuestions": []
+        },
+        "Carrick": {
+            "existing": "Sylan's brother who holds the Ivellio seat",
+            "entityType": "NPC",
+            "notes": [
+                "Called the emergency conclave and introduced Sylan.",
+                "Says Sylan has not fully told him where he went."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Kendall Dorkin": {
+            "existing": "Acting head of House Dorkin",
+            "entityType": "NPC",
+            "notes": [
+                "Sceptically questioned Sylan, arms folded.",
+                "Says the seasement is being repaired so the elves could follow, but now considers that less necessary."
+            ],
+            "titles": [],
+            "personality": [
+                "Sceptical and blunt."
+            ],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Where did the seasement lead?"
+            ]
+        },
+        "Cerillia Vaxina": {
+            "existing": "Vaxina matron on the council",
+            "entityType": "NPC",
+            "notes": [
+                "Asked what the undead thing meant and what the other party members are doing in the city."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Mandrel": {
+            "existing": "Shadow Fist chieftain",
+            "entityType": "NPC",
+            "notes": [
+                "Sat on a throne at the conclave, flanked by two other orcs."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Mesric": {
+            "existing": "Elderly hobgoblin leader",
+            "entityType": "NPC",
+            "notes": [
+                "Led about six hobgoblins in gray tunics to the conclave; attentive but silent."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Grixto": {
+            "existing": "Hobgoblin lich, the Emperor",
+            "entityType": "NPC",
+            "notes": [
+                "His lich nature was revealed to the conclave by Sylan.",
+                "The party suspects there is more to his castle than meets the eye."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Seasement": {
+            "existing": "Shattered obsidian gateway",
+            "entityType": "OTHER",
+            "notes": [
+                "House Dorkin and the elves are repairing it."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        }
+    },
+    "misTranscriptions": [
+        {
+            "heard": "Mandril",
+            "likely": "Mandrel",
+            "notes": ""
+        },
+        {
+            "heard": "Vaccina",
+            "likely": "Vaxina",
+            "notes": ""
+        },
+        {
+            "heard": "Metric",
+            "likely": "Mesric",
+            "notes": ""
+        },
+        {
+            "heard": "Mazrak",
+            "likely": "Mesric",
+            "notes": "Hobgoblin leader at the conclave"
+        },
+        {
+            "heard": "Allen Boo",
+            "likely": "Allenbu",
+            "notes": ""
+        },
+        {
+            "heard": "Garrickstone",
+            "likely": "Grixto",
+            "notes": ""
+        },
+        {
+            "heard": "Grick Stowe",
+            "likely": "Grixto",
+            "notes": ""
+        },
+        {
+            "heard": "Grixel",
+            "likely": "Grixto",
+            "notes": ""
+        },
+        {
+            "heard": "Gerk Stowa",
+            "likely": "Grixto",
+            "notes": ""
+        },
+        {
+            "heard": "Grixos",
+            "likely": "Grixto",
+            "notes": ""
+        },
+        {
+            "heard": "Pendle Dorkan",
+            "likely": "Kendall Dorkin",
+            "notes": ""
+        },
+        {
+            "heard": "Cyrilin",
+            "likely": "Cerillia Vaxina",
+            "notes": ""
+        },
+        {
+            "heard": "Carrick",
+            "likely": "Carrick",
+            "notes": "Correct spelling"
+        },
+        {
+            "heard": "Fitzroy",
+            "likely": "",
+            "notes": "Linked to the forgetting organization; the DM was unsure of the name"
+        }
+    ],
+    "openQuestions": [
+        "Where did the seasement lead, and where does that leave the council?",
+        "Where are the missing council members?"
+    ],
+    "newTerms": [
+        {
+            "name": "Forgetting organization",
+            "notes": [
+                "An organization tasked with making people forget the Arch realms; possibly tied to someone named \"Fitzroy\"."
+            ]
+        }
+    ]
+}

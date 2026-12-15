@@ -1,0 +1,204 @@
+{
+    "plotSections": [
+        {
+            "title": "Aftermath of the Assault on Therolyn",
+            "bullets": [
+                "The elderly elf 'Therolyn' (heard also as 'Theroline', 'Therolin', 'Farylyn') is chief executive law advisor for the Vaxina family; she was throat-punched and knocked unconscious by a blonde woman dressed in Ivellio colors (Ciri in disguise), who sat beside her on a bench and asked her something before striking.",
+                "The DM explains the consequences: a higher household member assaulting another higher household member would go to the conclave, where the three households would deliberate on imprisonment or fines, not death. Had she been killed, it would be a warrantable offence and the Ivellio family's place in the conclave could be put in question.",
+                "Gerk gave a dramatic performance (roll of 16) claiming the woman was a spy who had used him, saving the Ivellio family's standing; Carrick looked dumbfounded.",
+                "Gerk offered to have the orcs tear the spy limb from limb and hang her from a tree; Therolyn called this a gross overestimate for an accosting and said the law must be followed. They traded remarks about orc honor, and Gerk claimed emotional damage and personal pride at being surprised by 'a teeny little woman'.",
+                "Gerk repeatedly offered Therolyn lamb as a peace offering; she declined.",
+                "Gerk said the spy did a distraction, went into the Emperor's war room and disappeared. Therolyn wished to press formal charges and initially sought to eliminate the Ivellio family from the matter, then questioned Gerk's attire; Gerk said he only wore the old sash (three teal threads woven with pocket lint), not a robe, and liked the color.",
+                "Therolyn concluded the Ivellio line should be vindicated, that an assassin or spy is in their midst possibly working with the hobgoblins, and that Carrick should lead an investigation. Carrick said he and Caleth would help her investigate, and that Sylan has work in the war room and would look for the assassin there.",
+                "Therolyn greeted Sylan, noting it had been some time; Sylan apologized for what happened to her and she said it was fine before turning to talk with Carrick."
+            ]
+        },
+        {
+            "title": "Return to the War Room",
+            "bullets": [
+                "Sylan, Gerk and Ord enter the war room about an hour and a half later in the day, while the Seasement archaeological work is in full operation with roughly thirty to forty people, most studying the Seasement.",
+                "The room has command tables for Ivellio, Dorkin and Vaxina plus smaller household stations.",
+                "The war table is on the right side behind miscellaneous items near an empty scribe station full of ledgers (where Ithrin had been before being sent to find Carrick); it is a simple marble table.",
+                "The table is completely empty; the eagle (Hunched eagle marker) is no longer on it. Gerk pantomimes events at the table; Sylan asks whether anyone can see magic, and Gerk cannot."
+            ]
+        }
+    ],
+    "chronologicalEvents": [
+        "Therolyn, Vaxina law advisor, is told by Gerk the attacker was a spy who used him.",
+        "Gerk offers to have orcs kill the spy and offers lamb; Therolyn refuses both.",
+        "Gerk says the spy vanished into the Emperor's war room.",
+        "Therolyn questions Gerk's sash, then decides the Ivellio line should be vindicated and an investigation led.",
+        "Carrick agrees to investigate with Caleth and says Sylan will search the war room.",
+        "Therolyn greets Sylan, who apologizes.",
+        "Party enters war room; Therolyn recounts the attack as doors close.",
+        "Party finds the marble war table empty with the eagle missing."
+    ],
+    "entities": {
+        "Therolyn": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "Elderly elf, chief executive law advisor for the Vaxina family.",
+                "Throat-punched and knocked unconscious on a bench by a blonde woman in Ivellio colors.",
+                "Wishes to press formal charges; agrees to investigation with Carrick.",
+                "Knows Sylan from before."
+            ],
+            "titles": [
+                "Chief executive law advisor of House Vaxina"
+            ],
+            "personality": [
+                "Insists on law and proper process"
+            ],
+            "quotesThemes": [
+                "The law is the lay of the land."
+            ],
+            "openQuestions": []
+        },
+        "Gerk": {
+            "existing": "Half-orc barbarian Doorman",
+            "entityType": "PLAYER",
+            "notes": [
+                "Convinced Therolyn the attacker was a spy who used him.",
+                "Offered lamb as peace offering; wears only the old teal sash."
+            ],
+            "titles": [],
+            "personality": [
+                "Overzealous, prideful"
+            ],
+            "quotesThemes": [
+                "Lamb as peace offering"
+            ],
+            "openQuestions": []
+        },
+        "Carrick": {
+            "existing": "Sylan's younger brother",
+            "entityType": "NPC",
+            "notes": [
+                "Agreed to lead an investigation with Caleth to find the 'assassin'."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Sylan": {
+            "existing": "Half-elf rogue",
+            "entityType": "PLAYER",
+            "notes": [
+                "Apologized to Therolyn; went to war room and found eagle missing."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Hunched eagle marker": {
+            "existing": "Hobgoblin legion standard",
+            "entityType": "ITEM",
+            "notes": [
+                "No longer on the war table in the war room."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Where did the eagle go?"
+            ]
+        },
+        "House Vaxina": {
+            "existing": "Elf council house",
+            "entityType": "GROUP",
+            "notes": [
+                "Has a command table in the war room; Therolyn is its law advisor."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Seasement": {
+            "existing": "Shattered obsidian gateway",
+            "entityType": "OTHER",
+            "notes": [
+                "Under reconstruction and study by the households, about 30-40 people present."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        }
+    },
+    "misTranscriptions": [
+        {
+            "heard": "Theroline",
+            "likely": "Therolyn",
+            "notes": ""
+        },
+        {
+            "heard": "Therolin",
+            "likely": "Therolyn",
+            "notes": ""
+        },
+        {
+            "heard": "Farylyn",
+            "likely": "Therolyn",
+            "notes": ""
+        },
+        {
+            "heard": "Vaccina",
+            "likely": "Vaxina",
+            "notes": ""
+        },
+        {
+            "heard": "Videos",
+            "likely": "Ivellio",
+            "notes": ""
+        },
+        {
+            "heard": "Villiers",
+            "likely": "Ivellio",
+            "notes": ""
+        },
+        {
+            "heard": "Vilius",
+            "likely": "Ivellio",
+            "notes": ""
+        },
+        {
+            "heard": "Caliph",
+            "likely": "Caleth",
+            "notes": ""
+        },
+        {
+            "heard": "C-Sement",
+            "likely": "Seasement",
+            "notes": ""
+        },
+        {
+            "heard": "CSMI",
+            "likely": "Seasement",
+            "notes": ""
+        },
+        {
+            "heard": "Docmar",
+            "likely": "",
+            "notes": "Possibly an orc title for Gerk; also Sardakma, Shah Dokmar"
+        },
+        {
+            "heard": "Kerrick",
+            "likely": "Carrick",
+            "notes": ""
+        }
+    ],
+    "openQuestions": [
+        "Where did the eagle marker go?"
+    ],
+    "newTerms": [
+        {
+            "name": "Conclave judgment",
+            "notes": [
+                "Assault between higher households goes before the three households for fines or imprisonment; killing is a warrantable offence."
+            ]
+        }
+    ]
+}

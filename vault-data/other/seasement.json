@@ -21,10 +21,19 @@
         "Its runes are soul-rending, likely tied to the Raven Queen.",
         "A body found there was an attendant of the Raven Queen's fields on the cliffsides."
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "summary": "House Dorkin and the elves are working to repair the shattered obsidian gateway of Seasement. The households are reconstructing and studying the structure, with roughly 30–40 people present at the site. Soren asked Sylan to confirm that Seasement required a sacrifice and that it is tied to the Raven Queen.",
+      "notes": [
+        "House Dorkin and the elves are repairing it.",
+        "The households are reconstructing and studying it, with about 30-40 people present.",
+        "Soren asked Sylan to confirm that it required a sacrifice and is tied to the Raven Queen."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-12-10T19:57:09.490Z",
-  "updatedAt": "2026-12-10T19:57:09.490Z"
+  "updatedAt": "2026-12-15T02:12:47.110Z"
 }

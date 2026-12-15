@@ -1,6 +1,8 @@
 {
   "name": "Kendall Dorkin",
-  "tags": [],
+  "tags": [
+    "title"
+  ],
   "slug": "Acting head of House Dorkin in the absence of the missing Elkar Dorkin.",
   "aliases": [],
   "normalizedAliases": [
@@ -26,10 +28,22 @@
         "Attends the conclave with his cupbearer, scribes, and judicial officials.",
         "Appears irritated and unwell."
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "summary": "Kendall Dorkin questioned Sylan sceptically with arms folded, explaining that the Seasement was being repaired so the elves could follow but that this now seemed less necessary. Kendall declared that House Dorkin would lead collaborative efforts to find the missing council members, challenged the party's lack of information, and offered House Dorkin's manpower and wizards, an offer seen as a political move. Kendall called the conclave to rest, then pressed Sylan for a side council schedule and about the missing comrades before concluding that there is a problem. Ciri referred to Kendall as 'weather boy'.",
+      "notes": [
+        "Questioned Sylan sceptically, arms folded.",
+        "Says the Seasement is being repaired so the elves could follow, but now considers that less necessary.",
+        "Declared that House Dorkin will lead collaborative efforts to find the missing council members.",
+        "Challenged the party's lack of information and offered House Dorkin manpower and wizards, which was seen as a political move.",
+        "Called the conclave to rest. Pressed Sylan for a side council schedule and about the missing comrades, then concluded there is a problem.",
+        "Ciri called him 'weather boy'."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-12-09T14:54:11.524Z",
-  "updatedAt": "2026-12-10T19:56:59.487Z"
+  "updatedAt": "2026-12-15T02:12:43.483Z"
 }

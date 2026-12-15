@@ -223,12 +223,23 @@
         "Used the alias 'Cordell' and a fake urgent summons from 'Lord Carrick' to trick the scribe Ithrin into leaving the war table.",
         "Placed the Worn Eagle marker on the marble war table and vanished along with it."
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "summary": "Walker's puzzle cube may be what brought the party back, though this remains uncertain. He posed as 'Cordell', a cousin of the Ivellio family, to lure the scribe Ithrin away from his post. He took the golden eagle figurine from the war table, and when he placed it back he vanished, apparently teleported away unintentionally. Placing the eagle at the matching spot may bring him back. He carries the ship's Sending Stone in his bag of holding.",
+      "notes": [
+        "His puzzle cube may be what brought the party back, though this is uncertain.",
+        "Posed as 'Cordell', an Ivellio cousin, to lure the scribe Ithrin away from his post.",
+        "Took the golden eagle figurine from the war table. When he placed it back, he vanished, apparently unintentionally teleported away.",
+        "Placing the eagle at the matching spot may bring him back.",
+        "Carries the ship's Sending Stone in his bag of holding."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-08-11T15:15:38.663Z",
-  "updatedAt": "2026-12-10T21:38:24.191Z",
+  "updatedAt": "2026-12-15T02:12:49.922Z",
   "normalizedAliases": [
     "walker"
   ]

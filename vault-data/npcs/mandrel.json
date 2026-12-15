@@ -28,10 +28,20 @@
         "Sits front and center at the conclave on a throne-like wooden seat, flanked by two orc council members.",
         "Holds the Grace of the Shardok Mar as Gerk's stand-in."
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "summary": "Mandrel sits on a throne at the conclave, flanked by two other orcs, and is often seen eating roast. She kept Gerk's council seat for him during his absence, while the orcs under her smashed many enemies, including hobgoblins. Upon Gerk's return she headbutted him and organized a raid on the hobgoblins set to leave tomorrow.",
+      "notes": [
+        "Sits on a throne at the conclave, flanked by two other orcs, and often eats roast.",
+        "Kept Gerk's council seat for him.",
+        "In Gerk's absence the orcs smashed many enemies, including hobgoblins.",
+        "Headbutted Gerk and organized a raid on the hobgoblins leaving tomorrow."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-12-09T14:54:15.052Z",
-  "updatedAt": "2026-12-10T19:56:59.282Z"
+  "updatedAt": "2026-12-15T02:12:46.140Z"
 }

@@ -124,6 +124,15 @@
       "notes": [
         "His palace in Allenbu has circular internal hallways."
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "summary": "Sylan revealed Grixto's nature as a lich to the conclave. The party also learned more about his past, and they now suspect there is more to his castle than meets the eye.",
+      "notes": [
+        "Sylan revealed his lich nature to the conclave.",
+        "The party has learned more about his past.",
+        "The party suspects there is more to his castle than meets the eye."
+      ]
     }
   ],
   "openQuestions": [
@@ -139,5 +148,5 @@
   ],
   "linkTargets": [],
   "createdAt": "2026-08-21T18:10:14.833Z",
-  "updatedAt": "2026-12-10T21:38:24.191Z"
+  "updatedAt": "2026-12-15T02:12:46.166Z"
 }

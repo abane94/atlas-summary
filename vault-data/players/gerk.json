@@ -238,6 +238,19 @@
         "Drew the most attention from the palace scribes.",
         "Returned to the conclave with Dana by cart."
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "summary": "The orcs hail Gerk as 'Shardok Mar' and lift him onto their shoulders, expecting him to sit and speak for them at the conclave, though he hates the politicians there. He agrees to join the orc raid on the hobgoblins leaving tomorrow, then leaves the orcs to help find his friends, promising to return for dinner; he is given a platter of roast lamb, which he offers to others, including as a peace offering. Gerk tells Therolyn that the blonde attacker was a spy who used him and later assaulted him too, and convinces Therolyn of this. He insists he hurt no one and only lied a little. He wears only the old teal sash.",
+      "notes": [
+        "The orcs hail him as 'Shardok Mar' and lift him on their shoulders.",
+        "Expected to sit and speak for the orcs at the conclave. Hates the politicians there.",
+        "Agreed to join the orc raid on the hobgoblins leaving tomorrow.",
+        "Left the orcs to help find his friends, promising to return for dinner. He was given a platter of roast lamb, which he offered to others.",
+        "Claimed to Therolyn that the blonde attacker was a spy who used him and later assaulted him too, and convinced Therolyn of it.",
+        "Says he hurt no one and only lied a little.",
+        "Offered lamb as a peace offering. Wears only the old teal sash."
+      ]
     }
   ],
   "openQuestions": [
@@ -250,7 +263,7 @@
   ],
   "linkTargets": [],
   "createdAt": "2026-08-11T14:01:01.004Z",
-  "updatedAt": "2026-12-10T21:38:24.191Z",
+  "updatedAt": "2026-12-15T02:12:49.666Z",
   "normalizedAliases": [
     "gerk"
   ]

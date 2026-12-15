@@ -27,10 +27,19 @@
         "Has strangely held no counsel with his advisors, per Carrick's informants.",
         "Leads a delegation of only about six hobgoblins dressed in plain gray."
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "summary": "Mesric led a group of about six hobgoblins dressed in gray tunics to the conclave, where he remained attentive but silent for much of the proceedings. He offered the hobgoblins' aid in finding the betrayer. Acknowledging that the hobgoblins have been shunned, he offered to step back, but ultimately accepted a place on the side council on behalf of 'the Legionless'.",
+      "notes": [
+        "Led about six hobgoblins in gray tunics to the conclave and stayed attentive but silent.",
+        "Offered hobgoblin aid to find the betrayer.",
+        "Offered to step back because the hobgoblins have been shunned, then accepted the side council on behalf of 'the Legionless'."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-12-09T14:54:13.619Z",
-  "updatedAt": "2026-12-10T19:56:58.451Z"
+  "updatedAt": "2026-12-15T02:12:46.954Z"
 }

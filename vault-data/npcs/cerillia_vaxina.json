@@ -24,10 +24,20 @@
         "Looks intrigued at the conclave.",
         "Carrick expects her to be more receptive if deities are involved."
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "summary": "Cerillia Vaxina pressed the party with questions about what the undead revelation meant, what the other party members are doing in the city, and how the party returned. She calls for order with a brass-bottomed, shillelagh-like cane, and stomped it when the conclave rested. While her scribes take notes, she watches everyone closely, and Sylan suspects she uses spies. She also questioned whether the side council was proper and formally requested that House Vaxina be included in it.",
+      "notes": [
+        "Asked what the undead revelation meant, what the other party members are doing in the city, and how the party returned.",
+        "Uses a brass-bottomed, shillelagh-like cane to call for order, and stomped it when the conclave rested.",
+        "Observes everyone while her scribes take notes. Sylan suspects her of using spies.",
+        "Raised the issue of whether the side council was proper and formally asked for House Vaxina's inclusion."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-12-09T14:54:11.008Z",
-  "updatedAt": "2026-12-10T19:57:00.298Z"
+  "updatedAt": "2026-12-15T02:12:43.642Z"
 }

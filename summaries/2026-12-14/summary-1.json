@@ -1,0 +1,269 @@
+{
+    "plotSections": [
+        {
+            "title": "Sylan Questioned Before the Conclave",
+            "bullets": [
+                "Sylan tells the conclave that the places they went have been forgotten and are not meant to be known. He says the party has gained new knowledge about Grixto's past, which raised more questions.",
+                "The DM's NPC voice presses him on where his other teammates are in the city. The NPC suggests they might be planting information so the party can stage a 'we found him' moment.",
+                "Cerillia Vaxina (heard as 'Syrolin') asks how the party got back after the spell/arch was broken.",
+                "Sylan says a party member had an ability to bring them back, but it was not very accurate. In character, he suggests they lost at least a month of time.",
+                "The conclave asks whether the nameless place was a pocket dimension housing an evil lich. Sylan says it could be described that way, but he is not magically inclined.",
+                "About three months have passed since the party left."
+            ],
+            "bullets_note": ""
+        },
+        {
+            "title": "Recap: The Astral Jaunt",
+            "bullets": [
+                "The party stopped the keystone from firing with the help of a fate coin. This caused a shockwave and the destruction of the Emperor's working in Midgard, and three months passed even though they spent less than a day in Gilbrick.",
+                "The event is an astral jaunt, colloquially called 'Visions of the Vale/Veil': an extremely rare magical event that stutter-stepped time. The party saw visions through different arches, including scenes that looked like World War Two. People who weren't expecting it suffered side effects.",
+                "Sylan used his sword to return toward Gilbrick, where there was more foot traffic on the planes.",
+                "The party was teleported to Atmont Ant Valia, probably because it was near the gatehouse. They waited six days there for Plymouth Gawater, whom they had messaged.",
+                "The party's boat had been left in a tunnel or cave in Nyx and was later brought back, probably by Plymouth. Plymouth had earlier been brought to Nyx by one of the Yotin secundus at the party's request."
+            ]
+        },
+        {
+            "title": "House Dorkin Joins the Search",
+            "bullets": [
+                "Kendall Dorkin steps into the middle of the floor and declares that the Ivellio have done their part. He says it is now the Dorkin's turn to lead collaborative work between the families to find the missing council members, and he calls Sylan's leads informative.",
+                "The Dorkin side murmurs agreement. The Vaxina and the orcs grow grumpier.",
+                "Ord stays silent and watches the exchange."
+            ]
+        },
+        {
+            "title": "Gerk and Ciri Enter the Conclave",
+            "bullets": [
+                "Kaleth guides Gerk and Ciri back to the council area. She warns them they will face questions immediately, and that the orcs have only just been told Gerk is active, so he may be asked to sit and speak for them.",
+                "Gerk asks to be stabbed. Kaleth says striking anyone in the conclave building is against the rules. She mentions that Mandrel mostly sits eating roast, and that refreshments can be called for.",
+                "Ciri asks for a drink. A servant pours her red wine into a crystalline cup.",
+                "They enter the amphitheater. Ord and Mikkel stand with the Ivellio in teal, and Carrick and Sylan stand with Kendall Dorkin in the center.",
+                "The orcs howl, leap the barrier and lift Gerk skyward, chanting 'Shardok Mor'. Cerillia taps a brass-bottomed shillelagh-like cane to restore order.",
+                "Mandrel steps down from the throne and greets Gerk as 'Shardok Mor'. She says she kept his place on the council, that the orcs have smashed many in his absence, and that they now wish to smash with him.",
+                "Gerk praises what they did to the hobgoblins and offers a handshake."
+            ]
+        }
+    ],
+    "chronologicalEvents": [
+        "Sylan tells the conclave the places they visited are forgotten and the party has learned more about Grixto's past.",
+        "The conclave questions what Sylan's teammates are doing in the city and suggests they could be planting evidence.",
+        "Cerillia asks how the party returned. Sylan says a companion's ability brought them back inaccurately and that they lost time.",
+        "It is established that about three months have passed, recapping the astral jaunt.",
+        "Kendall Dorkin announces House Dorkin will lead a collaborative search for the missing council members.",
+        "Kaleth prepares Gerk and Ciri, and Ciri receives red wine.",
+        "Gerk and Ciri enter, and the orcs lift Gerk, chanting 'Shardok Mor'.",
+        "Cerillia calls for order with her cane.",
+        "Mandrel greets Gerk and pledges the orcs to smash alongside him, and Gerk offers a handshake."
+    ],
+    "entities": {
+        "Sylan": {
+            "existing": "Half-elf rogue, Gilbrick Gatekeeper",
+            "entityType": "PLAYER",
+            "notes": [
+                "Represents the party before the conclave and deflects questions about the forgotten places.",
+                "Claims his team is exploring the city for clues about the Emperor's castle."
+            ],
+            "titles": [],
+            "personality": [
+                "Guarded about secret knowledge"
+            ],
+            "quotesThemes": [
+                "\"These places have been forgotten... are not meant to be known.\""
+            ],
+            "openQuestions": []
+        },
+        "Gerk": {
+            "existing": "Half-orc barbarian Doorman",
+            "entityType": "PLAYER",
+            "notes": [
+                "The orcs hail him as 'Shardok Mor' and lift him on their shoulders.",
+                "Expected to sit and speak for the orcs at the conclave.",
+                "Hates the politicians in the conclave."
+            ],
+            "titles": [
+                "Shardok Mor"
+            ],
+            "personality": [
+                "Dislikes politics"
+            ],
+            "quotesThemes": [
+                "\"Can you just stab me right now?\""
+            ],
+            "openQuestions": []
+        },
+        "Ciri": {
+            "existing": "Half-elf rogue, Lith keeper",
+            "entityType": "PLAYER",
+            "notes": [
+                "Takes red wine before entering the conclave."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Ord": {
+            "existing": "Dragonborn paladin",
+            "entityType": "PLAYER",
+            "notes": [
+                "Stays silent at the conclave next to Mikkel, among the Ivellio."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Walker": {
+            "existing": "Half-elf dragon rider",
+            "entityType": "PLAYER",
+            "notes": [
+                "His puzzle cube may be what brought the party back; this is uncertain."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Kendall Dorkin": {
+            "existing": "Acting head of House Dorkin",
+            "entityType": "NPC",
+            "notes": [
+                "Declares that House Dorkin will lead collaborative efforts to find the missing council members."
+            ],
+            "titles": [],
+            "personality": [
+                "Performative"
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Cerillia Vaxina": {
+            "existing": "Vaxina matron",
+            "entityType": "NPC",
+            "notes": [
+                "Asks how the party returned.",
+                "Uses a brass-bottomed shillelagh-like cane to call for order."
+            ],
+            "titles": [],
+            "personality": [
+                "Skeptical"
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Kaleth": {
+            "existing": "Ivellio attendant",
+            "entityType": "NPC",
+            "notes": [
+                "Guides Gerk and Ciri into the conclave and warns them about the questioning ahead."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Mandrel": {
+            "existing": "Shadow Fist chieftain",
+            "entityType": "NPC",
+            "notes": [
+                "Kept Gerk's council seat for him.",
+                "The orcs smashed many enemies in his absence, including hobgoblins.",
+                "Sits on a throne at the conclave and often eats roast."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [
+                "\"We wish to smash now with you.\""
+            ],
+            "openQuestions": []
+        },
+        "Plymouth Gawater": {
+            "existing": "Gnome artificer",
+            "entityType": "NPC",
+            "notes": [
+                "The party waited six days for him at Atmont Ant Valia.",
+                "He probably retrieved the party's boat from Nyx."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Grixto": {
+            "existing": "Hobgoblin lich",
+            "entityType": "NPC",
+            "notes": [
+                "The party has learned more about his past."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        }
+    },
+    "misTranscriptions": [
+        {
+            "heard": "Syrolin",
+            "likely": "Cerillia Vaxina",
+            "notes": "Vaxina speaker"
+        },
+        {
+            "heard": "Syrulin",
+            "likely": "Cerillia Vaxina",
+            "notes": "Tapping the cane, Vaxina"
+        },
+        {
+            "heard": "Cyrilin",
+            "likely": "Cerillia Vaxina",
+            "notes": ""
+        },
+        {
+            "heard": "Grickdo Grixos",
+            "likely": "Grixto",
+            "notes": ""
+        },
+        {
+            "heard": "Kelleth",
+            "likely": "Kaleth",
+            "notes": ""
+        },
+        {
+            "heard": "vaccina",
+            "likely": "House Vaxina",
+            "notes": ""
+        },
+        {
+            "heard": "Dorkan",
+            "likely": "House Dorkin",
+            "notes": ""
+        },
+        {
+            "heard": "Fitzroy",
+            "likely": "",
+            "notes": "Name the DM was unsure of"
+        },
+        {
+            "heard": "Atmont Ant Valia",
+            "likely": "",
+            "notes": "Place where the party was teleported"
+        }
+    ],
+    "openQuestions": [
+        "How exactly did the party get back from the nameless place?",
+        "Where are Sylan's other team members in the city?"
+    ],
+    "newTerms": [
+        {
+            "name": "Astral jaunt",
+            "notes": [
+                "Also called Visions of the Vale/Veil.",
+                "An extremely rare event that stutter-stepped time and caused the party's three-month jump."
+            ]
+        },
+        {
+            "name": "Shardok Mor",
+            "notes": [
+                "The orcs' chant and title for Gerk."
+            ]
+        }
+    ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Therolyn",
+  "tags": [],
+  "slug": "Elderly elf law advisor of House Vaxina who was assaulted by someone in Ivellio colors while investigating ration shortages.",
+  "aliases": [],
+  "normalizedAliases": [
+    "therolyn"
+  ],
+  "filename": "npcs/therolyn.md",
+  "description": "Therolyn is an elderly elf who serves as chief executive law advisor of House Vaxina. He has a prior acquaintance with Sylan.",
+  "type": "NPC",
+  "log": [
+    {
+      "date": "2026-12-14",
+      "summary": "While studying ration shortage records against farm exports, Therolyn was punched in the throat by Ciri, a blonde woman wearing Ivellio colors, and left unconscious on a bench. He remembers Ciri most clearly, then Gerk, and Walker less so. He initially wanted to press formal assault charges against House Ivellio on behalf of House Vaxina, but Gerk convinced him the attacker was a spy, and he agreed to an investigation led by Carrick instead. Sylan, whom he knows from before, apologized to him.",
+      "notes": [
+        "Was studying ration shortage records against farm exports when Ciri, a blonde woman in Ivellio colors, punched him in the throat and left him unconscious on a bench.",
+        "Remembers Ciri best, then Gerk, and Walker less.",
+        "Wants to press formal assault charges against House Ivellio on behalf of House Vaxina.",
+        "Gerk convinced him the attacker was a spy. He agreed to an investigation led by Carrick.",
+        "Knows Sylan from before. Sylan apologized to him."
+      ]
+    }
+  ],
+  "openQuestions": [],
+  "linkTargets": [],
+  "createdAt": "2026-12-15T02:13:00.580Z",
+  "updatedAt": "2026-12-15T02:13:00.580Z"
+}

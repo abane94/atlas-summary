@@ -1,0 +1,25 @@
+{
+  "name": "Angeline",
+  "tags": [],
+  "slug": "An Ivellio scribe assisting with the Seasement and taking over Ithrin's work.",
+  "aliases": [],
+  "normalizedAliases": [
+    "angeline"
+  ],
+  "filename": "npcs/angeline.md",
+  "description": "Angeline is an Ivellio scribe who assists with the Seasement.",
+  "type": "NPC",
+  "log": [
+    {
+      "date": "2026-12-14",
+      "summary": "Angeline is helping with the Seasement and is taking over Ithrin's work.",
+      "notes": [
+        "An Ivellio scribe who helps with the Seasement and is taking over Ithrin's work."
+      ]
+    }
+  ],
+  "openQuestions": [],
+  "linkTargets": [],
+  "createdAt": "2026-12-15T02:12:58.172Z",
+  "updatedAt": "2026-12-15T02:12:58.172Z"
+}

@@ -30,6 +30,16 @@
         "Its markers were missing when the houses recovered it.",
         "Placing the Worn Eagle on it teleported Walker away."
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "summary": "The war table shows no magic to Detect Magic or to Ivellio's tests. Soren believes it is linked to a two-way teleport key, the eagle. Its runes are being traced, and the table will be placed on the Weavers' cosmic loom so its wards can be examined.",
+      "notes": [
+        "Shows no magic to Detect Magic or to Ivellio tests.",
+        "Soren believes it is linked to a two-way teleport key, the eagle.",
+        "Its runes are being traced.",
+        "Will be placed on the Weavers' cosmic loom so its wards can be examined."
+      ]
     }
   ],
   "openQuestions": [
@@ -37,5 +47,5 @@
   ],
   "linkTargets": [],
   "createdAt": "2026-11-28T18:10:08.636Z",
-  "updatedAt": "2026-12-10T19:56:54.270Z"
+  "updatedAt": "2026-12-15T02:12:55.519Z"
 }

@@ -1,0 +1,220 @@
+{
+    "plotSections": [
+        {
+            "title": "Gerk's Return to the Orcs",
+            "bullets": [
+                "As Gerk enters the conclave amphitheater, the orcs leap the barrier, lift him skyward and chant his title 'Shardok Mar'; he lets them carry him.",
+                "Mandrel steps down from the throne, tells Gerk she has kept his place on the council and that the orcs have smashed many hobgoblins in his absence; she headbutts him in greeting.",
+                "Mandrel calls the hobgoblins rats and invites Gerk on a hobgoblin-hunting raiding party leaving tomorrow, lasting 'until they are all dead'; Gerk agrees to add it to his itinerary.",
+                "Gerk has an orc fetch Ord over to the orc side; the orcs bodily carry Ord over and offer roast lamb and wine, which Ord accepts so as not to offend."
+            ]
+        },
+        {
+            "title": "Kendall Dorkin's Challenge",
+            "bullets": [
+                "Cerillia Vaxina taps a brass-bottomed shillelagh-like cane to restore order.",
+                "Kendall Dorkin presses Gerk and Ciri on what they found; Gerk defers to Sylan's storytelling and says he is a 'protect and smasher', not a finder-outer.",
+                "Ciri mocks Kendall ('weather boy'), and he remarks on the household's lack of manners; she accuses him of only talking while the party acts.",
+                "Kendall summarizes: the party claimed to kill the lich in an unnamed lost location reached via the seasement, did not explain how they got out, spent time in Glaive, and returned with members off investigating and two returning empty-handed. He notes Sylan's own sister is among the missing council members.",
+                "Kendall offers the full manpower of House Dorkin, together with House Ivellio and the Shardok Mar, to find the three council members and the lich, asking where the next lead is.",
+                "Three months have passed in Nyx while the party spent far less time in Gilbrick; any spy correspondence about them would be only about two weeks old, and none of the houses knew the party was coming.",
+                "Sylan watches Cerillia Vaxina, suspecting she may have spies; she is observing everyone, including Mikkel and Ord, while Vaxina scribes take notes. Sylan believes she has more going on than Dorkin.",
+                "Kendall's offer is read as a political move to formally join the search.",
+                "Sylan defends the houses: the party said it would handle the search and left them a country to run."
+            ]
+        },
+        {
+            "title": "Offers of Aid",
+            "bullets": [
+                "Mesric speaks for the first time, asking for names or locations, and offers hobgoblin help in finding their former betrayer (the Emperor) to aid House Ivellio.",
+                "Sylan accepts both offers once the rest of the party returns, asking hobgoblins for information and Dorkin for arcane assistance; Kendall says he has many wizards.",
+                "Cerillia cuts in, asking Sylan whether he proposes a side council outside the conclave."
+            ]
+        }
+    ],
+    "chronologicalEvents": [
+        "Orcs carry Gerk aloft chanting 'Shardok Mar'.",
+        "Cerillia Vaxina restores order with her cane.",
+        "Mandrel greets and headbutts Gerk, invites him on tomorrow's hobgoblin raid; Gerk accepts.",
+        "Kendall Dorkin questions Gerk and Ciri; Ciri insults him.",
+        "Kendall summarizes the party's thin report and offers House Dorkin's manpower.",
+        "Sylan studies Cerillia, suspecting spies.",
+        "Ord is carried to the orc side and given roast lamb and wine.",
+        "Mesric offers hobgoblin aid against the betrayer.",
+        "Sylan accepts aid from hobgoblins and Dorkin's wizards.",
+        "Cerillia asks if Sylan wants a side council."
+    ],
+    "entities": {
+        "Gerk": {
+            "existing": "Half-orc barbarian Doorman",
+            "entityType": "PLAYER",
+            "notes": [
+                "Hailed by orcs as Shardok Mar; agreed to join hobgoblin raid leaving tomorrow."
+            ],
+            "titles": [
+                "Shardok Mar"
+            ],
+            "personality": [
+                "Calls himself a protect-and-smasher"
+            ],
+            "quotesThemes": [
+                "I'm more of a protect and smasher."
+            ],
+            "openQuestions": []
+        },
+        "Mandrel": {
+            "existing": "Shadow Fist chieftain",
+            "entityType": "NPC",
+            "notes": [
+                "Kept Gerk's council place; raided hobgoblins; headbutted Gerk; organized raid leaving tomorrow."
+            ],
+            "titles": [],
+            "personality": [
+                "Bloodthirsty toward hobgoblins"
+            ],
+            "quotesThemes": [
+                "Until they are all dead."
+            ],
+            "openQuestions": []
+        },
+        "Kendall Dorkin": {
+            "existing": "Acting head of House Dorkin",
+            "entityType": "NPC",
+            "notes": [
+                "Challenged the party's lack of information; offered House Dorkin manpower and wizards; seen as a political move."
+            ],
+            "titles": [],
+            "personality": [
+                "Condescending, ambitious"
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Cerillia Vaxina": {
+            "existing": "Vaxina matron",
+            "entityType": "NPC",
+            "notes": [
+                "Uses brass-bottomed shillelagh cane for order; observes everyone; scribes take notes; suspected by Sylan of spies; asked about side council."
+            ],
+            "titles": [],
+            "personality": [
+                "Reserved, watchful"
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Mesric": {
+            "existing": "Hobgoblin council leader",
+            "entityType": "NPC",
+            "notes": [
+                "Offered hobgoblin aid to find the betrayer."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Ciri": {
+            "existing": "Half-elf rogue",
+            "entityType": "PLAYER",
+            "notes": [
+                "Called Kendall 'weather boy' and berated him."
+            ],
+            "titles": [],
+            "personality": [
+                "Brash"
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Sylan": {
+            "existing": "Half-elf rogue",
+            "entityType": "PLAYER",
+            "notes": [
+                "Suspects Cerillia; accepted aid offers pending party return."
+            ],
+            "titles": [],
+            "personality": [
+                "Diplomatic"
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Ord": {
+            "existing": "Dragonborn paladin",
+            "entityType": "PLAYER",
+            "notes": [
+                "Carried to orc side, ate roast lamb."
+            ],
+            "titles": [],
+            "personality": [
+                "Polite"
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        }
+    },
+    "misTranscriptions": [
+        {
+            "heard": "Syrulin uh uh vaccine",
+            "likely": "Cerillia Vaxina",
+            "notes": ""
+        },
+        {
+            "heard": "Cyrillian",
+            "likely": "Cerillia Vaxina",
+            "notes": ""
+        },
+        {
+            "heard": "Sir Reline Vexina",
+            "likely": "Cerillia Vaxina",
+            "notes": ""
+        },
+        {
+            "heard": "Raxina",
+            "likely": "Cerillia Vaxina",
+            "notes": ""
+        },
+        {
+            "heard": "Vacina",
+            "likely": "Cerillia Vaxina",
+            "notes": ""
+        },
+        {
+            "heard": "Mezrak",
+            "likely": "Mesric",
+            "notes": ""
+        },
+        {
+            "heard": "Kendall Dorkan",
+            "likely": "Kendall Dorkin",
+            "notes": ""
+        },
+        {
+            "heard": "Dawkins",
+            "likely": "Dorkin",
+            "notes": ""
+        },
+        {
+            "heard": "harpgoblins",
+            "likely": "hobgoblins",
+            "notes": ""
+        },
+        {
+            "heard": "Glave",
+            "likely": "",
+            "notes": "possibly Gilbrick"
+        }
+    ],
+    "openQuestions": [
+        "Will a side council outside the conclave be held?"
+    ],
+    "newTerms": [
+        {
+            "name": "Shardok Mar",
+            "notes": [
+                "Orc title for Gerk."
+            ]
+        }
+    ]
+}

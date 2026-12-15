@@ -1,0 +1,187 @@
+{
+    "plotSections": [
+        {
+            "title": "Walker's Disappearance at the War Table",
+            "bullets": [
+                "After Walker placed the golden eagle figurine on the Emperor's war table and vanished, the table is now empty and the eagle is gone.",
+                "Ord cast Detect Magic on the table but sensed no magical aura at all; the party's tokens of blind-eyed speech negate detection magic on themselves, so they do not glow.",
+                "The DM framed the total absence of magic as telling: either Walker simply walked off or some warding or hidden passageway is shrouding the table from scrying and detection. Ord concluded someone is trying to dupe them.",
+                "Sylan considered casting Dispel Magic but held off for fear of breaking the whole linked effect.",
+                "Sylan also suggested using his lantern to reveal something, proposing to cover it with a blanket or cloth so it would not draw the city's attention as it did before when he and 'Gord' worked together (Gerk recalled a portal opening and the city rushing toward them)."
+            ]
+        },
+        {
+            "title": "Consulting Soren",
+            "bullets": [
+                "Sylan sought an Ivellio wizard near the command table, where three individuals stood; he recognized two, including Soren (heard as Solren/Solerin/Solarin), higher up in House Ivellio, handling record keeping and archaeological and artifact investigations as chief artifactor, with some magical ability but not an archmage.",
+                "Soren recognized Gerk as one of Sylan's friends who had been there about an hour earlier, and said the table had been archived as mundane, filed with placeholder artifacts that are historic but not magical.",
+                "Before leaving, Soren handed off a tome to be filed and ordered the runes on the table traced more carefully, saying they needed refining.",
+                "Soren asked Sylan to confirm what his friends said earlier: that a sacrifice was needed to open the seasement and that it has ties to the Raven Queen. Sylan said he could confirm it and offered to explain fully, including how they used the seasement, in exchange for quick help.",
+                "Sylan told Soren that a companion put an item formerly on the table back onto it and disappeared. Soren was alarmed that items had been taken from the room without being inventoried; Sylan admitted the item was a golden eagle figurine and that the party also has maps of hobgoblin movements, but no other game pieces or tokens.",
+                "Soren tapped the table in several places with a thin six-inch silvery tuning fork, listening to its resonance, and concluded the figurine is probably a two-way teleportation key: if Walker places it on the matching spot wherever he went, he should teleport back.",
+                "Soren said the household weavers are busy investigating other matters and asked how important this was; Sylan called it of the highest, council-level importance that all three families rely on.",
+                "Soren asked that Kerrick (Carrick) weigh in and sign off before the weavers are pulled from their tasks; Sylan said Carrick is busy in another room with a matter involving the gods and offered to vouch himself. Soren mentioned hearing that another family member had been accosted.",
+                "Soren said the matter must be taken to the weavers."
+            ]
+        }
+    ],
+    "chronologicalEvents": [
+        "Ord casts Detect Magic on the war table and detects nothing; the party's blind-eyed speech tokens hide their own auras.",
+        "The DM suggests the lack of magic points to a warding or hidden passage shrouding the table.",
+        "Sylan weighs Dispel Magic and using his lantern covered by a cloth, but does neither.",
+        "Sylan approaches Soren at the command table and asks for help.",
+        "Soren says the table was archived as mundane, orders the table runes traced more carefully, and asks Sylan to confirm the seasement's sacrifice and Raven Queen ties.",
+        "Sylan explains Walker's disappearance and admits the party took an uninventoried golden eagle figurine and maps of hobgoblin movements.",
+        "Soren tests the table with a silvery tuning fork and judges the eagle a likely two-way teleport key.",
+        "Soren asks for Carrick's sign-off before pulling the household weavers; Sylan vouches instead, citing Carrick's business with the gods.",
+        "Soren agrees the matter must be brought to the weavers."
+    ],
+    "entities": {
+        "Soren": {
+            "existing": "House Ivellio's lead artifact inquisitor overseeing the seasement reconstruction.",
+            "entityType": "NPC",
+            "notes": [
+                "Higher up in House Ivellio; handles record keeping and archaeological and artifact investigations; has some magic but is not an archmage.",
+                "Had archived the war table as mundane.",
+                "Asked Sylan to confirm the seasement required a sacrifice and is tied to the Raven Queen.",
+                "Was alarmed the party removed uninventoried items.",
+                "Used a six-inch silvery tuning fork to test the table and judged the eagle a two-way teleport key.",
+                "Wants Carrick's sign-off before pulling the household weavers."
+            ],
+            "titles": [
+                "Chief artifactor"
+            ],
+            "personality": [
+                "Procedural and concerned with proper inventory"
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "War table": {
+            "existing": "",
+            "entityType": "ITEM",
+            "otherEntityType": "",
+            "notes": [
+                "Emperor's war table in Allenbu: shows no magic to Detect Magic or Ivellio tests; Soren believes it is linked to a two-way teleport key (the eagle). Its runes are being traced."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Where did Walker teleport to?"
+            ]
+        },
+        "Hunched eagle marker": {
+            "existing": "High-ranking hunched eagle Elrus calls a hobgoblin legion standard.",
+            "entityType": "ITEM",
+            "notes": [
+                "The golden eagle figurine taken uninventoried from the war table; placing it back made Walker vanish; Soren thinks it is a two-way teleport key."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Walker": {
+            "existing": "Half-elf dragon rider and fighter bonded to Glimmen.",
+            "entityType": "PLAYER",
+            "notes": [
+                "Vanished after placing the eagle figurine on the war table; may return by placing it at the matching spot."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Carrick": {
+            "existing": "Sylan's younger brother holding the Ivellio seat.",
+            "entityType": "NPC",
+            "notes": [
+                "Soren wants his sign-off to pull the weavers; Sylan says he is busy with a matter involving the gods."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        }
+    },
+    "misTranscriptions": [
+        {
+            "heard": "Solren",
+            "likely": "Soren",
+            "notes": "Ivellio chief artifactor"
+        },
+        {
+            "heard": "Solerin",
+            "likely": "Soren",
+            "notes": ""
+        },
+        {
+            "heard": "Solarin",
+            "likely": "Soren",
+            "notes": ""
+        },
+        {
+            "heard": "Sarin",
+            "likely": "Soren",
+            "notes": ""
+        },
+        {
+            "heard": "Solar",
+            "likely": "Soren",
+            "notes": ""
+        },
+        {
+            "heard": "Kerrick",
+            "likely": "Carrick",
+            "notes": "Sign-off needed"
+        },
+        {
+            "heard": "Ivellio household",
+            "likely": "House Ivellio",
+            "notes": ""
+        },
+        {
+            "heard": "Elios",
+            "likely": "Ivellio",
+            "notes": ""
+        },
+        {
+            "heard": "sea smint",
+            "likely": "Seasement",
+            "notes": ""
+        },
+        {
+            "heard": "C SMIT",
+            "likely": "Seasement",
+            "notes": ""
+        },
+        {
+            "heard": "easement",
+            "likely": "Seasement",
+            "notes": ""
+        },
+        {
+            "heard": "Gord",
+            "likely": "",
+            "notes": "Who worked with Sylan opening a portal; possibly Gerk"
+        }
+    ],
+    "openQuestions": [
+        "Where did Walker teleport to, and will the weavers help bring him back?"
+    ],
+    "newTerms": [
+        {
+            "name": "Token of blind-eyed speech",
+            "notes": [
+                "Charms the party wears that negate detection magic on them."
+            ]
+        },
+        {
+            "name": "Household weavers",
+            "notes": [
+                "Ivellio family mages whose help requires approval from the family head."
+            ]
+        }
+    ]
+}

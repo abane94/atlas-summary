@@ -1,0 +1,230 @@
+{
+    "plotSections": [
+        {
+            "title": "Leaving the Feast",
+            "bullets": [
+                "Gerk insists on leaving dinner to help his friends; his hostess (voiced by the DM) gives him a whole platter of lamb to make him strong, promising more lamb and pig next time and joking that elves eat less than orcs.",
+                "Gerk tries to lift Sylan to show him off but grabs an empty robe instead; Sylan claims he is too busy to be picked up.",
+                "Gerk hands the lamb platter to Ord to carry, and the party eats it as they walk.",
+                "Sylan thanks Carrick for his help and tells him he must find the rest of the party. Carrick had already suspected trouble when only some of the party came back."
+            ]
+        },
+        {
+            "title": "Glimmen Gone and Walker Missing",
+            "bullets": [
+                "Outside the council (conclave) chambers, in the private Ivellio wing, the cupbearer Kaleth arrives panicked: Walker's dragon Glimmen has taken off with a roar and vanished into the clouds.",
+                "Kaleth is a lower cousin of Sylan in House Ivellio and has served as Carrick's cupbearer since he took up the political side of the family. She helped sneak the party in and out.",
+                "Gerk tells Sylan, as discreetly as he can, that Walker placed the 'little gold thing' taken from the other table onto a table, then disappeared. Gerk and Ciri admit they are not great detectives.",
+                "Sylan decides to head to that table as quickly as possible. He now understands that Walker is missing and that this is serious."
+            ]
+        },
+        {
+            "title": "Ithrin and 'Cordell'",
+            "bullets": [
+                "An angry Ivellio scribe, Ithrin, confronts Carrick. A runner had pulled Ithrin off his post transferring letters in the Emperor's chambers, supposedly on Carrick's orders. Carrick never sent for him.",
+                "The impostor wore Ivellio colours and claimed to be a household cousin. Ithrin plans to give 'Cordell' a piece of his mind, since he will now be behind on transcribing for days.",
+                "Gerk quietly advises Carrick to invent a reason for having needed Ithrin.",
+                "Carrick gives Ithrin the day off and writes a sealed, embossed note reassigning his work to another scribe, Angeline, who is also helping with the seasement. Ithrin declines Gerk's offer of lamb as too fatty.",
+                "The party chooses not to bring Ithrin along."
+            ]
+        },
+        {
+            "title": "To the Emperor's Palace",
+            "bullets": [
+                "Carrick calls for fine open-topped passenger carriages with cushions to take the group to the former Emperor's palace and war room.",
+                "The group is Carrick, Kaleth, Gerilyn (an assistant to Kaleth), Mikkel, Dana, Ord and the party.",
+                "Sylan asks Carrick to leave as many people out of this as possible in case it is dangerous. Carrick sends Gerilyn back to the conclave.",
+                "Kaleth becomes noticeably alert and takes a silver pen-like implement from her pocket, holding it without any parchment.",
+                "Sylan wants to learn what happened privately, so he rides in a back carriage with Carrick to talk."
+            ]
+        }
+    ],
+    "chronologicalEvents": [
+        "Gerk leaves dinner with a gifted lamb platter after a goodbye.",
+        "Gerk tries to lift Sylan but picks up an empty robe.",
+        "Gerk gives the lamb to Ord to carry.",
+        "Sylan thanks Carrick, who had suspected trouble.",
+        "Kaleth reports that Glimmen has flown off into the clouds.",
+        "Gerk tells Sylan that Walker put the gold thing on a table and vanished.",
+        "Sylan decides to rush to that table.",
+        "Ithrin confronts Carrick about a false summons from a man posing as Ivellio kin, called 'Cordell'.",
+        "Carrick gives Ithrin the day off and sends a note handing his work to Angeline.",
+        "Carrick summons carriages to the former Emperor's palace.",
+        "At Sylan's request Gerilyn is sent away, and Kaleth readies a silver pen.",
+        "Sylan and Carrick ride in a back carriage to discuss Walker going missing."
+    ],
+    "entities": {
+        "Kaleth": {
+            "existing": "House Ivellio attendant",
+            "entityType": "NPC",
+            "notes": [
+                "Carrick's cupbearer and a lower cousin of Sylan.",
+                "Brought news that Glimmen had flown off.",
+                "Carries a silver pen-like implement, which she drew without parchment when danger was mentioned."
+            ],
+            "titles": [
+                "Cupbearer to Carrick"
+            ],
+            "personality": [
+                "Panicked, then alert"
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Glimmen": {
+            "existing": "Walker's dragon",
+            "entityType": "NPC",
+            "notes": [
+                "Took off with a roar and disappeared into the clouds while Walker was missing."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Where did Glimmen go?"
+            ]
+        },
+        "Walker": {
+            "existing": "Dragon rider",
+            "entityType": "PLAYER",
+            "notes": [
+                "Placed the gold object taken from the other table onto a table and disappeared.",
+                "Likely posed as 'Cordell', an Ivellio cousin, to lure Ithrin away from his post."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": [
+                "Where did Walker vanish to?"
+            ]
+        },
+        "Ithrin": {
+            "existing": "Novice Ivellio scribe",
+            "entityType": "NPC",
+            "notes": [
+                "Was pulled from transferring letters in the Emperor's chambers by a false summons.",
+                "Was given the day off by Carrick.",
+                "Declined Gerk's offer of lamb."
+            ],
+            "titles": [],
+            "personality": [
+                "Irritable, overworked"
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Carrick": {
+            "existing": "Sylan's brother",
+            "entityType": "NPC",
+            "notes": [
+                "Suspected trouble when the party returned without everyone.",
+                "Covered for the scribe incident and reassigned Ithrin's work to Angeline.",
+                "Provided carriages and sent Gerilyn away at Sylan's request."
+            ],
+            "titles": [],
+            "personality": [
+                "Quick-thinking"
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Gerk": {
+            "existing": "Half-orc Doorman",
+            "entityType": "PLAYER",
+            "notes": [
+                "Left the feast with a lamb platter.",
+                "Offered lamb to others."
+            ],
+            "titles": [],
+            "personality": [
+                "Loyal to friends"
+            ],
+            "quotesThemes": [
+                "\"I will be back for dinner.\""
+            ],
+            "openQuestions": []
+        },
+        "Sylan": {
+            "existing": "Half-elf rogue",
+            "entityType": "PLAYER",
+            "notes": [
+                "Wants to keep Walker's disappearance within a small circle.",
+                "Rides with Carrick to discuss what happened."
+            ],
+            "titles": [],
+            "personality": [
+                "Cautious and discreet"
+            ],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Angeline": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "An Ivellio scribe who helps with the seasement and is taking over Ithrin's work."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        },
+        "Gerilyn": {
+            "existing": "",
+            "entityType": "NPC",
+            "notes": [
+                "An assistant to Kaleth, sent back to the conclave."
+            ],
+            "titles": [],
+            "personality": [],
+            "quotesThemes": [],
+            "openQuestions": []
+        }
+    },
+    "misTranscriptions": [
+        {
+            "heard": "Caliph",
+            "likely": "Kaleth",
+            "notes": "Cupbearer"
+        },
+        {
+            "heard": "Khaleth",
+            "likely": "Kaleth",
+            "notes": ""
+        },
+        {
+            "heard": "Caleth",
+            "likely": "Kaleth",
+            "notes": ""
+        },
+        {
+            "heard": "Levilio",
+            "likely": "Ivellio",
+            "notes": ""
+        },
+        {
+            "heard": "Etherin",
+            "likely": "Ithrin",
+            "notes": ""
+        },
+        {
+            "heard": "Illith",
+            "likely": "Ithrin",
+            "notes": ""
+        },
+        {
+            "heard": "Shardokmar",
+            "likely": "",
+            "notes": "Gerk's hostess's title"
+        },
+        {
+            "heard": "Peric",
+            "likely": "Carrick",
+            "notes": ""
+        }
+    ],
+    "openQuestions": [
+        "Where did Walker and Glimmen go?"
+    ],
+    "newTerms": []
+}

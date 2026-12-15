@@ -143,12 +143,21 @@
         "Told Mikkel that Mahali is a god.",
         "His smites may draw on the Weave or on a celestial or godly source."
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "summary": "Ord stayed silent at the conclave, standing beside Mikkel among the Ivellio. He was later carried to the orc side, where he was fed roast lamb beside Gerk. He was then sent to get Carrick's sign-off on using the Weavers.",
+      "notes": [
+        "Stayed silent at the conclave next to Mikkel, among the Ivellio.",
+        "Was carried to the orc side and fed roast lamb beside Gerk.",
+        "Sent to get Carrick's sign-off on using the Weavers."
+      ]
     }
   ],
   "openQuestions": [],
   "linkTargets": [],
   "createdAt": "2026-08-11T15:51:38.382Z",
-  "updatedAt": "2026-12-10T21:38:24.191Z",
+  "updatedAt": "2026-12-15T02:12:50.047Z",
   "normalizedAliases": [
     "ord"
   ]
